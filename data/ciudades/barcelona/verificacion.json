@@ -3,7 +3,7 @@
     "anomalias": [],
     "corregidas_por_regla": {},
     "fecha": "2026-11-29",
-    "publicadas": 92
+    "publicadas": 87
   },
   "escena": {
     "anomalias": [
@@ -307,14 +307,28 @@
         "id": "open_data_bcn:99400791776",
         "regla": "repetida",
         "titulo": "Circ (de 6 a 12 anys)"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400748326",
+        "id": "open_data_bcn:99400792008",
+        "regla": "repetida",
+        "titulo": "Trapezi"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400739044",
+        "id": "open_data_bcn:99400792011",
+        "regla": "repetida",
+        "titulo": "Impro teatral"
       }
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 23,
+      "repetida": 25,
       "sala": 2
     },
     "fecha": "2026-11-29",
-    "publicadas": 688
+    "publicadas": 693
   }
 }

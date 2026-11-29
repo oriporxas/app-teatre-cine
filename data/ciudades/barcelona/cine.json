@@ -7883,16 +7883,6 @@
       "nombre": "Casal Mas Guinardó"
     },
     {
-      "barrio": "Sant Andreu",
-      "centro": true,
-      "direccion": "Carrer de Ramon Batlle 2",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via274709-2",
-      "lat": 41.431748352606995,
-      "lon": 2.1896711822825803,
-      "nombre": "Centre Cultural Els Catalanistes"
-    },
-    {
       "barrio": "el Poble-sec",
       "centro": true,
       "direccion": "Carrer d'Albareda 22",
@@ -8000,7 +7990,7 @@
       "id": "agenda:barcelona:via7804-15",
       "lat": 41.41860650477411,
       "lon": 2.149915320833742,
-      "nombre": "Centre Cívic El Coll"
+      "nombre": "Centre Cívic El Coll - La Bruguera"
     },
     {
       "barrio": "Ciutat Meridiana",
@@ -8020,7 +8010,7 @@
       "id": "agenda:barcelona:via119003-274",
       "lat": 41.43045503743151,
       "lon": 2.173211965156838,
-      "nombre": "Espai Fotogràfic Can Basté"
+      "nombre": "Centre Cívic Can Basté"
     },
     {
       "barrio": "el Barri Gòtic",
@@ -8484,46 +8474,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99217141611",
-          "2026-11-29",
-          "11:45",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119256&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "11:50",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194848&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:00",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190111&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "12:10",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194851&language=esp&theatre=24",
-          null,
-          1
-        ],
         [
           "95122123236",
           "2026-11-29",
@@ -10506,26 +10456,6 @@
       ],
       "sesiones": [
         [
-          "99217141611",
-          "2026-11-29",
-          "12:00",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119255&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:10",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190112&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-11-29",
           "15:50",
@@ -12199,46 +12129,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-11-29",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223112&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-29",
-          "12:00",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119253&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "12:00",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194853&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:15",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190104&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "99400267342",
           "2026-11-29",
           "15:30",
@@ -13571,16 +13461,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:10",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190103&language=esp&theatre=29",
-          null,
-          1
-        ],
         [
           "99400267342",
           "2026-11-29",
@@ -15049,56 +14929,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-11-29",
-          "11:30",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223104&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "12:00",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194854&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:00",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190208&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "12:15",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194850&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "12:20",
-          "Català",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194856&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "95122123236",
           "2026-11-29",
           "15:30",
@@ -16226,26 +16056,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99217141611",
-          "2026-11-29",
-          "11:45",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119260&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "11:50",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194847&language=esp&theatre=24",
-          null,
-          1
-        ],
         [
           "99217141611",
           "2026-11-29",
@@ -19076,26 +18886,6 @@
         [
           "99400267342",
           "2026-11-29",
-          "12:00",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194855&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:10",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190113&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
           "15:50",
           "Castellano",
           "Sala 10",
@@ -19476,6 +19266,490 @@
     },
     {
       "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zh9r6ByHZUyqFmMJVBdDYbgFn4s.jpg",
+          "id": 36619,
+          "nombre": "Padraic McKinley",
+          "premios": [],
+          "wikidata": "Q60229363"
+        }
+      ],
+      "duracion": 115,
+      "edad": "16",
+      "estreno": "2026-09-16",
+      "fondo": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "generos": [
+        "Drama",
+        "Suspense"
+      ],
+      "guion": [
+        {
+          "id": 1941468,
+          "nombre": "Shelby Gaines"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aMAshSZ418Byf4t5MIIYbRH2rAZ.jpg",
+          "id": 1258927,
+          "nombre": "Matthew Booi"
+        },
+        {
+          "id": 1246413,
+          "nombre": "Leo Scherman"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aMAshSZ418Byf4t5MIIYbRH2rAZ.jpg",
+          "id": 1258927,
+          "nombre": "Matthew Booi"
+        }
+      ],
+      "id": "tmdb-1433583",
+      "idioma_original": "en",
+      "imdb": "tt10794054",
+      "lema": "Una historia del bien y del mal.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bMRFJ3ALLxCzhRQuFvm0WHWNssI.jpg",
+          "id": 54485,
+          "nombre": "Latham Gaines"
+        },
+        {
+          "id": 1941468,
+          "nombre": "Shelby Gaines"
+        }
+      ],
+      "nota": 7.0,
+      "paises": [
+        "US",
+        "DE",
+        "FR"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2LoTr6x0TEM7L5em4kSx1VmGDgG.jpg",
+          "id": 569,
+          "nombre": "Ethan Hawke",
+          "papel": "Samuel Murphy",
+          "premios": [
+            {
+              "anio": 2016,
+              "premio": "Premio Donostia del Festival de San Sebastián",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Independent Spirit",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Óscar al mejor guion adaptado",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Óscar al mejor guion adaptado",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2007,
+              "premio": "Premio Tony al mejor actor de reparto en una obra de teatro",
+              "tipo": "nominado"
+            },
+            {
+              "anio": null,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q484615"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3IBZF0qCZMZ7zJYlgrH0sQzNZV.jpg",
+          "id": 934,
+          "nombre": "Russell Crowe",
+          "papel": "Warden Clancy",
+          "premios": [
+            {
+              "anio": 2001,
+              "premio": "Medalla del Centenario",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Óscar al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Australian National Living Treasure",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "BAFTA al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Globo de Oro al mejor actor - Drama",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio del Sindicato de Actores al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2000,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q129817"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/sXxhcP2UyQUnNXXi20OMpVzxtBM.jpg",
+          "id": 87310,
+          "nombre": "Julia Jones",
+          "papel": "Anna",
+          "premios": [],
+          "wikidata": "Q239240"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/y4QTXuSSmD99n8dinMiTRBkUnAp.jpg",
+          "id": 1552436,
+          "nombre": "Austin Amelio",
+          "papel": "Rankin",
+          "premios": [],
+          "wikidata": "Q27049947"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xmdcJQVhrnFdTv9KkrU3EnBWFfV.jpg",
+          "id": 1617697,
+          "nombre": "Avi Nash",
+          "papel": "Singh"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6o57Pv3tjxB9loPEDZX60PpIsr.jpg",
+          "id": 1444453,
+          "nombre": "Lucas Lynggaard Tønnesen",
+          "papel": "Olson"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zyt5yR8hXMA9ZcwtL0yDadwvi4m.jpg",
+          "id": 563559,
+          "nombre": "Sam Hazeldine",
+          "papel": "Amis"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fxTvtnpfjU5uKFKu4GoAVD1o7i0.jpg",
+          "id": 2966859,
+          "nombre": "George Burgess",
+          "papel": "Letender"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rK4XdOzRabOwMX7N6Jq41JPjllV.jpg",
+          "id": 2483492,
+          "nombre": "Jeff Hallman",
+          "papel": "Big Prisoner"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qbSY0vUIyc8SUuLCw7hK5CsTpvQ.jpg",
+          "id": 13362,
+          "nombre": "Alec Newman",
+          "papel": "Taggert"
+        }
+      ],
+      "sesiones": [
+        [
+          "99217141611",
+          "2026-11-29",
+          "16:00",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119156&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-29",
+          "18:50",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190048&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-29",
+          "19:55",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119155&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-29",
+          "21:30",
+          "VOSE",
+          "Sala 11",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190070&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-29",
+          "22:00",
+          "VOSE",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119152&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-30",
+          "16:00",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119179&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-30",
+          "18:50",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190079&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-30",
+          "19:55",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119178&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-30",
+          "21:30",
+          "VOSE",
+          "Sala 11",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190098&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-30",
+          "22:00",
+          "VOSE",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119175&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "16:00",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119200&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-01",
+          "18:50",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190121&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "19:55",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119199&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-01",
+          "21:30",
+          "VOSE",
+          "Sala 11",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190143&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "22:00",
+          "VOSE",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119196&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-02",
+          "16:00",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119223&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-02",
+          "18:50",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190152&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-02",
+          "19:55",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119222&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-02",
+          "21:30",
+          "VOSE",
+          "Sala 11",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190174&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-02",
+          "22:00",
+          "VOSE",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119219&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-03",
+          "16:00",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119248&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-03",
+          "18:50",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190183&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-03",
+          "19:55",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119247&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-03",
+          "21:30",
+          "VOSE",
+          "Sala 11",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190205&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-03",
+          "22:00",
+          "VOSE",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119244&language=esp&theatre=26",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
+        "es": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?"
+      },
+      "titulo": "Oro sin ley",
+      "titulo_original": "The Weight",
+      "tmdb": 1433583,
+      "trailer": "7YpuMymmiJ8"
+    },
+    {
+      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
       "direccion": [
         {
@@ -19848,26 +20122,6 @@
       ],
       "sesiones": [
         [
-          "99217141611",
-          "2026-11-29",
-          "12:00",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119258&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:10",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190108&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "95122123236",
           "2026-11-29",
           "15:30",
@@ -20126,500 +20380,6 @@
       "titulo_original": "Ebenezer",
       "tmdb": 1567605,
       "trailer": "H8awcDUhl84"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/zh9r6ByHZUyqFmMJVBdDYbgFn4s.jpg",
-          "id": 36619,
-          "nombre": "Padraic McKinley",
-          "premios": [],
-          "wikidata": "Q60229363"
-        }
-      ],
-      "duracion": 115,
-      "edad": "16",
-      "estreno": "2026-09-16",
-      "fondo": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-      "generos": [
-        "Drama",
-        "Suspense"
-      ],
-      "guion": [
-        {
-          "id": 1941468,
-          "nombre": "Shelby Gaines"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aMAshSZ418Byf4t5MIIYbRH2rAZ.jpg",
-          "id": 1258927,
-          "nombre": "Matthew Booi"
-        },
-        {
-          "id": 1246413,
-          "nombre": "Leo Scherman"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aMAshSZ418Byf4t5MIIYbRH2rAZ.jpg",
-          "id": 1258927,
-          "nombre": "Matthew Booi"
-        }
-      ],
-      "id": "tmdb-1433583",
-      "idioma_original": "en",
-      "imdb": "tt10794054",
-      "lema": "Una historia del bien y del mal.",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/bMRFJ3ALLxCzhRQuFvm0WHWNssI.jpg",
-          "id": 54485,
-          "nombre": "Latham Gaines"
-        },
-        {
-          "id": 1941468,
-          "nombre": "Shelby Gaines"
-        }
-      ],
-      "nota": 7.0,
-      "paises": [
-        "US",
-        "DE",
-        "FR"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/2LoTr6x0TEM7L5em4kSx1VmGDgG.jpg",
-          "id": 569,
-          "nombre": "Ethan Hawke",
-          "papel": "Samuel Murphy",
-          "premios": [
-            {
-              "anio": 2016,
-              "premio": "Premio Donostia del Festival de San Sebastián",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Independent Spirit",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2007,
-              "premio": "Premio Tony al mejor actor de reparto en una obra de teatro",
-              "tipo": "nominado"
-            },
-            {
-              "anio": null,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q484615"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3IBZF0qCZMZ7zJYlgrH0sQzNZV.jpg",
-          "id": 934,
-          "nombre": "Russell Crowe",
-          "papel": "Warden Clancy",
-          "premios": [
-            {
-              "anio": 2001,
-              "premio": "Medalla del Centenario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Óscar al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Australian National Living Treasure",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "BAFTA al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Globo de Oro al mejor actor - Drama",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premio del Sindicato de Actores al mejor actor protagonista",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2000,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q129817"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/sXxhcP2UyQUnNXXi20OMpVzxtBM.jpg",
-          "id": 87310,
-          "nombre": "Julia Jones",
-          "papel": "Anna",
-          "premios": [],
-          "wikidata": "Q239240"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/y4QTXuSSmD99n8dinMiTRBkUnAp.jpg",
-          "id": 1552436,
-          "nombre": "Austin Amelio",
-          "papel": "Rankin",
-          "premios": [],
-          "wikidata": "Q27049947"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xmdcJQVhrnFdTv9KkrU3EnBWFfV.jpg",
-          "id": 1617697,
-          "nombre": "Avi Nash",
-          "papel": "Singh"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/6o57Pv3tjxB9loPEDZX60PpIsr.jpg",
-          "id": 1444453,
-          "nombre": "Lucas Lynggaard Tønnesen",
-          "papel": "Olson"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/zyt5yR8hXMA9ZcwtL0yDadwvi4m.jpg",
-          "id": 563559,
-          "nombre": "Sam Hazeldine",
-          "papel": "Amis"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fxTvtnpfjU5uKFKu4GoAVD1o7i0.jpg",
-          "id": 2966859,
-          "nombre": "George Burgess",
-          "papel": "Letender"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rK4XdOzRabOwMX7N6Jq41JPjllV.jpg",
-          "id": 2483492,
-          "nombre": "Jeff Hallman",
-          "papel": "Big Prisoner"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qbSY0vUIyc8SUuLCw7hK5CsTpvQ.jpg",
-          "id": 13362,
-          "nombre": "Alec Newman",
-          "papel": "Taggert"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:05",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190106&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-29",
-          "16:00",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119156&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "18:50",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190048&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-29",
-          "19:55",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119155&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "21:30",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190070&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-29",
-          "22:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119152&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-30",
-          "16:00",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119179&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-30",
-          "18:50",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190079&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-30",
-          "19:55",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119178&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-30",
-          "21:30",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190098&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-30",
-          "22:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119175&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-01",
-          "16:00",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119200&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-01",
-          "18:50",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190121&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-01",
-          "19:55",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119199&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-01",
-          "21:30",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190143&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-01",
-          "22:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119196&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-02",
-          "16:00",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119223&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-02",
-          "18:50",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190152&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-02",
-          "19:55",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119222&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-02",
-          "21:30",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190174&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-02",
-          "22:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119219&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-03",
-          "16:00",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119248&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-03",
-          "18:50",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190183&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-03",
-          "19:55",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119247&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-03",
-          "21:30",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190205&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-03",
-          "22:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119244&language=esp&theatre=26",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
-        "es": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?"
-      },
-      "titulo": "Oro sin ley",
-      "titulo_original": "The Weight",
-      "tmdb": 1433583,
-      "trailer": "7YpuMymmiJ8"
     },
     {
       "anio": 2026,
@@ -21512,16 +21272,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99217141611",
-          "2026-11-29",
-          "12:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119259&language=esp&theatre=26",
-          null,
-          1
-        ],
         [
           "99400331613",
           "2026-11-29",
@@ -23037,246 +22787,6 @@
     },
     {
       "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/9BvQHFAQ3BhKk5NSYxtYSMn5lrb.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/x9cx7YFnfAjdcvnhvJ99ixIGYHC.jpg",
-          "id": 1674275,
-          "nombre": "Georgia Oakley",
-          "premios": [],
-          "wikidata": "Q117337684"
-        }
-      ],
-      "duracion": 132,
-      "edad": "7",
-      "estreno": "2026-09-23",
-      "fondo": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-      "generos": [
-        "Drama",
-        "Romance"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/iihzKkdZbM97cPo2L0eurQk9MQm.jpg",
-          "id": 32982,
-          "nombre": "Jane Austen"
-        },
-        {
-          "id": 6451202,
-          "nombre": "Diana Reid"
-        }
-      ],
-      "id": "tmdb-1503762",
-      "idioma_original": "en",
-      "imdb": "tt13609648",
-      "lema": "Ser complaciente nunca fue bueno para una mujer.",
-      "musica": [
-        {
-          "id": 1554131,
-          "nombre": "Roger Goula"
-        }
-      ],
-      "nota": 7.2,
-      "paises": [
-        "GB",
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4Fdc3VSoVhkkEZNx5Zpz3AU6DYz.jpg",
-          "id": 2230991,
-          "nombre": "Daisy Edgar-Jones",
-          "papel": "Elinor Dashwood",
-          "premios": [
-            {
-              "anio": 2023,
-              "premio": "Golden Globe Award for Best Supporting Actress in a Limited Series/Anthology or Motion Picture Made for Television",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q73889193"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hmGkEC4OWsyDe7ZGVkZ7e1RjViD.jpg",
-          "id": 79510,
-          "nombre": "Esmé Creed-Miles",
-          "papel": "Marianne Dashwood",
-          "premios": [],
-          "wikidata": "Q61473527"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/lerCNTjO6FQIam2lF5SXHA4dY7H.jpg",
-          "id": 147056,
-          "nombre": "Caitríona Balfe",
-          "papel": "Mrs. Dashwood",
-          "premios": [
-            {
-              "anio": 2015,
-              "premio": "Saturn a la Mejor Actriz en Televisión",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Premi Satellite al millor repartiment de sèrie de televisió",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Saturn a la Mejor Actriz en Televisión",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q2933352"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/eitUc8e045y8dDfBSm681hU471g.jpg",
-          "id": 964834,
-          "nombre": "Frank Dillane",
-          "papel": "John Willoughby",
-          "premios": [],
-          "wikidata": "Q943790"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/wMT9o2WNfLGE4dD8Rkt2Rem4Ljt.jpg",
-          "id": 1083266,
-          "nombre": "Herbert Nordrum",
-          "papel": "Colonel Brandon"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/wnDAg1CyCbBCklQAZ9I1dj5X6QY.jpg",
-          "id": 146750,
-          "nombre": "George MacKay",
-          "papel": "Edward Ferrars"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/8X7fZybxtwh2nTvYk6kjRYo9RIY.jpg",
-          "id": 10981,
-          "nombre": "Fiona Shaw",
-          "papel": "Mrs. Jennings"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg",
-          "id": 4088089,
-          "nombre": "Bodhi Rae Breathnach",
-          "papel": "Margaret Dashwood"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/wLPh456xduwDkGgPpaf1KGH9EWz.jpg",
-          "id": 1137823,
-          "nombre": "Stacy Martin",
-          "papel": "Fanny Dashwood"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/pUQ3KyfTLPLkBP8KvCcwEyHUMB7.jpg",
-          "id": 75066,
-          "nombre": "Tom Brooke",
-          "papel": "John Dashwood"
-        }
-      ],
-      "sesiones": [
-        [
-          "99217141611",
-          "2026-11-29",
-          "12:00",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119254&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "16:05",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190047&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-11-29",
-          "18:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222934&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-30",
-          "16:05",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190078&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-11-30",
-          "18:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222958&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-01",
-          "16:05",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190120&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-01",
-          "18:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223045&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-02",
-          "16:05",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190151&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-03",
-          "16:05",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190182&language=esp&theatre=29",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Les germanes Elinor i Marianne Dashwood han d’abandonar la propietat familiar després de la mort del seu pare i fer front a les dificultats econòmiques i a les complexitats de l’amor",
-        "en": "A charming, witty, and deeply relatable story of love and sisterhood.",
-        "es": "Una historia de amor, familia y hermandad basada en *Sentido y sensibilidad* de Jane Austen."
-      },
-      "titulo": "Sentido y sensibilidad",
-      "titulo_original": "Sense and Sensibility",
-      "tmdb": 1503762,
-      "trailer": "GMwdcpKOOyY"
-    },
-    {
-      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/flnb7COkqD4dZNZiCacNkai22vz.jpg",
       "direccion": [
         {
@@ -23673,6 +23183,236 @@
     },
     {
       "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/9BvQHFAQ3BhKk5NSYxtYSMn5lrb.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/x9cx7YFnfAjdcvnhvJ99ixIGYHC.jpg",
+          "id": 1674275,
+          "nombre": "Georgia Oakley",
+          "premios": [],
+          "wikidata": "Q117337684"
+        }
+      ],
+      "duracion": 132,
+      "edad": "7",
+      "estreno": "2026-09-23",
+      "fondo": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "generos": [
+        "Drama",
+        "Romance"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iihzKkdZbM97cPo2L0eurQk9MQm.jpg",
+          "id": 32982,
+          "nombre": "Jane Austen"
+        },
+        {
+          "id": 6451202,
+          "nombre": "Diana Reid"
+        }
+      ],
+      "id": "tmdb-1503762",
+      "idioma_original": "en",
+      "imdb": "tt13609648",
+      "lema": "Ser complaciente nunca fue bueno para una mujer.",
+      "musica": [
+        {
+          "id": 1554131,
+          "nombre": "Roger Goula"
+        }
+      ],
+      "nota": 7.2,
+      "paises": [
+        "GB",
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4Fdc3VSoVhkkEZNx5Zpz3AU6DYz.jpg",
+          "id": 2230991,
+          "nombre": "Daisy Edgar-Jones",
+          "papel": "Elinor Dashwood",
+          "premios": [
+            {
+              "anio": 2023,
+              "premio": "Golden Globe Award for Best Supporting Actress in a Limited Series/Anthology or Motion Picture Made for Television",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q73889193"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hmGkEC4OWsyDe7ZGVkZ7e1RjViD.jpg",
+          "id": 79510,
+          "nombre": "Esmé Creed-Miles",
+          "papel": "Marianne Dashwood",
+          "premios": [],
+          "wikidata": "Q61473527"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lerCNTjO6FQIam2lF5SXHA4dY7H.jpg",
+          "id": 147056,
+          "nombre": "Caitríona Balfe",
+          "papel": "Mrs. Dashwood",
+          "premios": [
+            {
+              "anio": 2015,
+              "premio": "Saturn a la Mejor Actriz en Televisión",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Premi Satellite al millor repartiment de sèrie de televisió",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Saturn a la Mejor Actriz en Televisión",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q2933352"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/eitUc8e045y8dDfBSm681hU471g.jpg",
+          "id": 964834,
+          "nombre": "Frank Dillane",
+          "papel": "John Willoughby",
+          "premios": [],
+          "wikidata": "Q943790"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wMT9o2WNfLGE4dD8Rkt2Rem4Ljt.jpg",
+          "id": 1083266,
+          "nombre": "Herbert Nordrum",
+          "papel": "Colonel Brandon"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wnDAg1CyCbBCklQAZ9I1dj5X6QY.jpg",
+          "id": 146750,
+          "nombre": "George MacKay",
+          "papel": "Edward Ferrars"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8X7fZybxtwh2nTvYk6kjRYo9RIY.jpg",
+          "id": 10981,
+          "nombre": "Fiona Shaw",
+          "papel": "Mrs. Jennings"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg",
+          "id": 4088089,
+          "nombre": "Bodhi Rae Breathnach",
+          "papel": "Margaret Dashwood"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wLPh456xduwDkGgPpaf1KGH9EWz.jpg",
+          "id": 1137823,
+          "nombre": "Stacy Martin",
+          "papel": "Fanny Dashwood"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pUQ3KyfTLPLkBP8KvCcwEyHUMB7.jpg",
+          "id": 75066,
+          "nombre": "Tom Brooke",
+          "papel": "John Dashwood"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400331613",
+          "2026-11-29",
+          "16:05",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190047&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-11-29",
+          "18:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222934&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-30",
+          "16:05",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190078&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-11-30",
+          "18:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222958&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-01",
+          "16:05",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190120&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-01",
+          "18:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223045&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-02",
+          "16:05",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190151&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-03",
+          "16:05",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190182&language=esp&theatre=29",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Les germanes Elinor i Marianne Dashwood han d’abandonar la propietat familiar després de la mort del seu pare i fer front a les dificultats econòmiques i a les complexitats de l’amor",
+        "en": "A charming, witty, and deeply relatable story of love and sisterhood.",
+        "es": "Una historia de amor, familia y hermandad basada en *Sentido y sensibilidad* de Jane Austen."
+      },
+      "titulo": "Sentido y sensibilidad",
+      "titulo_original": "Sense and Sensibility",
+      "tmdb": 1503762,
+      "trailer": "GMwdcpKOOyY"
+    },
+    {
+      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg",
       "direccion": [
         {
@@ -23965,792 +23705,6 @@
       "titulo_original": "Juste une illusion",
       "tmdb": 1404684,
       "trailer": "vZtK0AdeXk8"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/nOqOMSWIpFkFytBFGzuysk08wxG.jpg",
-          "id": 1229796,
-          "nombre": "Erica Rivinoja",
-          "premios": [
-            {
-              "anio": 2021,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q75168191"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/igd5EphyUtZKveyeLYe4eLTztxd.jpg",
-          "id": 1262481,
-          "nombre": "Alessandro Carloni",
-          "premios": [],
-          "wikidata": "Q18811838"
-        }
-      ],
-      "duracion": 108,
-      "edad": "7",
-      "estreno": "2026-10-31",
-      "fondo": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-      "generos": [
-        "Animación",
-        "Fantasía",
-        "Aventura",
-        "Familia",
-        "Comedia"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/igd5EphyUtZKveyeLYe4eLTztxd.jpg",
-          "id": 1262481,
-          "nombre": "Alessandro Carloni"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/nOqOMSWIpFkFytBFGzuysk08wxG.jpg",
-          "id": 1229796,
-          "nombre": "Erica Rivinoja"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/610hjTL3wQsgXaOPKTJ1bTQzgnG.jpg",
-          "id": 65705,
-          "nombre": "Dr. Seuss"
-        }
-      ],
-      "id": "tmdb-1117898",
-      "idioma_original": "en",
-      "imdb": "tt2321555",
-      "lema": "Se ha descubierto el pastel.",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ryV3HjdAiFH2VQGQY6yXy4z9Xbk.jpg",
-          "id": 929145,
-          "nombre": "Lorne Balfe"
-        }
-      ],
-      "paises": [
-        "GB",
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg",
-          "id": 19278,
-          "nombre": "Bill Hader",
-          "papel": "The Cat in the Hat (voice)",
-          "premios": [
-            {
-              "anio": 2018,
-              "premio": "Primetime Emmy al mejor actor - Serie de comedia",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Primetime Emmy al mejor actor - Serie de comedia",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Globo de Oro al mejor actor de serie de televisión - Comedia o musical",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q14537"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/q39DOx44YHrGF1h88R9HxRNZS3.jpg",
-          "id": 1912381,
-          "nombre": "Xochitl Gomez",
-          "papel": "Gabby (voice)",
-          "premios": [
-            {
-              "anio": 2020,
-              "premio": "Premios Young Artist",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "30 Under 30 (Forbes)",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q102427314"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hqbi17NIqvNmBhI2KiazHtdpS8j.jpg",
-          "id": 3516191,
-          "nombre": "Tiago Martinez",
-          "papel": "Sebastian (voice)",
-          "premios": [],
-          "wikidata": "Q135261819"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg",
-          "id": 1488236,
-          "nombre": "Matt Berry",
-          "papel": "Waffles (voice)",
-          "premios": [
-            {
-              "anio": 2025,
-              "premio": "British Academy Games Award for Performer in a Supporting Role",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q1190397"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1oEdBc88XAN3Z9n2pdNvH1XIT71.jpg",
-          "id": 1745988,
-          "nombre": "Quinta Brunson",
-          "papel": "Sherrie from HR (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg",
-          "id": 1564920,
-          "nombre": "Bowen Yang",
-          "papel": "Gary (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7q9uUWnaIjveX8DTU2lcA7mA3dp.jpg",
-          "id": 59174,
-          "nombre": "America Ferrera",
-          "papel": "Mom (Carmen) (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aQZsAcaac2zzLBMhb15O2mrSrpx.jpg",
-          "id": 1226294,
-          "nombre": "Paula Pell",
-          "papel": "Patty (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aSgNPpLPp8Ou1X6qHdSP6Sq7Gju.jpg",
-          "id": 1394997,
-          "nombre": "Tituss Burgess",
-          "papel": "The Psychic Narwhal (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
-          "id": 4808,
-          "nombre": "Giancarlo Esposito",
-          "papel": "Mr. Hoogeboom (voice)"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:05",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190105&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "12:15",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194852&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-11-29",
-          "15:30",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122726&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "15:50",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190046&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-29",
-          "16:00",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194829&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-11-29",
-          "16:05",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142649&language=esp&theatre=27",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
-        "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-        "es": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad."
-      },
-      "titulo": "El gato con sombrero",
-      "titulo_ca": "El gat amb barret",
-      "titulo_original": "The Cat in the Hat",
-      "tmdb": 1117898,
-      "trailer": "bRMu8S6FQ9c"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
-          "id": 525,
-          "nombre": "Christopher Nolan",
-          "premios": [
-            {
-              "anio": 2010,
-              "premio": "Indiana Film Journalists Association Award al millor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Premio Edgar",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Comendador de la Orden del Imperio británico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Saturn",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Premi Waldo Salt de guió",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Premio Hugo a la mejor presentación dramática, formato largo",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Globo de Oro al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor película",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "BAFTA al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premio Ray Bradbury",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Knight Bachelor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Óscar al mejor guion original",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Óscar al mejor guion original",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2018,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2018,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2018,
-              "premio": "Premi del públic a la millor pel·lícula europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q25191"
-        }
-      ],
-      "duracion": 173,
-      "edad": "16",
-      "estreno": "2026-07-15",
-      "fondo": "https://image.tmdb.org/t/p/w1280/mIi99BK2mDpLp2lGsa8jCBDFit4.jpg",
-      "generos": [
-        "Aventura",
-        "Acción",
-        "Fantasía"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
-          "id": 525,
-          "nombre": "Christopher Nolan"
-        }
-      ],
-      "id": "tmdb-1368337",
-      "idioma_original": "en",
-      "imdb": "tt33764258",
-      "lema": "Desafía a los dioses.",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3phYwmonUBcDXZ1DY5kHYjYYoor.jpg",
-          "id": 928158,
-          "nombre": "Ludwig Göransson"
-        }
-      ],
-      "nota": 8.0,
-      "paises": [
-        "GB",
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg",
-          "id": 1892,
-          "nombre": "Matt Damon",
-          "papel": "Odysseus",
-          "premios": [
-            {
-              "anio": 1998,
-              "premio": "Óscar al mejor guion original",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Premi Satellite al millor repartiment",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1998,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1998,
-              "premio": "Óscar al mejor guion original",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q175535"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xKBAaPIa1c7tzZD3Y0MhBLv4hPE.jpg",
-          "id": 1136406,
-          "nombre": "Tom Holland",
-          "papel": "Telemachus",
-          "premios": [
-            {
-              "anio": 2012,
-              "premio": "National Board of Review",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "London Film Critics' Circle",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premios Empire",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Premios Young Artist",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "BAFTA a la estrella emergente",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Teen Choice Awards 2019",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q2023710"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg",
-          "id": 1813,
-          "nombre": "Anne Hathaway",
-          "papel": "Penelope",
-          "premios": [
-            {
-              "anio": 2013,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premio Primetime Emmy a la mejor actuación de voz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Globo de Oro a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Hasty Pudding Woman of the Year",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "BAFTA a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premio del Sindicato de Actores a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q36301"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg",
-          "id": 11288,
-          "nombre": "Robert Pattinson",
-          "papel": "Antinous",
-          "premios": [
-            {
-              "anio": 2009,
-              "premio": "MTV Movie Award al millor petó",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "MTV Movie Award al millor combat",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "MTV Movie Award al millor petó",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "MTV Award for Global Superstar",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premio MTV Movie a la mejor interpretación masculina",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "MTV Movie Award al millor combat",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "MTV Movie Award al millor petó",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Premio MTV Movie a la mejor interpretación masculina",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "MTV Movie Award al millor petó",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "MTV Movie Award al millor combat",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Razzie a la peor pareja",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "MTV Movie Award al millor petó",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2009,
-              "premio": "MTV Movie Award al millor petó",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Razzie al peor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Razzie al peor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "MTV Award for Global Superstar",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premio MTV Movie a la mejor interpretación masculina",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Razzie a la peor pareja",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "MTV Movie Award al millor petó",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Premio MTV Movie a la mejor interpretación masculina",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "MTV Movie Award al millor combat",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Razzie a la peor pareja",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "MTV Movie Award al millor petó",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Razzie al peor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q36767"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/icqsXLmU0FxBGTv63kkA0GcrecO.jpg",
-          "id": 1227717,
-          "nombre": "Himesh Patel",
-          "papel": "Eurylochus"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg",
-          "id": 6885,
-          "nombre": "Charlize Theron",
-          "papel": "Calypso"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg",
-          "id": 5723,
-          "nombre": "John Leguizamo",
-          "papel": "Eumaeus"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/eBdm7HQS6lLGg4BocgfoJ5qB9yp.jpg",
-          "id": 1978406,
-          "nombre": "Travis Scott",
-          "papel": "Bard"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/wRt0Bc0chN5BSjvYzmg2evgqNzp.jpg",
-          "id": 1154054,
-          "nombre": "Corey Hawkins",
-          "papel": "Polybus"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ze8WDEujZmTXdCLcUy0IaymwlcS.jpg",
-          "id": 84706,
-          "nombre": "Jarreth J. Merz",
-          "papel": "Leodes"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190109&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-29",
-          "21:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190056&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-30",
-          "21:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190087&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-01",
-          "21:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190129&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-02",
-          "21:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190160&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-03",
-          "21:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190191&language=esp&theatre=29",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Odisseu, el llegendari rei d'Ítaca, emprèn un viatge llarg i perillós de tornada a casa després de la guerra de Troia. Durant tota la travessia, es veu obligat a plantar cara als capricis dels déus, a monstres mitològics i a proves que porten la seva astúcia i la seva humanitat fins al límit.",
-        "en": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-        "es": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá."
-      },
-      "titulo": "La Odisea",
-      "titulo_ca": "L'Odissea",
-      "titulo_original": "The Odyssey",
-      "tmdb": 1368337,
-      "trailer": "X9nUrOnHlz0"
     },
     {
       "anio": 2026,
@@ -25711,91 +24665,272 @@
     },
     {
       "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg",
+      "cartel": "https://image.tmdb.org/t/p/w500/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
       "direccion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/hgOX3rbIDfE2JOFlWzrAMsNzWke.jpg",
-          "id": 75915,
-          "nombre": "나홍진",
+          "foto": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
+          "id": 525,
+          "nombre": "Christopher Nolan",
           "premios": [
             {
-              "anio": 2011,
-              "premio": "Premio a la mejor dirección del Festival de Cine de Sitges",
+              "anio": 2010,
+              "premio": "Indiana Film Journalists Association Award al millor director",
               "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q490406"
-        }
-      ],
-      "duracion": 157,
-      "estreno": "2026-07-15",
-      "fondo": "https://image.tmdb.org/t/p/w1280/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-      "generos": [
-        "Ciencia ficción",
-        "Misterio",
-        "Acción"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hgOX3rbIDfE2JOFlWzrAMsNzWke.jpg",
-          "id": 75915,
-          "nombre": "나홍진"
-        }
-      ],
-      "id": "tmdb-1058424",
-      "idioma_original": "ko",
-      "imdb": "tt27369017",
-      "lema": "¿Así es como termina?.",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ggugPV938TZrPS5lRe4qZPvrjZO.jpg",
-          "id": 1761126,
-          "nombre": "Michael Abels"
-        }
-      ],
-      "nota": 6.8,
-      "paises": [
-        "KR"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hKF1uh0iEfuZlBE79CXPw415qyn.jpg",
-          "id": 68903,
-          "nombre": "황정민",
-          "papel": "Go Bum-seok",
-          "premios": [],
-          "wikidata": "Q491333"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/69gbyFI0ET0l0dyjKChlx1Zx269.jpg",
-          "id": 127564,
-          "nombre": "조인성",
-          "papel": "Go Sung-ki",
-          "premios": [],
-          "wikidata": "Q130894"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/AfQFFyGeG9xOQnEJb1Ash1RomkP.jpg",
-          "id": 3194501,
-          "nombre": "정호연",
-          "papel": "Lim Sung-ae",
-          "premios": [],
-          "wikidata": "Q28699137"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/lZu8qiTwiQIN96cuptgqMCCaUtg.jpg",
-          "id": 227454,
-          "nombre": "Alicia Vikander",
-          "papel": "J'aur",
-          "premios": [
+            },
             {
-              "anio": 2016,
-              "premio": "Óscar a la mejor actriz de reparto",
+              "anio": 2002,
+              "premio": "Premio Edgar",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Comendador de la Orden del Imperio británico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Saturn",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Premi Waldo Salt de guió",
               "tipo": "ganado"
             },
             {
               "anio": 2011,
-              "premio": "Premio Guldbagge a la Mejor Actriz en un Papel Protagónico",
+              "premio": "Premio Hugo a la mejor presentación dramática, formato largo",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Globo de Oro al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar a la mejor película",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "BAFTA al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio Ray Bradbury",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Knight Bachelor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Óscar a la mejor película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2018,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2018,
+              "premio": "Óscar a la mejor película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2018,
+              "premio": "Premi del públic a la millor pel·lícula europea",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar al mejor guion adaptado",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q25191"
+        }
+      ],
+      "duracion": 173,
+      "edad": "16",
+      "estreno": "2026-07-15",
+      "fondo": "https://image.tmdb.org/t/p/w1280/mIi99BK2mDpLp2lGsa8jCBDFit4.jpg",
+      "generos": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
+          "id": 525,
+          "nombre": "Christopher Nolan"
+        }
+      ],
+      "id": "tmdb-1368337",
+      "idioma_original": "en",
+      "imdb": "tt33764258",
+      "lema": "Desafía a los dioses.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3phYwmonUBcDXZ1DY5kHYjYYoor.jpg",
+          "id": 928158,
+          "nombre": "Ludwig Göransson"
+        }
+      ],
+      "nota": 8.0,
+      "paises": [
+        "GB",
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg",
+          "id": 1892,
+          "nombre": "Matt Damon",
+          "papel": "Odysseus",
+          "premios": [
+            {
+              "anio": 1998,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Premi Satellite al millor repartiment",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Óscar a la mejor película",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q175535"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xKBAaPIa1c7tzZD3Y0MhBLv4hPE.jpg",
+          "id": 1136406,
+          "nombre": "Tom Holland",
+          "papel": "Telemachus",
+          "premios": [
+            {
+              "anio": 2012,
+              "premio": "National Board of Review",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "London Film Critics' Circle",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premios Empire",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Premios Young Artist",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "BAFTA a la estrella emergente",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Teen Choice Awards 2019",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q2023710"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg",
+          "id": 1813,
+          "nombre": "Anne Hathaway",
+          "papel": "Penelope",
+          "premios": [
+            {
+              "anio": 2013,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Premio Primetime Emmy a la mejor actuación de voz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Globo de Oro a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Hasty Pudding Woman of the Year",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "BAFTA a la mejor actriz de reparto",
               "tipo": "ganado"
             },
             {
@@ -25804,116 +24939,261 @@
               "tipo": "ganado"
             },
             {
-              "anio": 2016,
-              "premio": "Óscar a la mejor actriz de reparto",
+              "anio": 2009,
+              "premio": "Óscar a la mejor actriz",
               "tipo": "nominado"
             },
             {
-              "anio": 2015,
-              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "anio": 2013,
+              "premio": "Óscar a la mejor actriz de reparto",
               "tipo": "nominado"
             }
           ],
-          "wikidata": "Q439314"
+          "wikidata": "Q36301"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg",
-          "id": 17288,
-          "nombre": "Michael Fassbender",
-          "papel": "Ma'veyyo"
+          "foto": "https://image.tmdb.org/t/p/w185/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg",
+          "id": 11288,
+          "nombre": "Robert Pattinson",
+          "papel": "Antinous",
+          "premios": [
+            {
+              "anio": 2009,
+              "premio": "MTV Movie Award al millor petó",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "MTV Movie Award al millor combat",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "MTV Movie Award al millor petó",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "MTV Award for Global Superstar",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Premio MTV Movie a la mejor interpretación masculina",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2011,
+              "premio": "MTV Movie Award al millor combat",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2011,
+              "premio": "MTV Movie Award al millor petó",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Premio MTV Movie a la mejor interpretación masculina",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2012,
+              "premio": "MTV Movie Award al millor petó",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "MTV Movie Award al millor combat",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Razzie a la peor pareja",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2010,
+              "premio": "MTV Movie Award al millor petó",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2009,
+              "premio": "MTV Movie Award al millor petó",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Razzie al peor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Razzie al peor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2010,
+              "premio": "MTV Award for Global Superstar",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Premio MTV Movie a la mejor interpretación masculina",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Razzie a la peor pareja",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "MTV Movie Award al millor petó",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Premio MTV Movie a la mejor interpretación masculina",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "MTV Movie Award al millor combat",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Razzie a la peor pareja",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2012,
+              "premio": "MTV Movie Award al millor petó",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Razzie al peor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q36767"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/3kW1SvpzyOPPZHxbz7cgR7ilmtQ.jpg",
-          "id": 1353827,
-          "nombre": "Taylor Russell",
-          "papel": "Ai'dovor"
+          "foto": "https://image.tmdb.org/t/p/w185/icqsXLmU0FxBGTv63kkA0GcrecO.jpg",
+          "id": 1227717,
+          "nombre": "Himesh Patel",
+          "papel": "Eurylochus"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/9HFxi8ZnBiby3AQ7tBOPDxXFkCT.jpg",
-          "id": 1286537,
-          "nombre": "Cameron Britton",
-          "papel": "Va'migere"
+          "foto": "https://image.tmdb.org/t/p/w185/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg",
+          "id": 6885,
+          "nombre": "Charlize Theron",
+          "papel": "Calypso"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/wOYFSg20yGe48VFALqGAlrLjFHV.jpg",
-          "id": 564847,
-          "nombre": "이상희",
-          "papel": "Nak-yeon"
+          "foto": "https://image.tmdb.org/t/p/w185/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg",
+          "id": 5723,
+          "nombre": "John Leguizamo",
+          "papel": "Eumaeus"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/niV5OXu1cgKnlIU1Iamp1BVeCdT.jpg",
-          "id": 2370779,
-          "nombre": "음문석",
-          "papel": "Yang-bae"
+          "foto": "https://image.tmdb.org/t/p/w185/eBdm7HQS6lLGg4BocgfoJ5qB9yp.jpg",
+          "id": 1978406,
+          "nombre": "Travis Scott",
+          "papel": "Bard"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/syQMfT7qchOwKDMXc3vQB57v1ZL.jpg",
-          "id": 1305674,
-          "nombre": "임현식",
-          "papel": "Hae-sul"
+          "foto": "https://image.tmdb.org/t/p/w185/wRt0Bc0chN5BSjvYzmg2evgqNzp.jpg",
+          "id": 1154054,
+          "nombre": "Corey Hawkins",
+          "papel": "Polybus"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ze8WDEujZmTXdCLcUy0IaymwlcS.jpg",
+          "id": 84706,
+          "nombre": "Jarreth J. Merz",
+          "papel": "Leodes"
         }
       ],
       "sesiones": [
         [
           "99400331613",
           "2026-11-29",
-          "12:05",
+          "21:00",
           "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190209&language=esp&theatre=29",
+          "Sala 07",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190056&language=esp&theatre=29",
           null,
           1
         ],
         [
-          "75990131879",
+          "99400331613",
           "2026-11-30",
-          "22:20",
+          "21:00",
           "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222963&language=ESP",
+          "Sala 07",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190087&language=esp&theatre=29",
           null,
           1
         ],
         [
-          "75990131879",
+          "99400331613",
           "2026-12-01",
-          "22:20",
+          "21:00",
           "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223058&language=ESP",
+          "Sala 07",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190129&language=esp&theatre=29",
           null,
           1
         ],
         [
-          "75990131879",
+          "99400331613",
           "2026-12-02",
-          "22:20",
+          "21:00",
           "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223030&language=ESP",
+          "Sala 07",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190160&language=esp&theatre=29",
           null,
           1
         ],
         [
-          "75990131879",
+          "99400331613",
           "2026-12-03",
-          "22:20",
+          "21:00",
           "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222994&language=ESP",
+          "Sala 07",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190191&language=esp&theatre=29",
           null,
           1
         ]
       ],
       "sinopsis": {
-        "ca": "Als afores del remot poble de Hope Harbor, a prop de la fortament militaritzada Zona Desmilitaritzada (DMZ), es detecta una presència misteriosa. Se sospita que es tracta d’un tigre que hauria aparegut, alerten el cap de la policia local, en Bum-seok i la comunitat cau en el caos. Però la cosa és pitjor: el que ha començat com una emergència local aviat es transforma en un misteri més profund i aterridor, que obliga els habitants de Hope Harbor a enfrontar-se a allò desconegut i que pot acabar destruint-los el poble…",
-        "en": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
-        "es": "¿Buscas películas y series gratis? ¡Busca Vercineo.net en Google!  Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas. ver gratis in vercineo.net"
+        "ca": "Odisseu, el llegendari rei d'Ítaca, emprèn un viatge llarg i perillós de tornada a casa després de la guerra de Troia. Durant tota la travessia, es veu obligat a plantar cara als capricis dels déus, a monstres mitològics i a proves que porten la seva astúcia i la seva humanitat fins al límit.",
+        "en": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+        "es": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá."
       },
-      "titulo": "Hope",
-      "titulo_original": "호프",
-      "tmdb": 1058424,
-      "trailer": "l9egJLscA0U"
+      "titulo": "La Odisea",
+      "titulo_ca": "L'Odissea",
+      "titulo_original": "The Odyssey",
+      "tmdb": 1368337,
+      "trailer": "X9nUrOnHlz0"
     },
     {
       "agenda": "open_data_bcn:99400783329",
@@ -27029,6 +26309,426 @@
       "trailer": "e701FkAMSOg"
     },
     {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nOqOMSWIpFkFytBFGzuysk08wxG.jpg",
+          "id": 1229796,
+          "nombre": "Erica Rivinoja",
+          "premios": [
+            {
+              "anio": 2021,
+              "premio": "Óscar al mejor guion adaptado",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q75168191"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/igd5EphyUtZKveyeLYe4eLTztxd.jpg",
+          "id": 1262481,
+          "nombre": "Alessandro Carloni",
+          "premios": [],
+          "wikidata": "Q18811838"
+        }
+      ],
+      "duracion": 108,
+      "edad": "7",
+      "estreno": "2026-10-31",
+      "fondo": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "generos": [
+        "Animación",
+        "Fantasía",
+        "Aventura",
+        "Familia",
+        "Comedia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/igd5EphyUtZKveyeLYe4eLTztxd.jpg",
+          "id": 1262481,
+          "nombre": "Alessandro Carloni"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nOqOMSWIpFkFytBFGzuysk08wxG.jpg",
+          "id": 1229796,
+          "nombre": "Erica Rivinoja"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/610hjTL3wQsgXaOPKTJ1bTQzgnG.jpg",
+          "id": 65705,
+          "nombre": "Dr. Seuss"
+        }
+      ],
+      "id": "tmdb-1117898",
+      "idioma_original": "en",
+      "imdb": "tt2321555",
+      "lema": "Se ha descubierto el pastel.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ryV3HjdAiFH2VQGQY6yXy4z9Xbk.jpg",
+          "id": 929145,
+          "nombre": "Lorne Balfe"
+        }
+      ],
+      "paises": [
+        "GB",
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg",
+          "id": 19278,
+          "nombre": "Bill Hader",
+          "papel": "The Cat in the Hat (voice)",
+          "premios": [
+            {
+              "anio": 2018,
+              "premio": "Primetime Emmy al mejor actor - Serie de comedia",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Primetime Emmy al mejor actor - Serie de comedia",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Globo de Oro al mejor actor de serie de televisión - Comedia o musical",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q14537"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/q39DOx44YHrGF1h88R9HxRNZS3.jpg",
+          "id": 1912381,
+          "nombre": "Xochitl Gomez",
+          "papel": "Gabby (voice)",
+          "premios": [
+            {
+              "anio": 2020,
+              "premio": "Premios Young Artist",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "30 Under 30 (Forbes)",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q102427314"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hqbi17NIqvNmBhI2KiazHtdpS8j.jpg",
+          "id": 3516191,
+          "nombre": "Tiago Martinez",
+          "papel": "Sebastian (voice)",
+          "premios": [],
+          "wikidata": "Q135261819"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg",
+          "id": 1488236,
+          "nombre": "Matt Berry",
+          "papel": "Waffles (voice)",
+          "premios": [
+            {
+              "anio": 2025,
+              "premio": "British Academy Games Award for Performer in a Supporting Role",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q1190397"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1oEdBc88XAN3Z9n2pdNvH1XIT71.jpg",
+          "id": 1745988,
+          "nombre": "Quinta Brunson",
+          "papel": "Sherrie from HR (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg",
+          "id": 1564920,
+          "nombre": "Bowen Yang",
+          "papel": "Gary (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7q9uUWnaIjveX8DTU2lcA7mA3dp.jpg",
+          "id": 59174,
+          "nombre": "America Ferrera",
+          "papel": "Mom (Carmen) (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aQZsAcaac2zzLBMhb15O2mrSrpx.jpg",
+          "id": 1226294,
+          "nombre": "Paula Pell",
+          "papel": "Patty (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aSgNPpLPp8Ou1X6qHdSP6Sq7Gju.jpg",
+          "id": 1394997,
+          "nombre": "Tituss Burgess",
+          "papel": "The Psychic Narwhal (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+          "id": 4808,
+          "nombre": "Giancarlo Esposito",
+          "papel": "Mr. Hoogeboom (voice)"
+        }
+      ],
+      "sesiones": [
+        [
+          "95122123236",
+          "2026-11-29",
+          "15:30",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122726&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-29",
+          "15:50",
+          "VOSE",
+          "Sala 03",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190046&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-11-29",
+          "16:00",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194829&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-11-29",
+          "16:05",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142649&language=esp&theatre=27",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
+        "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+        "es": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad."
+      },
+      "titulo": "El gato con sombrero",
+      "titulo_ca": "El gat amb barret",
+      "titulo_original": "The Cat in the Hat",
+      "tmdb": 1117898,
+      "trailer": "bRMu8S6FQ9c"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hgOX3rbIDfE2JOFlWzrAMsNzWke.jpg",
+          "id": 75915,
+          "nombre": "나홍진",
+          "premios": [
+            {
+              "anio": 2011,
+              "premio": "Premio a la mejor dirección del Festival de Cine de Sitges",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q490406"
+        }
+      ],
+      "duracion": 157,
+      "estreno": "2026-07-15",
+      "fondo": "https://image.tmdb.org/t/p/w1280/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+      "generos": [
+        "Ciencia ficción",
+        "Misterio",
+        "Acción"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hgOX3rbIDfE2JOFlWzrAMsNzWke.jpg",
+          "id": 75915,
+          "nombre": "나홍진"
+        }
+      ],
+      "id": "tmdb-1058424",
+      "idioma_original": "ko",
+      "imdb": "tt27369017",
+      "lema": "¿Así es como termina?.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ggugPV938TZrPS5lRe4qZPvrjZO.jpg",
+          "id": 1761126,
+          "nombre": "Michael Abels"
+        }
+      ],
+      "nota": 6.8,
+      "paises": [
+        "KR"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hKF1uh0iEfuZlBE79CXPw415qyn.jpg",
+          "id": 68903,
+          "nombre": "황정민",
+          "papel": "Go Bum-seok",
+          "premios": [],
+          "wikidata": "Q491333"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/69gbyFI0ET0l0dyjKChlx1Zx269.jpg",
+          "id": 127564,
+          "nombre": "조인성",
+          "papel": "Go Sung-ki",
+          "premios": [],
+          "wikidata": "Q130894"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/AfQFFyGeG9xOQnEJb1Ash1RomkP.jpg",
+          "id": 3194501,
+          "nombre": "정호연",
+          "papel": "Lim Sung-ae",
+          "premios": [],
+          "wikidata": "Q28699137"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lZu8qiTwiQIN96cuptgqMCCaUtg.jpg",
+          "id": 227454,
+          "nombre": "Alicia Vikander",
+          "papel": "J'aur",
+          "premios": [
+            {
+              "anio": 2016,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Premio Guldbagge a la Mejor Actriz en un Papel Protagónico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio del Sindicato de Actores a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q439314"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg",
+          "id": 17288,
+          "nombre": "Michael Fassbender",
+          "papel": "Ma'veyyo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3kW1SvpzyOPPZHxbz7cgR7ilmtQ.jpg",
+          "id": 1353827,
+          "nombre": "Taylor Russell",
+          "papel": "Ai'dovor"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9HFxi8ZnBiby3AQ7tBOPDxXFkCT.jpg",
+          "id": 1286537,
+          "nombre": "Cameron Britton",
+          "papel": "Va'migere"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wOYFSg20yGe48VFALqGAlrLjFHV.jpg",
+          "id": 564847,
+          "nombre": "이상희",
+          "papel": "Nak-yeon"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/niV5OXu1cgKnlIU1Iamp1BVeCdT.jpg",
+          "id": 2370779,
+          "nombre": "음문석",
+          "papel": "Yang-bae"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/syQMfT7qchOwKDMXc3vQB57v1ZL.jpg",
+          "id": 1305674,
+          "nombre": "임현식",
+          "papel": "Hae-sul"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-11-30",
+          "22:20",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222963&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-01",
+          "22:20",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223058&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-02",
+          "22:20",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223030&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-03",
+          "22:20",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222994&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Als afores del remot poble de Hope Harbor, a prop de la fortament militaritzada Zona Desmilitaritzada (DMZ), es detecta una presència misteriosa. Se sospita que es tracta d’un tigre que hauria aparegut, alerten el cap de la policia local, en Bum-seok i la comunitat cau en el caos. Però la cosa és pitjor: el que ha començat com una emergència local aviat es transforma en un misteri més profund i aterridor, que obliga els habitants de Hope Harbor a enfrontar-se a allò desconegut i que pot acabar destruint-los el poble…",
+        "en": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+        "es": "¿Buscas películas y series gratis? ¡Busca Vercineo.net en Google!  Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas. ver gratis in vercineo.net"
+      },
+      "titulo": "Hope",
+      "titulo_original": "호프",
+      "tmdb": 1058424,
+      "trailer": "l9egJLscA0U"
+    },
+    {
       "agenda": "open_data_bcn:99400765542",
       "anio": 2025,
       "cartel": "https://image.tmdb.org/t/p/w500/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg",
@@ -27289,580 +26989,6 @@
         ]
       ],
       "titulo": "Cinema per a tota la família 'Tot allò que balla"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg",
-          "id": 223,
-          "nombre": "Alejandro González Iñárritu",
-          "premios": [
-            {
-              "anio": 2015,
-              "premio": "Óscar al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premi Internacional AACTA a la millor direcció",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Premio del Festival de Cannes al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premio del Sindicato de Directores a la mejor dirección",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Óscar al mejor guion original",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Premi de l'Associació de Crítics de Cinema de Dallas-Fort Worth a la millor direcció",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Óscar a la mejor película",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premi de l'Associació de Crítics de Cinema de Dallas-Fort Worth a la millor direcció",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Óscar al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "BAFTA al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Doctorado honoris causa por la Universidad Nacional Autónoma de México",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Globo de Oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Premios César",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2018,
-              "premio": "Óscar para una contribución especial",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2003,
-              "premio": "Premio del Cine Europeo a la mejor película no europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2007,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2007,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Óscar al mejor guion original",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q55215"
-        }
-      ],
-      "duracion": 129,
-      "edad": "16",
-      "estreno": "2026-09-28",
-      "fondo": "https://image.tmdb.org/t/p/w1280/vC5IxhgO6cVmw9O4QgkraRzfHvh.jpg",
-      "generos": [
-        "Comedia",
-        "Drama"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg",
-          "id": 223,
-          "nombre": "Alejandro González Iñárritu"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aMuTBKGoHk0BKo1iSwz4xffbXjq.jpg",
-          "id": 1050096,
-          "nombre": "Sabina Berman"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fCdknBtQMVoIEW0VfKiL2yMZqgW.jpg",
-          "id": 21339,
-          "nombre": "Jez Butterworth"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg",
-          "id": 223,
-          "nombre": "Alejandro González Iñárritu"
-        }
-      ],
-      "id": "tmdb-1248832",
-      "idioma_original": "en",
-      "imdb": "tt31450459",
-      "lema": "Cava o muere.",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7UH0EVtPiW1Q20dhLZXvhM3cxE.jpg",
-          "id": 1705263,
-          "nombre": "Cosmo Sheldrake"
-        }
-      ],
-      "nota": 7.5,
-      "paises": [
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg",
-          "id": 500,
-          "nombre": "Tom Cruise",
-          "papel": "Rockwell",
-          "premios": [
-            {
-              "anio": 1990,
-              "premio": "Globo de Oro al mejor actor - Drama",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Globo de Oro al mejor actor - Comedia o musical",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2000,
-              "premio": "Globo de Oro al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de la llibertat d'IAS",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1986,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Premio Saturn al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Palma de Honor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Premi Satellite al millor actor en un musical o una comèdia",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1990,
-              "premio": "Premios Globo de Oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Premios Saturn",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Premios de la Crítica Cinematográfica",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Caballero de la Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Óscar honorífico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Medalla por Servicio Distinguido de la Armada",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2000,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1990,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Razzie al peor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q37079"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1uP9RaX7BGVx7XGTEmwObBJJzsC.jpg",
-          "id": 53240,
-          "nombre": "Riz Ahmed",
-          "papel": "Ganesh",
-          "premios": [
-            {
-              "anio": 2017,
-              "premio": "Primetime Emmy al mejor actor - Miniserie o telefilme",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Óscar al mejor cortometraje",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Óscar al mejor cortometraje",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q1861917"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/yyYqoyKHO7hE1zpgEV2XlqYWcNV.jpg",
-          "id": 1230,
-          "nombre": "John Goodman",
-          "papel": "President Compson",
-          "premios": [
-            {
-              "anio": 2013,
-              "premio": "Leyendas Disney",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Primetime Emmy al mejor actor invitado - Serie dramática",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q215072"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/eytKTAVD9fP8kklbW4dMilbceig.jpg",
-          "id": 7152,
-          "nombre": "Sandra Hüller",
-          "papel": "Emma",
-          "premios": [
-            {
-              "anio": 2006,
-              "premio": "Premio del Cine Alemán a la mejor actuación de protagonista femenina",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Premio del Cine Europeo a la mejor actriz europea",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2020,
-              "premio": "Cruz de la Orden del Mérito de la República Federal de Alemania",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Premi Gilde",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Premio del Cine Europeo a la mejor actriz europea",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Oso de Plata a la mejor interpretación femenina",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Premio a la mejor actriz del Festival de Cine de Sitges",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "César a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Premio Lumière a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Oficial de la Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2026,
-              "premio": "Oso de Plata a la Mejor interpretación protagónica",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Bayerischer Filmpreis",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Premis de la Crítica de Cinema Alemany",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Premi Ulrich Wildgruber",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Actor del año de Theater heute",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "3sat-Preis",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Actor del año de Theater heute",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Premios del Cine Alemán - Mejor Actriz de Reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Premio Bávaro del Cine al Mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Premio del Cine Alemán a la mejor actuación de protagonista femenina",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Actor del año de Theater heute",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Eysoldt-Ring",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2020,
-              "premio": "Theaterpreis Berlin",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2020,
-              "premio": "Actor del año de Theater heute",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Premio de la Asociación de Críticos de Cine de Los Ángeles a la Mejor Actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "BAFTA a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "BAFTA a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2026,
-              "premio": "Oso de Plata a la mejor interpretación femenina",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Premio del Cine Europeo a la mejor actriz europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Premio del Cine Europeo a la mejor actriz europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Premio del Cine Europeo a la mejor actriz europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "César a la mejor actriz",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q70003"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aYB3SQm3h6ZyAdlbGyiNfakjx56.jpg",
-          "id": 72873,
-          "nombre": "Michael Stuhlbarg",
-          "papel": "Vice President"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/og4I51GsuwohdPgoELOHVMMqMre.jpg",
-          "id": 88124,
-          "nombre": "Jesse Plemons",
-          "papel": "Kenny"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/uWEaY5gypb6cp1bdUYG4uCKw4sK.jpg",
-          "id": 31512,
-          "nombre": "Robert John Burke",
-          "papel": "General Fitzgerald"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9Zlmb7VmtVCxkLq5yqFFRRxCaED.jpg",
-          "id": 2121005,
-          "nombre": "Emma D'Arcy",
-          "papel": "Lina"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/udgACYWqCSuu6nvtrSjmyU28B0V.jpg",
-          "id": 39659,
-          "nombre": "Burn Gorman",
-          "papel": "Defense Secretary Amos"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fMZvMsvTv9MYSC6LTNdIUaMGjIv.jpg",
-          "id": 3115932,
-          "nombre": "Sophie Wilde",
-          "papel": "Hannah"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400331613",
-          "2026-11-29",
-          "12:15",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190114&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-11-29",
-          "22:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222946&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "L'home més poderós del món s'embarca en una missió frenètica per demostrar que és el salvador de la humanitat abans que el desastre que ha desfermat ho destrueixi tot.",
-        "en": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-        "es": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
-      },
-      "titulo": "Digger",
-      "titulo_original": "Digger",
-      "tmdb": 1248832,
-      "trailer": "xU2jWSsaWY0"
     },
     {
       "anio": 1994,
@@ -28559,180 +27685,6 @@
       "titulo_original": "La Pietà",
       "tmdb": 1648662,
       "trailer": "5nuxE6m1FGQ"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/lHAbJusimOFpOMwVyyYiglF2Wuu.jpg",
-          "id": 1454651,
-          "nombre": "Steve Cox",
-          "premios": [
-            {
-              "anio": 2022,
-              "premio": "Premi Infantil i Juvenil BAFTA - Director",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q115325763"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qp5n7TY6uHeBelvduG8SSdOx226.jpg",
-          "id": 1448172,
-          "nombre": "Matthew Walker"
-        }
-      ],
-      "duracion": 81,
-      "edad": "A",
-      "estreno": "2026-09-17",
-      "fondo": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
-      "generos": [
-        "Animación",
-        "Ciencia ficción",
-        "Comedia",
-        "Familia"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/8HBmOh12MS8Wu06tkqVtoaINhzF.jpg",
-          "id": 7316,
-          "nombre": "Mark Burton"
-        },
-        {
-          "id": 1220429,
-          "nombre": "Giles Pilbrow"
-        }
-      ],
-      "id": "tmdb-1477104",
-      "idioma_original": "en",
-      "imdb": "tt36841161",
-      "lema": "¿Qué es eso que viene por la colina?.",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7JwlRzk3CdJezWR7HaDL1oorFZl.jpg",
-          "id": 1273153,
-          "nombre": "Natalie Holt"
-        }
-      ],
-      "nota": 7.3,
-      "paises": [
-        "GB",
-        "FR"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/i0cXa3B7P9cWc4j82jowzGIQDaM.jpg",
-          "id": 224354,
-          "nombre": "Justin Fletcher",
-          "papel": "Shaun / Timmy (voice)",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "Miembro de la Orden del Imperio británico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premi BAFTA infantil al millor intèrpret",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q6317587"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kP6nILSReaAU0HpoHrs0nOvGLxU.jpg",
-          "id": 1212388,
-          "nombre": "John Sparkes",
-          "papel": "The Farmer / Bitzer (voice)",
-          "premios": [],
-          "wikidata": "Q6258580"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/nKqRWTF8hCsyjiSRCNMyShbmvrg.jpg",
-          "id": 7063,
-          "nombre": "Nina Sosanya",
-          "papel": "The Vet (voice)",
-          "premios": [],
-          "wikidata": "Q526266"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9jqX2oO6Eho43x6Q9dWOI93YJnm.jpg",
-          "id": 124557,
-          "nombre": "Kate Harbour",
-          "papel": "Timmy's Mum (voice)",
-          "premios": [],
-          "wikidata": "Q6375522"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/zE1gW6zPdX5ISULFXn4JYu3SrVm.jpg",
-          "id": 1235023,
-          "nombre": "Rich Webber",
-          "papel": "Shirley (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/in8SZAA5dG6wW1LBCU10j1J7W8V.jpg",
-          "id": 185065,
-          "nombre": "Emma Tate",
-          "papel": "Hazel (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/oe6HQ5bqb2uXITUC2s7rXHwfDLN.jpg",
-          "id": 155527,
-          "nombre": "Simon Greenall",
-          "papel": "The Twins (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9bN9RVoPWmsmV3VBI7hp4VKD9Kg.jpg",
-          "id": 22810,
-          "nombre": "Andy Nyman",
-          "papel": "Nuts (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4aacb6fRghFwrT636cYmAYqQ35o.jpg",
-          "id": 34900,
-          "nombre": "Paul Whitehouse",
-          "papel": "Shop Keeper (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/pBUoWBX2W30tGVrOlS41Phre2wZ.jpg",
-          "id": 1908668,
-          "nombre": "Roman Kemp",
-          "papel": "Pizza Boy (voice)"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400267342",
-          "2026-11-29",
-          "12:15",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194857&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-11-29",
-          "16:00",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222927&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Els residents de la granja de Mossy Bottom esperen amb il·lusió Halloween, fins que el maldestre granger destrossa l'estimat hort de carabasses del ramat! En Shaun es converteix en un científic boig per solucionar el problema, però la situació es descontrola ràpidament.",
-        "en": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
-        "es": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque."
-      },
-      "titulo": "La oveja Shaun: Misión calabaza",
-      "titulo_ca": "El xai Shaun: Missió Carbassa",
-      "titulo_original": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "tmdb": 1477104,
-      "trailer": "daZMq0AyOMc"
     },
     {
       "anio": 2025,
@@ -29530,26 +28482,6 @@
       "trailer": "S4us7BqwcF4"
     },
     {
-      "anio": 2023,
-      "duracion": 150,
-      "id": "p-tt111199",
-      "imdb": "tt111199",
-      "sesiones": [
-        [
-          "75990131879",
-          "2026-11-29",
-          "11:30",
-          null,
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223108&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "titulo": "Carmen - St. Margarethen",
-      "titulo_original": "Carmen (St. Margarethen Open Air Opera)"
-    },
-    {
       "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
       "direccion": [
@@ -29680,220 +28612,6 @@
       "titulo_original": "Le Corset",
       "tmdb": 947493,
       "trailer": "b0wfPCB5XY8"
-    },
-    {
-      "anio": 2025,
-      "cartel": "https://image.tmdb.org/t/p/w500/lwEsL7EhbPtEyfgOuvrDUVXbTyQ.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xTd9DBg1E61HYd8uyj1Merd6OO1.jpg",
-          "id": 1244217,
-          "nombre": "Michał Kwieciński",
-          "premios": [
-            {
-              "anio": 2008,
-              "premio": "Polish Academy Award for Best Film",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de Plata al Mérito Cultural «Gloria Artis»",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Caballero de la Orden Polonia Restituta",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Cruz de Oro al Mérito de Polonia",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1999,
-              "premio": "Polish Academy Award for Best Film",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1999,
-              "premio": "Polish Academy Award for Best Producer",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q11778966"
-        }
-      ],
-      "duracion": 114,
-      "estreno": "2025-10-10",
-      "fondo": "https://image.tmdb.org/t/p/w1280/wSM9pIhulPQpKZ26HYkwkYvy6OF.jpg",
-      "generos": [
-        "Drama",
-        "Historia",
-        "Música"
-      ],
-      "guion": [
-        {
-          "id": 2130613,
-          "nombre": "Bartosz Janiszewski"
-        }
-      ],
-      "id": "tmdb-1299799",
-      "idioma_original": "pl",
-      "imdb": "tt33305572",
-      "musica": [
-        {
-          "id": 1616936,
-          "nombre": "Robot Koch"
-        }
-      ],
-      "paises": [
-        "PL"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/tPOFtVbhLX5QmTwa6QnCoYtywem.jpg",
-          "id": 1814793,
-          "nombre": "Eryk Kulm",
-          "papel": "Fryderyk Chopin",
-          "premios": [],
-          "wikidata": "Q108494222"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/r4IhMoiYFsLIFU1R5ilzFOlrEdO.jpg",
-          "id": 512079,
-          "nombre": "Joséphine de la Baume",
-          "papel": "George Sand",
-          "premios": [],
-          "wikidata": "Q509777"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/19Qw5ATVPGqpdgxmGHeuR4yhxy3.jpg",
-          "id": 1555603,
-          "nombre": "Victor Meutelet",
-          "papel": "Ferenc Liszt",
-          "premios": [],
-          "wikidata": "Q63198577"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/pFuLPZtgrKsnRXJCKWILQ69k6Ta.jpg",
-          "id": 2192,
-          "nombre": "Lambert Wilson",
-          "papel": "King Louis Philippe",
-          "premios": [
-            {
-              "anio": 2006,
-              "premio": "Oficial de la Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Comandante de la Orden Nacional del Mérito",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Oficial de la Orden Nacional del Mérito",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1985,
-              "premio": "César al mejor actor secundario",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1986,
-              "premio": "César al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1990,
-              "premio": "César al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1998,
-              "premio": "César al mejor actor secundario",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2001,
-              "premio": "César al mejor actor secundario",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "César al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2021,
-              "premio": "César al mejor actor",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q115735"
-        },
-        {
-          "id": 5650144,
-          "nombre": "Theo Grundmann Brechet",
-          "papel": "Carl Fritsch"
-        },
-        {
-          "id": 4322318,
-          "nombre": "Przemysław Kowalski",
-          "papel": "Joseph"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3QFVPgTVGKZ76U8LzdQWIVUBkQe.jpg",
-          "id": 90760,
-          "nombre": "Karolina Gruszka",
-          "papel": "Delfina Potocka"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xWKYWTnkth3lwefaACb5iXHkTJD.jpg",
-          "id": 1345430,
-          "nombre": "Kamil Szeptycki",
-          "papel": "Julian Fontana"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/loDhKENuDQ6VCijcWVq9WUBvuX9.jpg",
-          "id": 2458673,
-          "nombre": "Michał Pawlik",
-          "papel": "Jan Matuszyński"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dwyUQnUN0TXuFgxnXSK9x3aqxAD.jpg",
-          "id": 2306044,
-          "nombre": "Claudia Fortunato",
-          "papel": "Matuszyńska"
-        }
-      ],
-      "sesiones": [
-        [
-          "99217141611",
-          "2026-11-29",
-          "12:00",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119257&language=esp&theatre=26",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Qui és aquest jove i atractiu pianista? Qui és aquest compositor polonès que transcendeix el poder de la música? Qui és aquesta estrella que fa que tots els ulls de París es girin cap a ell? L’anomenen Chopin. És el centre de totes les converses, la figura més romàntica de les nits decadents de París. Però, quan els seus pulmons comencen a sagnar, en Chopin sap que li queden els dies comptats. Compondre es converteix en la seva única obsessió. El rellotge, que avança inexorablement, l’empeny a revolucionar la música.",
-        "en": "He is the talk of the town, the most romantic figure of decadent Parisian nights. When his lungs start bleeding, Chopin knows his days are numbered. Composing becomes his only obsession. The ticking clock rushes him to revolutionize music."
-      },
-      "titulo": "Chopin",
-      "titulo_original": "Chopin, Chopin!",
-      "tmdb": 1299799,
-      "trailer": "CnDnAhXprvc"
     },
     {
       "agenda": "open_data_bcn:99400758330",
@@ -30527,6 +29245,570 @@
         ]
       ],
       "titulo": "Curtmetratges contra l'edatisme"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg",
+          "id": 223,
+          "nombre": "Alejandro González Iñárritu",
+          "premios": [
+            {
+              "anio": 2015,
+              "premio": "Óscar al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premi Internacional AACTA a la millor direcció",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Premio del Festival de Cannes al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premio del Sindicato de Directores a la mejor dirección",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Premi de l'Associació de Crítics de Cinema de Dallas-Fort Worth a la millor direcció",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Óscar a la mejor película",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premi de l'Associació de Crítics de Cinema de Dallas-Fort Worth a la millor direcció",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Óscar al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "BAFTA al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Doctorado honoris causa por la Universidad Nacional Autónoma de México",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Orden de las Artes y las Letras",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Globo de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Premios César",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2018,
+              "premio": "Óscar para una contribución especial",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2003,
+              "premio": "Premio del Cine Europeo a la mejor película no europea",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2007,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2007,
+              "premio": "Óscar a la mejor película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Óscar a la mejor película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Óscar a la mejor película",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q55215"
+        }
+      ],
+      "duracion": 129,
+      "edad": "16",
+      "estreno": "2026-09-28",
+      "fondo": "https://image.tmdb.org/t/p/w1280/vC5IxhgO6cVmw9O4QgkraRzfHvh.jpg",
+      "generos": [
+        "Comedia",
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg",
+          "id": 223,
+          "nombre": "Alejandro González Iñárritu"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aMuTBKGoHk0BKo1iSwz4xffbXjq.jpg",
+          "id": 1050096,
+          "nombre": "Sabina Berman"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fCdknBtQMVoIEW0VfKiL2yMZqgW.jpg",
+          "id": 21339,
+          "nombre": "Jez Butterworth"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg",
+          "id": 223,
+          "nombre": "Alejandro González Iñárritu"
+        }
+      ],
+      "id": "tmdb-1248832",
+      "idioma_original": "en",
+      "imdb": "tt31450459",
+      "lema": "Cava o muere.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7UH0EVtPiW1Q20dhLZXvhM3cxE.jpg",
+          "id": 1705263,
+          "nombre": "Cosmo Sheldrake"
+        }
+      ],
+      "nota": 7.5,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg",
+          "id": 500,
+          "nombre": "Tom Cruise",
+          "papel": "Rockwell",
+          "premios": [
+            {
+              "anio": 1990,
+              "premio": "Globo de Oro al mejor actor - Drama",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Globo de Oro al mejor actor - Comedia o musical",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2000,
+              "premio": "Globo de Oro al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de la llibertat d'IAS",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1986,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Premio Saturn al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Palma de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Premi Satellite al millor actor en un musical o una comèdia",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1990,
+              "premio": "Premios Globo de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Premios Saturn",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Premios de la Crítica Cinematográfica",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Caballero de la Orden de las Artes y las Letras",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Óscar honorífico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Medalla por Servicio Distinguido de la Armada",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2000,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1990,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Razzie al peor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Óscar a la mejor película",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q37079"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1uP9RaX7BGVx7XGTEmwObBJJzsC.jpg",
+          "id": 53240,
+          "nombre": "Riz Ahmed",
+          "papel": "Ganesh",
+          "premios": [
+            {
+              "anio": 2017,
+              "premio": "Primetime Emmy al mejor actor - Miniserie o telefilme",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Óscar al mejor cortometraje",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Óscar al mejor cortometraje",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q1861917"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/yyYqoyKHO7hE1zpgEV2XlqYWcNV.jpg",
+          "id": 1230,
+          "nombre": "John Goodman",
+          "papel": "President Compson",
+          "premios": [
+            {
+              "anio": 2013,
+              "premio": "Leyendas Disney",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Primetime Emmy al mejor actor invitado - Serie dramática",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q215072"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/eytKTAVD9fP8kklbW4dMilbceig.jpg",
+          "id": 7152,
+          "nombre": "Sandra Hüller",
+          "papel": "Emma",
+          "premios": [
+            {
+              "anio": 2006,
+              "premio": "Premio del Cine Alemán a la mejor actuación de protagonista femenina",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2020,
+              "premio": "Cruz de la Orden del Mérito de la República Federal de Alemania",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Premi Gilde",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Oso de Plata a la mejor interpretación femenina",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Premio a la mejor actriz del Festival de Cine de Sitges",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "César a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Premio Lumière a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Oficial de la Orden de las Artes y las Letras",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2026,
+              "premio": "Oso de Plata a la Mejor interpretación protagónica",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Bayerischer Filmpreis",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Premis de la Crítica de Cinema Alemany",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Premi Ulrich Wildgruber",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Actor del año de Theater heute",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "3sat-Preis",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Actor del año de Theater heute",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Premios del Cine Alemán - Mejor Actriz de Reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Premio Bávaro del Cine al Mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Premio del Cine Alemán a la mejor actuación de protagonista femenina",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Actor del año de Theater heute",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Eysoldt-Ring",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2020,
+              "premio": "Theaterpreis Berlin",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2020,
+              "premio": "Actor del año de Theater heute",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Premio de la Asociación de Críticos de Cine de Los Ángeles a la Mejor Actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "BAFTA a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "BAFTA a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2026,
+              "premio": "Oso de Plata a la mejor interpretación femenina",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "César a la mejor actriz",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q70003"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aYB3SQm3h6ZyAdlbGyiNfakjx56.jpg",
+          "id": 72873,
+          "nombre": "Michael Stuhlbarg",
+          "papel": "Vice President"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/og4I51GsuwohdPgoELOHVMMqMre.jpg",
+          "id": 88124,
+          "nombre": "Jesse Plemons",
+          "papel": "Kenny"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uWEaY5gypb6cp1bdUYG4uCKw4sK.jpg",
+          "id": 31512,
+          "nombre": "Robert John Burke",
+          "papel": "General Fitzgerald"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9Zlmb7VmtVCxkLq5yqFFRRxCaED.jpg",
+          "id": 2121005,
+          "nombre": "Emma D'Arcy",
+          "papel": "Lina"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/udgACYWqCSuu6nvtrSjmyU28B0V.jpg",
+          "id": 39659,
+          "nombre": "Burn Gorman",
+          "papel": "Defense Secretary Amos"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fMZvMsvTv9MYSC6LTNdIUaMGjIv.jpg",
+          "id": 3115932,
+          "nombre": "Sophie Wilde",
+          "papel": "Hannah"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-11-29",
+          "22:30",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222946&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "L'home més poderós del món s'embarca en una missió frenètica per demostrar que és el salvador de la humanitat abans que el desastre que ha desfermat ho destrueixi tot.",
+        "en": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+        "es": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
+      },
+      "titulo": "Digger",
+      "titulo_original": "Digger",
+      "tmdb": 1248832,
+      "trailer": "xU2jWSsaWY0"
     },
     {
       "id": "p-tt116868",
@@ -31368,6 +30650,170 @@
         ]
       ],
       "titulo": "La meva mare és un goril·la"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lHAbJusimOFpOMwVyyYiglF2Wuu.jpg",
+          "id": 1454651,
+          "nombre": "Steve Cox",
+          "premios": [
+            {
+              "anio": 2022,
+              "premio": "Premi Infantil i Juvenil BAFTA - Director",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q115325763"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qp5n7TY6uHeBelvduG8SSdOx226.jpg",
+          "id": 1448172,
+          "nombre": "Matthew Walker"
+        }
+      ],
+      "duracion": 81,
+      "edad": "A",
+      "estreno": "2026-09-17",
+      "fondo": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
+      "generos": [
+        "Animación",
+        "Ciencia ficción",
+        "Comedia",
+        "Familia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8HBmOh12MS8Wu06tkqVtoaINhzF.jpg",
+          "id": 7316,
+          "nombre": "Mark Burton"
+        },
+        {
+          "id": 1220429,
+          "nombre": "Giles Pilbrow"
+        }
+      ],
+      "id": "tmdb-1477104",
+      "idioma_original": "en",
+      "imdb": "tt36841161",
+      "lema": "¿Qué es eso que viene por la colina?.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7JwlRzk3CdJezWR7HaDL1oorFZl.jpg",
+          "id": 1273153,
+          "nombre": "Natalie Holt"
+        }
+      ],
+      "nota": 7.3,
+      "paises": [
+        "GB",
+        "FR"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/i0cXa3B7P9cWc4j82jowzGIQDaM.jpg",
+          "id": 224354,
+          "nombre": "Justin Fletcher",
+          "papel": "Shaun / Timmy (voice)",
+          "premios": [
+            {
+              "anio": null,
+              "premio": "Miembro de la Orden del Imperio británico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premi BAFTA infantil al millor intèrpret",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q6317587"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kP6nILSReaAU0HpoHrs0nOvGLxU.jpg",
+          "id": 1212388,
+          "nombre": "John Sparkes",
+          "papel": "The Farmer / Bitzer (voice)",
+          "premios": [],
+          "wikidata": "Q6258580"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nKqRWTF8hCsyjiSRCNMyShbmvrg.jpg",
+          "id": 7063,
+          "nombre": "Nina Sosanya",
+          "papel": "The Vet (voice)",
+          "premios": [],
+          "wikidata": "Q526266"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9jqX2oO6Eho43x6Q9dWOI93YJnm.jpg",
+          "id": 124557,
+          "nombre": "Kate Harbour",
+          "papel": "Timmy's Mum (voice)",
+          "premios": [],
+          "wikidata": "Q6375522"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zE1gW6zPdX5ISULFXn4JYu3SrVm.jpg",
+          "id": 1235023,
+          "nombre": "Rich Webber",
+          "papel": "Shirley (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/in8SZAA5dG6wW1LBCU10j1J7W8V.jpg",
+          "id": 185065,
+          "nombre": "Emma Tate",
+          "papel": "Hazel (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/oe6HQ5bqb2uXITUC2s7rXHwfDLN.jpg",
+          "id": 155527,
+          "nombre": "Simon Greenall",
+          "papel": "The Twins (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9bN9RVoPWmsmV3VBI7hp4VKD9Kg.jpg",
+          "id": 22810,
+          "nombre": "Andy Nyman",
+          "papel": "Nuts (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4aacb6fRghFwrT636cYmAYqQ35o.jpg",
+          "id": 34900,
+          "nombre": "Paul Whitehouse",
+          "papel": "Shop Keeper (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pBUoWBX2W30tGVrOlS41Phre2wZ.jpg",
+          "id": 1908668,
+          "nombre": "Roman Kemp",
+          "papel": "Pizza Boy (voice)"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-11-29",
+          "16:00",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222927&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Els residents de la granja de Mossy Bottom esperen amb il·lusió Halloween, fins que el maldestre granger destrossa l'estimat hort de carabasses del ramat! En Shaun es converteix en un científic boig per solucionar el problema, però la situació es descontrola ràpidament.",
+        "en": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
+        "es": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque."
+      },
+      "titulo": "La oveja Shaun: Misión calabaza",
+      "titulo_ca": "El xai Shaun: Missió Carbassa",
+      "titulo_original": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "tmdb": 1477104,
+      "trailer": "daZMq0AyOMc"
     },
     {
       "agenda": "open_data_bcn:99400772031",
@@ -34147,613 +33593,6 @@
       "titulo": "Projecció ''Sorda"
     },
     {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/h80yPI8rDKlUk29dWFFl6Is8J0P.jpg",
-          "id": 1042010,
-          "nombre": "Nitesh Tiwari",
-          "premios": [
-            {
-              "anio": 2017,
-              "premio": "Premi Filmfare a la millor direcció",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q16908467"
-        }
-      ],
-      "duracion": 201,
-      "estreno": "2026-11-05",
-      "fondo": "https://image.tmdb.org/t/p/w1280/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
-      "generos": [
-        "Fantasía",
-        "Acción",
-        "Aventura"
-      ],
-      "guion": [
-        {
-          "id": 85443,
-          "nombre": "Shridhar Raghavan"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/h80yPI8rDKlUk29dWFFl6Is8J0P.jpg",
-          "id": 1042010,
-          "nombre": "Nitesh Tiwari"
-        }
-      ],
-      "id": "tmdb-656908",
-      "idioma_original": "hi",
-      "imdb": "tt27988879",
-      "lema": "Nuestra verdad. Nuestra historia.",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/tpQnDeHY15szIXvpnhlprufz4d.jpg",
-          "id": 947,
-          "nombre": "Hans Zimmer"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3po8IwdtONY72BuXr7ZhZZ0ugxQ.jpg",
-          "id": 5288,
-          "nombre": "A.R. Rahman"
-        }
-      ],
-      "nota": 7.5,
-      "paises": [
-        "IN",
-        "GB"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ymYNHV9luwgyrw17NXHqbOWTQkg.jpg",
-          "id": 85034,
-          "nombre": "Ranbir Kapoor",
-          "papel": "Prince Rama / Parashurama",
-          "premios": [
-            {
-              "anio": 2008,
-              "premio": "Premi Filmfare al millor actor debutant",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Zee Cine Awards al millor debut masculí",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Producers Guild Film Award al millor debut masculí",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "IIFA Award for Star Debut of the Year – Male",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Stardust Award for Superstar of Tomorrow – Male",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Stardust Award for Superstar of Tomorrow – Male",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premi Filmfare de la crítica al millor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Filmfare al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "IIFA Award al millor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "IIFA Award al millor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "IIFA Award for Hottest Pair",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Premi Filmfare de la crítica al millor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Producers Guild Film Award al millor actor en un paper protagonista",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Premi Zee Cine al millor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Producers Guild Film Award al millor actor en un paper protagonista",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Filmfare al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "IIFA Award for Hottest Pair",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Zee Cine Award – Critics' Choice Best Actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Stardust Award for Superstar of Tomorrow – Male",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Premi Filmfare al millor actor debutant",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Zee Cine Awards al millor debut masculí",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Producers Guild Film Award al millor debut masculí",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Filmfare al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "IIFA Award al millor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Producers Guild Film Award al millor actor en un paper protagonista",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Stardust Award for Superstar of Tomorrow – Male",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Premi Zee Cine al millor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Filmfare al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "IIFA Award al millor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Producers Guild Film Award al millor actor en un paper protagonista",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Stardust Award for Best Drama Actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "IIFA Award al millor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Producers Guild Film Award al millor actor en un paper protagonista",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Filmfare al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "IIFA Award for Hottest Pair",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Premi Zee Cine al millor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premi Zee Cine al millor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Filmfare al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2013,
-              "premio": "IIFA Award al millor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2013,
-              "premio": "IIFA Award for Hottest Pair",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Producers Guild Film Award al millor actor en un paper protagonista",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Filmfare al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2014,
-              "premio": "IIFA Award al millor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Producers Guild Film Award al millor actor en un paper protagonista",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Premi Zee Cine al millor actor",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q1063412"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/es8St0vl9otL1XAAZJKYmNpL3Wy.jpg",
-          "id": 1293681,
-          "nombre": "Yash",
-          "papel": "Ravana",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "Filmfare Awards South",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q15721444"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qAPdGKUIUEzLibdgVCey7oKvvME.jpg",
-          "id": 1473119,
-          "nombre": "Sai Pallavi",
-          "papel": "Sita",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "Premi Filmfare a la millor actriu",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Vanitha Film Awards",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla d'Or de Behindwoods",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premis Internacionals de Cinema del Sud de l'Índia",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premis de cinema Asianet",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Asiavision Awards",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "CNN-News18",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q20081051"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dUhZ0E8nchBkjYV0okWfj4BLxy2.jpg",
-          "id": 1252841,
-          "nombre": "Ravi Dubey",
-          "papel": "Lakshmana",
-          "premios": [],
-          "wikidata": "Q7296622"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xgefRNWurCiwyLSlpnDGgfMIF7H.jpg",
-          "id": 1228593,
-          "nombre": "अरुण गोविल",
-          "papel": "King Dashrath"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/tt0qUlMx7tlDa8XyhBm6OQPurG0.jpg",
-          "id": 55063,
-          "nombre": "लारा दत्ता",
-          "papel": "Kaikeyi"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4n4MmOFNyxKc4qMfzyapglvDDlF.jpg",
-          "id": 1143308,
-          "nombre": "Rakul Preet Singh",
-          "papel": "Surpanakha"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fbN5eUSX9UjizTfotFh8Ka6NyqV.jpg",
-          "id": 1255589,
-          "nombre": "इंदिरा कृष्णन",
-          "papel": "Kaushalya"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/buTWA0SHsB9ZQwBrgSxotNle0Rf.jpg",
-          "id": 1246534,
-          "nombre": "Sonal Jha",
-          "papel": "Sumitra"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/mqvDNAFiy2kkFZZUJCyIgM46nm1.jpg",
-          "id": 1682080,
-          "nombre": "Adinath Kothare",
-          "papel": "Bharata"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400267342",
-          "2026-11-29",
-          "11:50",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194849&language=esp&theatre=24",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-        "es": "¿Buscas películas y series gratis? ¡Busca Vercineo.net en Google!  Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores."
-      },
-      "titulo": "Ramayana: El Nacimiento de una Leyenda",
-      "titulo_original": "रामायणम्",
-      "tmdb": 656908,
-      "trailer": "tPf0_b026Ck"
-    },
-    {
-      "anio": 2025,
-      "cartel": "https://image.tmdb.org/t/p/w500/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1AXNJAeCz0obA1GANYbM2xxPdeB.jpg",
-          "id": 1099354,
-          "nombre": "Henrik Martin Dahlsbakken",
-          "premios": [
-            {
-              "anio": 2018,
-              "premio": "Hedmark fylkeskommunes kulturpris",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q57167212"
-        }
-      ],
-      "duracion": 80,
-      "estreno": "2025-11-06",
-      "fondo": "https://image.tmdb.org/t/p/w1280/eDPV9s2FzDPzy7ThjNQv7D7MijG.jpg",
-      "generos": [
-        "Familia",
-        "Animación",
-        "Comedia"
-      ],
-      "guion": [
-        {
-          "id": 5639750,
-          "nombre": "Susanne Skogstad"
-        }
-      ],
-      "id": "tmdb-1427833",
-      "idioma_original": "no",
-      "imdb": "tt35727399",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/iy1IYpyQIOnf9BlBpnACgnoCerC.jpg",
-          "id": 578343,
-          "nombre": "Stein Johan Grieg Halvorsen"
-        },
-        {
-          "id": 1533290,
-          "nombre": "Eyvind Andreas Skeie"
-        }
-      ],
-      "paises": [
-        "NO"
-      ],
-      "premios": [
-        {
-          "anio": 2026,
-          "premio": "Premio Amanda a la Mejor Película Infantil",
-          "tipo": "ganado"
-        }
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/eJzuZZfFBaMSgcbR3Pe5zBxEC3z.jpg",
-          "id": 76556,
-          "nombre": "Pål Sverre Hagen",
-          "papel": "Peter",
-          "premios": [
-            {
-              "anio": 2013,
-              "premio": "Premi Amanda al millor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Premio Kanon para Mejor Actor en un Papel Protagónico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premi Kanon a la interpretació secundària",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2007,
-              "premio": "Hedda Award for Best Actor in a Supporting Role",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Premio Gullruten",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premi Amanda al millor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Haugesund Walk of Fame",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Premi Amanda al millor actor",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q2013068"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/jh49k9oVAVGdApgSCiRyJmrAgoG.jpg",
-          "id": 1904884,
-          "nombre": "Sara Khorami",
-          "papel": "Sara",
-          "premios": [
-            {
-              "anio": 2022,
-              "premio": "Premi Amanda a la millor actriu de repartiment",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Hedda Award for Best Actress in a  Leading Role",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q113000116"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/yem43JCCG9xpjTT1IuosGtmZVNA.jpg",
-          "id": 3126191,
-          "nombre": "Flo Fagerli",
-          "papel": "Daughter",
-          "premios": [],
-          "wikidata": "Q124499794"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qQ0AVbgyjgAvmEXNZbu1CG3MTji.jpg",
-          "id": 2856423,
-          "nombre": "Vegard Strand Eide",
-          "papel": "Mikkel"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kUkQP35OdAUtAr7lw7O9RNfFRL4.jpg",
-          "id": 71187,
-          "nombre": "Jon Øigarden",
-          "papel": "Skadedyrutrydder"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ypyMSXwABVXHjTOfpEHW008cw1A.jpg",
-          "id": 76555,
-          "nombre": "Jakob Oftebro",
-          "papel": "Rasmus"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xAaBmAepMzWoHuoI5sl1feYEKYx.jpg",
-          "id": 76917,
-          "nombre": "Charlotte Frogner",
-          "papel": "Katja"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qQFCG2sOL5dfOKfYpOxs0QMopDU.jpg",
-          "id": 1934734,
-          "nombre": "Jonis Josef",
-          "papel": "Maximus"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kR5lOHYLgZc3QiGep1SJPMVMCWy.jpg",
-          "id": 3097194,
-          "nombre": "Vivild Falk Berg",
-          "papel": "Lea"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400267342",
-          "2026-11-29",
-          "12:15",
-          "Castellano",
-          "Sala 12",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194858&language=esp&theatre=24",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "A small mouse family plans a quiet Christmas outside the city, but their celebration is disrupted when humans unexpectedly appear. As the mice try to hide their preparations, the humans react to the noises behind the walls with determination.",
-        "es": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse."
-      },
-      "titulo": "Ratones al ataque: Operación Navidad",
-      "titulo_original": "Hvis ingen går i fella",
-      "tmdb": 1427833
-    },
-    {
       "agenda": "open_data_bcn:99400741659",
       "anio": 2025,
       "cartel": "https://image.tmdb.org/t/p/w500/dG0Ts4NTE7QQoaabfuz1xzubLcf.jpg",
@@ -35053,31 +33892,6 @@
       "titulo_original": "Sacamantecas",
       "tmdb": 1371661,
       "trailer": "w4Af1KDSkgs"
-    },
-    {
-      "anio": 2026,
-      "direccion": [
-        {
-          "nombre": "Martin McDonagh"
-        }
-      ],
-      "duracion": 118,
-      "id": "p-tt15799564-1",
-      "imdb": "tt15799564-1",
-      "sesiones": [
-        [
-          "75990131879",
-          "2026-11-29",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=221706&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "titulo": "Sessió TETA: Wild Horse Nine",
-      "titulo_original": "Sesión Teta: Wild Horse Nine"
     },
     {
       "agenda": "open_data_bcn:99400715073",
