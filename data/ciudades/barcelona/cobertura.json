@@ -11,7 +11,7 @@
   ],
   "cines_sin_horarios": {
     "Ateneu Barcelonès": "sin web",
-    "Cinema Dididado": "su web no permite programas (robots.txt)",
+    "Cinema Dididado": "sin horarios legibles en su web",
     "Cinemes Girona": "elqueque",
     "Cinesa Diagonal": "su web no permite programas (robots.txt)",
     "Cinesa Diagonal Mar": "su web no permite programas (robots.txt)",
@@ -28,8 +28,8 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 91,
-  "fecha": "2026-11-28",
+  "con_actividades": 90,
+  "fecha": "2026-11-29",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
@@ -37,7 +37,7 @@
     },
     "cine": {
       "oficiales": 25,
-      "sin_actividades": 17
+      "sin_actividades": 18
     },
     "teatro": {
       "oficiales": 121,
@@ -45,7 +45,7 @@
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 70,
+  "sin_actividades": 71,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -364,6 +364,22 @@
       "lon": 2.1332127747413,
       "nombre": "Mooby  Gran Sarrià Multicines",
       "numero": "34",
+      "tipo": [
+        "cine"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Vila de Gràcia",
+      "calle": "Rambla de Prat",
+      "clave": "via265708-16",
+      "codigo_postal": "08012",
+      "distrito": "Gràcia",
+      "id": "92086003023",
+      "lat": 41.40139721074222,
+      "lon": 2.151721868976122,
+      "nombre": "Mooby Bosque Multicines",
+      "numero": "16",
       "tipo": [
         "cine"
       ]

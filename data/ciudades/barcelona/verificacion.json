@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-11-28",
-    "publicadas": 90
+    "fecha": "2026-11-29",
+    "publicadas": 92
   },
   "escena": {
     "anomalias": [
@@ -253,13 +253,6 @@
         "titulo": "Improvisació teatral"
       },
       {
-        "accion": "función quitada",
-        "detalle": "2027-01-15 fuera del periodo 2026-11-26–2026-11-28",
-        "id": "open_data_bcn:99400790980",
-        "regla": "fecha",
-        "titulo": "El te de les Illes Caiman"
-      },
-      {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400770456",
         "id": "open_data_bcn:99400791172",
@@ -317,12 +310,11 @@
       }
     ],
     "corregidas_por_regla": {
-      "fecha": 19,
+      "fecha": 18,
       "repetida": 23,
-      "sala": 2,
-      "sin_funciones": 1
+      "sala": 2
     },
-    "fecha": "2026-11-28",
-    "publicadas": 704
+    "fecha": "2026-11-29",
+    "publicadas": 688
   }
 }

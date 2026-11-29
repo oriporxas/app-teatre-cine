@@ -1458,6 +1458,117 @@
     "datos": null,
     "fecha": "2026-11-26"
   },
+  "it:el mal padre": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
+          "id": 2269274,
+          "nombre": "Roberto Bueso"
+        }
+      ],
+      "duracion": 120,
+      "edad": null,
+      "estreno": "2026-11-20",
+      "fondo": "https://image.tmdb.org/t/p/w1280/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
+      "generos": [
+        "Comedia",
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
+          "id": 2269274,
+          "nombre": "Roberto Bueso"
+        },
+        {
+          "id": 3481167,
+          "nombre": "Oscar Díaz"
+        }
+      ],
+      "idioma_original": "es",
+      "imdb": "tt43662678",
+      "lema": null,
+      "musica": [],
+      "nota_tmdb": null,
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1oBOegVHnzjNAU3PFsulfYApEb8.jpg",
+          "id": 87015,
+          "nombre": "Eduard Fernández",
+          "papel": "Santiago Balmes"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ek6ShDVDB0vJycxYxwI6VjumLrS.jpg",
+          "id": 1071955,
+          "nombre": "Adam Jezierski",
+          "papel": "Alberto"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/x1S2YalAc65MMv88fJenTJ0X2ma.jpg",
+          "id": 1442194,
+          "nombre": "Francesco Carril",
+          "papel": "Damián"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/y05TVrcbLSwiQSNsp3hyTeWN2AA.jpg",
+          "id": 1573069,
+          "nombre": "Meritxell Calvo",
+          "papel": "Clara"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bAX2sTh4hMJiqiNDZraAqUFtaOu.jpg",
+          "id": 234620,
+          "nombre": "Cristina Plazas",
+          "papel": "Diana"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uXA6MlApppuPKdHCRPEuzANyZBN.jpg",
+          "id": 1617786,
+          "nombre": "María Maroto",
+          "papel": "Irene"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vBrjhb8msj8We4Ply1wMY1qbvFz.jpg",
+          "id": 4576256,
+          "nombre": "Joan Solé Martí",
+          "papel": "Enric"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7XBv3LQYOecwy8r4gudSPh4ekGG.jpg",
+          "id": 6505947,
+          "nombre": "Berta Bolufer",
+          "papel": "Sofía"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3dCeLMVuexRKeCIzjwv3c0JCpm6.jpg",
+          "id": 929712,
+          "nombre": "Sonia Almarcha",
+          "papel": "Eloísa"
+        },
+        {
+          "id": 6038260,
+          "nombre": "Carles San Jaime",
+          "papel": "Rafa"
+        }
+      ],
+      "sinopsis": {
+        "en": "After years of estrangement, the famous writer and academic Santiago Balmes gathers his three children for a last request: to spend Christmas in the house where they used to spend summers as kids.",
+        "es": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños."
+      },
+      "titulo": "El mal padre",
+      "titulo_ca": null,
+      "titulo_original": "El mal padre",
+      "tmdb": 1736705,
+      "trailer": "3-AgW_RineQ",
+      "wikidata": null
+    },
+    "fecha": "2026-11-29"
+  },
   "it:el mal padre:bueso": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/g8JgLE6obZIf57O8nfBTSHHEQ27.jpg",
@@ -3451,6 +3562,10 @@
     },
     "fecha": "2026-11-17"
   },
+  "it:los goonies": {
+    "datos": null,
+    "fecha": "2026-11-29"
+  },
   "it:los juegos del hambre amanecer en la cosecha:lawrence": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/nijGyrqQbDhSGss4uugQokvBAsG.jpg",
@@ -5415,6 +5530,10 @@
   "it:vivir rodando": {
     "datos": null,
     "fecha": "2026-11-17"
+  },
+  "it:when harry met sally": {
+    "datos": null,
+    "fecha": "2026-11-29"
   },
   "it:wild horse nine:martin": {
     "datos": {

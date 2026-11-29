@@ -316,6 +316,70 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400687516": {
+    "barrio": "el Parc i la Llacuna del Poblenou",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-27",
+    "descripcion": {
+      "ca": "Sinopsi Què és una idea? D'on surt? Com apareix? Hi ha un lloc del món on totes les idees s'esperen perquè algú les tingui? O és que potser comencen amb una petita espurna? Aquesta és la història d'una idea brillant i d'una persona que l'ajuda a créixer. També és una aventura per descobrir que una idea que al principi semblava petita pot arribar a omplir la vida de màgia i transformar-ho tot."
+    },
+    "direccion": "Carrer de Buenaventura Muñoz 21",
+    "equipo": [
+      [
+        "idea original i creació",
+        "Marga Socias"
+      ],
+      [
+        "intèrpret",
+        "Marga Socias"
+      ],
+      [
+        "companyia",
+        "Cia. Marga Socias"
+      ],
+      [
+        "acompanyament artístic",
+        "Toti Toronell"
+      ],
+      [
+        "objectes",
+        "Thomas Roper"
+      ],
+      [
+        "composició sonora",
+        "Carles Fontova"
+      ],
+      [
+        "assistència tècnica",
+        "Xavi Moreno"
+      ],
+      [
+        "bones idees",
+        "Sarah John i Andrea Díaz Reboredo"
+      ],
+      [
+        "coproducció",
+        "Teatre Lliure i Marga Socias"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/petit-sandaru-presenta-teatre-de-text-la-idea-brillant-que-al-principi-no-ho-era_99400687516.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400687516",
+    "idioma_textos": "ca",
+    "lat": 41.39174570900244,
+    "lon": 2.184766821590944,
+    "nombre": "Petit Sandaru presenta Teatre de text \"La idea brillant (que al principi no ho era)\" de la Cia. Marga Socias",
+    "sala": "Centre Cívic Parc Sandaru",
+    "sala_id": "barcelona:via50803-21",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400687758": {
     "barrio": "la Barceloneta",
     "caducado": "2026-11-27",
@@ -507,6 +571,52 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400701138": {
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-11-28",
+    "compra": "https://dart-festival.com/ca/tickets/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "DART celebra el 2026 el seu desè aniversari reafirmant-se com una cita cultural de referència per a la divulgació de l'art contemporani i el pensament visual a través del cinema. Per celebrar-ho, el festival desplegarà una programació especial entre el 8 d'octubre i el 25 de novembre en diversos espais de la ciutat, en el marc de la Capitalitat Mundial de l'Arquitectura de Barcelona 2026. El punt culminant arribarà del 26 al 28 de novembre, amb tres intenses jornades de projeccions i activitats als Cinemes Bosque. Una edició molt especial per commemorar deu anys acostant les arts visuals a tota la ciutadania i consolidant el paper de DART com a espai de descobriment, reflexió i trobada cultural. Consulteu programació en aquest enllaç.",
+      "es": "DART celebra en 2026 su décimo aniversario reafirmándose como una cita cultural de referencia para la divulgación del arte contemporáneo y el pensamiento visual a través del cine. Para celebrarlo, el festival desplegará una programación especial entre el 8 de octubre y el 25 de noviembre en diversos espacios de la ciudad, en el marco de la Capitalidad Mundial de la Arquitectura de Barcelona 2026. El punto culminante llegará del 26 al 28 de noviembre, con tres intensas jornadas de proyecciones y actividades en los Cines Bosque. Una edición muy especial para conmemorar diez años acercando las artes visuales a toda la ciudadanía y consolidando el papel de DART como espacio de descubrimiento, reflexión y encuentro cultural. Consultad la programación en este enlace."
+    },
+    "direccion": "Rambla de Prat 16",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/dart-festival-internacional-de-cinema-i-art_99400701138.html",
+    "funciones": [
+      [
+        "2026-11-28"
+      ]
+    ],
+    "id": "open_data_bcn:99400701138",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/DART_2025l.760x428.10241af3.jpg",
+    "lat": 41.40139721074222,
+    "lon": 2.151721868976122,
+    "nombre": "DART",
+    "pagina_obra": "https://dart-festival.com/ca/tickets/",
+    "precio_max": 60.0,
+    "precio_min": 10.0,
+    "sala": "Mooby Bosque Multicines",
+    "sala_id": "barcelona:via265708-16",
+    "subtipo": "festival",
+    "temas": {
+      "ca": [
+        "art contemporani",
+        "cinema",
+        "pensament visual"
+      ],
+      "es": [
+        "arte contemporáneo",
+        "cine",
+        "pensamiento visual"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400702919": {
@@ -896,6 +1006,58 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400728391": {
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-11-28",
+    "compra": "https://teatrebalmes.com/ca/humor/barcelona/piensa-en-wilbur",
+    "compra_sala": "https://teatrebalmes.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-26",
+    "descripcion": {
+      "ca": "És un espectacle plagat d'acrobàcies, humor, i risc, molt de risc: l'única manera en la qual Wilbur sap viure. Amb una tècnica i un físic fora del comú, crearà situacions impossibles que deixaran al públic aclaparat. Acompanyat dels seus amics inseparables: Contractura, Estirada i Esquinçament ens demostrarà que l'acrobàcia no és només un esport. Un espectacle que impactarà en el públic (literalment).",
+      "es": "Es un espectáculo lleno de acrobacias, humor y riesgo, mucho riesgo: la única manera en la que Wilbur sabe vivir. Con una técnica y un físico fuera de lo común, creará situaciones imposibles que dejarán al público abrumado. Acompañado de sus amigos inseparables: Contractura, Estirada y Desgarro, nos demostrará que la acrobacia no es solo un deporte. Un espectáculo que impactará al público (literalmente)."
+    },
+    "direccion": "Carrer de Balmes 137",
+    "duracion": 90,
+    "equipo": [
+      [
+        "Producción y distribución",
+        "MPC Management"
+      ]
+    ],
+    "ficha_fuente": "https://teatrebalmes.com/ca/humor/barcelona/piensa-en-wilbur",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-piensa-en-wilbur_99400728391.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "12:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400728391",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura3.760x428.89e77306.jpg",
+    "lat": 41.39362271652966,
+    "lon": 2.15675429900674,
+    "nombre": "Piensa en Wilbur",
+    "pagina_obra": "https://teatrebalmes.com/ca/humor/barcelona/piensa-en-wilbur",
+    "precio_max": 18.0,
+    "precio_min": 15.3,
+    "sala": "Balmes Teatre",
+    "sala_id": "barcelona:via32700-137",
+    "temas": {
+      "ca": [
+        "acrobàcia",
+        "humor"
+      ],
+      "es": [
+        "acrobacia",
+        "humor"
+      ]
+    },
+    "tipo": "circo",
+    "traducido": "es"
+  },
   "open_data_bcn:99400729803": {
     "barrio": "el Raval",
     "caducado": "2026-11-26",
@@ -969,6 +1131,44 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400731731": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Lloc: Parc de la Trinitat Vella A càrrec: Cia. EIA La Pedra de Fusta és una experiència transgeneracional que utilitza el llenguatge circense de l'equilibri, la confiança i l'humor per a assolir la trobada entre persones. Un punt de vista diferent per a cadascuna basat en la llibertat d'elecció, o la responsabilitat d'elecció, segons es miri. Com a públic busquem desaparèixer entre els altres per mirar sense ser vistos. Com les pedres en un penya mimetitzar se, fins i tot les que no són de pedra. segat que es colpegen fins a",
+      "es": "Lugar: Parc de la Trinitat Vella A cargo de: Cia. EIA La Pedra de Fusta es una experiencia transgeneracional que utiliza el lenguaje circense del equilibrio, la confianza y el humor para lograr el encuentro entre personas. Un punto de vista distinto para cada una basado en la libertad de elección, o la responsabilidad de elección, según se mire. Como público buscamos desaparecer entre los demás para mirar sin ser vistos. Como las piedras en un peñasco mimetizarse, incluso las que no son de piedra. segat que es colpegen fins a"
+    },
+    "direccion": "Pg Santa Coloma 60",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-la-pedra-de-fusta_99400731731.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "12:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400731731",
+    "idioma_textos": "ca",
+    "lat": 41.449268825219306,
+    "lon": 2.1956548753915466,
+    "nombre": "La pedra de fusta",
+    "sala": "Parc de la Trinitat",
+    "sala_id": "barcelona:via314100-60",
+    "temas": {
+      "ca": [
+        "encontre intergeneracional",
+        "confiança"
+      ],
+      "es": [
+        "encuentro intergeneracional",
+        "confianza"
+      ]
+    },
+    "tipo": "circo",
     "traducido": "es"
   },
   "open_data_bcn:99400732578": {
@@ -1500,6 +1700,114 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400753480": {
+    "barrio": "la Prosperitat",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-27",
+    "descripcion": {
+      "ca": "L'obra explica la relació gairebé accidental entre dues dones de generacions diferents, una a la maduresa i l'altra a la vellesa. A través de les seves converses, anirem descobrint una relació que evoluciona de manera inesperada i que, entre moments d'humor i d'exasperació, ens parla de la solitud, la indiferència i les petites misèries de la vida. A càrrec del TEI de Sant Feliu de Llobregat"
+    },
+    "direccion": "Pl Àngel Pestaña 1",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-dues-dones-que-ballen_99400753480.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "20:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400753480",
+    "idioma_textos": "ca",
+    "lat": 41.44171279566282,
+    "lon": 2.179926813319305,
+    "nombre": "Dues dones que ballen",
+    "sala": "Casal de Barri Comunitari de Prosperitat",
+    "sala_id": "barcelona:via16350-1",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400754428": {
+    "barrio": "les Corts",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Un espai per compartir, jugar i crear en família a través del circ aeri, el moviment i l'expressió teatral. Mitjançant teles i dinàmiques corporals i escèniques, infants i persones adultes exploraran el cos, la imaginació i la relació amb els altres d'una manera lúdica, creativa i accessible. Per a infants de 6 a 9 anys amb una persona adulta. Cal portar roba còmoda. Professional: Raül Benet Erola",
+      "es": "Un espacio para compartir, jugar y crear en familia a través del circo aéreo, el movimiento y la expresión teatral. Mediante telas y dinámicas corporales y escénicas, niños y personas adultas explorarán el cuerpo, la imaginación y la relación con los demás de una manera lúdica, creativa y accesible. Para niños de 6 a 9 años con una persona adulta. Hay que traer ropa cómoda. Profesional: Raül Benet Erola"
+    },
+    "direccion": "Carrer de Dolors Masferrer i Bosch 33",
+    "disciplina": "circo",
+    "edad_max": 9,
+    "edad_min": 6,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-circ-expressio-aeria-en-familia-nou_99400754428.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "17:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400754428",
+    "idioma_textos": "ca",
+    "lat": 41.38495205031265,
+    "lon": 2.1281680265887797,
+    "nombre": "Circ: expressió aèria en família",
+    "precio_max": 68.64,
+    "precio_min": 68.64,
+    "publico": "infantil",
+    "sala": "Centre Cívic Tomasa Cuevas",
+    "sala_id": "barcelona:via202708-33",
+    "sala_interior": "Les Corts",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400755628": {
+    "barrio": "el Clot",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de l'Altre Festival Internacional d'Arts Escèniques i Salut Mental Habitem espais que, amb sort, esdevenen refugis d'afectes, carregats d'objectes que reflecteixen les nostres vides. A partir d'aquesta observació quotidiana neix una peça escènica plena de clarobscurs: un retrat coral i inacabat de com som. Una producció de l'Altre Festival Internacional d'Arts Escèniques i Salut Mental, dirigida per Xavier Bobés.",
+      "es": "A cargo de l'Altre Festival Internacional d'Arts Escèniques i Salut Mental. Habitamos espacios que, con suerte, se convierten en refugios de afectos, cargados de objetos que reflejan nuestras vidas. A partir de esta observación cotidiana nace una pieza escénica llena de claroscuros: un retrato coral e inacabado de cómo somos. Una producción de l'Altre Festival Internacional d'Arts Escèniques i Salut Mental, dirigida por Xavier Bobés."
+    },
+    "direccion": "Gran Via de les Corts Catalanes 837",
+    "equipo": [
+      [
+        "direcció",
+        "Xavier Bobés"
+      ],
+      [
+        "a càrrec de",
+        "Altre Festival Internacional d'Arts Escèniques i Salut Mental"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-llums-i-ombres_99400755628.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400755628",
+    "idioma_textos": "ca",
+    "lat": 41.40494645411221,
+    "lon": 2.188461496328564,
+    "nombre": "Llums i ombres",
+    "sala": "Centre Cultural La Farinera del Clot",
+    "sala_id": "barcelona:via169409-837",
+    "sala_interior": "Teatre",
+    "temas": {
+      "ca": [
+        "salut mental"
+      ],
+      "es": [
+        "salud mental"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400755648": {
     "barrio": "el Congrés i els Indians",
     "caducado": "2026-11-17",
@@ -1827,6 +2135,48 @@
         "música",
         "conciliación",
         "perspectiva de género"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400765786": {
+    "barrio": "Vilapicina i la Torre Llobeta",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de la Cia Toma Pa'Ti Jun és un jove cambrer que viatja a les nits mitjançant una caixa màgica als llocs més insòlits del Planeta Terra. La Maga Martina, la guardiana de la caixa, necessita la seva ajuda per salvar l'Àrtic. Amb l'ajuda de l'esquimal Ninuk, hauran de derrotar la Capitana Focum, que es vol convertir en la governant més poderosa del món. Junts salvaran animals, conservaran iglús i lluitaran per millorar la situació catastròfica a causa del canvi climàtic.",
+      "es": "A cargo de la Cia Toma Pa'Ti Jun es un joven camarero que viaja por la noche mediante una caja mágica a los lugares más insólitos del Planeta Tierra. La Maga Martina, la guardiana de la caja, necesita su ayuda para salvar el Ártico. Con la ayuda de la esquimal Ninuk, deberán derrotar a la Capitana Focum, que quiere convertirse en la gobernante más poderosa del mundo. Juntos salvarán animales, conservarán iglús y lucharán para mejorar la situación catastrófica causada por el cambio climático."
+    },
+    "direccion": "Carrer de Santa Fe 2",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cia Toma Pa'Ti"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-somines-de-l-artic_99400765786.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400765786",
+    "idioma_textos": "ca",
+    "lat": 41.42689424774075,
+    "lon": 2.1739515723079976,
+    "nombre": "Sòmines de l'Àrtic",
+    "sala": "Centre Cívic Torre Llobeta",
+    "sala_id": "barcelona:via315704-2",
+    "temas": {
+      "ca": [
+        "canvi climàtic"
+      ],
+      "es": [
+        "cambio climático"
       ]
     },
     "tipo": "teatro",
@@ -2897,6 +3247,69 @@
         "belleza",
         "dolor",
         "estereotipos"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400776977": {
+    "artista": "Isabel Rey",
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-11-28",
+    "compra": "https://www.balanaenviu.com/espectaculo/isabel-rey",
+    "compra_sala": "https://www.balanaenviu.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Isabel Rey presenta Diva de Barrio, un espectacle ple de nostàlgia i humor que et farà reviure els bons temps. A través de les seves vivències, l'Isabel ens confronta amb una realitat actual: vivim en un món on aparentem felicitat a les xarxes socials, però per dins, de vegades, arrosseguem més drama que una telenovel·la. Amb el toc autèntic dels anys 2000 i el seu estil irreverent, l'Isabel et farà recordar aquells dies en què les primeres xarxes socials tot just començaven i la veritable connexió es trobava en la companyia dels altres. Espontània, sense filtres i amb una naturalitat que desarma, l'Isabel comparteix les seves millors anècdotes de vida, narrades amb un nivell de detall que et farà riure a cor què vols. I per tancar amb fermall d'or, un final musical que et deixarà amb ganes de més. No t'ho perdis, vamos niño0, vamos loko0!",
+      "es": "Isabel Rey presenta Diva de Barrio, un espectáculo lleno de nostalgia y humor que te hará revivir los buenos tiempos. A través de sus vivencias, Isabel nos confronta con una realidad actual: vivimos en un mundo donde aparentamos felicidad en las redes sociales, pero por dentro, a veces, arrastramos más drama que una telenovela. Con el toque auténtico de los años 2000 y su estilo irreverente, Isabel te hará recordar aquellos días en que las primeras redes sociales apenas empezaban y la verdadera conexión se encontraba en la compañía de los demás. Espontánea, sin filtros y con una naturalidad que desarma, Isabel comparte sus mejores anécdotas de vida, narradas con un nivel de detalle que te hará reír a carcajadas. Y para cerrar con broche de oro, un final musical que te dejará con ganas de más. ¡No te lo pierdas, vamos niño0, vamos loko0!"
+    },
+    "direccion": "Pl Urquinaona 9",
+    "duracion": 80,
+    "equipo": [
+      [
+        "amb",
+        "Isabel Rey"
+      ],
+      [
+        "Elenc",
+        "Isabel Rey"
+      ]
+    ],
+    "ficha_fuente": "https://www.balanaenviu.com/espectaculo/isabel-rey",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-diva-de-barrio-amb-isabel-rey_99400776977.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "22:30"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400776977",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/divadebarrio.760x428.b5f38c2f.jpg",
+    "lat": 41.38888805495527,
+    "lon": 2.1736169049485072,
+    "nombre": "Diva de Barrio",
+    "pagina_obra": "https://www.balanaenviu.com/espectaculo/isabel-rey",
+    "precio_max": 20.0,
+    "precio_min": 17.0,
+    "sala": "Teatre Borràs",
+    "sala_id": "barcelona:via232902-9",
+    "temas": {
+      "ca": [
+        "nostàlgia",
+        "xarxes socials",
+        "humor"
+      ],
+      "es": [
+        "nostalgia",
+        "redes sociales",
+        "humor"
       ]
     },
     "tipo": "teatro",
@@ -4213,6 +4626,46 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400785909": {
+    "barrio": "el Putxet i el Farró",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-17",
+    "descripcion": {
+      "ca": "Elisa Coll reflexiona, des de l'humor i l'experiència autobiogràfica sobre temes com la infància, l'obediència, la culpa o la por al fracàs. Al final de l'espectacle gaudirem d'un col·loqui amb l'autora de l'obra. A càrrec d'Elisa Coll",
+      "es": "Elisa Coll reflexiona, desde el humor y la experiencia autobiográfica, sobre temas como la infancia, la obediencia, la culpa o el miedo al fracaso. Al final del espectáculo disfrutaremos de un coloquio con la autora de la obra. A cargo de Elisa Coll."
+    },
+    "direccion": "Carrer de Saragossa 29",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-gloria_99400785909.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400785909",
+    "idioma_textos": "ca",
+    "lat": 41.40144911965885,
+    "lon": 2.149816841793133,
+    "nombre": "Glória",
+    "sala": "Centre Cívic Vil·la Urània",
+    "sala_id": "barcelona:via369306-29",
+    "temas": {
+      "ca": [
+        "infància",
+        "culpa",
+        "obediència"
+      ],
+      "es": [
+        "infancia",
+        "culpa",
+        "obediencia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786031": {
     "barrio": "Baró de Viver",
     "caducado": "2026-11-20",
@@ -4981,6 +5434,62 @@
     "subtipo": "festival",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400788116": {
+    "barrio": "el Poble-sec",
+    "caducado": "2026-11-28",
+    "compra": "https://teatreapolo.com/cartelera/el-ladron-de-arabia-tributo-a-aladdin/",
+    "compra_sala": "https://teatreapolo.com",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Agrabah és la terra on tot és possible, inclòs l'amor d'una princesa amb algú humil del poble trencant les normes establertes i superant barreres socials. La lluita per triar l'amor i per la igualtat estan representats a Jasmine. Aquest és el transfons de «La lámpara maravillosa», encara que el protagonista sens dubte és el geni que sorgeix del llum per ajudar l'Aladdin a assolir el seu objectiu: seguir l'amor veritable. La companyia Onbeat t'explica la història en forma de tribut com mai abans no s'havia fet, a través del geni i amb temes musicals de Brodway mai cantats a Espanya. A les cançons arxiconegudes, com «el genio tan genial» o «un mundo ideal», s'uneixen altres melodies que et traslladaran a la màgia d'una història amb una posada en escena excel·lent, increïbles veus en directe, atractives coreografies plenes de vides i un vestuari propi dels palaus d'orient.",
+      "es": "Agrabah es la tierra donde todo es posible, incluido el amor de una princesa con alguien humilde del pueblo, rompiendo las normas establecidas y superando barreras sociales. La lucha por elegir el amor y por la igualdad están representadas en Jasmine. Este es el trasfondo de «La lámpara maravillosa», aunque el protagonista sin duda es el genio que surge de la lámpara para ayudar a Aladdin a alcanzar su objetivo: seguir el amor verdadero. La compañía Onbeat te cuenta la historia en forma de tributo como nunca antes se había hecho, a través del genio y con temas musicales de Broadway nunca cantados en España. A las canciones archiconocidas, como «el genio tan genial» o «un mundo ideal», se unen otras melodías que te trasladarán a la magia de una historia con una puesta en escena excelente, increíbles voces en directo, atractivas coreografías llenas de vida y un vestuario propio de los palacios de oriente."
+    },
+    "direccion": "Avinguda del Paral·lel 57",
+    "duracion": 90,
+    "equipo": [
+      [
+        "Compañía",
+        "Onbeat"
+      ]
+    ],
+    "ficha_fuente": "https://teatreapolo.com/cartelera/el-ladron-de-arabia-tributo-a-aladdin/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-el-ladron-de-arabia-tributo-a-aladdin_99400788116.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "12:00"
+      ]
+    ],
+    "generos": [
+      "musical"
+    ],
+    "id": "open_data_bcn:99400788116",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/arabia.760x428.68695ea0.jpg",
+    "lat": 41.37478866980459,
+    "lon": 2.17033375490776,
+    "nombre": "El ladrón de Arabia. Tributo a Aladdin",
+    "pagina_obra": "https://teatreapolo.com/cartelera/el-ladron-de-arabia-tributo-a-aladdin/",
+    "precio_max": 20.0,
+    "precio_min": 16.0,
+    "publico": "familiar",
+    "sala": "Teatre Apolo",
+    "sala_id": "barcelona:via198804-57",
+    "temas": {
+      "ca": [
+        "amor",
+        "igualtat"
+      ],
+      "es": [
+        "amor",
+        "igualdad"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400788128": {
     "artista": "Iannis Ristos",
     "barrio": "el Putxet i el Farró",
@@ -5124,6 +5633,61 @@
       "es": [
         "trayectoria artística",
         "humor"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400788132": {
+    "artista": "Palo Capilla",
+    "barrio": "Sant Antoni",
+    "caducado": "2026-11-28",
+    "compra": "https://cat.teatremuntaner.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "M'he convertit en la meva pròpia mare? Quins diables ha passat? Jo en els 90 (o… els 80) estava en el meu prevalgui… Un monòleg d'humor amb toc de impro, distès i fresc per a gaudir amb tota la família en companyia d'adolescents i avis. Pal Capella, una dona real de més de 40 anys, sense filtres, coincideix amb tu en les ximpleries diàries, la parella, el cos, la conciliació impossible i la comparació entre \"com ens van educar\" i \"com eduquem\". Un espectacle apte per a públics a partir de 14 anys, amb el qual qualsevol mare, pare, avis, tutors legals, cunyats… —i qualsevol fill— es poden sentir identificats. Espectacle recomanat per a majors de 14 anys",
+      "es": "¿Me he convertido en mi propia madre? ¿Qué diablos ha pasado? Yo en los 90 (o… los 80) estaba en mi prevalgui… Un monólogo de humor con toque de impro, distendido y fresco para disfrutar con toda la familia en compañía de adolescentes y abuelos. Pal Capella, una mujer real de más de 40 años, sin filtros, coincide contigo en las tonterías diarias, la pareja, el cuerpo, la conciliación imposible y la comparación entre «cómo nos educaron» y «cómo educamos». Un espectáculo apto para públicos a partir de 14 años, con el que cualquier madre, padre, abuelos, tutores legales, cuñados —y cualquier hijo— se pueden sentir identificados. Espectáculo recomendado para mayores de 14 años"
+    },
+    "direccion": "Carrer de Muntaner 4",
+    "edad_min": 14,
+    "equipo": [
+      [
+        "amb",
+        "Palo Capilla"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/monoleg-humor-de-madre-amb-palo-capilla_99400788132.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "23:00"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400788132",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/humordemadre.760x428.8e66e705.jpg",
+    "lat": 41.38403042999847,
+    "lon": 2.1630343315494867,
+    "nombre": "Humor de madre",
+    "precio_max": 18.0,
+    "precio_min": 18.0,
+    "publico": "juvenil y adultos",
+    "sala": "Teatre Muntaner",
+    "sala_id": "barcelona:via223606-4",
+    "temas": {
+      "ca": [
+        "maternitat",
+        "família"
+      ],
+      "es": [
+        "maternidad",
+        "familia"
       ]
     },
     "tipo": "teatro",
@@ -6107,6 +6671,92 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400789776": {
+    "barrio": "el Raval",
+    "caducado": "2026-11-28",
+    "compra": "https://www.triateatre.cat/ca/cartellera/c/3577-jo-travesti.html",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Espectacle que combina teatre, música i dansa per homenatjar l'art del transformisme i algunes de les travestis més cèlebres de la nostra cultura i escenaris. Jo, travesti és una alterficció sobre el transvestisme que reivindica l'art i cultura travesti i la figura de transformistes i imitadors d'estrelles amb una llarga tradició a casa nostra al llarg de tot el segle XX i fins als nostres dies. L'autor Josep Maria Miró, com si es tractés d'un acte de transformisme dramatúrgic, escriu una autoficció a partir de la biografia de Roberto G. Alonso que ens permetrà acostar-nos a noms capdavanters i transgressors com Mirko, Derkas, Leopoldo Fregoli, Edmond de Bries, Asensio Vidal, Pirondello, Ocaña, Violeta la Burra, Carmen de Mairena o Ángel Pavlovski, entre d'altres, i a espais mítics com el Wuli-Chang, la Criolla, l'Edén Concert, la Cúpula Venus o la bodega Bohemia…",
+      "es": "Espectáculo que combina teatro, música y danza para homenajear el arte del transformismo y algunas de las travestis más célebres de nuestra cultura y escenarios. Jo, travesti es una alterficción sobre el travestismo que reivindica el arte y la cultura travesti y la figura de transformistas e imitadores de estrellas con una larga tradición en nuestra casa a lo largo de todo el siglo XX y hasta nuestros días. El autor Josep Maria Miró, como si se tratara de un acto de transformismo dramatúrgico, escribe una autoficción a partir de la biografía de Roberto G. Alonso que nos permitirá acercarnos a nombres pioneros y transgresores como Mirko, Derkas, Leopoldo Fregoli, Edmond de Bries, Asensio Vidal, Pirondello, Ocaña, Violeta la Burra, Carmen de Mairena o Ángel Pavlovski, entre otros, y a espacios míticos como el Wuli-Chang, la Criolla, l'Edén Concert, la Cúpula Venus o la bodega Bohemia…"
+    },
+    "direccion": "Carrer de Sant Antoni Abat 10",
+    "equipo": [
+      [
+        "Idea original",
+        "Roberto G.Alonso"
+      ],
+      [
+        "Intèrprets",
+        "Roberto G. Alonso, Jordi Cornudella"
+      ],
+      [
+        "Dramatúrgia i direcció",
+        "Josep Maria Miró"
+      ],
+      [
+        "Direcció musical",
+        "Jordi Cornudella"
+      ],
+      [
+        "Coreografia",
+        "Roberto G. Alonso"
+      ],
+      [
+        "Escenografia",
+        "Albert Pascual"
+      ],
+      [
+        "Vestuari",
+        "Albert Pascual, víctor Guerrero"
+      ],
+      [
+        "Disseny d'il·luminació",
+        "Ganecha Gil"
+      ],
+      [
+        "Disseny espai sonor",
+        "Arnau Grande"
+      ],
+      [
+        "Ajudant de direcció",
+        "Marta Ferández Martí"
+      ]
+    ],
+    "ficha_fuente": "https://www.triateatre.cat/ca/cartellera/c/3577-jo-travesti.html",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-jo-travesti_99400789776.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "17:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400789776",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/8405.jpeg-870x580.760x428.55569919.jpg",
+    "lat": 41.37937097353427,
+    "lon": 2.165207612136417,
+    "nombre": "Jo, travesti",
+    "pagina_obra": "https://www.triateatre.cat/ca/cartellera/c/3577-jo-travesti.html",
+    "precio_max": 29.0,
+    "precio_min": 23.0,
+    "sala": "Teatre del Raval",
+    "sala_id": "barcelona:via296600-10",
+    "temas": {
+      "ca": [
+        "transformisme",
+        "art travesti"
+      ],
+      "es": [
+        "transformismo",
+        "arte travesti"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400789808": {
     "barrio": "Vallcarca i els Penitents",
     "caducado": "2026-11-20",
@@ -6912,6 +7562,55 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400790484": {
+    "barrio": "el Guinardó",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-19",
+    "descripcion": {
+      "ca": "La Margot és una nena que està trista i se sent sola perquè el seu voltant la critica per ser diferent. Sort que un dia la seva àvia Margarita la portarà a un arbre màgic que li canviarà la vida i farà un viatge que no oblidarà mai. L'arbre de la Margot no és un arbre comú com els que veiem pel carrer, és un arbre diferent, únic, increïble, fantàstic… és màgic! I fa una fruita que ningú no ha vist mai. L'arbre de la Margot és una història que només vol compartir que NO ÉS DOLENT SER DIFERENT Edat recomanada: a partir de 5 anys A càrrec de La Boia Teatre",
+      "es": "Margot es una niña que está triste y se siente sola porque su entorno la critica por ser diferente. Menos mal que un día su abuela Margarita la llevará a un árbol mágico que le cambiará la vida y hará un viaje que no olvidará nunca. El árbol de la Margot no es un árbol común como los que vemos por la calle, es un árbol diferente, único, increíble, fantástico… ¡es mágico! Y da un fruto que nadie ha visto nunca. El árbol de la Margot es una historia que solo quiere compartir que NO ES MALO SER DIFERENTE. Edad recomendada: a partir de 5 años. A cargo de La Boia Teatre"
+    },
+    "direccion": "Plaça de Salvador Riera 2",
+    "edad_min": 5,
+    "equipo": [
+      [
+        "a càrrec de",
+        "La Boia Teatre"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/l-arbre-de-la-margot_99400790484.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "11:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400790484",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/margot.760x428.e33a15da.jpg",
+    "lat": 41.418169158350054,
+    "lon": 2.1744079393214104,
+    "nombre": "L'arbre de la Margot",
+    "publico": "familiar",
+    "sala": "Casal Mas Guinardó",
+    "sala_id": "barcelona:via294808-2",
+    "temas": {
+      "ca": [
+        "diferència",
+        "solitud",
+        "amistat"
+      ],
+      "es": [
+        "diferencia",
+        "soledad",
+        "amistad"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400790504": {
     "barrio": "Sant Antoni",
     "caducado": "2026-11-20",
@@ -7110,6 +7809,71 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400791031": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "Peça de creació pròpia del grup juvenil Silenci Absolut a partir del text Crímenes Ejemplares de Max Aub.",
+      "es": "Pieza de creación propia del grupo juvenil Silenci Absolut a partir del texto Crímenes Ejemplares de Max Aub."
+    },
+    "direccion": "Carrer de l'Abat Odó 71",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre_99400791031.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "11:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400791031",
+    "idioma_textos": "ca",
+    "lat": 41.4324898639079,
+    "lon": 2.1853030314588353,
+    "nombre": "Teatre",
+    "sala": "Ateneu Sant Andreu",
+    "sala_id": "barcelona:via306-71",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400791037": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-11-28",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "Un espectacle familiar que fusiona la màgia i la dansa. Un mag molt despistat i una ballarina fan passar una estona divertidíssima!!",
+      "es": "Un espectáculo familiar que fusiona la magia y la danza. ¡Un mago muy despistado y una bailarina hacen pasar un rato divertidísimo!!"
+    },
+    "direccion": "Plaça de les Palmeres 1",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-infantil-1-2-3-magia_99400791037.html",
+    "funciones": [
+      [
+        "2026-11-28",
+        "11:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791037",
+    "idioma_textos": "ca",
+    "lat": 41.43237405502518,
+    "lon": 2.1863216406292163,
+    "nombre": "1,2,3...Màgia!",
+    "publico": "infantil",
+    "sala": "plaça de les Palmeres",
+    "sala_id": "barcelona:via301109-1",
+    "subtipo": "magia general",
+    "temas": {
+      "ca": [
+        "família"
+      ],
+      "es": [
+        "familia"
+      ]
+    },
+    "tipo": "magia",
     "traducido": "es"
   },
   "webs_salas:06cf230b024b496e": {
