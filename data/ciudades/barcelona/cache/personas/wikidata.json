@@ -40,6 +40,7 @@
     "wQ113795327": [],
     "wQ11590805": [],
     "wQ11681279": [],
+    "wQ11689366": [],
     "wQ11694879": [],
     "wQ118787884": [],
     "wQ11916484": [],
@@ -287,6 +288,7 @@
     ],
     "wQ17782049": [],
     "wQ18170644": [],
+    "wQ19289954": [],
     "wQ19290273": [],
     "wQ19301005": [
       {
@@ -359,6 +361,23 @@
       }
     ],
     "wQ21530376": [],
+    "wQ21936899": [
+      {
+        "anio": null,
+        "premio": "Premis Butaca de 2000",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Premis Butaca de 2010",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Premis Butaca de 2022",
+        "tipo": "ganado"
+      }
+    ],
     "wQ21971370": [],
     "wQ2372851": [
       {
@@ -706,6 +725,8 @@
         "tipo": "ganado"
       }
     ],
+    "wQ681122": [],
+    "wQ68799897": [],
     "wQ6983585": [],
     "wQ71149002": [],
     "wQ75143096": [
@@ -806,6 +827,7 @@
       }
     ],
     "wQ86959679": [],
+    "wQ8963844": [],
     "wQ9012655": [],
     "wQ9013203": [],
     "wQ9023358": [
@@ -1424,6 +1446,12 @@
     "nombre": "Alfons Nieto",
     "v": 3
   },
+  "alfonso-ferri": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Alfonso Ferri",
+    "v": 3
+  },
   "alfred-casas": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -1646,6 +1674,12 @@
     "nombre": "Andrea Puig Doria",
     "v": 3
   },
+  "andres-herrera": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Andrés Herrera",
+    "v": 3
+  },
   "andres-piza": {
     "datos": {},
     "fecha": "2026-11-21",
@@ -1811,6 +1845,12 @@
     "nombre": "Anna Elefantana",
     "v": 3
   },
+  "anna-espunya": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Anna Espunya",
+    "v": 3
+  },
   "anna-hierro": {
     "datos": {},
     "fecha": "2026-11-24",
@@ -1821,6 +1861,12 @@
     "datos": {},
     "fecha": "2026-11-19",
     "nombre": "Anna Pascual",
+    "v": 3
+  },
+  "anna-perez-moya": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Anna Pérez Moya",
     "v": 3
   },
   "anna-pique": {
@@ -2079,6 +2125,28 @@
     "datos": {},
     "fecha": "2026-11-19",
     "nombre": "Bàrbara Glaenzl",
+    "v": 3
+  },
+  "barbara-mestanza": {
+    "datos": {
+      "descripcion": {
+        "ca": "dramaturga, directora, actriu, dobladora i cantant catalana",
+        "es": "cantante española"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1laga_Film_Festival_2026_-_B%C3%A0rbara_Mestanza_-_1_%28cropped%29.jpg?width=300",
+      "oficios": [
+        "Q11481802",
+        "Q177220",
+        "Q214917",
+        "Q28389",
+        "Q3387717",
+        "Q33999"
+      ],
+      "wikidata": "Q19289954",
+      "wikipedia": "https://ca.wikipedia.org/wiki/B%C3%A0rbara_Mestanza"
+    },
+    "fecha": "2026-11-30",
+    "nombre": "Bàrbara Mestanza",
     "v": 3
   },
   "barbara-mestanza-i": {
@@ -3118,6 +3186,12 @@
     "nombre": "Clara Peya",
     "v": 2
   },
+  "clara-roche": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Clara Roche",
+    "v": 3
+  },
   "clara-segura-crespo": {
     "datos": {
       "descripcion": {
@@ -3496,6 +3570,25 @@
     "datos": {},
     "fecha": "2026-11-21",
     "nombre": "David Andrés",
+    "v": 3
+  },
+  "david-bages": {
+    "datos": {
+      "descripcion": {
+        "ca": "actor català",
+        "es": "actor español"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Bag%C3%A8s1.jpg?width=300",
+      "oficios": [
+        "Q10798782",
+        "Q10800557",
+        "Q33999"
+      ],
+      "wikidata": "Q21936899",
+      "wikipedia": "https://es.wikipedia.org/wiki/David_Bag%C3%A9s"
+    },
+    "fecha": "2026-11-30",
+    "nombre": "David Bagès",
     "v": 3
   },
   "david-bofarull": {
@@ -4024,6 +4117,12 @@
     "nombre": "Eloi Linuesa",
     "v": 3
   },
+  "eloi-vallve": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Eloi Vallvé",
+    "v": 3
+  },
   "els-pangolinets": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -4461,6 +4560,12 @@
     "nombre": "Ferran Vilajosana",
     "v": 3
   },
+  "festival-classics": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "FESTIVAL CLÀSSICS",
+    "v": 3
+  },
   "festival-d-automne": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -4661,6 +4766,23 @@
     "nombre": "Georgina Balart",
     "v": 3
   },
+  "georgina-latre": {
+    "datos": {
+      "descripcion": {
+        "ca": "actriu catalana",
+        "es": "actriz española"
+      },
+      "foto": null,
+      "oficios": [
+        "Q33999"
+      ],
+      "wikidata": "Q8963844",
+      "wikipedia": "https://es.wikipedia.org/wiki/Georgina_Latre"
+    },
+    "fecha": "2026-11-30",
+    "nombre": "Georgina Latre",
+    "v": 3
+  },
   "gerard-bosch": {
     "datos": {},
     "fecha": "2026-11-21",
@@ -4685,6 +4807,12 @@
     "nombre": "Gerard Franch Lopera",
     "v": 3
   },
+  "gerard-marsal": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Gerard Marsal",
+    "v": 3
+  },
   "gerard-navarro": {
     "datos": {},
     "fecha": "2026-11-27",
@@ -4707,6 +4835,12 @@
     "datos": {},
     "fecha": "2026-11-29",
     "nombre": "Gillian Bruce",
+    "v": 3
+  },
+  "giovanna-sambugaro": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Giovanna Sambugaro",
     "v": 3
   },
   "gisela-guitart": {
@@ -5782,6 +5916,12 @@
     "nombre": "Jose Novoa",
     "v": 2
   },
+  "jose-perez-ocana": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Jose Pérez-Ocaña",
+    "v": 3
+  },
   "josep-cosials": {
     "datos": {},
     "fecha": "2026-11-24",
@@ -5872,6 +6012,12 @@
     "datos": {},
     "fecha": "2026-11-27",
     "nombre": "Josep Maria Recasens",
+    "v": 3
+  },
+  "josep-pedrals": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Josep Pedrals",
     "v": 3
   },
   "josep-pijuan": {
@@ -6153,6 +6299,12 @@
     "nombre": "Khushi Espelt",
     "v": 3
   },
+  "kiara-santos": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Kiara Santos",
+    "v": 3
+  },
   "kike-torres": {
     "datos": {},
     "fecha": "2026-11-22",
@@ -6229,6 +6381,12 @@
     "datos": {},
     "fecha": "2026-11-20",
     "nombre": "La Petita Brownie",
+    "v": 3
+  },
+  "la-pocket": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "La Pocket",
     "v": 3
   },
   "la-simbiotica": {
@@ -6388,6 +6546,12 @@
     "nombre": "Laura Santos",
     "v": 3
   },
+  "laura-sanz": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Laura Sanz",
+    "v": 3
+  },
   "laura-taus": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -6527,6 +6691,27 @@
     "nombre": "Lluís Juanet",
     "v": 3
   },
+  "lluis-marco": {
+    "datos": {
+      "descripcion": {
+        "ca": "actor català",
+        "es": "actor catalán"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Gala_dels_Premis_Sonor_2022_-_92_%28Marco_cropped%29.jpg?width=300",
+      "oficios": [
+        "Q10798782",
+        "Q10800557",
+        "Q11481802",
+        "Q2259451",
+        "Q2405480"
+      ],
+      "wikidata": "Q11689366",
+      "wikipedia": "https://es.wikipedia.org/wiki/Llu%C3%ADs_Marco"
+    },
+    "fecha": "2026-11-30",
+    "nombre": "Lluís Marco",
+    "v": 3
+  },
   "lluis-marques": {
     "datos": {},
     "fecha": "2026-11-19",
@@ -6537,6 +6722,12 @@
     "datos": {},
     "fecha": "2026-11-29",
     "nombre": "Lluís Robirola",
+    "v": 3
+  },
+  "lluis-serra": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Lluís Serra",
     "v": 3
   },
   "lluis-soler": {
@@ -6948,6 +7139,12 @@
     "datos": {},
     "fecha": "2026-11-25",
     "nombre": "Marc Bosch",
+    "v": 3
+  },
+  "marc-chornet-artells": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Marc Chornet Artells",
     "v": 3
   },
   "marc-costa": {
@@ -7397,6 +7594,26 @@
     "nombre": "Marta Barceló",
     "v": 3
   },
+  "marta-buchaca": {
+    "datos": {
+      "descripcion": {
+        "ca": "guionista, dramaturga i directora catalana",
+        "es": "dramaturga española"
+      },
+      "foto": null,
+      "oficios": [
+        "Q214917",
+        "Q28389",
+        "Q3455803",
+        "Q36180"
+      ],
+      "wikidata": "Q68799897",
+      "wikipedia": "https://ca.wikipedia.org/wiki/Marta_Buchaca_Alemany"
+    },
+    "fecha": "2026-11-30",
+    "nombre": "Marta Buchaca",
+    "v": 3
+  },
   "marta-caravaca": {
     "datos": {},
     "fecha": "2026-11-28",
@@ -7667,6 +7884,12 @@
     "nombre": "Mercè Vila Godoy",
     "v": 2
   },
+  "meritxell-huertas": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Meritxell Huertas",
+    "v": 3
+  },
   "metafora-studio-arts": {
     "datos": {},
     "fecha": "2026-11-29",
@@ -7780,6 +8003,12 @@
     "nombre": "Miki Esparbé",
     "v": 3
   },
+  "milagros-fernandez-perez": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Milagros Fernandez Pérez",
+    "v": 3
+  },
   "miquel-company": {
     "datos": {},
     "fecha": "2026-11-21",
@@ -7838,6 +8067,12 @@
     "datos": {},
     "fecha": "2026-11-19",
     "nombre": "Mireia Òrrit",
+    "v": 3
+  },
+  "mireia-sala": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Mireia Sala",
     "v": 3
   },
   "mireia-sintes": {
@@ -8119,6 +8354,12 @@
     "nombre": "Naim Thomas",
     "v": 3
   },
+  "natalia-boronat": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Natàlia Boronat",
+    "v": 3
+  },
   "natalia-ros": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -8272,6 +8513,12 @@
     "datos": {},
     "fecha": "2026-11-18",
     "nombre": "Nora Haddad",
+    "v": 3
+  },
+  "nora-lopez": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "NORA LÓPEZ",
     "v": 3
   },
   "nuria-corominas": {
@@ -8490,6 +8737,12 @@
     "nombre": "Òscar Roig",
     "v": 3
   },
+  "oye-sherman": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Oye Sherman",
+    "v": 3
+  },
   "pablo-baran": {
     "datos": {},
     "fecha": "2026-11-22",
@@ -8692,6 +8945,12 @@
     "datos": {},
     "fecha": "2026-11-21",
     "nombre": "Paula Castillo",
+    "v": 3
+  },
+  "paula-comellas": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Paula Comellas",
     "v": 3
   },
   "paula-costas": {
@@ -9348,6 +9607,24 @@
     },
     "fecha": "2026-11-21",
     "nombre": "Roger Batalla",
+    "v": 3
+  },
+  "roger-coma": {
+    "datos": {
+      "descripcion": {
+        "ca": "actor català",
+        "es": "actor catalán"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Coma%2C_XIII_Premis_Gaud%C3%AD_%282021%29.jpg?width=300",
+      "oficios": [
+        "Q33999",
+        "Q36180"
+      ],
+      "wikidata": "Q681122",
+      "wikipedia": "https://es.wikipedia.org/wiki/Roger_Coma"
+    },
+    "fecha": "2026-11-30",
+    "nombre": "Roger Coma",
     "v": 3
   },
   "roger-costa-vendrell": {
@@ -10156,6 +10433,12 @@
     "nombre": "Théâtre national de Strasbourg",
     "v": 3
   },
+  "thomas-bernhard": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Thomas Bernhard",
+    "v": 3
+  },
   "thomas-dechaufour": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -10218,6 +10501,12 @@
     "datos": {},
     "fecha": "2026-11-22",
     "nombre": "Toni Gomila",
+    "v": 3
+  },
+  "toni-guillemat": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Toni Guillemat",
     "v": 3
   },
   "toni-santos": {
@@ -10501,6 +10790,12 @@
     "nombre": "Vidal Soler",
     "v": 3
   },
+  "violeta-covas": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Violeta Covas",
+    "v": 3
+  },
   "virginia-sanchez": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -10687,6 +10982,18 @@
     "nombre": "Xavier Frau",
     "v": 3
   },
+  "xavier-granada": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Xavier Granada",
+    "v": 3
+  },
+  "xavier-granada-i": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Xavier Granada i",
+    "v": 3
+  },
   "xavier-miralles": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -10698,6 +11005,12 @@
     "fecha": "2026-11-18",
     "nombre": "Xavier Ricart",
     "v": 2
+  },
+  "xavier-torra": {
+    "datos": {},
+    "fecha": "2026-11-30",
+    "nombre": "Xavier Torra",
+    "v": 3
   },
   "xavier-vila-bover": {
     "datos": {},

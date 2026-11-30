@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-11-29",
-    "publicadas": 87
+    "fecha": "2026-11-30",
+    "publicadas": 81
   },
   "escena": {
     "anomalias": [
@@ -125,13 +125,6 @@
         "id": "open_data_bcn:99400767958",
         "regla": "repetida",
         "titulo": "Mac Mec Mic"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400731021",
-        "id": "open_data_bcn:99400768812",
-        "regla": "repetida",
-        "titulo": "Anàlisi i crítica cinematogràfica"
       },
       {
         "accion": "nombre de sala oculto",
@@ -325,10 +318,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 25,
+      "repetida": 24,
       "sala": 2
     },
-    "fecha": "2026-11-29",
-    "publicadas": 693
+    "fecha": "2026-11-30",
+    "publicadas": 671
   }
 }

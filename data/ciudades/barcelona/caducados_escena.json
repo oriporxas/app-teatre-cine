@@ -1,4 +1,46 @@
 {
+  "open_data_bcn:99400280534": {
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-11-29",
+    "comprobado": "2026-11-19",
+    "descripcion": {
+      "ca": "El Màgicus és el festival de màgia jove de Barcelona. Se celebra anualment als Lluïsos de Gràcia i té com a objectiu principal oferir una plataforma d'exhibició i aprenentatge per als i les joves il·lusionistes d'entre 14 i 25 anys, acompanyant-los en el seu camí cap a la professionalització. El Màgicus està impulsat i organitzat pels Lluïsos de Gràcia, una entitat sociocultural amb una llarga trajectòria al barri. L'estructura del festival es divideix en els següents eixos: dos concursos, un de màgia de prop i l'altre d'escena, una gala amb els concursants finalistes i un mag internacional convidat, i un taller infantil de màgia. Concurs de màgia de prop: números realitzats a curta distància (cartes, monedes, objectes quotidians) on la interacció amb el públic és constant.",
+      "es": "El Màgicus es el festival de magia joven de Barcelona. Se celebra anualmente en los Lluïsos de Gràcia y tiene como objetivo principal ofrecer una plataforma de exhibición y aprendizaje para los y las jóvenes ilusionistas de entre 14 y 25 años, acompañándolos en su camino hacia la profesionalización. El Màgicus está impulsado y organizado por los Lluïsos de Gràcia, una entidad sociocultural con una larga trayectoria en el barrio. La estructura del festival se divide en los siguientes ejes: dos concursos, uno de magia de cerca y otro de escena, una gala con los concursantes finalistas y un mago internacional invitado, y un taller infantil de magia. Concurso de magia de cerca: números realizados a corta distancia (cartas, monedas, objetos cotidianos) donde la interacción con el público es constante."
+    },
+    "direccion": "Plaça del Nord 7",
+    "disciplina": "magia",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/17e-festival-de-magia-jove-de-barcelona-magicus-2026_99400280534.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "10:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400280534",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura_de_pantalla_2026-11-17_084200.760x428.2d76c2ed.jpg",
+    "lat": 41.407283425886,
+    "lon": 2.155566909674391,
+    "nombre": "17è Festival de Màgia Jove de Barcelona \"Màgicus\" 2026",
+    "precio_max": 12.0,
+    "precio_min": 4.0,
+    "publico": "infantil",
+    "sala": "Lluïsos de Gràcia",
+    "sala_id": "barcelona:via229001-7",
+    "subtipo": "festival",
+    "tema_magia": true,
+    "temas": {
+      "ca": [
+        "màgia"
+      ],
+      "es": [
+        "magia"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400304966": {
     "caducado": "2026-11-22",
     "compra": "https://primerfestivaldecine.com/ca/tiquets-i-abonaments/2026",
@@ -1208,6 +1250,89 @@
     "subtipo": "formación",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400739193": {
+    "barrio": "la Font de la Guatlla",
+    "caducado": "2026-11-29",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "\"Hi havia una vegada un bosc màgic, llar dels personatges més emblemàtics dels contes clàssics. Tots vivien en harmonia, cadascú fidel al seu paper, sense perdre el rumb de la seva història… fins que, un dia, tot va canviar\". Així comença el relat, una història diferent en què els personatges no seran els mateixos de sempre i una banda de rock marcarà el ritme de cada aventura. Capu, l'Aneguet Lleig, i el Llop t'esperen per explicar-te una nova aventura a ritme d'un bon riff de guitarra. Activitat recomanada per a infants a partir de 3 anys. Els menors de 3 anys tenen l'entrada gratuïta, però n'han d'adquirir el tiquet. Per fer-ho, s'ha de seleccionar a l'apartat de promocions l'opció \"menors de 3 anys\".",
+      "es": "\"Había una vez un bosque mágico, hogar de los personajes más emblemáticos de los cuentos clásicos. Todos vivían en armonía, cada uno fiel a su papel, sin perder el rumbo de su historia… hasta que, un día, todo cambió\". Así empieza el relato, una historia diferente en la que los personajes no serán los de siempre y una banda de rock marcará el ritmo de cada aventura. Capu, el Patito Feo y el Lobo te esperan para contarte una nueva aventura al ritmo de un buen riff de guitarra. Actividad recomendada para niños a partir de 3 años. Los menores de 3 años tienen la entrada gratuita, pero deben adquirir el tiquet. Para hacerlo, hay que seleccionar en el apartado de promociones la opción \"menores de 3 años\"."
+    },
+    "direccion": "Avinguda de Francesc Ferrer i Guàrdia 6",
+    "duracion": 50,
+    "edad_min": 3,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-vet-aqui-el-rock_99400739193.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "12:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400739193",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/00062_03_vet-aqu-23-1-1752489173217.760x428.2d810e1c.jpg",
+    "lat": 41.37129346461749,
+    "lon": 2.1495740199541986,
+    "nombre": "Vet aquí el rock",
+    "precio_max": 3.0,
+    "precio_min": 3.0,
+    "publico": "familiar",
+    "sala": "CaixaForum Barcelona",
+    "sala_id": "barcelona:via198702-6",
+    "temas": {
+      "ca": [
+        "contes clàssics"
+      ],
+      "es": [
+        "cuentos clásicos"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400739616": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-11-29",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "\"L'illa deserta\" és la història d'Ella i d'Ell. De tot allò que hauria pogut ser. Ella i Ell ens expliquen com van ser, com són i com seran, ara que han coincidit fortuïtament en un ascensor espatllat. \"L'illa deserta\" reflexiona – en una comèdia trista- sobre el fet d'existir i sobre quines casualitats determinen la vida de cadascú.",
+      "es": "\"L'illa deserta\" es la historia de Ella y de Él. De todo lo que podría haber sido. Ella y Él nos explican cómo fueron, cómo son y cómo serán, ahora que han coincidido fortuitamente en un ascensor averiado. \"L'illa deserta\" reflexiona –en una comedia triste– sobre el hecho de existir y sobre qué casualidades determinan la vida de cada uno."
+    },
+    "direccion": "Carrer Gran de Sant Andreu 111",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-l-illa-deserta_99400739616.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400739616",
+    "idioma_textos": "ca",
+    "lat": 41.43088018380354,
+    "lon": 2.1894124386376466,
+    "nombre": "L’illa deserta",
+    "precio_max": 8.0,
+    "precio_min": 6.0,
+    "sala": "Centre Cívic Sant Andreu",
+    "sala_id": "barcelona:via296202-111",
+    "temas": {
+      "ca": [
+        "existència",
+        "casualitat"
+      ],
+      "es": [
+        "existencia",
+        "casualidad"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400740067": {
     "barrio": "el Raval",
     "caducado": "2026-11-25",
@@ -1390,6 +1515,55 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400747138": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-11-29",
+    "compra": "https://entradium.com/ca/events/el-geperut",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "El Geperut. A càrrec d´Emmsamble. Una història intensa i commovedora sobre l'amor, la diferència i la bellesa que s'amaga més enllà de les aparences.",
+      "es": "El Geperut. A cargo de Emmsamble. Una historia intensa y conmovedora sobre el amor, la diferencia y la belleza que se esconde más allá de las apariencias."
+    },
+    "direccion": "C Pons i Gallarza 58",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/musical-en-directe-el-geperut_99400747138.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "musical",
+      "drama"
+    ],
+    "id": "open_data_bcn:99400747138",
+    "idioma_textos": "ca",
+    "lat": 41.435729446052186,
+    "lon": 2.186493921607426,
+    "nombre": "El geperut",
+    "pagina_obra": "https://entradium.com/ca/events/el-geperut",
+    "precio_max": 16.0,
+    "precio_min": 13.6,
+    "sala": "Casal Catòlic de Sant Andreu - Àntic Casino \"El Progrés\"",
+    "sala_id": "barcelona:via262200-58",
+    "sala_interior": "Teatre",
+    "temas": {
+      "ca": [
+        "amor",
+        "diferència",
+        "bellesa"
+      ],
+      "es": [
+        "amor",
+        "diferencia",
+        "belleza"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400747273": {
     "barrio": "Sant Andreu",
     "caducado": "2026-11-27",
@@ -1415,6 +1589,78 @@
     "nombre": "Estudi La Lluerna",
     "sala": "Casal de Barri Comunitari Can Portabella",
     "sala_id": "barcelona:via366104-18",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400747329": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-11-29",
+    "comprobado": "2026-11-26",
+    "descripcion": {
+      "ca": "Actuacions de musica, dansa, màgia, poesia, teatre… Vine a l'Ateneu l'Harmonia a descobrir el talent local i a gaudir d'una tarda d'art i creativitat! Organitza: Festa Major Reivindicativa de Sant Andreu de Palomar"
+    },
+    "direccion": "Carrer de Sant Adrià 20",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/xiii-cabaret-de-festa-major_99400747329.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400747329",
+    "idioma_textos": "ca",
+    "lat": 41.433793974354174,
+    "lon": 2.1908326284827284,
+    "nombre": "XIII Cabaret de Festa Major",
+    "sala": "Ateneu L'Harmonia",
+    "sala_id": "barcelona:via295709-20",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400747517": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-11-29",
+    "compra": "https://www.atrapalo.com/entradas/misery_e4956585/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "Basada en la cèlebre novel·la de Stephen King, Misery és un thriller psicològic intens, inquietant i ple de tensió. Una història sobre l'obsessió, el poder i els límits que algú és capaç de traspassar quan confon admiració amb possessió. Una habitació. Dos personatges. I una sortida que sembla cada vegada mes llunyana.",
+      "es": "Basada en la célebre novela de Stephen King, Misery es un thriller psicológico intenso, inquietante y lleno de tensión. Una historia sobre la obsesión, el poder y los límites que alguien es capaz de traspasar cuando confunde admiración con posesión. Una habitación. Dos personajes. Y una salida que parece cada vez más lejana."
+    },
+    "direccion": "Carrer de l'Abat Odó 71",
+    "duracion": 105,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-misery_99400747517.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "suspense"
+    ],
+    "id": "open_data_bcn:99400747517",
+    "idioma_textos": "ca",
+    "lat": 41.4324898639079,
+    "lon": 2.1853030314588353,
+    "nombre": "Misery",
+    "pagina_obra": "https://www.atrapalo.com/entradas/misery_e4956585/",
+    "precio_max": 10.0,
+    "precio_min": 8.0,
+    "sala": "Ateneu Sant Andreu",
+    "sala_id": "barcelona:via306-71",
+    "temas": {
+      "ca": [
+        "obsessió",
+        "poder"
+      ],
+      "es": [
+        "obsesión",
+        "poder"
+      ]
+    },
     "tipo": "teatro",
     "traducido": "es"
   },
@@ -1458,6 +1704,39 @@
         "relato audiovisual"
       ]
     },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400748345": {
+    "barrio": "les Corts",
+    "caducado": "2026-11-29",
+    "comprobado": "2026-11-20",
+    "descripcion": {
+      "ca": "Un espai perquè petits i grans experimentin junts el circ a través del joc, el moviment i la creativitat. Propostes lúdiques i participatives que conviden a descobrir habilitats, cooperar, imaginar i gaudir del cos en moviment en un ambient acollidor i divertit. Cal portar roba còmoda. Professional: Ernest Hernández",
+      "es": "Un espacio para que pequeños y mayores experimenten juntos el circo a través del juego, el movimiento y la creatividad. Propuestas lúdicas y participativas que invitan a descubrir habilidades, cooperar, imaginar y disfrutar del cuerpo en movimiento en un ambiente acogedor y divertido. Hay que traer ropa cómoda. Profesional: Ernest Hernández"
+    },
+    "direccion": "Carrer de Dolors Masferrer i Bosch 33",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-familiar-pati-d-arts-nou_99400748345.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "10:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400748345",
+    "idioma_textos": "ca",
+    "lat": 41.38495205031265,
+    "lon": 2.1281680265887797,
+    "nombre": "Pati d´arts",
+    "precio_max": 68.64,
+    "precio_min": 68.64,
+    "publico": "familiar",
+    "sala": "Centre Cívic Tomasa Cuevas",
+    "sala_id": "barcelona:via202708-33",
+    "sala_interior": "Les Corts",
+    "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -2881,6 +3160,55 @@
     "tipo": "circo",
     "traducido": "es"
   },
+  "open_data_bcn:99400772035": {
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-11-29",
+    "compra": "https://teatrebalmes.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-26",
+    "descripcion": {
+      "ca": "Vaiana, filla d'un important cap que prové d'un llarg llinatge de navegants, s'endinsa en una aventura èpica al costat del semidéu Maui, amb la finalitat de trobar una illa llegendària i així poder salvar el seu poble. Acompanyada d'una música vibrant i de números de ball plens de color, \"Aventures amb Maui\" convida tota la família a gaudir d'un viatge ple de màgia, rialles i lliçons sobre l'amor i la identitat. Embarca't en una aventura èpica, on la màgia, les rialles i les cançons vibrants fan navegar tota la família cap a un viatge inoblidable. Amb números de ball plens de color i grans lliçons sobre l'amor i la identitat, aquest espectacle és el pla perfecte per omplir la teva localitat d'energia i emoció. No deixis escapar aquesta onada de diversió!",
+      "es": "Vaiana, hija de un importante jefe que proviene de un largo linaje de navegantes, se adentra en una aventura épica junto al semidiós Maui, con la finalidad de encontrar una isla legendaria y así poder salvar a su pueblo. Acompañada de una música vibrante y de números de baile llenos de color, \"Aventures amb Maui\" invita a toda la familia a disfrutar de un viaje lleno de magia, risas y lecciones sobre el amor y la identidad. Embárcate en una aventura épica, donde la magia, las risas y las canciones vibrantes hacen navegar a toda la familia hacia un viaje inolvidable. Con números de baile llenos de color y grandes lecciones sobre el amor y la identidad, este espectáculo es el plan perfecto para llenar tu localidad de energía y emoción. ¡No dejes escapar esta ola de diversión!"
+    },
+    "direccion": "Carrer de Balmes 137",
+    "duracion": 90,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/musical-familiar-aventures-amb-maui-tribut-a-vaiana_99400772035.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "12:00"
+      ]
+    ],
+    "generos": [
+      "musical"
+    ],
+    "id": "open_data_bcn:99400772035",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/maui.760x428.874a97c9.jpg",
+    "lat": 41.39362271652966,
+    "lon": 2.15675429900674,
+    "nombre": "Aventures amb Maui – Tribut a Vaiana",
+    "precio_max": 18.0,
+    "precio_min": 16.0,
+    "publico": "familiar",
+    "sala": "Balmes Teatre",
+    "sala_id": "barcelona:via32700-137",
+    "temas": {
+      "ca": [
+        "amor",
+        "identitat",
+        "família"
+      ],
+      "es": [
+        "amor",
+        "identidad",
+        "familia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400772114": {
     "barrio": "Sarrià",
     "caducado": "2026-11-19",
@@ -2921,6 +3249,67 @@
         "infancia",
         "obediencia",
         "culpa"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400772196": {
+    "artista": "Marta Pons i Xavier Miralles",
+    "barrio": "el Camp d'en Grassot i Gràcia Nova",
+    "caducado": "2026-11-29",
+    "compra": "https://www.salapangoli.com/producto/mala-mare/",
+    "compra_sala": "https://www.salapangoli.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-25",
+    "descripcion": {
+      "ca": "Arriba Mala Mare, la nova producció d'El Gato Sonámbulo, companyia responsable dels èxits Salir del terrado i No me toques el alma. Una peça íntima amb intepretacions emocionants protagonitzada per Marta Fons i Xavier Miralles. A una casa que respira la serenitat del temps, una mare i un fill es retroben després d'anys de distància. Entre silencis plens de pes, preguntes pendents i records que es filtren com la llum per les escletxes, el Fèlix i la seva mare hauran de reconèixer-se de nou perquè hi ha una cosa important que han de parlar. Ella encara no ho sap, però el Fèlix amaga un secret que pot canviar-ho tot. Un secret que podria convertir aquest retrobament inesperat en una possibilitat —sempre fràgil— de tornar a començar. Aconsegueix ja la teva entrada i no et perdis Mala Mare a la Sala Pangolí.",
+      "es": "Llega Mala Mare, la nueva producción de El Gato Sonámbulo, compañía responsable de los éxitos Salir del terrado y No me toques el alma. Una pieza íntima con interpretaciones emocionantes protagonizada por Marta Fons y Xavier Miralles. En una casa que respira la serenidad del tiempo, una madre y un hijo se reencuentran después de años de distancia. Entre silencios llenos de peso, preguntas pendientes y recuerdos que se filtran como la luz por las rendijas, Fèlix y su madre deberán reconocerse de nuevo porque hay algo importante que deben hablar. Ella todavía no lo sabe, pero Fèlix esconde un secreto que puede cambiarlo todo. Un secreto que podría convertir este reencuentro inesperado en una posibilidad —siempre frágil— de volver a empezar. Consigue ya tu entrada y no te pierdas Mala Mare en la Sala Pangolí."
+    },
+    "direccion": "C Bailèn 194",
+    "equipo": [
+      [
+        "amb",
+        "Marta Pons i Xavier Miralles"
+      ],
+      [
+        "Intérpretes",
+        "Marta Fons, Xavier Miralles"
+      ]
+    ],
+    "ficha_fuente": "https://www.salapangoli.com/producto/mala-mare/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-mala-mare-amb-marta-pons-i-xavier-miralles_99400772196.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "drama"
+    ],
+    "id": "open_data_bcn:99400772196",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/malamare.760x428.39ab931a.jpg",
+    "lat": 41.401562073396306,
+    "lon": 2.1647139955067414,
+    "nombre": "Mala mare",
+    "pagina_obra": "https://www.salapangoli.com/producto/mala-mare/",
+    "precio_max": 29.0,
+    "precio_min": 17.0,
+    "sala": "Teatre Sala Pangolí",
+    "sala_id": "barcelona:via31300-194",
+    "temas": {
+      "ca": [
+        "família",
+        "retrobament",
+        "secrets"
+      ],
+      "es": [
+        "familia",
+        "reencuentro",
+        "secretos"
       ]
     },
     "tipo": "teatro",
@@ -3070,6 +3459,79 @@
       "es": [
         "lectura",
         "familia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400775196": {
+    "artista": "Titelles Pamipipa",
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-11-29",
+    "compra": "https://www.lautenticateatro.com/ca/cartellera/c/464-el-sol-i-la-lluna.html",
+    "compra_sala": "https://www.lautenticateatro.com",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-26",
+    "descripcion": {
+      "ca": "Titelles i música. Un espectacle per descobrir el món dels sons, les cançons i els animals, adreçat als infants de 0 a 3 anys. Sinopsi Com sona el cucut? I el pica-soques? I l'oca? El sol i la lluna és un espectacle de cançons i titelles que convida els més petits a descobrir els matisos del món sonor. Tenim una caixa plena de cançons i rimes que parlen d'animals: els ocells, l'abella, la papallona, el gat… Titelles de guant i de tija donen vida a tots aquests personatges que acompanyem amb petites melodies interpretades en directe amb acordió, flauta travessera i flauta dolça. A més, explorarem sonoritats peculiars d'altres instruments, com ara el violí, i utilitzen un ampli ventall de sonalls, reclams, objectes quotidians i curiosos instruments de vent i percussió que hem triat per la seva sonoritat.",
+      "es": "Títeres y música. Un espectáculo para descubrir el mundo de los sonidos, las canciones y los animales, dirigido a niños de 0 a 3 años. Sinopsis ¿Cómo suena el cuco? ¿Y el pica-soques? ¿Y la oca? El sol i la lluna es un espectáculo de canciones y títeres que invita a los más pequeños a descubrir los matices del mundo sonoro. Tenemos una caja llena de canciones y rimas que hablan de animales: los pájaros, la abeja, la mariposa, el gato… Títeres de guante y de varilla dan vida a todos estos personajes, que acompañamos con pequeñas melodías interpretadas en directo con acordeón, flauta travesera y flauta dulce. Además, exploraremos sonoridades peculiares de otros instrumentos, como el violín, y utilizaremos un amplio abanico de cascabeles, reclamos, objetos cotidianos y curiosos instrumentos de viento y percusión que hemos elegido por su sonoridad."
+    },
+    "direccion": "C Martí 18",
+    "duracion": 35,
+    "edad_max": 3,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Titelles Pamipipa"
+      ],
+      [
+        "en escena",
+        "Mar Gascó i Pere López"
+      ],
+      [
+        "Producción",
+        "Mar Gascó, Pere López"
+      ]
+    ],
+    "ficha_fuente": "https://www.lautenticateatro.com/ca/cartellera/c/464-el-sol-i-la-lluna.html",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-titelles-el-sol-i-la-lluna-a-carrec-de-titelles-pamipipa_99400775196.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "10:30"
+      ],
+      [
+        "2026-11-29",
+        "12:00"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "id": "open_data_bcn:99400775196",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/sol_i_lluna.760x428.596cb111.jpg",
+    "lat": 41.40671060757695,
+    "lon": 2.154994876708903,
+    "nombre": "El sol i la lluna",
+    "pagina_obra": "https://www.lautenticateatro.com/ca/cartellera/c/464-el-sol-i-la-lluna.html",
+    "precio_max": 15.0,
+    "precio_min": 13.0,
+    "publico": "infantil",
+    "sala": "L'Autèntica. Escola i Sala d'Exhibició de Teatre i Cinema",
+    "sala_id": "barcelona:via201104-18",
+    "temas": {
+      "ca": [
+        "món dels sons",
+        "animals"
+      ],
+      "es": [
+        "mundo de los sonidos",
+        "animales"
       ]
     },
     "tipo": "teatro",
@@ -3610,6 +4072,124 @@
     "sala_id": "barcelona:via366104-18",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400783063": {
+    "artista": "Lluïsa Cunillé i Xavier Albertí",
+    "barrio": "el Poblenou",
+    "caducado": "2026-11-29",
+    "compra": "https://salabeckett.koobin.cat/ca/compto-cada-passa-meva-sobre-la-terra",
+    "compra_sala": "https://www.salabeckett.cat/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "Teatre. Por, tendresa o culpa generaran mirades plenes de voluntat de comprensió i acceptació d’una vida que no sap si demà es despertarà de l’anestesia. Sinopsi A la peça, assistim a la nit abans que el personatge protagonista se sotmeti a una operació quirúrgica de cor de resultats incerts. Gràcies a aquesta situació, podrem conèixer el món interior d'un home que ha sigut tota la vida venedor de diaris en un quiosc prop d'un centre de convencions d'una ciutat petita prop del mar. Les confessions del quiosquer al seu company accidental de cambra d'hospital ens revelaran els turments d'una ànima, que a poc a poc ens va ensenyant les parts més tèrboles d'una vida aparentment anodina, però que s'acaba revelant plena de zones d'ombres amb les quals qualsevol espectador es podrà identificar. Fotografia: May Zirkus; Espectacle en català Durada: 60 minuts",
+      "es": "Teatro. Miedo, ternura o culpa generarán miradas llenas de voluntad de comprensión y aceptación de una vida que no sabe si mañana despertará de la anestesia. Sinopsis. En la obra, asistimos a la noche antes de que el personaje protagonista se someta a una operación quirúrgica de corazón de resultados inciertos. Gracias a esta situación, podremos conocer el mundo interior de un hombre que ha sido toda la vida vendedor de periódicos en un quiosco cerca de un centro de convenciones de una ciudad pequeña cerca del mar. Las confesiones del quiosquero a su compañero accidental de habitación de hospital nos revelarán los tormentos de un alma, que poco a poco nos va enseñando las partes más turbias de una vida aparentemente anodina, pero que acaba revelándose llena de zonas de sombra con las que cualquier espectador podrá identificarse. Fotografía: May Zirkus; Espectáculo en catalán. Duración: 60 minutos"
+    },
+    "direccion": "C Pere IV 228",
+    "duracion": 60,
+    "equipo": [
+      [
+        "direcció",
+        "Xavier Albertí"
+      ],
+      [
+        "autoria",
+        "Lluïsa Cunillé i Xavier Albertí"
+      ],
+      [
+        "intèrpret",
+        "Oriol Genís"
+      ],
+      [
+        "companyia",
+        "Teorema Teatre"
+      ],
+      [
+        "ajudantia de direcció",
+        "Mia Parcerisa"
+      ],
+      [
+        "producció",
+        "Teorema Teatre, Festival Grec de Barcelona i Ajuntament de Lloret de Mar"
+      ],
+      [
+        "producció executiva",
+        "Maria Andreu"
+      ],
+      [
+        "en col·laboració amb",
+        "OSIC i Badalona Cultura"
+      ],
+      [
+        "Autor",
+        "Lluïsa Cunillé"
+      ],
+      [
+        "Repartiment",
+        "Oriol Genís"
+      ],
+      [
+        "Fotografia",
+        "May Zircus"
+      ],
+      [
+        "Vídeo",
+        "Albert Miret"
+      ]
+    ],
+    "ficha_fuente": "https://www.salabeckett.cat/espectacle/compto-cada-passa/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-compto-cada-passa-meva-sobre-la-terra-de-lluisa-cunille-i-xavier-alberti_99400783063.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "drama"
+    ],
+    "id": "open_data_bcn:99400783063",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/cadapassa.760x428.ce91b12e.jpg",
+    "lat": 41.404734146792556,
+    "lon": 2.1994525793477644,
+    "nombre": "Compto cada passa meva sobre la terra",
+    "pagina_obra": "https://www.salabeckett.cat/espectacle/compto-cada-passa/",
+    "precio_max": 22.0,
+    "precio_min": 10.0,
+    "premios": [
+      {
+        "ca": "Premi de la Crítica 2025 a Millor intèrpret principal",
+        "cita": "Amb aquesta peça, Oriol Genís ha obtingut el Premi de la Crítica 2025 a Millor intèrpret principal",
+        "es": "Premio de la Crítica 2025 a Millor intèrpret principal",
+        "origen": "web"
+      },
+      {
+        "ca": "Dues nominacions als Premis Max 2026 en les categories de Millor autoria teatral i Millor Actor",
+        "cita": "dues nominacions als Premis Max 2026 en les categories de Millor autoria teatral i Millor Actor",
+        "es": "Dos nominaciones a los Premios Max 2026 en las categorías de Millor autoria teatral y Millor Actor",
+        "origen": "web"
+      }
+    ],
+    "sala": "Sala Beckett",
+    "sala_id": "barcelona:via249304-228",
+    "sala_interior": "Obrador Internacional de Dramatúrgia",
+    "temas": {
+      "ca": [
+        "vida interior",
+        "malaltia"
+      ],
+      "es": [
+        "vida interior",
+        "enfermedad"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400783524": {
     "artista": "Cia. Xip Xap",
     "barrio": "la Vila de Gràcia",
@@ -3731,6 +4311,127 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400783630": {
+    "artista": "Cia. La Canina",
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-11-29",
+    "compra": "https://teatreolia.cat/mitja-taronja-2026/",
+    "compra_sala": "https://teatreolia.cat/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-25",
+    "descripcion": {
+      "ca": "Una història d'amor com la de Dirty Dancing amb més cítrics i menys dancing L'Adam i l'Eva, la típica parella perfecta que tots coneixem, han organitzat un sopar d'amics per inaugurar el pis que s'acaben de comprar. Mentre esperen que arribi tothom, el David, el solter del grup, els anuncia que els vol presentar la seva nova xicota . Fins aquí tot normal, el típic sopar de parelles. El problema serà que, segons l'Adam, és impossible que el David tingui parella perquè no hi ha persona al món amb qui es pugui entendre. La sorpresa serà quan en David els expliqui que ella ja és allà, al nou pis. La raó és que la parella del David no és precisament… típica. Què podem fer quan ens han ficat al cap que necessitem trobar la nostra mitja taronja per ser feliços? Una obra sobre fílies, prejudicis i relacions.",
+      "es": "Una historia de amor como la de Dirty Dancing, con más cítricos y menos dancing. Adam y Eva, la típica pareja perfecta que todos conocemos, han organizado una cena de amigos para inaugurar el piso que acaban de comprar. Mientras esperan a que llegue todo el mundo, David, el soltero del grupo, les anuncia que quiere presentarles a su nueva novia. Hasta aquí todo normal, la típica cena de parejas. El problema será que, según Adam, es imposible que David tenga pareja porque no hay persona en el mundo con la que se pueda entender. La sorpresa llegará cuando David les explique que ella ya está allí, en el nuevo piso. La razón es que la pareja de David no es precisamente... típica. ¿Qué podemos hacer cuando nos han metido en la cabeza que necesitamos encontrar nuestra media naranja para ser felices? Una obra sobre filias, prejuicios y relaciones."
+    },
+    "direccion": "C Bailèn 23",
+    "duracion": 80,
+    "edad_min": 16,
+    "equipo": [
+      [
+        "autoria i direcció",
+        "Sílvia Navarro i Perramon"
+      ],
+      [
+        "interpretació",
+        "Adrià Díaz, Sergi Gibert i"
+      ],
+      [
+        "a càrrec de",
+        "Cia. La Canina"
+      ],
+      [
+        "companyia",
+        "La Canina"
+      ],
+      [
+        "grafisme escenografia",
+        "Daniel Rodríguez"
+      ],
+      [
+        "ajudantia d'escenografia",
+        "Àlex Reviriego"
+      ],
+      [
+        "espai sonor",
+        "Mireia Vilar"
+      ],
+      [
+        "assessoria de moviment",
+        "Ernest Fuster"
+      ],
+      [
+        "ajudantia de direcció en pràctiques",
+        "Lluna Marquès"
+      ],
+      [
+        "fotografies",
+        "Roser Blanch"
+      ],
+      [
+        "producció",
+        "Júlia Santacana"
+      ],
+      [
+        "una coproducció del",
+        "Teatre Tantarantana i"
+      ],
+      [
+        "COMPANIA",
+        "La Canina"
+      ],
+      [
+        "ESCENOGRAFIA, VESTUARI I IL·LUMINACIÓ",
+        "Tània Gumbau"
+      ]
+    ],
+    "ficha_fuente": "https://teatreolia.cat/mitja-taronja-2026/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-mitja-taronja-a-carrec-de-la-cia-la-canina_99400783630.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400783630",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/mitjataronja.760x428.c1331b7d.jpg",
+    "lat": 41.392616348510636,
+    "lon": 2.1761725773451586,
+    "nombre": "Mitja Taronja",
+    "pagina_obra": "https://teatreolia.cat/mitja-taronja-2026/",
+    "precio_max": 22.0,
+    "precio_min": 11.0,
+    "premios": [
+      {
+        "ca": "Premi Mostra'T CC Parc Sandaru 2026 (Espectacle guanyador; la pàgina diu que va guanyar el premi a Millor Espectacle el 2025)",
+        "cita": "Espectacle guanyador del Premi Mostra’T CC Parc Sandaru 2026 .",
+        "es": "Premio Mostra'T CC Parc Sandaru 2026 (Espectáculo ganador; la página dice que ganó el premio a Mejor Espectáculo en 2025)",
+        "origen": "web"
+      }
+    ],
+    "publico": "juvenil y adultos",
+    "sala": "EÒLIA Centre Superior d'Art Dramàtic",
+    "sala_id": "barcelona:via31300-23",
+    "sala_interior": "Teatre Eòlia",
+    "temas": {
+      "ca": [
+        "amor",
+        "prejudicis",
+        "relacions de parella"
+      ],
+      "es": [
+        "amor",
+        "prejuicios",
+        "relaciones de pareja"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400784165": {
     "artista": "companyia Bragacadavra",
     "barrio": "l'Antiga Esquerra de l'Eixample",
@@ -3810,6 +4511,57 @@
       "es": [
         "memoria personal",
         "transformación"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400784986": {
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-11-29",
+    "compra": "https://www.teatreneu.com/ca/cartellera/c/651-el-secret-de-la-buixes.html",
+    "compra_sala": "http://www.teatreneu.com",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "Teatre. Dues bruixes hauran d’esbrinar quin és el motiu que de sobte, en aquest món, ja no surt el sol i sempre és de nit. Sinopsi L'Iris i la Flora són dues bruixes que viuen feliçment en el seu món de bruixes. Però de sobte, en aquest món, ja no surt el sol i sempre és de nit. Serà una maledicció? Serà un encanteri? Les dues bruixes hauran d'esbrinar quin és el motiu d'aquest fet. Descobriran molts secrets, tant d'elles com de la humanitat i hauran de passar per moltes adversitats per trobar el camí correcte per salvar el seu món. Trobaran la solució al món real, però necessitaran un ingredient essencial que serà l'ajuda dels nens i nenes que creguin en la màgia… ho aconseguiran? Per a totes les edats. Espectacle en català. Durada: 55 minuts.",
+      "es": "Teatro. Dos brujas tendrán que averiguar cuál es el motivo de que, de repente, en este mundo ya no salga el sol y siempre sea de noche. Sinopsis Iris y Flora son dos brujas que viven felices en su mundo de brujas. Pero de repente, en este mundo, ya no sale el sol y siempre es de noche. ¿Será una maldición? ¿Será un encantamiento? Las dos brujas tendrán que averiguar cuál es el motivo de este hecho. Descubrirán muchos secretos, tanto de ellas como de la humanidad, y tendrán que pasar por muchas adversidades para encontrar el camino correcto y salvar su mundo. Encontrarán la solución en el mundo real, pero necesitarán un ingrediente esencial, que será la ayuda de los niños y niñas que crean en la magia… ¿lo conseguirán? Para todas las edades. Espectáculo en catalán. Duración: 55 minutos."
+    },
+    "direccion": "C Terol 26",
+    "duracion": 60,
+    "ficha_fuente": "https://www.teatreneu.com/ca/cartellera/c/651-el-secret-de-la-buixes.html",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-el-secret-de-les-bruixes_99400784986.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "16:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400784986",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/El_secret_de_les_bruixes.760x428.3a95641d.jpg",
+    "lat": 41.40328337926498,
+    "lon": 2.1585803536335804,
+    "nombre": "El secret de les bruixes",
+    "pagina_obra": "https://www.teatreneu.com/ca/cartellera/c/651-el-secret-de-la-buixes.html",
+    "precio_max": 16.0,
+    "precio_min": 10.0,
+    "publico": "familiar",
+    "sala": "Teatreneu Multisales",
+    "sala_id": "barcelona:via334902-26",
+    "sala_interior": "Sala Cafè Teatre",
+    "temas": {
+      "ca": [
+        "màgia",
+        "aventura"
+      ],
+      "es": [
+        "magia",
+        "aventura"
       ]
     },
     "tipo": "teatro",
@@ -5052,6 +5804,169 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400786559": {
+    "artista": "Portàtil",
+    "barrio": "el Poblenou",
+    "caducado": "2026-11-29",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Gènere: Comèdia negre Idioma: Català i castellà Durada: 90 min",
+      "es": "Género: Comedia negra\nIdioma: Catalán y castellano\nDuración: 90 min"
+    },
+    "direccion": "Camí Antic de València 106",
+    "equipo": [
+      [
+        "amb",
+        "Portàtil"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-ves-a-saber-amb-el-portatil_99400786559.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400786559",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "lat": 41.40680575086897,
+    "lon": 2.2039755474775142,
+    "nombre": "Ves a saber",
+    "precio_max": 6.0,
+    "precio_min": 6.0,
+    "sala": "Casal de Barri Comunitari Bac de Roda",
+    "sala_id": "barcelona:via17579-106",
+    "sala_interior": "Poblenou",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400786656": {
+    "artista": "Teatre Nu",
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-11-29",
+    "compra": "https://www.atrium.cat/ca/programacio/c/191-avi-et-traure-daqui.html",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-25",
+    "descripcion": {
+      "ca": "Teatre. Una experiència que oscil·la entre la història i la intimitat. Sinopsi Avi, et trauré d'aquí de Teatre Nu combina llenguatge documental i ficció poètica acompanyen una aproximació escènica a la memòria de la guerra civil i al pas del temps que travessa èpoques i personatges diferents. Tot passa en un espai nu que es transforma en arxiu, tomba o escenari. El text, les accions i les imatges conformen una atmosfera a cavall entre la realitat i el simbolisme. Memòria, però també amor, dol i necessitat de restituir la dignitat de totes aquelles persones que la història ha oblidat són els temes del muntatge. Producció i distribució: Maria Hervàs i Míriam Millet; Administració: Montse Valentí i Yolanda Torralbo; Comunicació i premsa: Maria Moix, Míriam Salazar; Cap tècnic: Pau Senserrich; Espectacle en català Durada: 85 minuts",
+      "es": "Teatro. Una experiencia que oscila entre la historia y la intimidad. Sinopsis Avi, et trauré d'aquí de Teatre Nu combina lenguaje documental y ficción poética, acompañando una aproximación escénica a la memoria de la guerra civil y al paso del tiempo, que atraviesa épocas y personajes diferentes. Todo sucede en un espacio desnudo que se transforma en archivo, tumba o escenario. El texto, las acciones y las imágenes conforman una atmósfera a caballo entre la realidad y el simbolismo. Memoria, pero también amor, duelo y necesidad de restituir la dignidad de todas aquellas personas que la historia ha olvidado son los temas del montaje. Producción y distribución: Maria Hervàs y Míriam Millet; Administración: Montse Valentí y Yolanda Torralbo; Comunicación y prensa: Maria Moix, Míriam Salazar; Jefe técnico: Pau Senserrich; Espectáculo en catalán Duración: 85 minutos"
+    },
+    "direccion": "C Consell de Cent 435",
+    "duracion": 85,
+    "equipo": [
+      [
+        "autoria",
+        "Teatre Nu"
+      ],
+      [
+        "dramatúrgia i direcció",
+        "Víctor Borràs Gasch"
+      ],
+      [
+        "interpretació",
+        "Àurea Márquez i Miquel Malirach"
+      ],
+      [
+        "escenografia",
+        "Llorenç Corbella"
+      ],
+      [
+        "vídeo",
+        "Nina Solà"
+      ],
+      [
+        "assessorament de moviment",
+        "Montse Colomé"
+      ],
+      [
+        "il·luminació",
+        "Marco Rubio"
+      ],
+      [
+        "espai sonor",
+        "Laia Vallès"
+      ],
+      [
+        "vestuari",
+        "Nídia Tusal"
+      ],
+      [
+        "assistència tècnica",
+        "Íngrid Codina i Daniel Roda"
+      ],
+      [
+        "ajudantia de dramatúrgia",
+        "Laia Borràs, Mireia Moncunill i Biel Rossell"
+      ],
+      [
+        "producció",
+        "Teatre Nu"
+      ],
+      [
+        "Producció i distribució",
+        "Maria Hervàs, Míriam Millet"
+      ],
+      [
+        "Administració",
+        "Montse Valentí, Yolanda Torralbo"
+      ],
+      [
+        "Comunicació i premsa",
+        "Maria Moix, Míriam Salazar"
+      ],
+      [
+        "Cap tècnic",
+        "Pau Senserrich"
+      ]
+    ],
+    "ficha_fuente": "https://www.atrium.cat/ca/programacio/c/191-avi-et-traure-daqui.html",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-avi-et-traure-d-aqui-de-teatre-nu_99400786656.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "teatro documental"
+    ],
+    "id": "open_data_bcn:99400786656",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/avi.760x428.cd07a192.jpg",
+    "lat": 41.39729487181366,
+    "lon": 2.1737571648009806,
+    "nombre": "Avi, et trauré d’aquí",
+    "pagina_obra": "https://www.atrium.cat/ca/programacio/c/191-avi-et-traure-daqui.html",
+    "precio_max": 24.0,
+    "precio_min": 19.2,
+    "sala": "Teatre Sala Atrium",
+    "sala_id": "barcelona:via89004-435",
+    "temas": {
+      "ca": [
+        "memòria històrica",
+        "amor",
+        "dol"
+      ],
+      "es": [
+        "memoria histórica",
+        "amor",
+        "duelo"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786658": {
     "artista": "Albert Capel",
     "barrio": "Navas",
@@ -5284,6 +6199,88 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400787044": {
+    "barrio": "el Raval",
+    "caducado": "2026-11-29",
+    "compra": "https://salafenix.com/programacio/loto-un-ritual-de-emancipacion-corporal/",
+    "compra_sala": "https://www.salafenix.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "La Sílvia acaba de fer 48 anys i està ben lluny de la talla 48. Però no vol esperar a complir-ne 56 per parlar del seu cos: un cos polític, camp de batalla, cos de resistència. Lötò aborda diverses qüestions que travessen l'artista, com ara la pressió estètica, la grassofòbia o l'edatisme. Aquest ritual performatiu que ens presenta Silvia Albert Sopale és un intent de fer les paus amb el cos i de donar-se l'oportunitat de rescabalar-se i retre-li homenatge. Aquesta és probablement la peça més íntima i personal de l'artista, que utilitza el seu propi cos com a arxiu personal de memòria. Tot i això, ja se sap què es diu: «Pots treure la noia de l'activisme, però no l'activisme de la noia.» LÖTÒ és una experiència teatral i ritual basada en la tradició funerària Boobe, que convida a reflexionar sobre la relació entre el cos i les pressions socials que afronten les dones.",
+      "es": "Sílvia acaba de cumplir 48 años y está muy lejos de la talla 48. Pero no quiere esperar a cumplir 56 para hablar de su cuerpo: un cuerpo político, campo de batalla, cuerpo de resistencia. Lötò aborda diversas cuestiones que atraviesan a la artista, como la presión estética, la gordofobia o el edadismo. Este ritual performativo que nos presenta Silvia Albert Sopale es un intento de hacer las paces con el cuerpo y de darse la oportunidad de resarcirse y rendirle homenaje. Esta es probablemente la pieza más íntima y personal de la artista, que utiliza su propio cuerpo como archivo personal de memoria. Aun así, ya se sabe lo que se dice: «Puedes sacar a la chica del activismo, pero no el activismo de la chica.» LÖTÒ es una experiencia teatral y ritual basada en la tradición funeraria Boobe, que invita a reflexionar sobre la relación entre el cuerpo y las presiones sociales que afrontan las mujeres."
+    },
+    "direccion": "C Riereta 31",
+    "duracion": 90,
+    "equipo": [
+      [
+        "direcció",
+        "Silvia Albert Sopale"
+      ],
+      [
+        "companyia",
+        "No es país para negras"
+      ],
+      [
+        "producció",
+        "Periferia Cimarronas"
+      ],
+      [
+        "il·luminació",
+        "Raúl Beldarrain"
+      ],
+      [
+        "escenografia",
+        "Agnes Essontu Luque"
+      ],
+      [
+        "disseny de so",
+        "Mani Tapes"
+      ],
+      [
+        "vestuari",
+        "Amada Sumonte"
+      ],
+      [
+        "Agraïments",
+        "Metáfora Studio Arts, Victorinos Bolekia Bonay"
+      ]
+    ],
+    "ficha_fuente": "https://salafenix.com/programacio/loto-un-ritual-de-emancipacion-corporal/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-loto-un-ritual-de-emancipacion-corporal_99400787044.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400787044",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/loto.760x428.01d292b6.jpg",
+    "lat": 41.37774197880728,
+    "lon": 2.1690774017656755,
+    "nombre": "Lötò. Un ritual de emancipación corporal",
+    "pagina_obra": "https://salafenix.com/programacio/loto-un-ritual-de-emancipacion-corporal/",
+    "precio_max": 20.8,
+    "precio_min": 18.8,
+    "sala": "Sala Fènix",
+    "sala_id": "barcelona:via282605-31",
+    "temas": {
+      "ca": [
+        "cos",
+        "pressió estètica",
+        "grassofòbia"
+      ],
+      "es": [
+        "cuerpo",
+        "presión estética",
+        "gordofobia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400787052": {
     "artista": "Oye Sherman i Andrés Fajngold",
     "barrio": "la Vila de Gràcia",
@@ -5361,6 +6358,94 @@
     "sala_id": "barcelona:via186703-105",
     "subtipo": "festival",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400787862": {
+    "artista": "Victor Colomero Mir i Ramón Gómez de la Serna",
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-11-29",
+    "compra": "https://fundaciojoanbrossa.cat/arxiu-arts-en-viu/se-necesita-un-pantalon/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A partir d'una obra inèdita de Ramón Gómez de la Serna, Víctor Colmenero Mir explora la relació entre infància, representació i aprenentatge de la violència. Se necesita un pantalón explica la història d'un titellaire que, cansat de la brutalitat dels seus putxinel·lis, decideix substituir-ne un per un nen real. L'intent de modificar la trama del teatre de marionetes fracassa i el nen acaba sent hospitalitzat. La peça pren com a punt de partida la tradició de titelles de garrot per preguntar-se com les societats aprenen a exercir la violència a través de les seves representacions. Fotografia i vídeo: Mala Sombra Estudio Arxiu documental: manuscrit original i inèdit cedit per Joan Gil Gregorio",
+      "es": "A partir de una obra inédita de Ramón Gómez de la Serna, Víctor Colmenero Mir explora la relación entre infancia, representación y aprendizaje de la violencia. Se necesita un pantalón explica la historia de un titiritero que, cansado de la brutalidad de sus marionetas, decide sustituir una por un niño real. El intento de modificar la trama del teatro de marionetas fracasa y el niño acaba hospitalizado. La pieza toma como punto de partida la tradición de títeres de garrote para preguntarse cómo las sociedades aprenden a ejercer la violencia a través de sus representaciones. Fotografía y vídeo: Mala Sombra Estudio. Archivo documental: manuscrito original e inédito cedido por Joan Gil Gregorio"
+    },
+    "direccion": "Carrer de Flassaders 40",
+    "duracion": 60,
+    "equipo": [
+      [
+        "creació escènica",
+        "Víctor Colmenero Mir"
+      ],
+      [
+        "text",
+        "Ramón Gómez de la Serna"
+      ],
+      [
+        "amb la col·laboració de",
+        "La Poderosa, La Caldera, i Joan Gil"
+      ],
+      [
+        "a càrrec de",
+        "Victor Colomero Mir i Ramón Gómez de la Serna"
+      ],
+      [
+        "assistència tècnica i musical",
+        "Pol Clusella"
+      ],
+      [
+        "coproducció",
+        "Centre de les Arts Lliures de la Fundació Joan Brossa – IF Barcelona"
+      ],
+      [
+        "Fotografia i vídeo",
+        "Mala Sombra Estudio"
+      ],
+      [
+        "Arxiu documental",
+        "manuscrit original, inèdit cedit per Joan Gil Gregorio"
+      ],
+      [
+        "Agraïments",
+        "La Poderosa, La Caldera, Gloria G. Durán"
+      ]
+    ],
+    "ficha_fuente": "https://fundaciojoanbrossa.cat/arxiu-arts-en-viu/se-necesita-un-pantalon/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-se-necesita-un-pantalon-a-carrec-de-victor-colomero-mir-i-ramon-gomez_99400787862.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "12:00"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "id": "open_data_bcn:99400787862",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/senecesitapantalon.760x428.80c99b8e.jpg",
+    "lat": 41.385220679624325,
+    "lon": 2.1823673277242173,
+    "nombre": "Se necesita un pantalón",
+    "pagina_obra": "https://fundaciojoanbrossa.cat/arxiu-arts-en-viu/se-necesita-un-pantalon/",
+    "precio_max": 18.0,
+    "precio_min": 15.0,
+    "sala": "Fundació Joan Brossa",
+    "sala_id": "barcelona:via126701-40",
+    "sala_interior": "Centre de les Arts Lliures",
+    "temas": {
+      "ca": [
+        "violència",
+        "infància"
+      ],
+      "es": [
+        "violencia",
+        "infancia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
   },
   "open_data_bcn:99400788116": {
     "barrio": "el Poble-sec",
@@ -5727,6 +6812,130 @@
         "bienestar emocional"
       ]
     },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400788642": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-11-29",
+    "compra": "https://entradium.com/ca/events/el-geperut",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "La Lírica de Sant Andreu presenta el musical El Geperut de Notre Dame, una emocionant producció que comptarà amb la participació especial de l'Ensamble de l'EMMSA. Música, teatre i emoció s'uneixen en aquest gran espectacle inspirat en l'obra clàssica de Victor Hugo, sota la direcció d'Edurne Vila, al capdavant tant de la formació musical com del conjunt artístic. Una proposta única que promet captivar el públic amb la seva força escènica i musical. Una història intensa i commovedora sobre l'amor, la diferència i la bellesa que s'amaga més enllà de les aparences. Al París del segle XV, a les imponents torres de Notre Dame, viu Quasimodo, el campaner geperut condemnat a viure amagat del món per culpa de la seva aparença. Educat en la por i l'aïllament per l'Arxidiaca Frollo, només coneix la llibertat a través de les campanes de la catedral.",
+      "es": "La Lírica de Sant Andreu presenta el musical El Geperut de Notre Dame, una emocionante producción que contará con la participación especial del Ensamble de la EMMSA. Música, teatro y emoción se unen en este gran espectáculo inspirado en la obra clásica de Victor Hugo, bajo la dirección de Edurne Vila, al frente tanto de la formación musical como del conjunto artístico. Una propuesta única que promete cautivar al público con su fuerza escénica y musical. Una historia intensa y conmovedora sobre el amor, la diferencia y la belleza que se esconde más allá de las apariencias. En el París del siglo XV, en las imponentes torres de Notre Dame, vive Quasimodo, el campanero jorobado condenado a vivir escondido del mundo por culpa de su apariencia. Educado en el miedo y el aislamiento por el Archidiácono Frollo, solo conoce la libertad a través de las campanas de la catedral."
+    },
+    "direccion": "C Pons i Gallarza 58",
+    "equipo": [
+      [
+        "direcció",
+        "Edurne Vila"
+      ],
+      [
+        "​música d' alan menken",
+        "Lletres de Stephen Schwartz"
+      ],
+      [
+        "música en directe",
+        "Emmsamble Escola Municipal de Música de Sant Andreu Mestre Pich Santasusanna"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-musical-el-geperut-de-notre-dame_99400788642.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "musical"
+    ],
+    "id": "open_data_bcn:99400788642",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/event_m_Captura_de_pantalla_2026-08-18_181637.760x428.fa86c1be.jpg",
+    "lat": 41.435729446052186,
+    "lon": 2.186493921607426,
+    "nombre": "El Geperut de Notre Dame",
+    "pagina_obra": "https://entradium.com/ca/events/el-geperut",
+    "precio_max": 16.0,
+    "precio_min": 13.0,
+    "sala": "Casal Catòlic de Sant Andreu - Àntic Casino \"El Progrés\"",
+    "sala_id": "barcelona:via262200-58",
+    "sala_interior": "Teatre",
+    "temas": {
+      "ca": [
+        "amor",
+        "diferència",
+        "bellesa"
+      ],
+      "es": [
+        "amor",
+        "diferencia",
+        "belleza"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400788719": {
+    "artista": "Cia. Jordi Bertran",
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-11-29",
+    "compra": "https://entradium.com/ca/events/classics-barcelona",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "Marionetes que canten, ballen i et fan somiar en una selecció dels millors números clàssics de Jordi Bertran en un espectacle ple de música, humor i poesia visual en clau de cabaret, on compartiran escenari, entre d'altres, Louis Armstrong amb el seu swing, el professor Tornabous d'en Pep Bou o l'esquelet d'en Bon Scott amb la música d'AC/DC… Un espectacle per a tots els públics d'un dels \"marionetistes\" més prestigiosos del món, amb més de 45 anys d'experiència en escenaris dels cinc continents. Autor, director i Intèrpret: Jordi Bertran. Fotografia: Areli Alarcón, Jesús Atienza, Àlex Carmona, Peter Brik.",
+      "es": "Marionetas que cantan, bailan y te hacen soñar en una selección de los mejores números clásicos de Jordi Bertran en un espectáculo lleno de música, humor y poesía visual en clave de cabaret, donde compartirán escenario, entre otros, Louis Armstrong con su swing, el profesor Tornabous de Pep Bou o el esqueleto de Bon Scott con la música de AC/DC… Un espectáculo para todos los públicos de uno de los \"marionetistas\" más prestigiosos del mundo, con más de 45 años de experiencia en escenarios de los cinco continentes. Autor, director e intérprete: Jordi Bertran. Fotografía: Areli Alarcón, Jesús Atienza, Àlex Carmona, Peter Brik."
+    },
+    "direccion": "C Allada-Vermell 15",
+    "duracion": 50,
+    "equipo": [
+      [
+        "amb",
+        "Cia. Jordi Bertran"
+      ],
+      [
+        "creador dels titelles: jordi bertran",
+        "Utilleria, llums i so: Isabel Martínez"
+      ],
+      [
+        "vestuari",
+        "Ma. Dolors Fernàndez"
+      ],
+      [
+        "producció",
+        "Companyia Jordi Bertran"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-titelles-classics-amb-la-cia-jordi-bertran_99400788719.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "12:00"
+      ],
+      [
+        "2026-11-29",
+        "17:00"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "id": "open_data_bcn:99400788719",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/classics.760x428.72d8cbdd.jpg",
+    "lat": 41.3868108903164,
+    "lon": 2.1812791032592433,
+    "nombre": "Clàssics",
+    "pagina_obra": "https://entradium.com/ca/events/classics-barcelona",
+    "precio_max": 14.0,
+    "precio_min": 3.11,
+    "publico": "todos los públicos",
+    "sala": "La Puntual. Putxinel.lis de Barcelona",
+    "sala_id": "barcelona:via12906-15",
     "tipo": "teatro",
     "traducido": "es"
   },
@@ -6982,6 +8191,57 @@
     "subtipo": "formación",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400789967": {
+    "artista": "Cia. Arco Iris",
+    "barrio": "la Sagrera",
+    "caducado": "2026-11-29",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "L'acció passa en un restaurant a l'aire lliure. Persones de generacions i orígens diferents expliquen detalls de les seves vides mentre sopen. Tot a prop d'un arbre envoltat de misteri on poden dipositar els seus desitjos.",
+      "es": "La acción transcurre en un restaurante al aire libre. Personas de generaciones y orígenes diferentes explican detalles de sus vidas mientras cenan. Todo cerca de un árbol envuelto en misterio donde pueden depositar sus deseos."
+    },
+    "direccion": "Carrer de Martí Molins 29",
+    "equipo": [
+      [
+        "adaptació de l'obra: àngels aymar",
+        "Amb la Cia. Arco Iris"
+      ],
+      [
+        "amb",
+        "Cia. Arco Iris"
+      ],
+      [
+        "companyia",
+        "Cia. Arco Iris"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-histories-sota-l-arbre-amb-la-cia-arco-iris_99400789967.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400789967",
+    "idioma_textos": "ca",
+    "lat": 41.42397425702554,
+    "lon": 2.1891508567064406,
+    "nombre": "Històries sota l'arbre",
+    "sala": "Centre Cívic La Sagrera La Barraca",
+    "sala_id": "barcelona:via201308-29",
+    "temas": {
+      "ca": [
+        "diversitat generacional"
+      ],
+      "es": [
+        "diversidad generacional"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400790011": {
     "barrio": "les Roquetes",
     "caducado": "2026-11-18",
@@ -7563,6 +8823,48 @@
     "sala_id": "barcelona:via54509-66",
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400790536": {
+    "barrio": "el Raval",
+    "caducado": "2026-11-29",
+    "comprobado": "2026-11-20",
+    "descripcion": {
+      "ca": "Aquesta tardor, Xcèntric, el cinema del CCCB, celebra 25 anys i més de mil projeccions amb un programa especial al voltant del color, un element central del cinema experimental. Celebrarem l'aniversari durant tot un cap de setmana amb performances, una instal·lació, una masterclass i una selecció curada d'obres tant d'autors clàssics com d'altres que projectem per primera vegada. El programa, dedicat a la memòria d'Arthur (1938-2026) i Corinne (1928-2025) Cantrill, ha estat concebut per Marc Torres i Gloria Vilches, de l'equip de programació de l'Xcèntric.",
+      "es": "Este otoño, Xcèntric, el cine del CCCB, celebra 25 años y más de mil proyecciones con un programa especial en torno al color, un elemento central del cine experimental. Celebraremos el aniversario durante todo un fin de semana con performances, una instalación, una masterclass y una selección comisariada de obras tanto de autores clásicos como de otras que proyectamos por primera vez. El programa, dedicado a la memoria de Arthur (1938-2026) y Corinne (1928-2025) Cantrill, ha sido concebido por Marc Torres y Gloria Vilches, del equipo de programación de Xcèntric."
+    },
+    "direccion": "Carrer de Montalegre 5",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/25e-aniversari-d-xcentric-colors_99400790536.html",
+    "funciones": [
+      [
+        "2026-11-29",
+        "10:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400790536",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/xcentric_cicle_25_anys.760x428.9b2d3d84.jpg",
+    "lat": 41.38391450226559,
+    "lon": 2.1668129104163323,
+    "nombre": "Xcèntric",
+    "precio_max": 5.0,
+    "precio_min": 5.0,
+    "sala": "Centre de Cultura Contemporània de Barcelona",
+    "sala_id": "barcelona:via216906-5",
+    "subtipo": "festival",
+    "temas": {
+      "ca": [
+        "cinema experimental",
+        "color"
+      ],
+      "es": [
+        "cine experimental",
+        "color"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
   },
   "open_data_bcn:99400790553": {
     "barrio": "la Bordeta",
