@@ -1,0 +1,264 @@
+{
+  "aviso": "Alguna fuente ha fallado: se conservan los resultados anteriores de esta ciudad.",
+  "cine": {
+    "caducadas": 74,
+    "cines": {
+      "Ateneu Barcelonès": {
+        "como": "sin web",
+        "sesiones": 0
+      },
+      "Cinema Dididado": {
+        "como": "sin horarios legibles en su web",
+        "sesiones": 0
+      },
+      "Cinemes Girona": {
+        "como": "elqueque",
+        "sesiones": 0
+      },
+      "Cinemes Verdi": {
+        "como": "elqueque",
+        "sesiones": 151
+      },
+      "Cinesa Diagonal": {
+        "como": "su web no permite programas (robots.txt)",
+        "sesiones": 0
+      },
+      "Cinesa Diagonal Mar": {
+        "como": "su web no permite programas (robots.txt)",
+        "sesiones": 0
+      },
+      "Cinesa SOM Multiespai": {
+        "como": "su web no permite programas (robots.txt)",
+        "sesiones": 0
+      },
+      "Escola Oficial d'Idiomes Barcelona - Drassanes": {
+        "como": "sin web",
+        "sesiones": 0
+      },
+      "Escola Pia de Sarrià-Calassanç": {
+        "como": "sin web",
+        "sesiones": 0
+      },
+      "Escola Tècnica Superior d'Enginyeria Industrial de Barcelona": {
+        "como": "sin web",
+        "sesiones": 0
+      },
+      "Filmoteca de Catalunya": {
+        "como": "sin horarios legibles en su web",
+        "sesiones": 0
+      },
+      "Fàbrica de Creació Ateneu Popular 9 Barris": {
+        "como": "sin horarios legibles en su web",
+        "sesiones": 0
+      },
+      "Institut Français de Barcelone": {
+        "como": "sin horarios legibles en su web",
+        "sesiones": 0
+      },
+      "Institut Italià de Cultura de Barcelona": {
+        "como": "sin horarios legibles en su web",
+        "sesiones": 0
+      },
+      "Mooby Arenas": {
+        "como": "elqueque",
+        "sesiones": 141
+      },
+      "Mooby Aribau": {
+        "como": "elqueque",
+        "sesiones": 49
+      },
+      "Mooby Balmes": {
+        "como": "elqueque",
+        "sesiones": 136
+      },
+      "Mooby Bosque": {
+        "como": "elqueque",
+        "sesiones": 100
+      },
+      "Mooby Glòries": {
+        "como": "elqueque",
+        "sesiones": 93
+      },
+      "Mooby Gran Sarrià": {
+        "como": "elqueque",
+        "sesiones": 107
+      },
+      "Recursos d'Animació Intercultural RAI": {
+        "como": "sin horarios legibles en su web",
+        "sesiones": 0
+      },
+      "Renoir Floridablanca": {
+        "como": "pillalas",
+        "sesiones": 98
+      },
+      "Verdi Park": {
+        "como": "elqueque",
+        "sesiones": 0
+      },
+      "Yelmo La Maquinista": {
+        "como": "su web no permite programas (robots.txt)",
+        "sesiones": 0
+      },
+      "Zumzeig Cinecooperativa": {
+        "como": "sin horarios legibles en su web",
+        "sesiones": 0
+      }
+    },
+    "con_sesiones_en_cines": 8,
+    "con_tmdb": 56,
+    "fecha": "2026-11-30",
+    "peliculas": 81,
+    "sesiones_agenda": 62,
+    "sesiones_cines": 875,
+    "tmdb": {
+      "con_premios": 14,
+      "identificadas": 66,
+      "peliculas": 91,
+      "sin_identificar": [
+        "El cascanueces (The Royal Ballet) ? Registrat en directe a la Royal Opera House de Londres",
+        "Hermanas",
+        "El cielo es para siempre",
+        "Projecció ''Sorda",
+        "Tarda de cinema",
+        "Vivir rodando",
+        "Palestinian vibes",
+        "La meva mare és un goril·la",
+        "Cinema menut",
+        "Planeta Polaris",
+        "Los Goonies",
+        "Curtmetratges contra l'edatisme",
+        "Planetari Postals d’uns altres mons",
+        "Planetari Forats negres",
+        "Planetari Kiru i el misteri de la Lluna perduda",
+        "592 metroz goiti",
+        "L'Emilie i el secret de les tempestes",
+        "Planetari 3clipsi",
+        "Peixet, el petit aventurer",
+        "En busca del meu propi nom",
+        "El gran nadal dels animals",
+        "¡Salta!",
+        "When Harry met Sally",
+        "Cinema per a tota la família 'Tot allò que balla",
+        "Tarda de cine"
+      ]
+    },
+    "verificacion": {
+      "corregidas_por_regla": {},
+      "publicadas": 81
+    }
+  },
+  "ciudad": {
+    "id": "barcelona",
+    "idiomas": [
+      "es",
+      "ca"
+    ],
+    "moneda": "EUR",
+    "nombre": "Barcelona",
+    "pais": "ES",
+    "zona_horaria": "Europe/Madrid"
+  },
+  "errores": [
+    "open_data_bcn: ErrorDescarga: https://opendata-ajuntament.barcelona.cat/data/api/3/action/package_show?id=agenda-diaria → HTTP 403"
+  ],
+  "fecha": "2026-11-30",
+  "fuentes": {
+    "open_data_bcn": {
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/app-teatre-cine/app-teatre-cine/pipeline/fuentes/open_data_bcn/descargar.py\", line 52, in _pedir_con_reintentos\n    return _pedir(url)\n           ^^^^^^^^^^^\n  File \"/home/runner/work/app-teatre-cine/app-teatre-cine/pipeline/fuentes/open_data_bcn/descargar.py\", line 36, in _pedir\n    with urllib.request.urlopen(urllib.request.Request(url), timeout=TIEMPO_MAXIMO) as respuesta:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/app-teatre-cine/app-teatre-cine/pipeline/principal.py\", line 196, in ejecutar_ciudad\n    resultado = fuentes.cargar(nombre).recoger(ctx)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/app-teatre-cine/app-teatre-cine/pipeline/fuentes/open_data_bcn/__init__.py\", line 85, in recoger\n    informe[\"descarga\"] = descargar.descargar(ctx.carpeta_descargas)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/app-teatre-cine/app-teatre-cine/pipeline/fuentes/open_data_bcn/descargar.py\", line 106, in descargar\n    res = recursos(conjunto)\n          ^^^^^^^^^^^^^^^^^^\npipeline.fuentes.open_data_bcn.descargar.ErrorDescarga: https://opendata-ajuntament.barcelona.cat/data/api/3/action/package_show?id=agenda-diaria → HTTP 403\n"
+    },
+    "webs_salas": {
+      "aviso": "sin tiempo: el resto, mañana",
+      "con_web": 16,
+      "descartadas": 3,
+      "errores": [
+        "https://www.cityhallbarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.cityhallbarcelona.com/event-details/khali-l-secret-room-l-techno-hard-techno-all-night-long: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.cityhallbarcelona.com/event-details/monday-perreo-tributo-al-reggaeton-old-school-tego-calderon-main-room-1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "http://www.iccic.edu: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "http://www.laperla29.cat: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.labadabadoc-teatro.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.labadabadoc-teatro.com/ca/programacio.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.labadabadoc-teatro.com/ca/programacio/c/175-labios.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://teatroflamencobarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://teatrometamorfosis.com/es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://teatrometamorfosis.com/es/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://teatrometamorfosis.com/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
+      ],
+      "funciones": 0,
+      "leidas_ia": 0,
+      "obras": 0,
+      "paginas": 21,
+      "salas_sin_agenda": 32
+    }
+  },
+  "inicio": "2026-11-30T14:39:01+0000",
+  "noticias": {
+    "clasificadas_hoy": 0,
+    "errores": [
+      "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
+    ],
+    "eventos": 12,
+    "leidas": 822,
+    "lotes": {
+      "en_curso": 0,
+      "enviadas": 0,
+      "errores": 0,
+      "recogidas": 0,
+      "repetidas_normal": 0
+    },
+    "medios": 39,
+    "por_ambito": {
+      "barcelona": 19,
+      "espana": 35,
+      "mundo": 73
+    },
+    "por_canal": {
+      "https://barcelonasecreta.com/feed/": 5,
+      "https://beteve.cat/cultura/feed/": 15,
+      "https://beteve.cat/tag/festivals/feed/": 5,
+      "https://beteve.cat/tag/magia/feed/": 5,
+      "https://deadline.com/feed/": 12,
+      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 56,
+      "https://geniimagazine.com/feed/": 15,
+      "https://playbill.com/rss/news": 10,
+      "https://rss.elconfidencial.com/cultura/": 15,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 30,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 20,
+      "https://variety.com/feed/": 10,
+      "https://www.20minutos.es/rss/cinemania/": 73,
+      "https://www.20minutos.es/rss/cultura/": 26,
+      "https://www.abc.es/rss/2.0/cultura/": 25,
+      "https://www.abc.es/rss/2.0/cultura/teatros/": 16,
+      "https://www.americantheatre.org/feed/": 21,
+      "https://www.ara.cat/rss/cultura/": 64,
+      "https://www.elcritic.cat/feed/": 10,
+      "https://www.eldiario.es/rss/cultura/teatro": 9,
+      "https://www.elespanol.com/rss/cultura/": 0,
+      "https://www.elmundo.es/rss/cultura/teatro.xml": 11,
+      "https://www.espinof.com/index.xml": 20,
+      "https://www.europapress.es/rss/rss.aspx?ch=00126": 10,
+      "https://www.fotogramas.es/rss/all.xml/": 50,
+      "https://www.hollywoodreporter.com/feed/": 10,
+      "https://www.indiewire.com/feed/": 12,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 82,
+      "https://www.lavanguardia.com/rss/cultura.xml": 100,
+      "https://www.masescena.es/feed/": 10,
+      "https://www.revistagodot.com/feed/": 12,
+      "https://www.sensacine.com/rss/noticias.xml": 20,
+      "https://www.thecircusdiaries.com/feed/": 3,
+      "https://www.theguardian.com/film/rss": 18,
+      "https://www.theguardian.com/stage/rss": 18,
+      "https://www.vilaweb.cat/categoria/cultura/arts-esceniques/feed/": 1,
+      "https://www.vilaweb.cat/etiqueta/circ/feed/": 0,
+      "https://www.vilaweb.cat/etiqueta/magia/feed/": 0,
+      "https://www.zirkolika.com/feed/": 10
+    },
+    "por_tema": {
+      "cine": 33,
+      "circo": 11,
+      "magia": 13,
+      "teatro": 70
+    },
+    "publicadas": 127
+  }
+}

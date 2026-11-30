@@ -3,6 +3,12 @@
   "atribucion": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "caducadas": [
     {
+      "agenda": "open_data_bcn:99400789371",
+      "caducado": "2026-11-29",
+      "id": "p-t-kiriku-i-la-bruixa",
+      "titulo": "Kirikú i la bruixa"
+    },
+    {
       "anio": 2026,
       "caducado": "2026-11-29",
       "cartel": "https://image.tmdb.org/t/p/w500/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
@@ -186,125 +192,319 @@
       "trailer": "bRMu8S6FQ9c"
     },
     {
-      "anio": 2026,
+      "anio": 1992,
       "caducado": "2026-11-29",
-      "cartel": "https://image.tmdb.org/t/p/w500/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
+      "cartel": "https://image.tmdb.org/t/p/w500/iNwzpNGTt6hTjbj0KDl08O6gJCi.jpg",
       "direccion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/jc6e7PVJVIYvDft7D37I95kxZVs.jpg",
-          "id": 1397397,
-          "nombre": "Louis Clichy",
+          "foto": "https://image.tmdb.org/t/p/w185/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
+          "id": 608,
+          "nombre": "Hayao Miyazaki",
           "premios": [
             {
-              "anio": 2019,
-              "premio": "César a la mejor película de animación",
+              "anio": 2003,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Premio de la Asociación de Críticos de Cine de Los Ángeles a la mejor película de animación",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Oso de oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Premio Annie a la mejor dirección en una película",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Premi Annie al millor guió en un llargmetratge",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Nippon-shō a la mejor película",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Nippon-shō a la mejor película",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Nébula al mejor guion",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Nippon-shō a la mejor película de animación",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Nippon-shō a la mejor película de animación",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2005,
+              "premio": "León de Oro por la carrera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Persona de Mérito Cultural",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Óscar honorífico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Premi Kan Kikuchi",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1999,
+              "premio": "Shiba Ryotaro Prize",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Premio Asahi",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "The Jim Henson Creativity Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1996,
+              "premio": "Premio Windsor McCay",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Science Fiction and Fantasy Hall of Fame",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Caballero de la Orden de las Artes y las Letras",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Premi de cinema de Nikkan Sports a la millor direcció",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1995,
+              "premio": "Premi Seiun al millor còmic",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Premio Inkpot",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Salón de la fama Will Eisner",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio Mainichi al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Globo de Oro a la mejor película animada",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Premios BAFTA",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2003,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Premio del Cine Europeo a la mejor película no europea",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar a la mejor película de animación",
               "tipo": "nominado"
             }
           ],
-          "wikidata": "Q61875074"
+          "wikidata": "Q55400"
         }
       ],
-      "duracion": 90,
-      "edad": "7",
-      "estreno": "2026-10-14",
-      "fondo": "https://image.tmdb.org/t/p/w1280/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
+      "duracion": 93,
+      "edad": "A",
+      "estreno": "1992-07-18",
+      "fondo": "https://image.tmdb.org/t/p/w1280/ec4m0EvVlEtVl5aySdw6ab9uG0b.jpg",
       "generos": [
         "Animación",
-        "Drama",
-        "Familia"
+        "Aventura",
+        "Fantasía"
       ],
       "guion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/jc6e7PVJVIYvDft7D37I95kxZVs.jpg",
-          "id": 1397397,
-          "nombre": "Louis Clichy"
-        },
-        {
-          "id": 2945577,
-          "nombre": "Franck Salomé"
+          "foto": "https://image.tmdb.org/t/p/w185/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
+          "id": 608,
+          "nombre": "Hayao Miyazaki"
         }
       ],
-      "id": "tmdb-947493",
-      "idioma_original": "fr",
-      "imdb": "tt36639956",
-      "nota": 8.1,
+      "id": "tmdb-11621",
+      "idioma_original": "ja",
+      "imdb": "tt0104652",
+      "lema": "Un cerdo tiene que volar",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xmDT8LoDPIyV4f7Q2yPwETSey6k.jpg",
+          "id": 636,
+          "nombre": "久石譲"
+        }
+      ],
+      "nota": 7.8,
       "paises": [
-        "FR",
-        "BE"
+        "JP"
+      ],
+      "premios": [
+        {
+          "anio": 1993,
+          "premio": "Cristall d'Annecy al llargmetratge",
+          "tipo": "ganado"
+        },
+        {
+          "anio": 1993,
+          "premio": "Cristall d'Annecy al llargmetratge",
+          "tipo": "nominado"
+        }
       ],
       "reparto": [
         {
-          "id": 5951467,
-          "nombre": "Gary Clichy",
-          "papel": "Christophe (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/dEvbRkdUknnNcjIh2yyXJXm7uIO.jpg",
+          "id": 70046,
+          "nombre": "森山周一郎",
+          "papel": "Porco Rosso (voice)",
+          "premios": [],
+          "wikidata": "Q3482797"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/6ks9zfw3IFcz6t2IAhokM90D5E1.jpg",
-          "id": 1437681,
-          "nombre": "Rod Paradot",
-          "papel": "JB (voice)",
+          "foto": "https://image.tmdb.org/t/p/w185/gEJE4cpBpGS1rq93qIwrmQ5duM8.jpg",
+          "id": 70047,
+          "nombre": "加藤登紀子",
+          "papel": "Madame Gina (voice)",
+          "premios": [],
+          "wikidata": "Q1078163"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nndJZXsxHqRPor6K8KZicUjMZgE.jpg",
+          "id": 70048,
+          "nombre": "桂文枝 (6代目)",
+          "papel": "Grandpa Piccolo (voice)",
           "premios": [
             {
-              "anio": null,
-              "premio": "César al mejor actor revelación",
+              "anio": 2007,
+              "premio": "Premi Kan Kikuchi",
               "tipo": "ganado"
             }
           ],
-          "wikidata": "Q19945198"
+          "wikidata": "Q1281916"
         },
         {
-          "id": 5951466,
-          "nombre": "Dimitri Colas",
-          "papel": "Jean (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/v2poQi0qYEWdTaMf2pVTWmcdwZp.jpg",
+          "id": 20334,
+          "nombre": "Tsunehiko Kamijou",
+          "papel": "Mamma Aiuto Boss (voice)",
+          "premios": [
+            {
+              "anio": null,
+              "premio": "Premio de Teatro Kazuo Kikuta",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q11359443"
         },
         {
-          "id": 5951468,
-          "nombre": "Aurélie Vassort",
-          "papel": "Catherine (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg",
+          "id": 90133,
+          "nombre": "Akemi Okamura",
+          "papel": "Fio Piccolo (voice)"
         },
         {
-          "id": 3573176,
-          "nombre": "Brune Moulin",
-          "papel": "Clara (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg",
+          "id": 40451,
+          "nombre": "Akio Otsuka",
+          "papel": "Donald Curtis (voice)"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/itQkV39IyDouF7lWy9xmwJdgy3f.jpg",
-          "id": 47826,
-          "nombre": "Alexandre Astier",
-          "papel": "Michel (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/qT2lS6TuQIJkjJiReYFziXnpH9L.jpg",
+          "id": 551769,
+          "nombre": "関弘子",
+          "papel": "Granny (voice)"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/wkI3RmKxNMtxNBOfSpgMgQsR53K.jpg",
-          "id": 1496508,
-          "nombre": "Jean-Pascal Zadi",
-          "papel": "The Priest (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/3TdwyaQ9ll2NOhk33nvcwFeRh2D.jpg",
+          "id": 4749968,
+          "nombre": "Masayuki Inagaki",
+          "papel": "Major Ferrarin (voice)"
         },
         {
-          "id": 6561191,
-          "nombre": "Antoine Philippe",
-          "papel": "Alcide (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/4kdO7dnvRcYGN6ByGpB3esva1fY.jpg",
+          "id": 553785,
+          "nombre": "野本礼三",
+          "papel": "Mamma Aiuto Gang Member (voice)"
         },
         {
-          "id": 1308631,
-          "nombre": "Margaux Vallé",
-          "papel": "Sophie (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/tRVnpLzyrGCAWpVILkBFrkCOwot.jpg",
-          "id": 1595982,
-          "nombre": "Axel Huet",
-          "papel": "The Bailiff (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/9H4Mr8CuifB8rtah1Psh6RpXE1d.jpg",
+          "id": 83932,
+          "nombre": "阪脩",
+          "papel": "Mamma Aiuto Gang Member (voice)"
         }
       ],
       "sinopsis": {
-        "ca": "En una granja al cor de la Beauce, en Christophe, d’11 anys, segueix els passos del seu pare. Però a l’escola, a casa, al tractor, en Christophe s’inclina… i cau. Es veu obligat a portar una cotilla ortopèdica per poder caminar dret. Mentre la granja travessa moments difícils, en Christophe creix com pot. Descobreix la música i coneix la Clara, amb qui tot sembla possible",
-        "en": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
-        "es": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?"
+        "ca": "A Itàlia, a la dècada de 1930, els pirates del cel en biplans aterroritzen els vaixells dels rics mentre naveguen pel mar Adriàtic. L’únic pilot prou valent com per aturar-los és el misteriós Porco Rosso, un crac volador de la Primera Guerra Mundial que d’alguna manera va ser convertit en un porc durant la guerra. Mentre es prepara per combatre l’as nord-americà de la tripulació pirata, Porco Rosso demana ajuda al mecànic de la noia Funky Piccolo i a la seva amiga de sempre Madame Gina.",
+        "en": "In Italy in the 1930s, sky pirates in biplanes terrorize wealthy cruise ships as they sail the Adriatic Sea. The only pilot brave enough to stop the scourge is the mysterious Porco Rosso, a former World War I flying ace who was somehow turned into a pig during the war. As he prepares to battle the pirate crew's American ace, Porco Rosso enlists the help of spunky girl mechanic Fio Piccolo and his longtime friend Madame Gina.",
+        "es": "Periodo de entreguerras. Porco es un cerdo aviador que fustra todos los actos de piratería perpetrados por los piratas aéreos del Adriático. Éstos, decididos a acabar con el valiente y hábil Porco, se unen para contratar a un aventurero americano que le elimine de los aires donde las mafias operan"
       },
-      "titulo": "Chico de hierro",
-      "titulo_original": "Le Corset",
-      "tmdb": 947493,
-      "trailer": "b0wfPCB5XY8"
+      "titulo": "Porco Rosso",
+      "titulo_ca": "Pòrco Rósso",
+      "titulo_original": "紅の豚",
+      "tmdb": 11621,
+      "trailer": "3LRyNwYg1f8"
     },
     {
       "anio": 2026,
@@ -860,12 +1060,6 @@
       "trailer": "xU2jWSsaWY0"
     },
     {
-      "agenda": "open_data_bcn:99400789371",
-      "caducado": "2026-11-29",
-      "id": "p-t-kiriku-i-la-bruixa",
-      "titulo": "Kirikú i la bruixa"
-    },
-    {
       "anio": 2026,
       "caducado": "2026-11-29",
       "cartel": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
@@ -1163,319 +1357,125 @@
       "trailer": "SQhstLddMK8"
     },
     {
-      "anio": 1992,
+      "anio": 2026,
       "caducado": "2026-11-29",
-      "cartel": "https://image.tmdb.org/t/p/w500/iNwzpNGTt6hTjbj0KDl08O6gJCi.jpg",
+      "cartel": "https://image.tmdb.org/t/p/w500/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
       "direccion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
-          "id": 608,
-          "nombre": "Hayao Miyazaki",
+          "foto": "https://image.tmdb.org/t/p/w185/jc6e7PVJVIYvDft7D37I95kxZVs.jpg",
+          "id": 1397397,
+          "nombre": "Louis Clichy",
           "premios": [
             {
-              "anio": 2003,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Premio de la Asociación de Críticos de Cine de Los Ángeles a la mejor película de animación",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Oso de oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Premio Annie a la mejor dirección en una película",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Premi Annie al millor guió en un llargmetratge",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1998,
-              "premio": "Nippon-shō a la mejor película",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Nippon-shō a la mejor película",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Nébula al mejor guion",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Nippon-shō a la mejor película de animación",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Nippon-shō a la mejor película de animación",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "León de Oro por la carrera",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Persona de Mérito Cultural",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Óscar honorífico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Premi Kan Kikuchi",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1999,
-              "premio": "Shiba Ryotaro Prize",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Premio Asahi",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "The Jim Henson Creativity Honor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1996,
-              "premio": "Premio Windsor McCay",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Science Fiction and Fantasy Hall of Fame",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Caballero de la Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Premi de cinema de Nikkan Sports a la millor direcció",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1995,
-              "premio": "Premi Seiun al millor còmic",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Premio Inkpot",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Salón de la fama Will Eisner",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premio Mainichi al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Globo de Oro a la mejor película animada",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Premios BAFTA",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2003,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Premio del Cine Europeo a la mejor película no europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor película de animación",
+              "anio": 2019,
+              "premio": "César a la mejor película de animación",
               "tipo": "nominado"
             }
           ],
-          "wikidata": "Q55400"
+          "wikidata": "Q61875074"
         }
       ],
-      "duracion": 93,
-      "edad": "A",
-      "estreno": "1992-07-18",
-      "fondo": "https://image.tmdb.org/t/p/w1280/ec4m0EvVlEtVl5aySdw6ab9uG0b.jpg",
+      "duracion": 90,
+      "edad": "7",
+      "estreno": "2026-10-14",
+      "fondo": "https://image.tmdb.org/t/p/w1280/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
       "generos": [
         "Animación",
-        "Aventura",
-        "Fantasía"
+        "Drama",
+        "Familia"
       ],
       "guion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
-          "id": 608,
-          "nombre": "Hayao Miyazaki"
-        }
-      ],
-      "id": "tmdb-11621",
-      "idioma_original": "ja",
-      "imdb": "tt0104652",
-      "lema": "Un cerdo tiene que volar",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xmDT8LoDPIyV4f7Q2yPwETSey6k.jpg",
-          "id": 636,
-          "nombre": "久石譲"
-        }
-      ],
-      "nota": 7.8,
-      "paises": [
-        "JP"
-      ],
-      "premios": [
-        {
-          "anio": 1993,
-          "premio": "Cristall d'Annecy al llargmetratge",
-          "tipo": "ganado"
+          "foto": "https://image.tmdb.org/t/p/w185/jc6e7PVJVIYvDft7D37I95kxZVs.jpg",
+          "id": 1397397,
+          "nombre": "Louis Clichy"
         },
         {
-          "anio": 1993,
-          "premio": "Cristall d'Annecy al llargmetratge",
-          "tipo": "nominado"
+          "id": 2945577,
+          "nombre": "Franck Salomé"
         }
+      ],
+      "id": "tmdb-947493",
+      "idioma_original": "fr",
+      "imdb": "tt36639956",
+      "nota": 8.1,
+      "paises": [
+        "FR",
+        "BE"
       ],
       "reparto": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/dEvbRkdUknnNcjIh2yyXJXm7uIO.jpg",
-          "id": 70046,
-          "nombre": "森山周一郎",
-          "papel": "Porco Rosso (voice)",
-          "premios": [],
-          "wikidata": "Q3482797"
+          "id": 5951467,
+          "nombre": "Gary Clichy",
+          "papel": "Christophe (voice)"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/gEJE4cpBpGS1rq93qIwrmQ5duM8.jpg",
-          "id": 70047,
-          "nombre": "加藤登紀子",
-          "papel": "Madame Gina (voice)",
-          "premios": [],
-          "wikidata": "Q1078163"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/nndJZXsxHqRPor6K8KZicUjMZgE.jpg",
-          "id": 70048,
-          "nombre": "桂文枝 (6代目)",
-          "papel": "Grandpa Piccolo (voice)",
-          "premios": [
-            {
-              "anio": 2007,
-              "premio": "Premi Kan Kikuchi",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q1281916"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/v2poQi0qYEWdTaMf2pVTWmcdwZp.jpg",
-          "id": 20334,
-          "nombre": "Tsunehiko Kamijou",
-          "papel": "Mamma Aiuto Boss (voice)",
+          "foto": "https://image.tmdb.org/t/p/w185/6ks9zfw3IFcz6t2IAhokM90D5E1.jpg",
+          "id": 1437681,
+          "nombre": "Rod Paradot",
+          "papel": "JB (voice)",
           "premios": [
             {
               "anio": null,
-              "premio": "Premio de Teatro Kazuo Kikuta",
+              "premio": "César al mejor actor revelación",
               "tipo": "ganado"
             }
           ],
-          "wikidata": "Q11359443"
+          "wikidata": "Q19945198"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg",
-          "id": 90133,
-          "nombre": "Akemi Okamura",
-          "papel": "Fio Piccolo (voice)"
+          "id": 5951466,
+          "nombre": "Dimitri Colas",
+          "papel": "Jean (voice)"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg",
-          "id": 40451,
-          "nombre": "Akio Otsuka",
-          "papel": "Donald Curtis (voice)"
+          "id": 5951468,
+          "nombre": "Aurélie Vassort",
+          "papel": "Catherine (voice)"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/qT2lS6TuQIJkjJiReYFziXnpH9L.jpg",
-          "id": 551769,
-          "nombre": "関弘子",
-          "papel": "Granny (voice)"
+          "id": 3573176,
+          "nombre": "Brune Moulin",
+          "papel": "Clara (voice)"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/3TdwyaQ9ll2NOhk33nvcwFeRh2D.jpg",
-          "id": 4749968,
-          "nombre": "Masayuki Inagaki",
-          "papel": "Major Ferrarin (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/itQkV39IyDouF7lWy9xmwJdgy3f.jpg",
+          "id": 47826,
+          "nombre": "Alexandre Astier",
+          "papel": "Michel (voice)"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/4kdO7dnvRcYGN6ByGpB3esva1fY.jpg",
-          "id": 553785,
-          "nombre": "野本礼三",
-          "papel": "Mamma Aiuto Gang Member (voice)"
+          "foto": "https://image.tmdb.org/t/p/w185/wkI3RmKxNMtxNBOfSpgMgQsR53K.jpg",
+          "id": 1496508,
+          "nombre": "Jean-Pascal Zadi",
+          "papel": "The Priest (voice)"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/9H4Mr8CuifB8rtah1Psh6RpXE1d.jpg",
-          "id": 83932,
-          "nombre": "阪脩",
-          "papel": "Mamma Aiuto Gang Member (voice)"
+          "id": 6561191,
+          "nombre": "Antoine Philippe",
+          "papel": "Alcide (voice)"
+        },
+        {
+          "id": 1308631,
+          "nombre": "Margaux Vallé",
+          "papel": "Sophie (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tRVnpLzyrGCAWpVILkBFrkCOwot.jpg",
+          "id": 1595982,
+          "nombre": "Axel Huet",
+          "papel": "The Bailiff (voice)"
         }
       ],
       "sinopsis": {
-        "ca": "A Itàlia, a la dècada de 1930, els pirates del cel en biplans aterroritzen els vaixells dels rics mentre naveguen pel mar Adriàtic. L’únic pilot prou valent com per aturar-los és el misteriós Porco Rosso, un crac volador de la Primera Guerra Mundial que d’alguna manera va ser convertit en un porc durant la guerra. Mentre es prepara per combatre l’as nord-americà de la tripulació pirata, Porco Rosso demana ajuda al mecànic de la noia Funky Piccolo i a la seva amiga de sempre Madame Gina.",
-        "en": "In Italy in the 1930s, sky pirates in biplanes terrorize wealthy cruise ships as they sail the Adriatic Sea. The only pilot brave enough to stop the scourge is the mysterious Porco Rosso, a former World War I flying ace who was somehow turned into a pig during the war. As he prepares to battle the pirate crew's American ace, Porco Rosso enlists the help of spunky girl mechanic Fio Piccolo and his longtime friend Madame Gina.",
-        "es": "Periodo de entreguerras. Porco es un cerdo aviador que fustra todos los actos de piratería perpetrados por los piratas aéreos del Adriático. Éstos, decididos a acabar con el valiente y hábil Porco, se unen para contratar a un aventurero americano que le elimine de los aires donde las mafias operan"
+        "ca": "En una granja al cor de la Beauce, en Christophe, d’11 anys, segueix els passos del seu pare. Però a l’escola, a casa, al tractor, en Christophe s’inclina… i cau. Es veu obligat a portar una cotilla ortopèdica per poder caminar dret. Mentre la granja travessa moments difícils, en Christophe creix com pot. Descobreix la música i coneix la Clara, amb qui tot sembla possible",
+        "en": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
+        "es": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?"
       },
-      "titulo": "Porco Rosso",
-      "titulo_ca": "Pòrco Rósso",
-      "titulo_original": "紅の豚",
-      "tmdb": 11621,
-      "trailer": "3LRyNwYg1f8"
+      "titulo": "Chico de hierro",
+      "titulo_original": "Le Corset",
+      "tmdb": 947493,
+      "trailer": "b0wfPCB5XY8"
     },
     {
       "agenda": "open_data_bcn:99400747330",
@@ -10380,6 +10380,16 @@
           1
         ],
         [
+          "99217141611",
+          "2026-12-01",
+          "20:30",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119188&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
           "92086003023",
           "2026-12-01",
           "21:00",
@@ -11621,16 +11631,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-11-30",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223101&language=ESP",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-11-30",
           "15:50",
@@ -12723,6 +12723,1108 @@
     },
     {
       "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/9FKhEtXhX2Omvc7kVcjvDYk8DWG.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/irtmJtX5dlO0pfJcPEb3SntxCsF.jpg",
+          "id": 1200444,
+          "nombre": "Dani de la Orden",
+          "premios": [],
+          "wikidata": "Q23663310"
+        }
+      ],
+      "duracion": 113,
+      "estreno": "2026-11-20",
+      "fondo": "https://image.tmdb.org/t/p/w1280/2hDvcWbWaCOkh8bwrVl0w6FJNog.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gEaGF65MQPXpD4oONMzOtFrIiD0.jpg",
+          "id": 24971,
+          "nombre": "Michel Gaztambide"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6LTfV2pIaa1IaHTaDhBm2pAe4xI.jpg",
+          "id": 2115410,
+          "nombre": "Alejandro Hernández"
+        }
+      ],
+      "id": "tmdb-1550356",
+      "idioma_original": "es",
+      "imdb": "tt38454494",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aGq6y0w122eueR5TQXS9jxtiCbg.jpg",
+          "id": 4429702,
+          "nombre": "Maria Chiara Casà"
+        }
+      ],
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6TreWuZXVK9qYoHC0qLSbnHA1e0.jpg",
+          "id": 1149067,
+          "nombre": "David Verdaguer",
+          "premios": [
+            {
+              "anio": 2024,
+              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q23728778"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aHRMtaTfwm9KBcKwBcbJu9Sm8G2.jpg",
+          "id": 27462,
+          "nombre": "Alberto San Juan",
+          "premios": [
+            {
+              "anio": 2021,
+              "premio": "Premio Gaudí al mejor actor secundario",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Feroz al mejor actor de reparto de una serie",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q3326153"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rlyC5BuoLBUAX0M4bDY24fbT1MI.jpg",
+          "id": 102222,
+          "nombre": "Carmen Machi",
+          "premios": [
+            {
+              "anio": 2017,
+              "premio": "Medalla de Oro de Madrid",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premio Memorial Margarita Xirgu",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Premio Goya a la mejor interpretación femenina de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2026,
+              "premio": "Premio Nacional de Cinematografía",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q275932"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pE7URsKqz7LgkLgXReOHczfZMZp.jpg",
+          "id": 58285,
+          "nombre": "Emma Vilarasau",
+          "premios": [
+            {
+              "anio": 2015,
+              "premio": "Cruz de San Jorge",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1993,
+              "premio": "Premio Memorial Margarita Xirgu",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premi Butaca a la millor actriu teatral",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2000,
+              "premio": "Premio Butaca a la mejor actriz de cine catalán",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Premio Nacional de Cultura de Cataluña",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premi Butaca a la millor actriu teatral",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1999,
+              "premio": "Premio a la mejor actriz del Festival de Cine de Sitges",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Lista de las mujeres más influyentes de Cataluña",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Premio Gaudí a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q2372851"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/u1a2wGiuyqulFtKiOZmgENUJZU1.jpg",
+          "id": 37561,
+          "nombre": "Fernando Colomo"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400267342",
+          "2026-11-30",
+          "15:50",
+          "Castellano",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194888&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-11-30",
+          "16:00",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098289/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-11-30",
+          "16:00",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70251&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-11-30",
+          "16:00",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222978&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-30",
+          "16:00",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119124&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-11-30",
+          "16:10",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142673&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-30",
+          "16:15",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190073&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-11-30",
+          "17:00",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122736&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-11-30",
+          "17:40",
+          "Castellano",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194879&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-11-30",
+          "17:45",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222964&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-30",
+          "17:50",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119168&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-11-30",
+          "18:10",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098290/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-11-30",
+          "18:30",
+          "Castellano",
+          "Sala 04",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70255&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-11-30",
+          "18:35",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142674&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-30",
+          "18:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190075&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-11-30",
+          "20:20",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098291/",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-30",
+          "20:20",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119159&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-11-30",
+          "20:30",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222959&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-11-30",
+          "21:15",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190074&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-11-30",
+          "21:25",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70252&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-11-30",
+          "21:30",
+          "Castellano",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194886&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-11-30",
+          "21:35",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142671&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-11-30",
+          "22:10",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119126&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-01",
+          "11:30",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223098&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-01",
+          "15:50",
+          "Castellano",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194920&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-01",
+          "16:00",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098293/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-01",
+          "16:00",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70290&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-01",
+          "16:00",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223055&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "16:00",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119128&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-01",
+          "16:10",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142693&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-01",
+          "16:15",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190115&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-01",
+          "17:00",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122786&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-01",
+          "17:30",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70261&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "17:40",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119191&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-01",
+          "17:40",
+          "Castellano",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194911&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-01",
+          "17:45",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223060&language=ESP",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-01",
+          "18:10",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098294/",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "18:10",
+          "Castellano",
+          "Sala 04",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119273&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-01",
+          "18:35",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142694&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-01",
+          "18:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190117&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "20:10",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119182&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-01",
+          "20:20",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098295/",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-01",
+          "20:30",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223064&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-01",
+          "21:05",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70291&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-01",
+          "21:15",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190116&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-01",
+          "21:30",
+          "Castellano",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194918&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-01",
+          "21:35",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142691&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "22:10",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119130&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-02",
+          "15:50",
+          "Castellano",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194955&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-02",
+          "16:00",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098297/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-02",
+          "16:00",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70272&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-02",
+          "16:00",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223022&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-02",
+          "16:00",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119132&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-02",
+          "16:10",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142719&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-02",
+          "16:15",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190146&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-02",
+          "17:00",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122811&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-02",
+          "17:40",
+          "Castellano",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194946&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-02",
+          "17:45",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223025&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-02",
+          "17:50",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119212&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-02",
+          "18:10",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098298/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-02",
+          "18:30",
+          "Castellano",
+          "Sala 04",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70277&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-02",
+          "18:35",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142720&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-02",
+          "18:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190148&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-02",
+          "20:20",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098299/",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-02",
+          "20:20",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223075&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-02",
+          "20:20",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119203&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-02",
+          "21:15",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190147&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-02",
+          "21:30",
+          "Castellano",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194953&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-02",
+          "21:35",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142717&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-02",
+          "22:10",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119134&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-03",
+          "11:30",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223095&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-03",
+          "15:50",
+          "Castellano",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194988&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-03",
+          "15:55",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119226&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-03",
+          "16:00",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098301/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-03",
+          "16:00",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70283&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-03",
+          "16:00",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222991&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-03",
+          "16:10",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142750&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-03",
+          "16:15",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190177&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-03",
+          "17:00",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122821&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-03",
+          "17:40",
+          "Castellano",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194979&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-03",
+          "17:45",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222995&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-03",
+          "17:50",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119237&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-03",
+          "18:10",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098302/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-03",
+          "18:30",
+          "Castellano",
+          "Sala 04",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70288&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-03",
+          "18:35",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142751&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-03",
+          "18:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190179&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-03",
+          "20:20",
+          "Castellano",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098303/",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-03",
+          "20:20",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119228&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-03",
+          "20:30",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222989&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-03",
+          "21:15",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190178&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-03",
+          "21:30",
+          "Castellano",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194986&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-03",
+          "21:35",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142748&language=esp&theatre=27",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "War correspondent David Jiménez becomes editor of El Mundo newspaper and discovers hidden deals with elites while pushing digital changes. His fight for editorial independence leads to his removal after a year."
+      },
+      "titulo": "El Director",
+      "titulo_original": "El Director",
+      "tmdb": 1550356,
+      "trailer": "Hu6Mi3uyFzg"
+    },
+    {
+      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/iU2XxFhMxC5Z2gOPASkRmtuDjJQ.jpg",
       "direccion": [
         {
@@ -13043,16 +14145,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-11-30",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223100&language=ESP",
-          null,
-          1
-        ],
         [
           "99400267342",
           "2026-11-30",
@@ -13972,1108 +15064,6 @@
       "titulo_original": "Focker In-Law",
       "tmdb": 1400336,
       "trailer": "j0MROuSV-pA"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/9FKhEtXhX2Omvc7kVcjvDYk8DWG.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/irtmJtX5dlO0pfJcPEb3SntxCsF.jpg",
-          "id": 1200444,
-          "nombre": "Dani de la Orden",
-          "premios": [],
-          "wikidata": "Q23663310"
-        }
-      ],
-      "duracion": 113,
-      "estreno": "2026-11-20",
-      "fondo": "https://image.tmdb.org/t/p/w1280/2hDvcWbWaCOkh8bwrVl0w6FJNog.jpg",
-      "generos": [
-        "Drama"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gEaGF65MQPXpD4oONMzOtFrIiD0.jpg",
-          "id": 24971,
-          "nombre": "Michel Gaztambide"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/6LTfV2pIaa1IaHTaDhBm2pAe4xI.jpg",
-          "id": 2115410,
-          "nombre": "Alejandro Hernández"
-        }
-      ],
-      "id": "tmdb-1550356",
-      "idioma_original": "es",
-      "imdb": "tt38454494",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aGq6y0w122eueR5TQXS9jxtiCbg.jpg",
-          "id": 4429702,
-          "nombre": "Maria Chiara Casà"
-        }
-      ],
-      "paises": [
-        "ES"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/6TreWuZXVK9qYoHC0qLSbnHA1e0.jpg",
-          "id": 1149067,
-          "nombre": "David Verdaguer",
-          "premios": [
-            {
-              "anio": 2024,
-              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q23728778"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aHRMtaTfwm9KBcKwBcbJu9Sm8G2.jpg",
-          "id": 27462,
-          "nombre": "Alberto San Juan",
-          "premios": [
-            {
-              "anio": 2021,
-              "premio": "Premio Gaudí al mejor actor secundario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Feroz al mejor actor de reparto de una serie",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q3326153"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rlyC5BuoLBUAX0M4bDY24fbT1MI.jpg",
-          "id": 102222,
-          "nombre": "Carmen Machi",
-          "premios": [
-            {
-              "anio": 2017,
-              "premio": "Medalla de Oro de Madrid",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premio Memorial Margarita Xirgu",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de Oro al Mérito en las Bellas Artes",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Premio Goya a la mejor interpretación femenina de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2026,
-              "premio": "Premio Nacional de Cinematografía",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q275932"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/pE7URsKqz7LgkLgXReOHczfZMZp.jpg",
-          "id": 58285,
-          "nombre": "Emma Vilarasau",
-          "premios": [
-            {
-              "anio": 2015,
-              "premio": "Cruz de San Jorge",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1993,
-              "premio": "Premio Memorial Margarita Xirgu",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premi Butaca a la millor actriu teatral",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2000,
-              "premio": "Premio Butaca a la mejor actriz de cine catalán",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Premio Nacional de Cultura de Cataluña",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premi Butaca a la millor actriu teatral",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1999,
-              "premio": "Premio a la mejor actriz del Festival de Cine de Sitges",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Lista de las mujeres más influyentes de Cataluña",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Premio Gaudí a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Medalla de Oro al Mérito en las Bellas Artes",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q2372851"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/u1a2wGiuyqulFtKiOZmgENUJZU1.jpg",
-          "id": 37561,
-          "nombre": "Fernando Colomo"
-        }
-      ],
-      "sesiones": [
-        [
-          "75990131879",
-          "2026-11-30",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223102&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-30",
-          "15:50",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194888&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-11-30",
-          "16:00",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098289/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-11-30",
-          "16:00",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70251&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-11-30",
-          "16:00",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222978&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-30",
-          "16:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119124&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-11-30",
-          "16:10",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142673&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-30",
-          "16:15",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190073&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-11-30",
-          "17:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122736&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-30",
-          "17:40",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194879&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-11-30",
-          "17:45",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222964&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-30",
-          "17:50",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119168&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-11-30",
-          "18:10",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098290/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-11-30",
-          "18:30",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70255&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-11-30",
-          "18:35",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142674&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-30",
-          "18:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190075&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-11-30",
-          "20:20",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098291/",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-30",
-          "20:20",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119159&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-11-30",
-          "20:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222959&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-11-30",
-          "21:15",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190074&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-11-30",
-          "21:25",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70252&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-11-30",
-          "21:30",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194886&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-11-30",
-          "21:35",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142671&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-11-30",
-          "22:10",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119126&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-01",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223098&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-01",
-          "15:50",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194920&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-01",
-          "16:00",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098293/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-01",
-          "16:00",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70290&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-01",
-          "16:00",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223055&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-01",
-          "16:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119128&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-01",
-          "16:10",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142693&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-01",
-          "16:15",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190115&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-01",
-          "17:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122786&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-01",
-          "17:30",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70261&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-01",
-          "17:40",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119191&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-01",
-          "17:40",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194911&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-01",
-          "17:45",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223060&language=ESP",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-01",
-          "18:10",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098294/",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-01",
-          "18:35",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142694&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-01",
-          "18:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190117&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-01",
-          "20:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119182&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-01",
-          "20:20",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098295/",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-01",
-          "20:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223064&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-01",
-          "21:05",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70291&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-01",
-          "21:15",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190116&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-01",
-          "21:30",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194918&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-01",
-          "21:35",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142691&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-01",
-          "22:10",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119130&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-02",
-          "15:50",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194955&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-02",
-          "16:00",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098297/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-02",
-          "16:00",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70272&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-02",
-          "16:00",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223022&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-02",
-          "16:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119132&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-02",
-          "16:10",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142719&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-02",
-          "16:15",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190146&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-02",
-          "17:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122811&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-02",
-          "17:40",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194946&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-02",
-          "17:45",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223025&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-02",
-          "17:50",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119212&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-02",
-          "18:10",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098298/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-02",
-          "18:30",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70277&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-02",
-          "18:35",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142720&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-02",
-          "18:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190148&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-02",
-          "20:20",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098299/",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-02",
-          "20:20",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223075&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-02",
-          "20:20",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119203&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-02",
-          "21:15",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190147&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-02",
-          "21:30",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194953&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-02",
-          "21:35",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142717&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-02",
-          "22:10",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119134&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-03",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223095&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "15:50",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194988&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-03",
-          "15:55",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119226&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-03",
-          "16:00",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098301/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-03",
-          "16:00",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70283&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-03",
-          "16:00",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222991&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-03",
-          "16:10",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142750&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-03",
-          "16:15",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190177&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-03",
-          "17:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122821&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "17:40",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194979&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-03",
-          "17:45",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222995&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-03",
-          "17:50",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119237&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-03",
-          "18:10",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098302/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-03",
-          "18:30",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70288&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-03",
-          "18:35",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142751&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-03",
-          "18:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190179&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-03",
-          "20:20",
-          "Castellano",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1098303/",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-03",
-          "20:20",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119228&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-03",
-          "20:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222989&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-03",
-          "21:15",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190178&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "21:30",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194986&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-03",
-          "21:35",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142748&language=esp&theatre=27",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "War correspondent David Jiménez becomes editor of El Mundo newspaper and discovers hidden deals with elites while pushing digital changes. His fight for editorial independence leads to his removal after a year."
-      },
-      "titulo": "El Director",
-      "titulo_original": "El Director",
-      "tmdb": 1550356,
-      "trailer": "Hu6Mi3uyFzg"
     },
     {
       "anio": 2026,
@@ -16292,16 +16282,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-11-30",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223103&language=ESP",
-          null,
-          1
-        ],
-        [
           "99217141611",
           "2026-11-30",
           "15:50",
@@ -16602,6 +16582,16 @@
           1
         ],
         [
+          "99217141611",
+          "2026-12-01",
+          "20:30",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119202&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
           "75990017485",
           "2026-12-01",
           "21:00",
@@ -16628,16 +16618,6 @@
           "Castellano",
           "Sala 02",
           "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122776&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-01",
-          "21:10",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119202&language=esp&theatre=26",
           null,
           1
         ],
@@ -18135,6 +18115,16 @@
           "Castellano",
           "Sala 03",
           "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142686&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-01",
+          "18:10",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119272&language=esp&theatre=26",
           null,
           1
         ],
