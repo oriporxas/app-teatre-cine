@@ -10002,7 +10002,7 @@
       "id": "agenda:barcelona:via701719-11",
       "lat": 41.42691611188821,
       "lon": 2.1764696039707148,
-      "nombre": "Biblioteca Vilapicina i la Torre Llobeta"
+      "nombre": "Casal de Gent Gran Vilapicina i Torre Llobeta"
     },
     {
       "barrio": "Porta",
@@ -12834,16 +12834,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-12-01",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223098&language=ESP",
-          null,
-          1
-        ],
-        [
           "99400267342",
           "2026-12-01",
           "15:50",
@@ -14007,32 +13997,12 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-12-01",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223099&language=ESP",
-          null,
-          1
-        ],
-        [
           "99400267342",
           "2026-12-01",
           "15:30",
           "Castellano",
           "Sala 07",
           "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194765&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-01",
-          "15:40",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122793&language=esp&theatre=25",
           null,
           1
         ],
@@ -15848,16 +15818,6 @@
           "Castellano",
           "Sala 08",
           "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194907&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-01",
-          "15:40",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122779&language=esp&theatre=25",
           null,
           1
         ],
@@ -19702,16 +19662,6 @@
       ],
       "sesiones": [
         [
-          "95122123236",
-          "2026-12-01",
-          "15:30",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122785&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
           "99400267342",
           "2026-12-01",
           "15:30",
@@ -20327,16 +20277,6 @@
       ],
       "sesiones": [
         [
-          "95122123236",
-          "2026-12-01",
-          "15:30",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122790&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
           "99400331613",
           "2026-12-01",
           "18:30",
@@ -20456,350 +20396,6 @@
       "titulo_original": "The Invite",
       "tmdb": 950028,
       "trailer": "nelkiuezJxg"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/wtA2EtkvCyxu4oWECzqAF7G8IZH.jpg",
-          "id": 1144604,
-          "nombre": "Destin Daniel Cretton",
-          "premios": [],
-          "wikidata": "Q15972939"
-        }
-      ],
-      "duracion": 145,
-      "edad": "12",
-      "estreno": "2026-07-29",
-      "fondo": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "generos": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fvg1OA7xdYu7z44HdY5IA9lSqYl.jpg",
-          "id": 1350918,
-          "nombre": "Erik Sommers"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/2yzbdhnpLdJg8NIh4SWqy6wGbZV.jpg",
-          "id": 1246890,
-          "nombre": "Chris McKenna"
-        }
-      ],
-      "id": "tmdb-969681",
-      "idioma_original": "en",
-      "imdb": "tt22084616",
-      "lema": "Un nuevo día comienza ahora.",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xgurVFMLVgtgz9f5bgrrCppm4xq.jpg",
-          "id": 15347,
-          "nombre": "Michael Giacchino"
-        }
-      ],
-      "nota": 8.4,
-      "paises": [
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xKBAaPIa1c7tzZD3Y0MhBLv4hPE.jpg",
-          "id": 1136406,
-          "nombre": "Tom Holland",
-          "papel": "Peter Parker / Spider-Man",
-          "premios": [
-            {
-              "anio": 2012,
-              "premio": "National Board of Review",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "London Film Critics' Circle",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premios Empire",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Premios Young Artist",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "BAFTA a la estrella emergente",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Teen Choice Awards 2019",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q2023710"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg",
-          "id": 1590797,
-          "nombre": "Sadie Sink",
-          "papel": "Jean Grey",
-          "premios": [],
-          "wikidata": "Q27452406"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg",
-          "id": 2028037,
-          "nombre": "Tramell Tillman",
-          "papel": "William 'Bill' Metzger",
-          "premios": [
-            {
-              "anio": 2025,
-              "premio": "Primetime Emmy al mejor actor de reparto - Serie dramática",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q111488758"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg",
-          "id": 505710,
-          "nombre": "Zendaya",
-          "papel": "MJ",
-          "premios": [
-            {
-              "anio": 2020,
-              "premio": "Emmy a la mejor actriz - Serie dramática",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2020,
-              "premio": "Black Reel Award a la millor actriu d'una sèrie dramàtica",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Kids' Choice Awards a la actriz de televisión favorita",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Kids' Choice Awards a la actriz de televisión favorita",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Kids' Choice Awards a la actriz de televisión favorita",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2020,
-              "premio": "Premi Satellite a la millor actriu de sèrie de televisió dramàtica",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Premio Saturn a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Emmy a la mejor actriz - Serie dramática",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Time 100",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Premio Cristal",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q189489"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg",
-          "id": 1649152,
-          "nombre": "Jacob Batalon",
-          "papel": "Ned Leeds"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
-          "id": 19498,
-          "nombre": "Jon Bernthal",
-          "papel": "Frank Castle / Punisher"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5GilHMOt5PAQh6rlUKZzGmaKEI7.jpg",
-          "id": 103,
-          "nombre": "Mark Ruffalo",
-          "papel": "Bruce Banner / Hulk"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
-          "id": 1373737,
-          "nombre": "Florence Pugh",
-          "papel": "Yelena Belova / Black Widow"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/q2gHcef0wckji0AS8ZEO6cYx065.jpg",
-          "id": 59693,
-          "nombre": "Liza Colón-Zayas",
-          "papel": "Detective Jean DeWolff"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5NCCKQooVCQD36R6JL3a1hOeBVn.jpg",
-          "id": 3141,
-          "nombre": "Marisa Tomei",
-          "papel": "May Parker"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400267342",
-          "2026-12-04",
-          "18:15",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195047&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-04",
-          "18:30",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190260&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-05",
-          "18:15",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195041&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-05",
-          "18:30",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190261&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-06",
-          "18:15",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195042&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-06",
-          "18:30",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190262&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-07",
-          "18:15",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195043&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-07",
-          "18:30",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190263&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-08",
-          "18:15",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195044&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-08",
-          "18:30",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190264&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-09",
-          "18:15",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195045&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-10",
-          "18:15",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195046&language=esp&theatre=24",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Han passat quatre anys des dels esdeveniments de No Way Home, i Peter Parker ara és un adult que viu completament sol, ha desaparegut voluntàriament de les vides i records dels que estima. Combatent el crim en una Nova York que ja no coneix el seu nom, s'ha dedicat completament a protegir la seva ciutat, però a mesura que augmenten les exigències sobre ell, la pressió desencadena una evolució física que amenaça la seva existència, alhora que un estrany nou patró de crims dóna lloc a una de les amenaces més poderoses a què s'ha enfrontat.",
-        "en": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-        "es": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado."
-      },
-      "titulo": "Spider-Man: Brand New Day",
-      "titulo_ca": "Spider-Man: Un nou dia",
-      "titulo_original": "Spider-Man: Brand New Day",
-      "tmdb": 969681,
-      "trailer": "o8EccyRIwQQ"
     },
     {
       "anio": 2026,
@@ -23417,6 +23013,310 @@
         "ca": "Ens n'anem de viatge amb en Kiru i la seva amiga Candeleta, la cuqueta de llum? Emprendrem un viatge per descobrir la història de la Lluna i les seves fases, i també la de molts altres objectes celestes.\nPerò no només això: en aquesta pel·lícula\nfulldome aprendrem amb en Kiru i la Candeleta a gestionar una de les emocions més primitives de tot ésser humà: la por a la foscor. T'esperem al Planetari!\nActivitat recomanada a partir de 3 anys.\nAl Planetari les projeccions són en català amb sistema de traducció al castellà, anglès i francès i compten amb sistema d'audiodescripció."
       },
       "titulo": "Planetari Kiru i el misteri de la Lluna perduda"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wtA2EtkvCyxu4oWECzqAF7G8IZH.jpg",
+          "id": 1144604,
+          "nombre": "Destin Daniel Cretton",
+          "premios": [],
+          "wikidata": "Q15972939"
+        }
+      ],
+      "duracion": 145,
+      "edad": "12",
+      "estreno": "2026-07-29",
+      "fondo": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "generos": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fvg1OA7xdYu7z44HdY5IA9lSqYl.jpg",
+          "id": 1350918,
+          "nombre": "Erik Sommers"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2yzbdhnpLdJg8NIh4SWqy6wGbZV.jpg",
+          "id": 1246890,
+          "nombre": "Chris McKenna"
+        }
+      ],
+      "id": "tmdb-969681",
+      "idioma_original": "en",
+      "imdb": "tt22084616",
+      "lema": "Un nuevo día comienza ahora.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xgurVFMLVgtgz9f5bgrrCppm4xq.jpg",
+          "id": 15347,
+          "nombre": "Michael Giacchino"
+        }
+      ],
+      "nota": 8.4,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xKBAaPIa1c7tzZD3Y0MhBLv4hPE.jpg",
+          "id": 1136406,
+          "nombre": "Tom Holland",
+          "papel": "Peter Parker / Spider-Man",
+          "premios": [
+            {
+              "anio": 2012,
+              "premio": "National Board of Review",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "London Film Critics' Circle",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premios Empire",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Premios Young Artist",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "BAFTA a la estrella emergente",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Teen Choice Awards 2019",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q2023710"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg",
+          "id": 1590797,
+          "nombre": "Sadie Sink",
+          "papel": "Jean Grey",
+          "premios": [],
+          "wikidata": "Q27452406"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg",
+          "id": 2028037,
+          "nombre": "Tramell Tillman",
+          "papel": "William 'Bill' Metzger",
+          "premios": [
+            {
+              "anio": 2025,
+              "premio": "Primetime Emmy al mejor actor de reparto - Serie dramática",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q111488758"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg",
+          "id": 505710,
+          "nombre": "Zendaya",
+          "papel": "MJ",
+          "premios": [
+            {
+              "anio": 2020,
+              "premio": "Emmy a la mejor actriz - Serie dramática",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2020,
+              "premio": "Black Reel Award a la millor actriu d'una sèrie dramàtica",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Kids' Choice Awards a la actriz de televisión favorita",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Kids' Choice Awards a la actriz de televisión favorita",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Kids' Choice Awards a la actriz de televisión favorita",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2020,
+              "premio": "Premi Satellite a la millor actriu de sèrie de televisió dramàtica",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Premio Saturn a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Emmy a la mejor actriz - Serie dramática",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Time 100",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Premio Cristal",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q189489"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg",
+          "id": 1649152,
+          "nombre": "Jacob Batalon",
+          "papel": "Ned Leeds"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+          "id": 19498,
+          "nombre": "Jon Bernthal",
+          "papel": "Frank Castle / Punisher"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5GilHMOt5PAQh6rlUKZzGmaKEI7.jpg",
+          "id": 103,
+          "nombre": "Mark Ruffalo",
+          "papel": "Bruce Banner / Hulk"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
+          "id": 1373737,
+          "nombre": "Florence Pugh",
+          "papel": "Yelena Belova / Black Widow"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/q2gHcef0wckji0AS8ZEO6cYx065.jpg",
+          "id": 59693,
+          "nombre": "Liza Colón-Zayas",
+          "papel": "Detective Jean DeWolff"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5NCCKQooVCQD36R6JL3a1hOeBVn.jpg",
+          "id": 3141,
+          "nombre": "Marisa Tomei",
+          "papel": "May Parker"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400267342",
+          "2026-12-04",
+          "18:15",
+          "VOSE",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195047&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-04",
+          "18:30",
+          "VOSE",
+          "Sala 12",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190260&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-05",
+          "18:15",
+          "VOSE",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195041&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-05",
+          "18:30",
+          "VOSE",
+          "Sala 12",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190261&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-06",
+          "18:15",
+          "VOSE",
+          "Sala 11",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195042&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-06",
+          "18:30",
+          "VOSE",
+          "Sala 12",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190262&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-07",
+          "18:30",
+          "VOSE",
+          "Sala 12",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190263&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-08",
+          "18:30",
+          "VOSE",
+          "Sala 12",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190264&language=esp&theatre=29",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Han passat quatre anys des dels esdeveniments de No Way Home, i Peter Parker ara és un adult que viu completament sol, ha desaparegut voluntàriament de les vides i records dels que estima. Combatent el crim en una Nova York que ja no coneix el seu nom, s'ha dedicat completament a protegir la seva ciutat, però a mesura que augmenten les exigències sobre ell, la pressió desencadena una evolució física que amenaça la seva existència, alhora que un estrany nou patró de crims dóna lloc a una de les amenaces més poderoses a què s'ha enfrontat.",
+        "en": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+        "es": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado."
+      },
+      "titulo": "Spider-Man: Brand New Day",
+      "titulo_ca": "Spider-Man: Un nou dia",
+      "titulo_original": "Spider-Man: Brand New Day",
+      "tmdb": 969681,
+      "trailer": "o8EccyRIwQQ"
     },
     {
       "anio": 2026,
@@ -28475,151 +28375,6 @@
       "trailer": "yyLrtKGQ5KA"
     },
     {
-      "anio": 2025,
-      "cartel": "https://image.tmdb.org/t/p/w500/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/utpCF1ITG4NYQ1LeclQOPR7m6ql.jpg",
-          "id": 1572397,
-          "nombre": "Damiano Michieletto"
-        }
-      ],
-      "duracion": 111,
-      "estreno": "2025-12-04",
-      "fondo": "https://image.tmdb.org/t/p/w1280/hVQbT0JTPSFvmmSE6vASWSOCTAY.jpg",
-      "generos": [
-        "Historia",
-        "Drama",
-        "Música"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qXmhOHLsE0AqyDb2UYayJVeIi6i.jpg",
-          "id": 128219,
-          "nombre": "Ludovica Rampoldi"
-        },
-        {
-          "id": 2641885,
-          "nombre": "Tiziano Scarpa"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/utpCF1ITG4NYQ1LeclQOPR7m6ql.jpg",
-          "id": 1572397,
-          "nombre": "Damiano Michieletto"
-        }
-      ],
-      "id": "tmdb-1365683",
-      "idioma_original": "it",
-      "imdb": "tt33586629",
-      "nota": 7.0,
-      "paises": [
-        "FR",
-        "IT"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kMN9VjbZrlNEFWpSGJyD9GnemVm.jpg",
-          "id": 2865221,
-          "nombre": "Tecla Insolia",
-          "papel": "Cecilia"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9ipWrqJVYjZk0c2j2yDAEKZd2Fu.jpg",
-          "id": 124754,
-          "nombre": "Michele Riondino",
-          "papel": "Antonio Vivaldi",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "David de Donatello al mejor actor protagonista",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q3856776"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/mFNZkGc0TgbfRbkRBWBH5ieVFW4.jpg",
-          "id": 1878444,
-          "nombre": "Andrea Pennacchi",
-          "papel": "Governatore",
-          "premios": [],
-          "wikidata": "Q95745952"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/zBjLm24LOdAA2PnRdryvgUefcxN.jpg",
-          "id": 67174,
-          "nombre": "Fabrizia Sacchi",
-          "papel": "Priora",
-          "premios": [],
-          "wikidata": "Q3063990"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9IkooHYNyYWa3QovLLLobo6UUdx.jpg",
-          "id": 3118209,
-          "nombre": "Hildegard De Stefano",
-          "papel": "Laura"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rrnKiMvzgqP39nDaQ5vJaEicOBW.jpg",
-          "id": 3769537,
-          "nombre": "Cosima Centurioni",
-          "papel": "Marietta"
-        },
-        {
-          "id": 2922115,
-          "nombre": "Federica Girardello",
-          "papel": "Agnese"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/83EIV1Qnyj1ytGdCfDZ9WT2t2OE.jpg",
-          "id": 3624690,
-          "nombre": "Rebecca Antonaci",
-          "papel": "Caterina"
-        },
-        {
-          "id": 5922766,
-          "nombre": "Chiara Sacco",
-          "papel": "Maddalena"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xLN90LlPJDVIzoIxDEwn8ZHFpCS.jpg",
-          "id": 1345654,
-          "nombre": "Miko Jarry",
-          "papel": "Frederick IV of Denmark"
-        }
-      ],
-      "sesiones": [
-        [
-          "75990131879",
-          "2026-12-01",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223119&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-01",
-          "20:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223120&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "A talented violinist, Cecilia, confined in an orphanage, meets Vivaldi who becomes her teacher. Under his mentorship and through his music, she gains courage to break free from the life she was destined for and pursue her passion.",
-        "es": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable."
-      },
-      "titulo": "Primavera",
-      "titulo_original": "Primavera",
-      "tmdb": 1365683,
-      "trailer": "D3iiufsSf_o"
-    },
-    {
       "agenda": "open_data_bcn:99400789440",
       "id": "p-t-when-harry-met-sally",
       "sesiones": [
@@ -32038,6 +31793,141 @@
         ]
       ],
       "titulo": "Peixet, el petit aventurer"
+    },
+    {
+      "anio": 2025,
+      "cartel": "https://image.tmdb.org/t/p/w500/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/utpCF1ITG4NYQ1LeclQOPR7m6ql.jpg",
+          "id": 1572397,
+          "nombre": "Damiano Michieletto"
+        }
+      ],
+      "duracion": 111,
+      "estreno": "2025-12-04",
+      "fondo": "https://image.tmdb.org/t/p/w1280/hVQbT0JTPSFvmmSE6vASWSOCTAY.jpg",
+      "generos": [
+        "Historia",
+        "Drama",
+        "Música"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qXmhOHLsE0AqyDb2UYayJVeIi6i.jpg",
+          "id": 128219,
+          "nombre": "Ludovica Rampoldi"
+        },
+        {
+          "id": 2641885,
+          "nombre": "Tiziano Scarpa"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/utpCF1ITG4NYQ1LeclQOPR7m6ql.jpg",
+          "id": 1572397,
+          "nombre": "Damiano Michieletto"
+        }
+      ],
+      "id": "tmdb-1365683",
+      "idioma_original": "it",
+      "imdb": "tt33586629",
+      "nota": 7.0,
+      "paises": [
+        "FR",
+        "IT"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kMN9VjbZrlNEFWpSGJyD9GnemVm.jpg",
+          "id": 2865221,
+          "nombre": "Tecla Insolia",
+          "papel": "Cecilia"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9ipWrqJVYjZk0c2j2yDAEKZd2Fu.jpg",
+          "id": 124754,
+          "nombre": "Michele Riondino",
+          "papel": "Antonio Vivaldi",
+          "premios": [
+            {
+              "anio": null,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q3856776"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mFNZkGc0TgbfRbkRBWBH5ieVFW4.jpg",
+          "id": 1878444,
+          "nombre": "Andrea Pennacchi",
+          "papel": "Governatore",
+          "premios": [],
+          "wikidata": "Q95745952"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zBjLm24LOdAA2PnRdryvgUefcxN.jpg",
+          "id": 67174,
+          "nombre": "Fabrizia Sacchi",
+          "papel": "Priora",
+          "premios": [],
+          "wikidata": "Q3063990"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9IkooHYNyYWa3QovLLLobo6UUdx.jpg",
+          "id": 3118209,
+          "nombre": "Hildegard De Stefano",
+          "papel": "Laura"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rrnKiMvzgqP39nDaQ5vJaEicOBW.jpg",
+          "id": 3769537,
+          "nombre": "Cosima Centurioni",
+          "papel": "Marietta"
+        },
+        {
+          "id": 2922115,
+          "nombre": "Federica Girardello",
+          "papel": "Agnese"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/83EIV1Qnyj1ytGdCfDZ9WT2t2OE.jpg",
+          "id": 3624690,
+          "nombre": "Rebecca Antonaci",
+          "papel": "Caterina"
+        },
+        {
+          "id": 5922766,
+          "nombre": "Chiara Sacco",
+          "papel": "Maddalena"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xLN90LlPJDVIzoIxDEwn8ZHFpCS.jpg",
+          "id": 1345654,
+          "nombre": "Miko Jarry",
+          "papel": "Frederick IV of Denmark"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-01",
+          "20:30",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223120&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "A talented violinist, Cecilia, confined in an orphanage, meets Vivaldi who becomes her teacher. Under his mentorship and through his music, she gains courage to break free from the life she was destined for and pursue her passion.",
+        "es": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable."
+      },
+      "titulo": "Primavera",
+      "titulo_original": "Primavera",
+      "tmdb": 1365683,
+      "trailer": "D3iiufsSf_o"
     },
     {
       "agenda": "open_data_bcn:99400682417",

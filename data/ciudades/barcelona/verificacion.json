@@ -23,6 +23,27 @@
       },
       {
         "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400684122",
+        "id": "open_data_bcn:99400730235",
+        "regla": "repetida",
+        "titulo": "Anem al teatre"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400696571",
+        "id": "open_data_bcn:99400730261",
+        "regla": "repetida",
+        "titulo": "Joc teatral"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400593220",
+        "id": "open_data_bcn:99400730268",
+        "regla": "repetida",
+        "titulo": "Improvisació teatral"
+      },
+      {
+        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400715150",
         "id": "open_data_bcn:99400730837",
         "regla": "repetida",
@@ -149,10 +170,31 @@
       },
       {
         "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400754564",
+        "id": "open_data_bcn:99400774907",
+        "regla": "repetida",
+        "titulo": "Anem al teatre"
+      },
+      {
+        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400695519",
         "id": "open_data_bcn:99400775137",
         "regla": "repetida",
         "titulo": "Improvisació teatral"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400725068",
+        "id": "open_data_bcn:99400775158",
+        "regla": "repetida",
+        "titulo": "Companyia de teatre Pere Quart"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400702516",
+        "id": "open_data_bcn:99400775161",
+        "regla": "repetida",
+        "titulo": "Teatre"
       },
       {
         "accion": "aviso",
@@ -297,10 +339,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 21,
+      "repetida": 27,
       "sala": 2
     },
     "fecha": "2026-12-01",
-    "publicadas": 656
+    "publicadas": 677
   }
 }
