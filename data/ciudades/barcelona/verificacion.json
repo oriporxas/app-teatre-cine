@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-11-30",
-    "publicadas": 81
+    "fecha": "2026-12-01",
+    "publicadas": 87
   },
   "escena": {
     "anomalias": [
@@ -139,13 +139,6 @@
         "id": "open_data_bcn:99400770493",
         "regla": "repetida",
         "titulo": "Teles i trapezis"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400749858",
-        "id": "open_data_bcn:99400773867",
-        "regla": "repetida",
-        "titulo": "Espai de teatre i improvisació"
       },
       {
         "accion": "aviso",
@@ -296,20 +289,6 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400684767",
-        "id": "open_data_bcn:99400791776",
-        "regla": "repetida",
-        "titulo": "Circ (de 6 a 12 anys)"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400748326",
-        "id": "open_data_bcn:99400792008",
-        "regla": "repetida",
-        "titulo": "Trapezi"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400739044",
         "id": "open_data_bcn:99400792011",
         "regla": "repetida",
@@ -318,10 +297,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 24,
+      "repetida": 21,
       "sala": 2
     },
-    "fecha": "2026-11-30",
-    "publicadas": 671
+    "fecha": "2026-12-01",
+    "publicadas": 656
   }
 }
