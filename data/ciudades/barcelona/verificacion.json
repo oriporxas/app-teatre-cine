@@ -3,7 +3,7 @@
     "anomalias": [],
     "corregidas_por_regla": {},
     "fecha": "2026-12-02",
-    "publicadas": 90
+    "publicadas": 50
   },
   "escena": {
     "anomalias": [
@@ -32,6 +32,20 @@
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400593220",
         "id": "open_data_bcn:99400730268",
+        "regla": "repetida",
+        "titulo": "Improvisació teatral"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400701959",
+        "id": "open_data_bcn:99400732266",
+        "regla": "repetida",
+        "titulo": "Iniciació al teatre"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400696211",
+        "id": "open_data_bcn:99400732267",
         "regla": "repetida",
         "titulo": "Improvisació teatral"
       },
@@ -304,10 +318,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 23,
+      "repetida": 25,
       "sala": 1
     },
     "fecha": "2026-12-02",
-    "publicadas": 656
+    "publicadas": 669
   }
 }

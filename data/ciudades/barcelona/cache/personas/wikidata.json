@@ -211,6 +211,18 @@
     ],
     "wQ16188785": [],
     "wQ16191306": [],
+    "wQ16300962": [
+      {
+        "anio": 2023,
+        "premio": "Concha de Plata a la Mejor Interpretación de reparto",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2014,
+        "premio": "Premio Goya al mejor actor revelación",
+        "tipo": "nominado"
+      }
+    ],
     "wQ16338119": [],
     "wQ16941923": [
       {
@@ -723,6 +735,7 @@
     "wQ5935779": [],
     "wQ5956204": [],
     "wQ60053085": [],
+    "wQ60429893": [],
     "wQ60559885": [
       {
         "anio": 2015,
@@ -3085,6 +3098,18 @@
     "nombre": "Celina Chavat",
     "v": 3
   },
+  "centaure-produccions": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Centaure Produccions",
+    "v": 3
+  },
+  "centrale-fies": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Centrale Fies",
+    "v": 3
+  },
   "centre-civic-can-felipa": {
     "datos": {},
     "fecha": "2026-11-25",
@@ -3276,6 +3301,12 @@
     "datos": {},
     "fecha": "2026-11-25",
     "nombre": "Cia. La Puntual - Néstor Navarro",
+    "v": 3
+  },
+  "cia-labu-teatre": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Cia. LaBú Teatre",
     "v": 3
   },
   "cia-les-heyvan": {
@@ -3661,6 +3692,12 @@
     "datos": {},
     "fecha": "2026-12-01",
     "nombre": "Creixent amb art",
+    "v": 3
+  },
+  "cris-clown": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Cris Clown",
     "v": 3
   },
   "cris-martinez": {
@@ -4435,6 +4472,12 @@
     "datos": {},
     "fecha": "2026-11-27",
     "nombre": "Elena Baliarda",
+    "v": 3
+  },
+  "elena-ballester": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Elena Ballester",
     "v": 3
   },
   "elena-diaz-barrigon": {
@@ -5494,6 +5537,25 @@
     "datos": {},
     "fecha": "2026-11-25",
     "nombre": "Histrion 2020",
+    "v": 3
+  },
+  "hovik-keuchkerian": {
+    "datos": {
+      "descripcion": {
+        "ca": "actor espanyol",
+        "es": "actor, comediante, escritor y boxeador español"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas_2024_-_Hovik_Keuchkerian_%28cropped%29.jpg?width=300",
+      "oficios": [
+        "Q11338576",
+        "Q33999",
+        "Q36180"
+      ],
+      "wikidata": "Q16300962",
+      "wikipedia": "https://es.wikipedia.org/wiki/Hovik_Keuchkerian"
+    },
+    "fecha": "2026-12-02",
+    "nombre": "Hovik Keuchkerian",
     "v": 3
   },
   "hub-de-humor": {
@@ -7556,6 +7618,12 @@
     "nombre": "Luis Luque",
     "v": 3
   },
+  "luis-luque-a-partir-de": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Luis Luque (a partir de",
+    "v": 3
+  },
   "luis-miguel-cobo": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -8412,6 +8480,12 @@
     "nombre": "Marissa Josa",
     "v": 3
   },
+  "markos-goikolea": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Markos Goikolea",
+    "v": 3
+  },
   "marta-asamar-garcia": {
     "datos": {},
     "fecha": "2026-11-28",
@@ -8818,6 +8892,12 @@
     "nombre": "Miguel Noguera",
     "v": 3
   },
+  "miguel-ruz": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Miguel Ruz",
+    "v": 3
+  },
   "mikel-herzog-jr": {
     "datos": {},
     "fecha": "2026-11-29",
@@ -9080,6 +9160,12 @@
     "datos": {},
     "fecha": "2026-11-19",
     "nombre": "Mònica Macfer",
+    "v": 3
+  },
+  "monica-molins": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Mònica Molins",
     "v": 3
   },
   "monica-moreira": {
@@ -9749,6 +9835,26 @@
     "datos": {},
     "fecha": "2026-12-01",
     "nombre": "Pablo Paz",
+    "v": 3
+  },
+  "pablo-remon": {
+    "datos": {
+      "descripcion": {
+        "ca": "dramaturg, guionista i director de cinema espanyol",
+        "es": "dramaturgo español"
+      },
+      "foto": null,
+      "oficios": [
+        "Q214917",
+        "Q28389",
+        "Q3455803",
+        "Q487596"
+      ],
+      "wikidata": "Q60429893",
+      "wikipedia": "https://es.wikipedia.org/wiki/Pablo_Rem%C3%B3n"
+    },
+    "fecha": "2026-12-02",
+    "nombre": "Pablo Remón",
     "v": 3
   },
   "pablo-rosal": {
@@ -10901,6 +11007,12 @@
     "nombre": "Rosa Vila",
     "v": 3
   },
+  "rosario-macias": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Rosario Macias",
+    "v": 3
+  },
   "roser-batalla": {
     "datos": {
       "descripcion": {
@@ -11012,6 +11124,12 @@
     "datos": {},
     "fecha": "2026-12-01",
     "nombre": "Santiago González",
+    "v": 3
+  },
+  "sara-clemente": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Sara Clemente",
     "v": 3
   },
   "sara-de-lucas": {
@@ -11138,6 +11256,12 @@
     },
     "fecha": "2026-11-20",
     "nombre": "Sergi Belbel",
+    "v": 3
+  },
+  "sergi-casero": {
+    "datos": {},
+    "fecha": "2026-12-02",
+    "nombre": "Sergi Casero",
     "v": 3
   },
   "sergi-cerdan": {
