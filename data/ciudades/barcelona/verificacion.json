@@ -2,18 +2,11 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-01",
-    "publicadas": 87
+    "fecha": "2026-12-02",
+    "publicadas": 90
   },
   "escena": {
     "anomalias": [
-      {
-        "accion": "nombre de sala oculto",
-        "detalle": "la sala se llama como la ciudad (Barcelona)",
-        "id": "open_data_bcn:99400557740",
-        "regla": "sala",
-        "titulo": "XIV Festival Internacional de Cinema i Discapacitat de Barcelona \"Inclús"
-      },
       {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400658401",
@@ -41,13 +34,6 @@
         "id": "open_data_bcn:99400730268",
         "regla": "repetida",
         "titulo": "Improvisació teatral"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400715150",
-        "id": "open_data_bcn:99400730837",
-        "regla": "repetida",
-        "titulo": "Teatre: Interpretació i Impro!"
       },
       {
         "accion": "función quitada",
@@ -128,13 +114,6 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400739259",
-        "id": "open_data_bcn:99400753059",
-        "regla": "repetida",
-        "titulo": "Teatre per a tothom"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400675203",
         "id": "open_data_bcn:99400755246",
         "regla": "repetida",
@@ -195,20 +174,6 @@
         "id": "open_data_bcn:99400775161",
         "regla": "repetida",
         "titulo": "Teatre"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400776438",
-        "id": "open_data_bcn:99400776441",
-        "regla": "repetida",
-        "titulo": "Teatre adults"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400776438",
-        "id": "open_data_bcn:99400776443",
-        "regla": "repetida",
-        "titulo": "Teatre adults"
       },
       {
         "accion": "función quitada",
@@ -339,10 +304,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 27,
-      "sala": 2
+      "repetida": 23,
+      "sala": 1
     },
-    "fecha": "2026-12-01",
-    "publicadas": 677
+    "fecha": "2026-12-02",
+    "publicadas": 656
   }
 }

@@ -10,6 +10,16 @@
     },
     "titulo": "16a Mostra de Cinema Etnogràfic de Catalunya 'Compartint natures: territoris, cosmologies, vides trenades"
   },
+  "p-t-592-metroz-goiti": {
+    "agenda": "open_data_bcn:99400776949",
+    "caducado": "2026-12-01",
+    "gratis": true,
+    "id": "p-t-592-metroz-goiti",
+    "sinopsis": {
+      "ca": "592 metroz goiti (592 metros)\nEspanya | 2018 | 24 min | VOSE\nQuines possibilitats de vida queden quan un paisatge es transforma completament? Als vessants dels Pirineus navarresos, la construcció de la presa d'Itoiz als anys noranta va inundar set pobles i tres reserves naturals. Una franja de terra nua a una altitud de 592 metres marca ara una línia divisòria en el paisatge de la vall. Per sota d'aquesta elevació, aigua; per sobre, la vida continua.\nUrpean Lurra (tierra bajo el agua)\nMaddi Barber\nEspanya | 2019 | 50 min | VOSE\nFa gairebé dues dècades el pantà d'Itoiz va inundar set pobles i tres reserves naturals en els vessants del Pirineu navarrès. El grup ecologista Solidari@s amb Itoiz va documentar en vídeo la lluita contra la seva construcció. Avui, aquells que van ser allí somien amb la terra que roman sota l'aigua. Les seves veus i gestos s'entrellacen per donar compte d'un dol "
+    },
+    "titulo": "592 metroz goiti"
+  },
   "p-t-antes-del-silencio": {
     "agenda": "open_data_bcn:99400786956",
     "caducado": "2026-11-27",
@@ -148,16 +158,6 @@
     },
     "titulo": "Petit Pantalla"
   },
-  "p-t-petits-moments-magics": {
-    "agenda": "open_data_bcn:99400762080",
-    "caducado": "2026-11-19",
-    "gratis": true,
-    "id": "p-t-petits-moments-magics",
-    "sinopsis": {
-      "ca": "Cinema - curtmetratges, 45', 2022-2024, Doblat al català\nPetits Moments Màgics és un programa de set curtmetratges per a infants a partir de 4 anys que combina amistat, aventura i imaginació. Personatges curiosos i animals viuen viatges sota el gel, a l'espai i a mons impossibles. Exploren emocions, identitat i creativitat amb humor i tendresa\nLloc: Sala La Pau\nEdat recomanada: a partir de 4 anys"
-    },
-    "titulo": "Petits moments màgics"
-  },
   "p-t-petits-moments-magics-curtmetratges": {
     "agenda": "open_data_bcn:99400749863",
     "caducado": "2026-11-24",
@@ -227,11 +227,25 @@
     "id": "p-t-submarinisme-la-mar-la-meva-passio",
     "titulo": "Submarinisme la mar la meva passió"
   },
+  "p-t-tarda-de-cinema": {
+    "agenda": "open_data_bcn:99400715073",
+    "caducado": "2026-12-01",
+    "gratis": true,
+    "id": "p-t-tarda-de-cinema",
+    "titulo": "Tarda de cinema"
+  },
   "p-t-temps-de-cinema-migracions": {
     "agenda": "open_data_bcn:99400786949",
     "caducado": "2026-11-18",
     "id": "p-t-temps-de-cinema-migracions",
     "titulo": "Temps de cinema. Migracions"
+  },
+  "p-t-vivir-rodando": {
+    "agenda": "open_data_bcn:99400740713",
+    "caducado": "2026-12-01",
+    "gratis": true,
+    "id": "p-t-vivir-rodando",
+    "titulo": "Vivir rodando"
   },
   "p-t-xiv-cicle-de-cinema-rec-i-accio-projeccio-si-decido-quedar": {
     "agenda": "open_data_bcn:99400788894",
@@ -243,6 +257,13 @@
       "ca": "\"Si decido quedarme\" (títol original en anglès:\nIf I Stay) és una pel·lícula de drama romàntic adolescent estatunidenca del 2014 dirigida per R. J. Cutler i basada en la novel·la homònima del 2009 de Gayle Forman.\nLa Mia Hall es pensava que la decisió més difícil que hauria d'afrontar a la vida seria si fer realitat els seus somnis musicals al prestigiós conservatori Juilliard de Nova York o seguir un altre camí amb el seu xicot Adam, cantant del grup Willamette Stone. Però el que hauria d'haver estat un simple trajecte amb cotxe amb la seva família canvia en un instant, tenen un terrible accident i, de cop i volta, la seva vida penja d'un fil. Atrapada entre la vida i la mort durant un dia molt revelador, la Mia haurà de treure les forces d'on sigui i prendre una decisió transcendental."
     },
     "titulo": "XIV Cicle de Cinema \"REC i ACCIÓ\". Projecció \"Si decido quedarme"
+  },
+  "p-tt113421": {
+    "caducado": "2026-12-01",
+    "id": "p-tt113421",
+    "imdb": "tt113421",
+    "titulo": "El cascanueces (The Royal Ballet) ? Registrat en directe a la Royal Opera House de Londres",
+    "titulo_original": "The Nutcracker (ROH)"
   },
   "p-tt114841": {
     "caducado": "2026-11-20",
@@ -3254,6 +3275,214 @@
     "tmdb": 1365224,
     "trailer": "W0QNH-Nb9O4"
   },
+  "tmdb-1371661": {
+    "anio": 2026,
+    "caducado": "2026-12-01",
+    "cartel": "https://image.tmdb.org/t/p/w500/7338FnwdzX9oNpODZIJH1OliUGV.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/kxjWXmoNC7gCSXH6gflqy6fY5Gh.jpg",
+        "id": 2632889,
+        "nombre": "David Pérez Sañudo"
+      }
+    ],
+    "duracion": 102,
+    "estreno": "2026-11-06",
+    "fondo": "https://image.tmdb.org/t/p/w1280/rs4w35BjZU8L2CihVNIyGIrxU2W.jpg",
+    "generos": [
+      "Drama",
+      "Historia"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/kxjWXmoNC7gCSXH6gflqy6fY5Gh.jpg",
+        "id": 2632889,
+        "nombre": "David Pérez Sañudo"
+      },
+      {
+        "id": 1796080,
+        "nombre": "Sergio Granda"
+      }
+    ],
+    "id": "tmdb-1371661",
+    "idioma_original": "es",
+    "imdb": "tt33296229",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/5hzsxpxw8V3S741Ft2g7PXd0NPx.jpg",
+        "id": 2918998,
+        "nombre": "Beatriz López-Nogales"
+      }
+    ],
+    "paises": [
+      "BE",
+      "ES"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7fWsjnIi3xfxPzXExkwQMVUUusz.jpg",
+        "id": 1603600,
+        "nombre": "Patricia López Arnaiz",
+        "papel": "Ángela Berrosteguieta",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Premio Goya a la mejor interpretación femenina protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Concha de Plata a la mejor interpretación protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Premios Feroz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Premios Feroz",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q47460321"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/d43JMOaio4mTZlov23gM2q8a6Uo.jpg",
+        "id": 3483,
+        "nombre": "Antonio de la Torre",
+        "papel": "Juan Díaz de Garayo",
+        "premios": [
+          {
+            "anio": 2006,
+            "premio": "Premio Goya a la mejor interpretación masculina de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2013,
+            "premio": "Premio Unión de Actores al mejor actor protagonista de cine",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio Unión de Actores al mejor actor protagonista de cine",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premio Unión de Actores al mejor actor de reparto de cine",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2010,
+            "premio": "Premio Unión de Actores al mejor actor de reparto de cine",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2006,
+            "premio": "Premio Unión de Actores al mejor actor secundario de cine",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor actor protagonista del año",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2013,
+            "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor actor protagonista del año",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2013,
+            "premio": "Premio Feroz al mejor actor protagonista de una película",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premio Feroz al mejor actor protagonista de una película",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premio Unión de Actores al mejor actor protagonista de cine",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor actor protagonista del año",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Medalla de Andalucía",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q2790121"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/iTswC5Qjmv8McucuShSDwVl6Smu.jpg",
+        "id": 840814,
+        "nombre": "Josean Bengoetxea",
+        "papel": "Pío Fernández de Pinedo",
+        "premios": [],
+        "wikidata": "Q12260748"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/rDVddEvLjCMSdR9Uu7zFds2pQEz.jpg",
+        "id": 1658652,
+        "nombre": "Eneko Sagardoy",
+        "papel": "Esteban",
+        "premios": [],
+        "wikidata": "Q33645100"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/s4SkMqVL7cGNLuCgYDSHzOfiu1p.jpg",
+        "id": 15598,
+        "nombre": "Luis Callejo"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/fkLYtgVFIim0mbmdBXjkoogjTSm.jpg",
+        "id": 1760905,
+        "nombre": "Urko Olazábal",
+        "papel": "Don Asensio"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ybd3aLd4PjZy5VLUzEo9Nrj4j7R.jpg",
+        "id": 2896203,
+        "nombre": "Haizea Carneros"
+      },
+      {
+        "id": 1967605,
+        "nombre": "Isabel Gaudí"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/g1R0dAKDoIX0oLzemnRxJSR2fSJ.jpg",
+        "id": 100905,
+        "nombre": "Fernando Albizu"
+      }
+    ],
+    "sinopsis": {
+      "en": "Álava, late 19th century. As the Third Carlist War rages, several women are found strangled to death on the outskirts of Vitoria.",
+      "es": "Álava, finales del siglo XIX. Mientras la III Guerra Carlista agoniza, varias mujeres aparecen estranguladas en las afueras de Vitoria. Ángela Berrosteguieta, hermana de una de las víctimas, llega en busca de justicia, decidida a demostrar que Juan Díaz de Garayo, un campesino analfabeto, es el responsable de los crímenes. Sin embargo, Pío Pinedo, jefe de los alguaciles, se enfrenta a la falta de recursos en tiempos de guerra y a la presión de las autoridades, que prefieren ocultar la creciente ola de asesinatos."
+    },
+    "titulo": "Sacamantecas",
+    "titulo_original": "Sacamantecas",
+    "tmdb": 1371661,
+    "trailer": "w4Af1KDSkgs"
+  },
   "tmdb-1388977": {
     "anio": 2026,
     "caducado": "2026-11-24",
@@ -4001,487 +4230,6 @@
     "titulo_original": "How to Rob a Bank",
     "tmdb": 1437511,
     "trailer": "tKtg0S1rm2M"
-  },
-  "tmdb-1437696": {
-    "anio": 2026,
-    "caducado": "2026-11-30",
-    "cartel": "https://image.tmdb.org/t/p/w500/7VjwmvDG5mksJBXMcmK6PudqH88.jpg",
-    "direccion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/qCrYlDLL12q8zhjK1HqYPT5gsWI.jpg",
-        "id": 64194,
-        "nombre": "Paweł Pawlikowski",
-        "premios": [
-          {
-            "anio": 2018,
-            "premio": "Premio del Festival de Cannes al mejor director",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 1992,
-            "premio": "Menció Especial del Premi del Cinema Europeu",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premio del Cine Europeo a la mejor película",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premio del Cine Europeo al mejor director",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premio del Cine Europeo al mejor guionista",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premi del públic a la millor pel·lícula europea",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2018,
-            "premio": "Premio del Cine Europeo a la mejor película",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2018,
-            "premio": "Premio del Cine Europeo al mejor director",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2018,
-            "premio": "Premio del Cine Europeo al mejor guionista",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Premi del públic a la millor pel·lícula europea",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Oficial de la Orden Polonia Restituta",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2026,
-            "premio": "Premio del Festival de Cannes al mejor director",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2001,
-            "premio": "Premio del Cine Europeo al descubrimiento del año",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2005,
-            "premio": "Premio del Cine Europeo a la mejor película",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2005,
-            "premio": "Premio del Cine Europeo al mejor director",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premio del Cine Europeo al mejor director",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premi del públic a la millor pel·lícula europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premio del Cine Europeo al mejor guionista",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premio del Cine Europeo a la mejor película",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2018,
-            "premio": "Premio del Cine Europeo al mejor director",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2018,
-            "premio": "Premio del Cine Europeo al mejor guionista",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2018,
-            "premio": "Premio del Cine Europeo a la mejor película",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Premi del públic a la millor pel·lícula europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Óscar al mejor director",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q1377022"
-      }
-    ],
-    "duracion": 82,
-    "estreno": "2026-06-19",
-    "fondo": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-    "generos": [
-      "Drama",
-      "Historia"
-    ],
-    "guion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/qCrYlDLL12q8zhjK1HqYPT5gsWI.jpg",
-        "id": 64194,
-        "nombre": "Paweł Pawlikowski"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/krKmenvkf8pYe83qSXILKRt4MLa.jpg",
-        "id": 17549,
-        "nombre": "Hendrik Handloegten"
-      }
-    ],
-    "id": "tmdb-1437696",
-    "idioma_original": "pl",
-    "imdb": "tt37304295",
-    "musica": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/8siWWSrC78seyFl8KcIEtpUrUlN.jpg",
-        "id": 2158042,
-        "nombre": "Marcin Masecki"
-      }
-    ],
-    "nota": 7.2,
-    "paises": [
-      "PL",
-      "DE",
-      "FR",
-      "IT",
-      "GB"
-    ],
-    "premios": [
-      {
-        "anio": 2026,
-        "premio": "Premi Meeting Point Europe",
-        "tipo": "ganado"
-      }
-    ],
-    "reparto": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/eytKTAVD9fP8kklbW4dMilbceig.jpg",
-        "id": 7152,
-        "nombre": "Sandra Hüller",
-        "papel": "Erika Mann",
-        "premios": [
-          {
-            "anio": 2006,
-            "premio": "Premio del Cine Alemán a la mejor actuación de protagonista femenina",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2016,
-            "premio": "Premio del Cine Europeo a la mejor actriz europea",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2020,
-            "premio": "Cruz de la Orden del Mérito de la República Federal de Alemania",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Premi Gilde",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Premio del Cine Europeo a la mejor actriz europea",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2006,
-            "premio": "Oso de Plata a la mejor interpretación femenina",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2006,
-            "premio": "Premio a la mejor actriz del Festival de Cine de Sitges",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
-            "premio": "César a la mejor actriz",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Premio Lumière a la mejor actriz",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Oficial de la Orden de las Artes y las Letras",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2026,
-            "premio": "Oso de Plata a la Mejor interpretación protagónica",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2005,
-            "premio": "Bayerischer Filmpreis",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2006,
-            "premio": "Premis de la Crítica de Cinema Alemany",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2009,
-            "premio": "Premi Ulrich Wildgruber",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2010,
-            "premio": "Actor del año de Theater heute",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2013,
-            "premio": "3sat-Preis",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2013,
-            "premio": "Actor del año de Theater heute",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Premios del Cine Alemán - Mejor Actriz de Reparto",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2017,
-            "premio": "Premio Bávaro del Cine al Mejor actor",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2017,
-            "premio": "Premio del Cine Alemán a la mejor actuación de protagonista femenina",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Actor del año de Theater heute",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Eysoldt-Ring",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2020,
-            "premio": "Theaterpreis Berlin",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2020,
-            "premio": "Actor del año de Theater heute",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Premio de la Asociación de Críticos de Cine de Los Ángeles a la Mejor Actriz",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
-            "premio": "BAFTA a la mejor actriz",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
-            "premio": "BAFTA a la mejor actriz de reparto",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2026,
-            "premio": "Oso de Plata a la mejor interpretación femenina",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2006,
-            "premio": "Premio del Cine Europeo a la mejor actriz europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2016,
-            "premio": "Premio del Cine Europeo a la mejor actriz europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Premio del Cine Europeo a la mejor actriz europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Óscar a la mejor actriz",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2024,
-            "premio": "César a la mejor actriz",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q70003"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/5O4Dum1OuKI4RMB24xjACkL22iA.jpg",
-        "id": 169,
-        "nombre": "Hanns Zischler",
-        "papel": "Thomas Mann",
-        "premios": [
-          {
-            "anio": 2004,
-            "premio": "Friedrich-Baur-Preis",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2009,
-            "premio": "Premio Heinrich Mann",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2010,
-            "premio": "Deutscher Hörbuchpreis",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2011,
-            "premio": "Cruz de la Orden del Mérito de la República Federal de Alemania",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2013,
-            "premio": "Preis der Literaturhäuser",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2016,
-            "premio": "Premio Orador Cicerón",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2022,
-            "premio": "Premi de la Friedlieb Ferdinand Runge",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2022,
-            "premio": "August-Graf-von-Platen-Preis",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q67881"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/tZfdH3EXLr5OmXBtxV1zT8eYbpT.jpg",
-        "id": 6091,
-        "nombre": "August Diehl",
-        "papel": "Klaus Mann",
-        "premios": [
-          {
-            "anio": null,
-            "premio": "Premio Nestroy",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2020,
-            "premio": "Oso de Berlín",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2010,
-            "premio": "Premio del Sindicato de Actores al mejor reparto",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q62557"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/AeJzif36VlCz1QqpMhKWnlCugXf.jpg",
-        "id": 72857,
-        "nombre": "Anna Madeley",
-        "papel": "Betty Knox",
-        "premios": [],
-        "wikidata": "Q4767265"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/dV5Sdfa7ED8gkbof8pWuBfPR7lo.jpg",
-        "id": 6086,
-        "nombre": "Devid Striesow",
-        "papel": "Johannes R. Becher"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/wRMjAjsSwFk1HDOFNvH2r2nL9mO.jpg",
-        "id": 1242987,
-        "nombre": "David Menkin",
-        "papel": "Arthur Quint"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/b5ViVvTgKtJXd2z5zPRPRTfYrOF.jpg",
-        "id": 1335455,
-        "nombre": "Joachim Meyerhoff",
-        "papel": "Gustaf Gründgens"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/eqMYiGPl2te8OnMNOdxyQKa3zMS.jpg",
-        "id": 1597840,
-        "nombre": "Enno Trebs",
-        "papel": "Wieland Wagner"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/skAPMfC60KHM17oDlcyq2RhuTuf.jpg",
-        "id": 105775,
-        "nombre": "Theo Trebs",
-        "papel": "Wolfgang Wagner"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/9CIngBaUFjdkn1JfMAavMyOno9X.jpg",
-        "id": 27627,
-        "nombre": "Waldemar Kobus",
-        "papel": "Mayor of Frankfurt"
-      }
-    ],
-    "sinopsis": {
-      "ca": "Fatherland se centra en la relació entre l’escriptor i guanyador del Premi Nobel Thomas Mann (Hanns Zischler) i la seva filla Erika Mann (Sandra Huller), actriu, escriptora i pilot de ral·lis. L’estiu del 1949, en plena Guerra Freda, pare i filla emprenen un viatge emocional i ple de reptes en un Buick negre a través d’una Alemanya en ruïnes, des de Frankfurt, sota el domini dels Estats Units, fins a Weimar, controlada per la Unió Soviètica. Després de setze anys d’exili als Estats Units, Thomas Mann haurà d’enfrontar-se no només a una pàtria dividida, sinó també a una profunda fractura dins la seva pròpia família. En començar la pel·lícula, gairebé a tall de pròleg essencial, hi ha una seqüència centrada en Klaus Mann (August Diehl), fill de Thomas i germà de Sandra: ell és a, Canes, mig nu, al costat d'un llit que ha compartit amb un amant i parla per telèfon amb la Sandra...",
-      "en": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-      "es": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría."
-    },
-    "titulo": "Ojczyzna",
-    "titulo_original": "Ojczyzna",
-    "tmdb": 1437696,
-    "trailer": "52zHLYf25M0"
   },
   "tmdb-1447088": {
     "agenda": "open_data_bcn:99400766270",
@@ -7794,6 +7542,465 @@
     "titulo_original": "Canaletto & the Art of Venice",
     "tmdb": 470671,
     "trailer": "leMvPFVlb0c"
+  },
+  "tmdb-5961": {
+    "anio": 1982,
+    "caducado": "2026-12-01",
+    "cartel": "https://image.tmdb.org/t/p/w500/heSihYfiOqSNeWcuCRP2GoApZJO.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/nkmOaXNRoioViN9OQf2n9Iu6akA.jpg",
+        "id": 6648,
+        "nombre": "Ingmar Bergman",
+        "premios": [
+          {
+            "anio": 1958,
+            "premio": "Oso de oro",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1965,
+            "premio": "Premio Erasmus",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1970,
+            "premio": "Premio en memoria de Irving Thalberg",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1976,
+            "premio": "Premio Goethe",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1984,
+            "premio": "Premios César",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1988,
+            "premio": "BAFTA Academy Fellowship Award",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1988,
+            "premio": "Premi del Cinema Europeu a la trajectòria",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1991,
+            "premio": "Praemium Imperiale",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Federación Internacional de la Prensa Cinematográfica",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio Sonning",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Miembro de la Academia Estadounidense de las Artes y las Ciencias",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1964,
+            "premio": "Guldbagge a la millor direcció",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1992,
+            "premio": "Guldbagge al millor guió",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1983,
+            "premio": "Guldbagge a la millor direcció",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Doctorado honoris causa por la Universidad de Lille 3",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1958,
+            "premio": "Premio del Festival de Cannes al mejor director",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "David di Donatello al millor guió estranger",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "David de Donatello al mejor director extranjero",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1986,
+            "premio": "Doctor honoris causa de la Universidad de París-Sorbonne",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1974,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1977,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1984,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1960,
+            "premio": "Óscar al mejor guion original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1963,
+            "premio": "Óscar al mejor guion original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1974,
+            "premio": "Óscar al mejor guion original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1979,
+            "premio": "Óscar al mejor guion original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1984,
+            "premio": "Óscar al mejor guion original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1974,
+            "premio": "Óscar a la mejor película",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1976,
+            "premio": "César a la mejor película extranjera",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q7546"
+      }
+    ],
+    "duracion": 189,
+    "edad": "12",
+    "estreno": "1982-12-17",
+    "fondo": "https://image.tmdb.org/t/p/w1280/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
+    "generos": [
+      "Fantasía",
+      "Drama",
+      "Misterio"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/nkmOaXNRoioViN9OQf2n9Iu6akA.jpg",
+        "id": 6648,
+        "nombre": "Ingmar Bergman"
+      }
+    ],
+    "id": "tmdb-5961",
+    "idioma_original": "sv",
+    "imdb": "tt0083922",
+    "lema": "Un Film de Ingmar Bergman",
+    "nota": 7.8,
+    "paises": [
+      "SE",
+      "FR",
+      "DE"
+    ],
+    "premios": [
+      {
+        "anio": null,
+        "premio": "César a la mejor película extranjera",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar a la mejor fotografía",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar al mejor diseño de vestuario",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar al mejor diseño de producción",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar a la mejor película de habla no inglesa",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Guldbagge a la millor pel·lícula",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "BAFTA a la mejor fotografía",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "David de Donatello a la mejor película extranjera",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "David de Donatello al mejor director extranjero",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Globo de Oro a la mejor película en lengua no inglesa",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Guldbagge a la millor direcció",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 1983,
+        "premio": "Guldbagge al millor actor protagonista",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Premio de la Asociación de Críticos de Cine de Los Ángeles a la mejor película extranjera",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Premi de l'Associació de Crítics de Cinema de Los Angeles a la millor fotografia",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "National Board of Review Award a la millor pel·lícula en llengua estrangera",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Premio del Círculo de Críticos de Cine de Nueva York a la mejor película extranjera",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "New York Film Critics Circle Award a la millor direcció",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Premi Greta",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar al mejor director",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar a la mejor fotografía",
+        "tipo": "nominado"
+      },
+      {
+        "anio": null,
+        "premio": "Óscar al mejor guion original",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar al mejor diseño de vestuario",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar al mejor diseño de producción",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Óscar a la mejor película de habla no inglesa",
+        "tipo": "nominado"
+      },
+      {
+        "anio": null,
+        "premio": "Guldbagge a la millor pel·lícula",
+        "tipo": "nominado"
+      },
+      {
+        "anio": null,
+        "premio": "BAFTA a la mejor película de habla no inglesa",
+        "tipo": "nominado"
+      },
+      {
+        "anio": null,
+        "premio": "BAFTA a la mejor fotografía",
+        "tipo": "nominado"
+      },
+      {
+        "anio": null,
+        "premio": "BAFTA al mejor diseño de vestuario",
+        "tipo": "nominado"
+      },
+      {
+        "anio": null,
+        "premio": "Premio del Sindicato de Directores a la mejor dirección",
+        "tipo": "nominado"
+      },
+      {
+        "anio": null,
+        "premio": "Globo de Oro al mejor director",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1984,
+        "premio": "Candidata internacional als Premis Oscar",
+        "tipo": "nominado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/nbe5bEuz4cJHmDbp0X98UxvFfqS.jpg",
+        "id": 46865,
+        "nombre": "Pernilla Allwin",
+        "papel": "Fanny Ekdahl",
+        "premios": [],
+        "wikidata": "Q4935163"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/qWotNaGSuzwYMh1Bp7BBGxA7lnV.jpg",
+        "id": 46864,
+        "nombre": "Bertil Guve",
+        "papel": "Alexander Ekdahl",
+        "premios": [],
+        "wikidata": "Q5778766"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/w1x4KhyWndGgZYw772algFd1JBC.jpg",
+        "id": 46867,
+        "nombre": "Jan Malmsjö",
+        "papel": "Bishop Edvard Vergérus",
+        "premios": [
+          {
+            "anio": 1986,
+            "premio": "Medalla de Letras y Arte de Suecia",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio O’Neill",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Illis quorum",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medal of S:t Erik",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Thaliapriset",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1992,
+            "premio": "Premio de Teatro de la Academia Sueca",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1989,
+            "premio": "Lisebergsapplåden",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q728985"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6CILCzlzTJKjKlvqqvLqyOatvxb.jpg",
+        "id": 46866,
+        "nombre": "Ewa Fröling",
+        "papel": "Emilie Ekdahl",
+        "premios": [],
+        "wikidata": "Q458752"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/4kZzWGj7avObRin7drWAiE0AnQ9.jpg",
+        "id": 46868,
+        "nombre": "Gunn Wållgren",
+        "papel": "Helena Ekdahl"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/vTSfBV4IY1DozY70l3M3oy5K6sH.jpg",
+        "id": 3853,
+        "nombre": "Börje Ahlstedt",
+        "papel": "Carl Ekdahl"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/nbfWVE92DyRi2b0iqgKwNQcO8Jc.jpg",
+        "id": 201337,
+        "nombre": "Anna Bergman",
+        "papel": "Hanna Schwartz"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mmEjKI41WmeSUaIEJvsBjt8jJZv.jpg",
+        "id": 231927,
+        "nombre": "Kristina Adolphson",
+        "papel": "Siri"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dopG1nAzyT23DMAPyPoUuwbZs4a.jpg",
+        "id": 38127,
+        "nombre": "Erland Josephson",
+        "papel": "Isak Jacobi"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tOKkKjGNJpvMtQ6XNoKASREMNDa.jpg",
+        "id": 93138,
+        "nombre": "Mats Bergman",
+        "papel": "Aron Retzinsky"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Fanny i Alexander són dos germans que pertanyen a la pintoresca família Ekdahl, a principis de segle XX. Els seus pares, l'Oscar i l'Emilie, són el director i l'actriu principal de la companyia local de teatre, respectivament. Després de la sobtada mort d'Oscar, Emilie es torna a casar amb un predicador autoritari que els obliga a mantenir una vida ascètica. \"Fanny i Alexander\" va ser acaronada per la crítica i va aconseguir quatre Oscars en l'edició de 1984: direcció artística, fotografia, vestuari i pel·lícula de parla no anglesa.",
+      "en": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
+      "es": "Fanny y Alexander son dos hermanos que pertenecen a la pintoresca familia Ekdahl, a principios de siglo XX. Sus padres, Oscar y Emilie, son el director y la actriz principal de la compañía local de teatro, respectivamente. Tras la repentina muerte de Oscar, Emilie se vuelve a casar con un predicador autoritario que les obliga a mantener una vida ascética. \"Fanny y Alexander\" fue mimada por la crítica y consiguió cuatro Oscars en la edición de 1984: dirección artística, fotografía, vestuario y película de habla no inglesa."
+    },
+    "titulo": "Fanny y Alexander",
+    "titulo_ca": "Fanny i Alexander",
+    "titulo_original": "Fanny och Alexander",
+    "tmdb": 5961,
+    "trailer": "UCXoXFdNa1o"
   },
   "tmdb-748681": {
     "anio": 2026,

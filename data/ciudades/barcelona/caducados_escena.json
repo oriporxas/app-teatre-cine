@@ -119,6 +119,43 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400557740": {
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-19",
+    "descripcion": {
+      "ca": "Inclús, Festival Internacional de Cinema i Discapacitat de Barcelona, aposta pel cinema com a eina de transformació social, capaç de visibilitzar la realitat de les persones amb diversitat funcional des de múltiples prismes. Promou obres que ofereixen una representació autèntica, diversa i allunyada d'estereotips, generant reflexió i diàleg. Totes les sessions del festival són accessibles, amb audiodescripció i subtitulació, reafirmant el compromís amb una cultura inclusiva i participativa. Inclús defensa la necessitat de construir una cultura feta per tothom i per a tothom. Perquè allò que no es veu, no existeix. Consulteu programació en aquest enllaç.",
+      "es": "Inclús, Festival Internacional de Cine y Discapacidad de Barcelona, apuesta por el cine como herramienta de transformación social, capaz de visibilizar la realidad de las personas con diversidad funcional desde múltiples prismas. Promueve obras que ofrecen una representación auténtica, diversa y alejada de estereotipos, generando reflexión y diálogo. Todas las sesiones del festival son accesibles, con audiodescripción y subtitulado, reafirmando el compromiso con una cultura inclusiva y participativa. Inclús defiende la necesidad de construir una cultura hecha por todos y para todos. Porque lo que no se ve, no existe. Consultad la programación en este enlace."
+    },
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/xiv-festival-internacional-de-cinema-i-discapacitat-de-barcelona-inclus_99400557740.html",
+    "funciones": [
+      [
+        "2026-12-01"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400557740",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/images.760x428.6189590c.jpg",
+    "nombre": "XIV Festival Internacional de Cinema i Discapacitat de Barcelona \"Inclús",
+    "sala_interior": "Cinemes Girona",
+    "subtipo": "festival",
+    "temas": {
+      "ca": [
+        "cinema i discapacitat",
+        "inclusió",
+        "diversitat funcional"
+      ],
+      "es": [
+        "cine y discapacidad",
+        "inclusión",
+        "diversidad funcional"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400640061": {
     "caducado": "2026-11-22",
     "compra": "https://entradas.codetickets.com/entradas/l-alternativa",
@@ -389,6 +426,58 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400680624": {
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-12-01",
+    "direccion": "Carrer de València 302",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-01",
+        "19:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400680624",
+    "idioma_textos": "ca",
+    "lat": 41.394518975814755,
+    "lon": 2.165900883899018,
+    "nombre": "Grans noms del cinema espanyol",
+    "precio_max": 87.49,
+    "precio_min": 87.49,
+    "sala": "Centre Cultural La Casa Elizalde",
+    "sala_id": "barcelona:via350308-302",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
+  "open_data_bcn:99400680697": {
+    "barrio": "la Nova Esquerra de l'Eixample",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-12-01",
+    "direccion": "Gran Via de les Corts Catalanes 491",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-01",
+        "17:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400680697",
+    "idioma_textos": "ca",
+    "lat": 41.3808491471351,
+    "lon": 2.1564074948215346,
+    "nombre": "Grans directors del cinema Nord-Americà",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cívic Casa Golferichs",
+    "sala_id": "barcelona:via169409-491",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400684767": {
     "barrio": "el Besòs i el Maresme",
     "caducado": "2026-11-30",
@@ -536,6 +625,37 @@
         "tradiciones"
       ]
     },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400688059": {
+    "barrio": "la Barceloneta",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tallerista: Glòria Sirvent.",
+      "es": "Tallerista: Glòria Sirvent."
+    },
+    "direccion": "Carrer de la Conreria 1",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-impro-teatre_99400688059.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400688059",
+    "idioma_textos": "ca",
+    "lat": 41.38026816937647,
+    "lon": 2.192288054869178,
+    "nombre": "Impro teatre",
+    "precio_max": 70.6,
+    "precio_min": 70.6,
+    "sala": "Centre Cívic Barceloneta",
+    "sala_id": "barcelona:via88908-1",
+    "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -769,6 +889,32 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400705884": {
+    "barrio": "el Camp de l'Arpa del Clot",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-12-01",
+    "direccion": "Plaça de Carme Montoriol 10",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-01",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400705884",
+    "idioma_textos": "ca",
+    "lat": 41.41285324745109,
+    "lon": 2.184534069989409,
+    "nombre": "1, 2 , 3 Impro!",
+    "precio_max": 81.68,
+    "precio_min": 81.68,
+    "sala": "Casal de Barri Comunitari Espai Antoni Miró Peris",
+    "sala_id": "barcelona:via701506-10",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400711536": {
     "barrio": "Canyelles",
     "caducado": "2026-11-25",
@@ -866,6 +1012,37 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400715150": {
+    "barrio": "el Carmel",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de David Casas",
+      "es": "A cargo de David Casas"
+    },
+    "direccion": "Carrer del Santuari 27",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-interpretacio-i-impro_99400715150.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400715150",
+    "idioma_textos": "ca",
+    "lat": 41.42026751883118,
+    "lon": 2.1511765613690907,
+    "nombre": "Teatre: Interpretació i Impro!",
+    "precio_max": 80.83,
+    "precio_min": 80.83,
+    "sala": "Centre Cívic El Carmel",
+    "sala_id": "barcelona:via320307-27",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400717428": {
     "barrio": "el Parc i la Llacuna del Poblenou",
     "caducado": "2026-11-27",
@@ -898,6 +1075,49 @@
     "sala": "Centre Cívic Parc Sandaru",
     "sala_id": "barcelona:via50803-21",
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400718093": {
+    "barrio": "Sants",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Taller de teatre centrat en el treball de textos i escenes teatrals. A través d'exercicis de veu, cos i tècnica actoral, explorarem la construcció del personatge, les accions físiques i la veritat escènica, aprofundint en les eines bàsiques de l'actor. Professor: Diego (Tot Arts Teatre",
+      "es": "Taller de teatro centrado en el trabajo de textos y escenas teatrales. A través de ejercicios de voz, cuerpo y técnica actoral, exploraremos la construcción del personaje, las acciones físicas y la verdad escénica, profundizando en las herramientas básicas del actor. Profesor: Diego (Tot Arts Teatre"
+    },
+    "direccion": "Carrer de Sants 79",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-i-text-nou_99400718093.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "11:00"
+      ],
+      [
+        "2026-12-01",
+        "12:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400718093",
+    "idioma_textos": "ca",
+    "lat": 41.375272523368885,
+    "lon": 2.1368778656415803,
+    "nombre": "Teatre i text",
+    "precio_max": 88.38,
+    "precio_min": 88.38,
+    "sala": "Centre Cívic Cotxeres de Sants",
+    "sala_id": "barcelona:via312400-79",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "tècnica actoral"
+      ],
+      "es": [
+        "técnica actoral"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400720613": {
@@ -996,6 +1216,39 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400724840": {
+    "barrio": "la Trinitat Vella",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tallerista: Rosalía Ros Donem inici a un espai d'expressió artística per a infants a través del teatre i de les tècniques del clown. Un taller escènic pels més petits. Adreçat a infants de 6 a 8 anys (1r, 2n i 3r de Primària).",
+      "es": "Tallerista: Rosalía Ros. Damos inicio a un espacio de expresión artística para niños a través del teatro y de las técnicas del clown. Un taller escénico para los más pequeños. Dirigido a niños de 6 a 8 años (1.º, 2.º y 3.º de Primaria)."
+    },
+    "direccion": "Carrer de la Foradada 36",
+    "disciplina": "clown",
+    "edad_max": 8,
+    "edad_min": 6,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-infantil-teatre-clown_99400724840.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "17:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400724840",
+    "idioma_textos": "ca",
+    "lat": 41.45161792860212,
+    "lon": 2.191188136259515,
+    "nombre": "Teatre clown",
+    "publico": "infantil",
+    "sala": "Centre Cívic Trinitat Vella",
+    "sala_id": "barcelona:via131100-36",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400725211": {
     "barrio": "el Bon Pastor",
     "caducado": "2026-11-27",
@@ -1079,6 +1332,47 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400727450": {
+    "barrio": "el Raval",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Un cicle dedicat a l'audiovisual artístic, experimental i d'assaig de petit format. Programació 29 de setembre de 2026 - FLUX SUMMA: Ferran Fages . Projecció i col·loqui amb Ferran Fages. 6 d'octubre de 2026 - Mesurem la mida . Projecció. 13 d'octubre de 2026 - estómago que digiere. Projecció de Watch My Shrink, de Florencia Aliberti, i conversa amb Lucrecia Masson Córdoba i blanca arias. 20 d'octubre de 2026 - Codi Font Audiovisual: Cinema Indígena. Projecció fragmentada de Cinema Indígena amb Maria Ignacia Ibarra. 3 de novembre de 2026 - Luz ígnea. Projecció i col·loqui amb Catalina Giordano. 10 de novembre de 2026 - Biodiversitat i cinema al Líban: Projecció de Mānthöûr Bayrūt. Amb Farah F. Naboulsi. 17 de novembre de 2026 - piel que toca. Projecció de Fils d'oblit (Francesca Llopis, 2011) i col·loqui amb la participació de blanca arias 24 de novembre de 2026 - Estampa.",
+      "es": "Un ciclo dedicado al audiovisual artístico, experimental y de ensayo de pequeño formato. Programación 29 de septiembre de 2026 - FLUX SUMMA: Ferran Fages . Proyección y coloquio con Ferran Fages. 6 de octubre de 2026 - Mesurem la mida . Proyección. 13 de octubre de 2026 - estómago que digiere. Proyección de Watch My Shrink, de Florencia Aliberti, y conversación con Lucrecia Masson Córdoba y blanca arias. 20 de octubre de 2026 - Codi Font Audiovisual: Cinema Indígena. Proyección fragmentada de Cinema Indígena con Maria Ignacia Ibarra. 3 de noviembre de 2026 - Luz ígnea. Proyección y coloquio con Catalina Giordano. 10 de noviembre de 2026 - Biodiversidad y cine en el Líbano: Proyección de Mānthöûr Bayrūt. Con Farah F. Naboulsi. 17 de noviembre de 2026 - piel que toca. Proyección de Fils d'oblit (Francesca Llopis, 2011) y coloquio con la participación de blanca arias 24 de noviembre de 2026 - Estampa."
+    },
+    "direccion": "Carrer la Rambla 7",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/cicle-dimarts-de-video_99400727450.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400727450",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/DimartsVideo_web.760x428.59ec373c.jpg",
+    "lat": 41.37725882473504,
+    "lon": 2.175614994736913,
+    "nombre": "Dimarts de vídeo",
+    "sala": "Centre d'Arts Santa Mònica",
+    "sala_id": "barcelona:via34308-7",
+    "subtipo": "festival",
+    "temas": {
+      "ca": [
+        "audiovisual experimental",
+        "cinema indígena"
+      ],
+      "es": [
+        "audiovisual experimental",
+        "cine indígena"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400728391": {
@@ -1369,6 +1663,69 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400733126": {
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Amb Ani Saghatelyan",
+      "es": "Con Ani Saghatelyan"
+    },
+    "direccion": "C Viladomat 2",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-improvisacio-teatral_99400733126.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400733126",
+    "idioma_textos": "ca",
+    "lat": 41.375597046640145,
+    "lon": 2.1629492741123486,
+    "nombre": "Improvisació teatral",
+    "precio_max": 78.73,
+    "precio_min": 78.73,
+    "sala": "Centre Cívic Cotxeres Borrell",
+    "sala_id": "barcelona:via361406-2",
+    "sala_interior": "Espai Escènic Tísner",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400733128": {
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Amb Ani Saghatelyan",
+      "es": "Con Ani Saghatelyan"
+    },
+    "direccion": "Carrer de Viladomat 2",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-interpretacio-teatral_99400733128.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "18:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400733128",
+    "idioma_textos": "ca",
+    "lat": 41.37557224589931,
+    "lon": 2.1629307624189775,
+    "nombre": "Interpretació teatral",
+    "precio_max": 78.73,
+    "precio_min": 78.73,
+    "sala": "Centre Cívic Cotxeres Borrell",
+    "sala_id": "barcelona:via361406-2",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400733757": {
     "barrio": "la Vall d'Hebron",
     "caducado": "2026-11-25",
@@ -1436,6 +1793,32 @@
     },
     "tipo": "teatro",
     "traducido": "es"
+  },
+  "open_data_bcn:99400739259": {
+    "barrio": "la Marina de Port",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "direccion": "Plaça de l'Orgull 1",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-teatre-per-a-tothom_99400739259.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400739259",
+    "idioma_textos": "ca",
+    "lat": 41.36081551879032,
+    "lon": 2.137936590838529,
+    "nombre": "Teatre per a tothom",
+    "precio_max": 84.72,
+    "precio_min": 84.72,
+    "sala": "Centre Cívic la Marina – Pepita Casanellas",
+    "sala_id": "barcelona:via701960-1",
+    "subtipo": "formación",
+    "tipo": "eventos"
   },
   "open_data_bcn:99400739616": {
     "barrio": "Sant Andreu",
@@ -1918,6 +2301,38 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400748744": {
+    "barrio": "el Congrés i els Indians",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tombarelles, malabars, equilibris i acrobàcies. Si vols tenir el primer contacte amb aeris, vine a descobrir el circ en primera persona! Infants de 4rt a 6è de primària A càrrec de: Axel Gil",
+      "es": "Volteretas, malabares, equilibrios y acrobacias. Si quieres tener el primer contacto con lo aéreo, ven a descubrir el circo en primera persona! Niños de 4.º a 6.º de primaria. A cargo de: Axel Gil"
+    },
+    "direccion": "Carrer de Felip II 222",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-circ-junior_99400748744.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "17:20"
+      ]
+    ],
+    "id": "open_data_bcn:99400748744",
+    "idioma_textos": "ca",
+    "lat": 41.42755131086321,
+    "lon": 2.1784411209301746,
+    "nombre": "Circ junior",
+    "precio_max": 36.46,
+    "precio_min": 36.46,
+    "publico": "infantil",
+    "sala": "Centre Cívic Can Clariana Cultural",
+    "sala_id": "barcelona:via121402-222",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400749683": {
     "barrio": "Sarrià",
     "caducado": "2026-11-30",
@@ -2348,6 +2763,54 @@
     "subtipo": "convocatoria",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400760337": {
+    "artista": "Roger Pelàez & Vidal Soler",
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-01",
+    "compra": "https://www.anticteatre.com/events/event/roger-pelaez-ejaculant-diarrea-2025-2026",
+    "compra_sala": "http://www.anticteatre.com",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "Es tracta d'un espectacle en el que una sola veu s'estrafà, s'abonyega, s'aporrina i es com si estigués sota els efectes psicotròpics dels aliments macrobiòtics cap a límits estramb­òtics. Una història sobre temps i llocs en el que s'intenta és transcendir als temps i a l'espai sense, evidentment aconseguir-ho. Fins on nosaltres sabem. Una hora de cabaret inexistencialista on l'únic argument és el fracàs i l'esgotament del públic. Acompanyat pels paisatges sonors d'en Vidal Soler i, de nou, amb producció de Cristina Rigau, Roger Pelàez s'endinsa cap a l'exterior, penetrant les afores de si mateix i fa una tombarella mortal que sol acabar amb el seu cap entaforat dins del seu propi cul. Sí, també és un espectacle de contorsionisme. Sí, hi ha molta vivència i molta intel·ligència viatjada en Roger Pelàez Realment, és un xou en el que, per no haver-hi de res, hi ha una mica de tot.",
+      "es": "Se trata de un espectáculo en el que una sola voz se estrafalla, se machaca, se aporrea y está como si estuviera bajo los efectos psicotrópicos de los alimentos macrobióticos hacia límites extravagantes. Una historia sobre tiempos y lugares en los que se intenta trascender el tiempo y el espacio sin, evidentemente, conseguirlo. Hasta donde nosotros sabemos. Una hora de cabaret inexistencialista donde el único argumento es el fracaso y el agotamiento del público. Acompañado por los paisajes sonoros de Vidal Soler y, de nuevo, con producción de Cristina Rigau, Roger Pelàez se adentra hacia el exterior, penetrando las afueras de sí mismo y da una voltereta mortal que suele acabar con su cabeza metida dentro de su propio culo. Sí, también es un espectáculo de contorsionismo. Sí, hay mucha vivencia y mucha inteligencia viajada en Roger Pelàez. Realmente, es un show en el que, por no haber nada, hay un poco de todo."
+    },
+    "direccion": "C Verdaguer i Callís 12",
+    "duracion": 60,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Roger Pelàez & Vidal Soler"
+      ]
+    ],
+    "ficha_fuente": "https://www.anticteatre.com/events/event/roger-pelaez-ejaculant-diarrea-2025-2026",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-palles-gratis-a-carrec-de-roger-pelaez-vidal-soler_99400760337.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "20:00"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "cabaret"
+    ],
+    "id": "open_data_bcn:99400760337",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura3.760x428.375c4fdd.jpg",
+    "lat": 41.38716868861964,
+    "lon": 2.1759098220293027,
+    "nombre": "Palles gratis!",
+    "pagina_obra": "https://www.anticteatre.com/events/event/roger-pelaez-ejaculant-diarrea-2025-2026",
+    "precio_max": 10.0,
+    "precio_min": 8.5,
+    "sala": "Antic Teatre - Espai de Creació",
+    "sala_id": "barcelona:via249905-12",
+    "sala_interior": "Teatre",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400761327": {
     "barrio": "el Putxet i el Farró",
     "caducado": "2026-11-27",
@@ -2425,6 +2888,31 @@
     "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
+  },
+  "open_data_bcn:99400762135": {
+    "barrio": "la Font de la Guatlla",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-12-01",
+    "direccion": "Carrer del Rabí Rubèn 22",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda d'actes i activitats",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
+    "funciones": [
+      [
+        "2026-12-01",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400762135",
+    "idioma_textos": "ca",
+    "lat": 41.370587440986846,
+    "lon": 2.147525318360155,
+    "nombre": "Xerrada \" Dones que escriuen, dones que filmen",
+    "sala": "Centre Cívic Font de la Guatlla",
+    "sala_id": "barcelona:via273309-22",
+    "subtipo": "conferencia o coloquio",
+    "tipo": "eventos"
   },
   "open_data_bcn:99400762210": {
     "barrio": "el Congrés i els Indians",
@@ -2639,6 +3127,31 @@
     },
     "tipo": "teatro",
     "traducido": "es"
+  },
+  "open_data_bcn:99400764417": {
+    "barrio": "Vallcarca i els Penitents",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-12-01",
+    "direccion": "Plaça de Lesseps 20",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda d'actes i activitats",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
+    "funciones": [
+      [
+        "2026-12-01",
+        "18:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400764417",
+    "idioma_textos": "ca",
+    "lat": 41.407490969397124,
+    "lon": 2.149775202551298,
+    "nombre": "L'origen de les noves varietats de rosa: una història inacabada",
+    "sala": "Biblioteca Jaume Fuster",
+    "sala_id": "barcelona:via123408-20",
+    "subtipo": "conferencia o coloquio",
+    "tipo": "eventos"
   },
   "open_data_bcn:99400765786": {
     "barrio": "Vilapicina i la Torre Llobeta",
@@ -3076,6 +3589,50 @@
     "sala": "Societat Cultural i Esportiva La Lira",
     "sala_id": "barcelona:via91403-15",
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400769378": {
+    "barrio": "Sant Martí de Provençals",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Impartit per: Abril Pérez Mitchell Per a joves d'entre 16 i 22 anys A través d'exercicis d'interpretació, improvisació, expressió corporal i treball de veu, explorarem diferents eines teatrals per desenvolupar la confiança, la comunicació i la capacitat de treballar en equip. No cal tenir experiència prèvia. Aquest taller s'impartirà a l'Auditori Sant Martí.",
+      "es": "Impartido por: Abril Pérez Mitchell Para jóvenes de entre 16 y 22 años. A través de ejercicios de interpretación, improvisación, expresión corporal y trabajo de voz, exploraremos diferentes herramientas teatrales para desarrollar la confianza, la comunicación y la capacidad de trabajar en equipo. No hace falta tener experiencia previa. Este taller se impartirá en el Auditori Sant Martí."
+    },
+    "direccion": "Pl Angeleta Ferrer 2",
+    "disciplina": "teatro",
+    "edad_max": 22,
+    "edad_min": 16,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/laboratori-teatral-per-a-joves_99400769378.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400769378",
+    "idioma_textos": "ca",
+    "lat": 41.41623528911216,
+    "lon": 2.199134846582819,
+    "nombre": "Laboratori teatral per a joves",
+    "precio_max": 49.19,
+    "precio_min": 49.19,
+    "publico": "juvenil y adultos",
+    "sala": "Auditori Sant Martí",
+    "sala_id": "barcelona:via279509-2",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "confiança i comunicació",
+        "treball en equip"
+      ],
+      "es": [
+        "confianza y comunicación",
+        "trabajo en equipo"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400769636": {
@@ -3961,6 +4518,60 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400776441": {
+    "barrio": "Sants",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-12-01",
+    "direccion": "Carrer de Cros 6",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-01",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400776441",
+    "idioma_textos": "ca",
+    "lat": 41.37470597248805,
+    "lon": 2.1379430340161627,
+    "nivel": "intermedio",
+    "nombre": "Teatre adults",
+    "precio_max": 88.38,
+    "precio_min": 88.38,
+    "publico": "adultos",
+    "sala_id": "barcelona:via94401-6",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
+  "open_data_bcn:99400776443": {
+    "barrio": "Sants",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-12-01",
+    "direccion": "Carrer de Cros 6",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-01",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400776443",
+    "idioma_textos": "ca",
+    "lat": 41.37470597248805,
+    "lon": 2.1379430340161627,
+    "nivel": "avanzado",
+    "nombre": "Teatre adults",
+    "precio_max": 88.38,
+    "precio_min": 88.38,
+    "publico": "adultos",
+    "sala_id": "barcelona:via94401-6",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400776977": {
     "artista": "Isabel Rey",
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
@@ -4318,6 +4929,48 @@
       "es": [
         "confianza",
         "autoestima"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400782596": {
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-01",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Amb Irene Buesa A les sessions dels tallers familiars cada nadó o infant ha de venir acompanyat d'una sola persona adulta. Per a infants de 4 a 6 anys",
+      "es": "Con Irene Buesa. En las sesiones de los talleres familiares cada bebé o infante debe venir acompañado de una sola persona adulta. Para niños de 4 a 6 años"
+    },
+    "direccion": "Carrer de Viladomat 2",
+    "disciplina": "teatro",
+    "edad_max": 6,
+    "edad_min": 4,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-familiar-jocs-teatrals-en-familia-n_99400782596.html",
+    "funciones": [
+      [
+        "2026-12-01",
+        "17:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400782596",
+    "idioma_textos": "ca",
+    "lat": 41.37557224589931,
+    "lon": 2.1629307624189775,
+    "nombre": "Jocs teatrals en família",
+    "precio_max": 52.49,
+    "precio_min": 52.49,
+    "publico": "infantil",
+    "sala": "Centre Cívic Cotxeres Borrell",
+    "sala_id": "barcelona:via361406-2",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "família"
+      ],
+      "es": [
+        "familia"
       ]
     },
     "tipo": "eventos",
