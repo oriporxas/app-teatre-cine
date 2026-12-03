@@ -64,6 +64,47 @@
     "subtipo": "festival",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400549337": {
+    "barrio": "el Congrés i els Indians",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Entrena les teves capacitats creatives a través de l'espontaneïtat, la imaginació, el cos i la sensibilitat. Diversió i teatre tot en un! A càrrec de: Maria Voronkova",
+      "es": "Entrena tus capacidades creativas a través de la espontaneidad, la imaginación, el cuerpo y la sensibilidad. ¡Diversión y teatro todo en uno! A cargo de: Maria Voronkova"
+    },
+    "direccion": "Carrer de Felip II 222",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-improvisacio-teatral_99400549337.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "18:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400549337",
+    "idioma_textos": "ca",
+    "lat": 41.42755131086321,
+    "lon": 2.1784411209301746,
+    "nombre": "Improvisació teatral",
+    "precio_max": 66.04,
+    "precio_min": 66.04,
+    "sala": "Centre Cívic Can Clariana Cultural",
+    "sala_id": "barcelona:via121402-222",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "improvisació",
+        "creativitat"
+      ],
+      "es": [
+        "improvisación",
+        "creatividad"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400550924": {
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
     "caducado": "2026-11-22",
@@ -656,6 +697,45 @@
     "sala": "Centre Cívic Barceloneta",
     "sala_id": "barcelona:via88908-1",
     "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400688511": {
+    "barrio": "Navas",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec d'Encarna Cervantes. Taller d'adults on aprendrem a llegir de forma expressiva i comprensiva, a tenir confiança, a millorar l'expressió oral i corporal a través del teatre.",
+      "es": "A cargo de Encarna Cervantes. Taller de adultos donde aprenderemos a leer de forma expresiva y comprensiva, a tener confianza y a mejorar la expresión oral y corporal a través del teatro."
+    },
+    "direccion": "Carrer de Las Navas de Tolosa 312",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-comenca-l-espectacle_99400688511.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "12:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400688511",
+    "idioma_textos": "ca",
+    "lat": 41.41693998158291,
+    "lon": 2.184931573020558,
+    "nombre": "Teatre: Comença l'espectacle",
+    "precio_max": 77.2,
+    "precio_min": 77.2,
+    "sala": "Centre Cívic Navas",
+    "sala_id": "barcelona:via226400-312",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "lectura expressiva"
+      ],
+      "es": [
+        "lectura expresiva"
+      ]
+    },
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -1862,6 +1942,65 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400739812": {
+    "artista": "Sala Flyhard",
+    "barrio": "el Parc i la Llacuna del Poblenou",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-11-27",
+    "descripcion": {
+      "ca": "\"Lorena Miguel és una exitosa mentora i influenciadora, que està a punt de penjar a les seves xarxes socials \"Avui canvia tot\", un discurs motivacional. Però just abans d'acabar-lo, algú truca al timbre de la seva consulta. És estrany, amb la tempesta que està caient. Tot i això, la Lorena obrirà la porta. Seran precisament aquesta tempesta, aquest timbre i la persona a qui la Lorena deixarà passar els que convertiran la seva frase típica, tòpica i arxirrepetida en una profecia inquietant: definitivament, avui canvia tot. Perquè la confusió no és el problema. És l'arma. Protagonitzada per Anna Tamayo i Roser Batalla, La confusió neix com a resposta des de l'art als discursos cada cop més presents que diuen solucionar els problemes de les ciutats, dels països i del món sencer si cal, amb la meticulosa i esforçada anihilació dels drets d'altres persones."
+    },
+    "direccion": "Carrer de Buenaventura Muñoz 21",
+    "edad_min": 14,
+    "equipo": [
+      [
+        "direcció",
+        "Jaume Viñas"
+      ],
+      [
+        "autoria",
+        "Sala Flyhard"
+      ],
+      [
+        "idea original",
+        "Cia. Cándida"
+      ],
+      [
+        "interpretació",
+        "Roser Batalla i Anna Tamayo"
+      ],
+      [
+        "ajudantia de direcció",
+        "Marta Figueras Alsius"
+      ],
+      [
+        "disseny d'escenografia",
+        "Guillem Martí"
+      ],
+      [
+        "disseny de vestuari: núria milà",
+        "Cia. Cándida / Sala Flyhard"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-de-text-la-confusio-de-sala-flyhard_99400739812.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400739812",
+    "idioma_textos": "ca",
+    "lat": 41.39174570900244,
+    "lon": 2.184766821590944,
+    "nombre": "La confusió",
+    "publico": "juvenil y adultos",
+    "sala": "Centre Cívic Parc Sandaru",
+    "sala_id": "barcelona:via50803-21",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400740067": {
     "barrio": "el Raval",
     "caducado": "2026-11-25",
@@ -2581,6 +2720,38 @@
     "sala_id": "barcelona:via16350-1",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400754272": {
+    "barrio": "el Congrés i els Indians",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tombarelles, malabars, equilibris i acrobàcies. Si vols tenir el primer contacte amb aeris, vine a descobrir el circ en primera persona! Per a infants de 1r a 3r de primària. A càrrec de: Axel Gil",
+      "es": "Volatines, malabares, equilibrios y acrobacias. Si quieres tener el primer contacto con los aéreos, ven a descubrir el circo en primera persona. Para niños de 1.º a 3.º de primaria. A cargo de: Axel Gil"
+    },
+    "direccion": "Carrer de Felip II 222",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-circ-infantil_99400754272.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "17:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400754272",
+    "idioma_textos": "ca",
+    "lat": 41.42755131086321,
+    "lon": 2.1784411209301746,
+    "nombre": "Circ infantil",
+    "precio_max": 36.46,
+    "precio_min": 36.46,
+    "publico": "infantil",
+    "sala": "Centre Cívic Can Clariana Cultural",
+    "sala_id": "barcelona:via121402-222",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400754317": {
     "barrio": "el Clot",
     "caducado": "2026-11-30",
@@ -2645,6 +2816,46 @@
     "sala_id": "barcelona:via202708-33",
     "sala_interior": "Les Corts",
     "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400754731": {
+    "barrio": "el Raval",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Una tria d'obres que ens permetran observar l'evolució de les figuracions de la vellesa, en tant forma d'alteritat, al llarg dels anys. Un espai per intercanviar opinions i lectures; una manera d'apropar-se al teatre des del text. Professor/a: Eva Saumell * Cal recollir l'exemplar al Centre abans de cada sessió per poder llegir-lo prèviament",
+      "es": "Una selección de obras que nos permitirán observar la evolución de las figuraciones de la vejez, como forma de alteridad, a lo largo de los años. Un espacio para intercambiar opiniones y lecturas; una manera de acercarse al teatro desde el texto. Profesor/a: Eva Saumell * Hay que recoger el ejemplar en el Centro antes de cada sesión para poder leerlo previamente"
+    },
+    "direccion": "Carrer Nou de la Rambla 43",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-llegir-teatre-de-la-vellesa_99400754731.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "17:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400754731",
+    "idioma_textos": "ca",
+    "lat": 41.37767838726746,
+    "lon": 2.172864399551599,
+    "nombre": "Llegir teatre... de la vellesa",
+    "sala": "Centre Cívic Drassanes",
+    "sala_id": "barcelona:via86902-43",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "vellesa",
+        "teatre i text"
+      ],
+      "es": [
+        "vejez",
+        "teatro y texto"
+      ]
+    },
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -3030,6 +3241,31 @@
     "nombre": "La nave del olvido",
     "sala": "Casal de Gent Gran Turó de la Peira",
     "sala_id": "barcelona:via103003-39",
+    "subtipo": "conferencia o coloquio",
+    "tipo": "eventos"
+  },
+  "open_data_bcn:99400762988": {
+    "barrio": "Can Peguera",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-12-02",
+    "direccion": "C Camós 3",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda d'actes i activitats",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
+    "funciones": [
+      [
+        "2026-12-02",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400762988",
+    "idioma_textos": "ca",
+    "lat": 41.434020875873884,
+    "lon": 2.1641930899305866,
+    "nombre": "El 47",
+    "sala": "Casal de Gent Gran Can Peguera",
+    "sala_id": "barcelona:via57100-3",
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
   },
@@ -3589,6 +3825,38 @@
     "sala": "Societat Cultural i Esportiva La Lira",
     "sala_id": "barcelona:via91403-15",
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400769078": {
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec d'Alba Teixidó.",
+      "es": "A cargo de Alba Teixidó."
+    },
+    "direccion": "C Viladomat 2",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-de-text-aprofundiment_99400769078.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "17:45"
+      ]
+    ],
+    "id": "open_data_bcn:99400769078",
+    "idioma_textos": "ca",
+    "lat": 41.375597046640145,
+    "lon": 2.1629492741123486,
+    "nombre": "Teatre de text, aprofundiment",
+    "precio_max": 78.73,
+    "precio_min": 78.73,
+    "sala": "Centre Cívic Cotxeres Borrell",
+    "sala_id": "barcelona:via361406-2",
+    "sala_interior": "Espai Escènic Tísner",
+    "subtipo": "formación",
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400769378": {
@@ -5488,6 +5756,53 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400784277": {
+    "artista": "Carme Portaceli",
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-02",
+    "compra": "https://www.teatrelliure.com/ca/entrades",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "El 2 de desembre de 1976 l'estrena de Camí de nit, 1854 inaugura el Teatre Lliure. Abans que comenci la funció, el públic es fon en un llarg aplaudiment. Aplaudeix alguna cosa que encara no és, que tot just està naixent. Aplaudeix una esperança. El 2 de desembre del 2026, amb l'ajuda de la directora Carme Portaceli, evocarem els records d'aquella nit.",
+      "es": "El 2 de diciembre de 1976 el estreno de Camí de nit, 1854 inaugura el Teatre Lliure. Antes de que empiece la función, el público se funde en un largo aplauso. Aplaude algo que todavía no es, que acaba de nacer. Aplaude una esperanza. El 2 de diciembre de 2026, con la ayuda de la directora Carme Portaceli, evocaremos los recuerdos de aquella noche."
+    },
+    "direccion": "Pg Santa Madrona 40",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-la-nit-que-vam-aplaudir-una-esperanca-de-carme-portaceli_99400784277.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "19:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400784277",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/3de05bf968369a913d9142b05804ad31_1200176.760x428.09c96ec1.jpg",
+    "lat": 41.370538264069474,
+    "lon": 2.157271883570921,
+    "nombre": "La nit que vam aplaudir una esperança",
+    "pagina_obra": "https://www.teatrelliure.com/ca/entrades",
+    "precio_max": 24.0,
+    "precio_min": 14.0,
+    "sala": "Teatre Lliure",
+    "sala_id": "barcelona:via316809-40",
+    "sala_interior": "Sala Fabià Puigserver",
+    "subtipo": "conferencia o coloquio",
+    "temas": {
+      "ca": [
+        "memòria",
+        "esperança"
+      ],
+      "es": [
+        "memoria",
+        "esperanza"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400784986": {
     "barrio": "la Vila de Gràcia",
     "caducado": "2026-11-29",
@@ -5852,6 +6167,32 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400785166": {
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-12-02",
+    "direccion": "Carrer de València 302",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-02",
+        "10:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400785166",
+    "idioma_textos": "ca",
+    "lat": 41.394518975814755,
+    "lon": 2.165900883899018,
+    "nombre": "La música al cinema. desgranant bandes sonores",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cultural La Casa Elizalde",
+    "sala_id": "barcelona:via350308-302",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400785277": {
     "barrio": "Porta",
     "caducado": "2026-11-27",
@@ -6090,6 +6431,73 @@
         "activismo feminista",
         "represión política",
         "violencia digital"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400785730": {
+    "barrio": "la Maternitat i Sant Ramon",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-12-02",
+    "direccion": "Carrer del Comandant Benítez 6",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-02",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400785730",
+    "idioma_textos": "ca",
+    "lat": 41.37933180540103,
+    "lon": 2.127776128826079,
+    "nombre": "Entre plans, taller de creació audiovisual",
+    "sala": "Centre Cívic Joan Oliver",
+    "sala_id": "barcelona:via84703-6",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
+  "open_data_bcn:99400785748": {
+    "barrio": "Sant Genís dels Agudells",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Aquest taller està dissenyat per a adults de totes les edats i nivells de condició física que desitgin explorar el món del circ. A través d'una combinació de tècniques circenses, expressió corporal i exercicis de confiança, els participants desenvoluparan habilitats físiques i creatives mentre es diverteixen i es desafien a si mateixos.",
+      "es": "Este taller está diseñado para adultos de todas las edades y niveles de condición física que deseen explorar el mundo del circo. A través de una combinación de técnicas circenses, expresión corporal y ejercicios de confianza, los participantes desarrollarán habilidades físicas y creativas mientras se divierten y se desafían a sí mismos."
+    },
+    "direccion": "Avinguda del Jordà 27",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-circ-per-a-tothom-nou_99400785748.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400785748",
+    "idioma_textos": "ca",
+    "lat": 41.42689816008589,
+    "lon": 2.1374633929572053,
+    "nombre": "Circ per a tothom!",
+    "precio_max": 40.41,
+    "precio_min": 40.41,
+    "publico": "adultos",
+    "sala": "Centre Cívic Casa Groga",
+    "sala_id": "barcelona:via168803-27",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "circ",
+        "expressió corporal"
+      ],
+      "es": [
+        "circo",
+        "expresión corporal"
       ]
     },
     "tipo": "eventos",
@@ -8020,6 +8428,62 @@
       "es": [
         "improvisación",
         "humor"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400788815": {
+    "artista": "Claudia Valdés",
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-02",
+    "compra": "https://cat.teatremuntaner.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "L'obra de teatre \"La meva Filla és Astronauta\" és un monòleg escrit i protagonitzat per Claudia Valdés, basat en el seu llibre homònim, que narra amb humor, emoció i honestedat la seva experiència personal en descobrir l'autisme de la seva filla. No és només la història d'una mare i la seva filla. És la història de tots els que, alguna vegada, hem hagut d'enfrontar-nos a l'inesperat i trobar força on crèiem que no n'hi havia. En aquest espectacle inspirat en el seu llibre, Claudia Valdés ens porta a un viatge profund i lluminós sobre amor, resiliència i esperança. Amb humor, emoció i veritats que toquen l'ànima, ens recorda que els límits poden trencar i que cada obstacle pot transformar en un impuls per a volar més alt. Una trobada per a riure, emocionar i sortir creient que, sense importar qui siguis o quina sigui la teva història, tots portem un astronauta dins.",
+      "es": "La obra de teatro \"La meva Filla és Astronauta\" es un monólogo escrito y protagonizado por Claudia Valdés, basado en su libro homónimo, que narra con humor, emoción y honestidad su experiencia personal al descubrir el autismo de su hija. No es solo la historia de una madre y su hija. Es la historia de todos los que, alguna vez, hemos tenido que enfrentarnos a lo inesperado y encontrar fuerza donde creíamos que no la había. En este espectáculo inspirado en su libro, Claudia Valdés nos lleva a un viaje profundo y luminoso sobre el amor, la resiliencia y la esperanza. Con humor, emoción y verdades que tocan el alma, nos recuerda que los límites pueden romperse y que cada obstáculo puede convertirse en un impulso para volar más alto. Un encuentro para reír, emocionarse y salir creyendo que, sin importar quién seas o cuál sea tu historia, todos llevamos un astronauta dentro."
+    },
+    "direccion": "Carrer de Muntaner 4",
+    "duracion": 75,
+    "equipo": [
+      [
+        "autoria",
+        "Claudia Valdés"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-mi-hija-es-astronauta-de-claudia-valdes_99400788815.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "20:00"
+      ]
+    ],
+    "generos": [
+      "monólogo"
+    ],
+    "id": "open_data_bcn:99400788815",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/astronauta.760x428.a9ac3521.jpg",
+    "lat": 41.38403042999847,
+    "lon": 2.1630343315494867,
+    "nombre": "Mi hija es astronauta",
+    "precio_max": 26.0,
+    "precio_min": 26.0,
+    "publico": "todos los públicos",
+    "sala": "Teatre Muntaner",
+    "sala_id": "barcelona:via223606-4",
+    "temas": {
+      "ca": [
+        "autisme",
+        "maternitat",
+        "resiliència"
+      ],
+      "es": [
+        "autismo",
+        "maternidad",
+        "resiliencia"
       ]
     },
     "tipo": "teatro",
@@ -10091,6 +10555,43 @@
     },
     "tipo": "magia",
     "traducido": "es"
+  },
+  "open_data_bcn:99400791725": {
+    "artista": "David El Colillas",
+    "barrio": "Porta",
+    "caducado": "2026-12-02",
+    "comprobado": "2026-11-27",
+    "descripcion": {
+      "ca": "Sessió d'humor i monòlegs en directe amb el còmic David El Colillas."
+    },
+    "direccion": "Carrer de l'Estudiant 1",
+    "equipo": [
+      [
+        "amb",
+        "David El Colillas"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-stand-up-comedy-amb-david-el-colillas_99400791725.html",
+    "funciones": [
+      [
+        "2026-12-02",
+        "19:00"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791725",
+    "idioma_textos": "ca",
+    "lat": 41.43262562947904,
+    "lon": 2.176396020265252,
+    "nombre": "Stand Up Comedy",
+    "sala": "Ateneu La Bòbila de Porta",
+    "sala_id": "barcelona:via117609-1",
+    "tipo": "teatro"
   },
   "webs_salas:06cf230b024b496e": {
     "barrio": "Sant Pere, Santa Caterina i la Ribera",

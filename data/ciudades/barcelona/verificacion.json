@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-02",
-    "publicadas": 50
+    "fecha": "2026-12-03",
+    "publicadas": 100
   },
   "escena": {
     "anomalias": [
@@ -303,13 +303,6 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400791725",
-        "id": "open_data_bcn:99400791743",
-        "regla": "repetida",
-        "titulo": "Stand Up Comedy"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400739044",
         "id": "open_data_bcn:99400792011",
         "regla": "repetida",
@@ -318,10 +311,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 25,
+      "repetida": 24,
       "sala": 1
     },
-    "fecha": "2026-12-02",
-    "publicadas": 669
+    "fecha": "2026-12-03",
+    "publicadas": 657
   }
 }

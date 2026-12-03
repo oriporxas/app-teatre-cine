@@ -1995,7 +1995,7 @@
   },
   "it:en busca del meu propi nom": {
     "datos": null,
-    "fecha": "2026-11-19"
+    "fecha": "2026-12-03"
   },
   "it:en un lugar de la mente": {
     "datos": {
@@ -5986,7 +5986,7 @@
       "trailer": "Zoz6KdBXuSw",
       "wikidata": "Q136673081"
     },
-    "fecha": "2026-11-19"
+    "fecha": "2026-12-03"
   },
   "it:verdi kids": {
     "datos": null,
@@ -6310,18 +6310,17 @@
       "estreno": "1951-09-18",
       "fondo": "https://image.tmdb.org/t/p/w1280/or90vNrOVnYwi07fYYpQ3pbnjxP.jpg",
       "generos": [
-        "Drama",
-        "Suspense"
+        "Drama"
       ],
       "guion": [
-        {
-          "id": 10533,
-          "nombre": "Oscar Saul"
-        },
         {
           "foto": "https://image.tmdb.org/t/p/w185/uSKXFsiDcFUIEJUyQ0CqoFwIJ2s.jpg",
           "id": 3634,
           "nombre": "Tennessee Williams"
+        },
+        {
+          "id": 10533,
+          "nombre": "Oscar Saul"
         }
       ],
       "idioma_original": "en",
@@ -6411,7 +6410,7 @@
       "trailer": "U3CXLHLFvyM",
       "wikidata": "Q212129"
     },
-    "fecha": "2026-11-19"
+    "fecha": "2026-12-03"
   },
   "itt0053125": {
     "datos": {
@@ -7135,6 +7134,123 @@
       "wikidata": "Q694651"
     },
     "fecha": "2026-11-25"
+  },
+  "itt0120255": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/gJy7LMq4b5qO5fsSUSoBgm24BHf.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tcC1xvYTnoVPwzVVpPkHJ2oPLb4.jpg",
+          "id": 56205,
+          "nombre": "Atom Egoyan"
+        }
+      ],
+      "duracion": 112,
+      "edad": null,
+      "estreno": "1997-09-25",
+      "fondo": "https://image.tmdb.org/t/p/w1280/7zRAZFZ4xVMyoLEvCb4Au41uvny.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tcC1xvYTnoVPwzVVpPkHJ2oPLb4.jpg",
+          "id": 56205,
+          "nombre": "Atom Egoyan"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/scsVso71UCEze1HbNyugum507xs.jpg",
+          "id": 64714,
+          "nombre": "Russell Banks"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt0120255",
+      "lema": null,
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uGkvVeKZspg3BwgRmdCIENT7Sqm.jpg",
+          "id": 5359,
+          "nombre": "Mychael Danna"
+        }
+      ],
+      "nota_tmdb": 6.9,
+      "paises": [
+        "CA"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cOJDgvgj4nMec6Inzj1H5nugTO5.jpg",
+          "id": 65,
+          "nombre": "Ian Holm",
+          "papel": "Mitchell Stephens"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qcdT6y6QEjaERHPUBC07YGKgR6k.jpg",
+          "id": 98,
+          "nombre": "Sarah Polley",
+          "papel": "Nicole Burnell"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/t9OjLyV9i0LilORn3kBp1YXwMYD.jpg",
+          "id": 64712,
+          "nombre": "Tom McCamus",
+          "papel": "Sam Burnell"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/obWfgaR4YBk648USvpLrJC64DVU.jpg",
+          "id": 58804,
+          "nombre": "Gabrielle Rose",
+          "papel": "Dolores Driscoll"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zUShDQufrKQcpnRYchZX6iNPwm7.jpg",
+          "id": 19958,
+          "nombre": "Alberta Watson",
+          "papel": "Risa Walker"
+        },
+        {
+          "id": 213388,
+          "nombre": "Caerthan Banks",
+          "papel": "Zoe Stephens"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/Aqmsu1UHo40Md4RlLGfotSt8Lrr.jpg",
+          "id": 7868,
+          "nombre": "Maury Chaykin",
+          "papel": "Wendell Walker"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/q9oMqYEphI6DHck0E2cQm4azFFY.jpg",
+          "id": 139862,
+          "nombre": "Stephanie Morgenstern",
+          "papel": "Allison"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/AmfylDaijUHq8cHMq002xfkW7Vk.jpg",
+          "id": 21089,
+          "nombre": "Bruce Greenwood",
+          "papel": "Billy Ansel"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/esBqKPyFIMVKzp5Tqja0qqrxSLl.jpg",
+          "id": 7708,
+          "nombre": "Arsinée Khanjian",
+          "papel": "Wanda Otto"
+        }
+      ],
+      "sinopsis": {
+        "en": "A small mountain community in Canada is devastated when a school bus accident leaves more than a dozen of its children dead. A big-city lawyer arrives to help the survivors' and victims' families prepare a class-action suit, but his efforts only seem to push the townspeople further apart. At the same time, one teenage survivor of the accident has to reckon with the loss of innocence brought about by a different kind of damage.",
+        "es": "Adaptación de \"El flautista de Hamelin\". Un autobús escolar se despeña montaña abajo y se hunde en un lago helado. En el accidente mueren todos los niños del pueblo. El abogado Mitchell Stevens se entrevista con los padres, reabre sus heridas del pasado y les propone llevar el caso a los tribunales."
+      },
+      "titulo": "El dulce porvenir",
+      "titulo_ca": null,
+      "titulo_original": "The Sweet Hereafter",
+      "tmdb": 10217,
+      "trailer": "zPyJ3MAlvLM",
+      "wikidata": "Q135315"
+    },
+    "fecha": "2026-12-03"
   },
   "itt0166924": {
     "datos": {
@@ -8021,6 +8137,126 @@
     },
     "fecha": "2026-12-01"
   },
+  "itt14129116": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tqXrdyBCZTBkeqPkSrcSxt95rBi.jpg",
+          "id": 45052,
+          "nombre": "Anton Corbijn"
+        }
+      ],
+      "duracion": 106,
+      "edad": null,
+      "estreno": "2026-10-23",
+      "fondo": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+      "generos": [
+        "Suspense",
+        "Drama",
+        "Crimen"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xudHnYJh7hqm3ZW79rfwih5641T.jpg",
+          "id": 1242788,
+          "nombre": "Joanna Murray-Smith"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt14129116",
+      "lema": null,
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/r7NxA0z2L8mAYCCFT3bGDquRnYd.jpg",
+          "id": 53712,
+          "nombre": "Dickon Hinchliffe"
+        }
+      ],
+      "nota_tmdb": 7.2,
+      "paises": [
+        "AU",
+        "IE",
+        "GB",
+        "IT",
+        "CH",
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/y56z4xzud2UEO4uWsiUgUPfXx7t.jpg",
+          "id": 15735,
+          "nombre": "Helen Mirren",
+          "papel": "Patricia Highsmith"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hPbiRySz3k5XEZ3DwJtExnNTKiG.jpg",
+          "id": 71375,
+          "nombre": "Alden Ehrenreich",
+          "papel": "Edward Ridgeway"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wf71ctooNlVmiT8dxx0QmRAzyiX.jpg",
+          "id": 1173984,
+          "nombre": "Olivia Cooke",
+          "papel": "Clementine Balfour"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qiS6E7t5EbqRpWToggQwC3xIdDF.jpg",
+          "id": 6238,
+          "nombre": "Juliet Stevenson",
+          "papel": "Peggy"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/969qmhcUDkb0Ms8sduDXIymsqRe.jpg",
+          "id": 9140,
+          "nombre": "James Faulkner",
+          "papel": "Douglas Balfour"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8Dgw95jGHm0mwQEBc9KO3BkTGpV.jpg",
+          "id": 42601,
+          "nombre": "Brid Brennan",
+          "papel": "Kathryn Grierson"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qPQSAlBd5zGUGEN2raNtYVZrY6h.jpg",
+          "id": 3953942,
+          "nombre": "Maddalena Vallecchi Williams",
+          "papel": "Eleanor"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/leU4nMagtH84vDGps4qm1Kr4Pi9.jpg",
+          "id": 1353111,
+          "nombre": "Николай Селиковский",
+          "papel": "Doctor"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cayKmX8gtSsNu88WxxdMwE1rwry.jpg",
+          "id": 5312093,
+          "nombre": "Luca Ferrini",
+          "papel": "Priest"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6QHfZlcrpSec8vVHpSLFoOvwByt.jpg",
+          "id": 2751095,
+          "nombre": "Norbert Ortner",
+          "papel": "Taxi Driver"
+        }
+      ],
+      "sinopsis": {
+        "en": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
+        "es": "Un joven agente literario (Alden Ehrenreich) es enviado a Suiza para convencer a la famosa escritora Patricia Highsmith (Helen Mirren) de que escriba una última entrega de la antología de Ripley. La confrontación inicial entre la autora y el editor derivará rápidamente en una relación cada vez más extraña y retorcida."
+      },
+      "titulo": "Talento para matar",
+      "titulo_ca": null,
+      "titulo_original": "A Talent for Murder",
+      "tmdb": 1084409,
+      "trailer": "2AMYg6UmmjM",
+      "wikidata": "Q131935663"
+    },
+    "fecha": "2026-12-03"
+  },
   "itt14173636": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
@@ -8495,6 +8731,45 @@
     },
     "fecha": "2026-11-25"
   },
+  "itt16379208": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/lYt0QlFQk3aySKuUypkYcfcdWv9.jpg",
+      "direccion": [
+        {
+          "id": 1046702,
+          "nombre": "David Bickerstaff"
+        }
+      ],
+      "duracion": 90,
+      "edad": null,
+      "estreno": "2021-12-14",
+      "fondo": "https://image.tmdb.org/t/p/w1280/nldIubce9CkyXyRHwrfWUeYrryf.jpg",
+      "generos": [
+        "Documental"
+      ],
+      "guion": [],
+      "idioma_original": "en",
+      "imdb": "tt16379208",
+      "lema": null,
+      "musica": [],
+      "nota_tmdb": null,
+      "paises": [
+        "GB"
+      ],
+      "reparto": [],
+      "sinopsis": {
+        "en": "Wilhelm Hansen was a visionary businessman who lived in Denmark in the 19th century. He was one of the few collectors to take an interest in Impressionist painters at a time when they were attacked and denigrated. The film takes us to Hansen's summer house on the outskirts of Copenhagen and takes us on a tour of the extraordinary exhibition at the Royal Academy in London dedicated to his collection.",
+        "es": "Wilhelm Hansen fue un empresario visionario que vivió en Dinamarca en el siglo XIX. Fue uno de los pocos coleccionistas que se interesaron por los pintores impresionistas en una época en que eran atacados y denigrados. La película nos lleva a la casa de verano de Hansen en las afueras de Copenhague y nos hace un recorrido por la extraordinaria exposición de la Royal Academy de Londres dedicada a su colección."
+      },
+      "titulo": "El coleccionista danés: De Delacroix a Gauguin",
+      "titulo_ca": null,
+      "titulo_original": "The Danish Collector: Delacroix to Gauguin",
+      "tmdb": 906141,
+      "trailer": null,
+      "wikidata": "Q108940627"
+    },
+    "fecha": "2026-12-03"
+  },
   "itt18259698": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/hNfmTq2zaU03gHlg6tBZWcMVcci.jpg",
@@ -8727,6 +9002,132 @@
       "wikidata": "Q123058740"
     },
     "fecha": "2026-12-01"
+  },
+  "itt21357150": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
+          "id": 19272,
+          "nombre": "Joe Russo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/adZKicRealrYLH3iuXclnqUqX1O.jpg",
+          "id": 19271,
+          "nombre": "Anthony Russo"
+        }
+      ],
+      "duracion": 165,
+      "edad": "12",
+      "estreno": "2026-12-16",
+      "fondo": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "generos": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hkn9D5L8TguJUmv8fXy5sHyMEtq.jpg",
+          "id": 5552,
+          "nombre": "Stephen McFeely"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qkvvUM56eHF2FqQvlsXjN6VLwCS.jpg",
+          "id": 2094567,
+          "nombre": "Michael Waldron"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt21357150",
+      "lema": "Te espera tu fin.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/feUZ0Oc1MGJJbUronBbkHTmJzgy.jpg",
+          "id": 37,
+          "nombre": "Alan Silvestri"
+        }
+      ],
+      "nota_tmdb": null,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+          "id": 3223,
+          "nombre": "Robert Downey Jr.",
+          "papel": "Victor von Doom  / Doctor Doom"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+          "id": 16828,
+          "nombre": "Chris Evans",
+          "papel": "Steve Rogers"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
+          "id": 74568,
+          "nombre": "Chris Hemsworth",
+          "papel": "Thor"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg",
+          "id": 1253360,
+          "nombre": "Pedro Pascal",
+          "papel": "Reed Richards / Mister Fantastic"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg",
+          "id": 22226,
+          "nombre": "Paul Rudd",
+          "papel": "Scott Lang / Ant-Man"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg",
+          "id": 53650,
+          "nombre": "Anthony Mackie",
+          "papel": "Sam Wilson / Captain America"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
+          "id": 1373737,
+          "nombre": "Florence Pugh",
+          "papel": "Yelena Belova"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5fbvIkZ02RdcXfZHUUk4cQ9kILK.jpg",
+          "id": 556356,
+          "nombre": "Vanessa Kirby",
+          "papel": "Sue Storm / Invisible Woman"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xD8GVNayMpiTZxLfahy2DseYcQq.jpg",
+          "id": 21042,
+          "nombre": "Ebon Moss-Bachrach",
+          "papel": "Ben Grimm / The Thing"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zIldBzXdBWskPZB7x35G2hYEVDo.jpg",
+          "id": 986808,
+          "nombre": "Wyatt Russell",
+          "papel": "John Walker"
+        }
+      ],
+      "sinopsis": {
+        "ca": "Herois estimats de tres universos diferents es troben en una trajectòria de col·lisió mortal i s'enfronten a una amenaça existencial com no l'havien experimentat mai.",
+        "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+        "es": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha."
+      },
+      "titulo": "Vengadores: Doomsday",
+      "titulo_ca": null,
+      "titulo_original": "Avengers: Doomsday",
+      "tmdb": 1003596,
+      "trailer": "Za9hdie_SPg",
+      "wikidata": "Q113244839"
+    },
+    "fecha": "2026-12-03"
   },
   "itt21993194": {
     "datos": {
@@ -8996,14 +9397,14 @@
       ],
       "guion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/igd5EphyUtZKveyeLYe4eLTztxd.jpg",
-          "id": 1262481,
-          "nombre": "Alessandro Carloni"
-        },
-        {
           "foto": "https://image.tmdb.org/t/p/w185/nOqOMSWIpFkFytBFGzuysk08wxG.jpg",
           "id": 1229796,
           "nombre": "Erica Rivinoja"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/igd5EphyUtZKveyeLYe4eLTztxd.jpg",
+          "id": 1262481,
+          "nombre": "Alessandro Carloni"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/610hjTL3wQsgXaOPKTJ1bTQzgnG.jpg",
@@ -9031,7 +9432,7 @@
           "foto": "https://image.tmdb.org/t/p/w185/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg",
           "id": 19278,
           "nombre": "Bill Hader",
-          "papel": "The Cat in the Hat (voice)"
+          "papel": "Cat in the Hat (voice)"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/q39DOx44YHrGF1h88R9HxRNZS3.jpg",
@@ -9100,7 +9501,7 @@
       "trailer": "bRMu8S6FQ9c",
       "wikidata": "Q122932991"
     },
-    "fecha": "2026-11-17"
+    "fecha": "2026-12-03"
   },
   "itt25399154": {
     "datos": {
@@ -9220,6 +9621,68 @@
       "wikidata": "Q136458718"
     },
     "fecha": "2026-12-01"
+  },
+  "itt26740915": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/cuBkEdMQwmgXY5O2tvNPf6GkpYV.jpg",
+      "direccion": [
+        {
+          "id": 141315,
+          "nombre": "William Cosel"
+        }
+      ],
+      "duracion": 105,
+      "edad": null,
+      "estreno": "1993-06-26",
+      "fondo": "https://image.tmdb.org/t/p/w1280/pu91J23vHtfpFo1loyWth5lE00j.jpg",
+      "generos": [
+        "Música"
+      ],
+      "guion": [],
+      "idioma_original": "en",
+      "imdb": "tt26740915",
+      "lema": null,
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fMB6VUi0gIcQEu3WBoP7G8rQMCD.jpg",
+          "id": 48053,
+          "nombre": "Jules Massenet"
+        }
+      ],
+      "nota_tmdb": null,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/p9TlGSfQ4NNW54TL16zOe9gvXJx.jpg",
+          "id": 141317,
+          "nombre": "Luciano Pavarotti",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kZNVnG5YyErSCisFaHJSg9WaDpQ.jpg",
+          "id": 2540332,
+          "nombre": "Leone Magiera",
+          "papel": "Self : Maestro"
+        },
+        {
+          "id": 2923195,
+          "nombre": "Orquesta Filarmónica de Nueva York",
+          "papel": "Orchestra"
+        }
+      ],
+      "sinopsis": {
+        "en": "Luciano Pavarotti, Leone Magiera, Philharmonic Opera Orchestra (1993)"
+      },
+      "titulo": "Pavarotti in Central Park",
+      "titulo_ca": null,
+      "titulo_original": "Pavarotti in Central Park",
+      "tmdb": 73536,
+      "trailer": "VGKKMCohFRI",
+      "wikidata": null
+    },
+    "fecha": "2026-12-03"
   },
   "itt27369017": {
     "datos": {
@@ -9350,11 +9813,11 @@
       "duracion": 201,
       "edad": null,
       "estreno": "2026-11-05",
-      "fondo": "https://image.tmdb.org/t/p/w1280/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+      "fondo": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "generos": [
-        "Fantasía",
         "Acción",
-        "Aventura"
+        "Aventura",
+        "Drama"
       ],
       "guion": [
         {
@@ -9382,7 +9845,7 @@
           "nombre": "A.R. Rahman"
         }
       ],
-      "nota_tmdb": 7.5,
+      "nota_tmdb": 7.4,
       "paises": [
         "IN",
         "GB"
@@ -9392,13 +9855,13 @@
           "foto": "https://image.tmdb.org/t/p/w185/ymYNHV9luwgyrw17NXHqbOWTQkg.jpg",
           "id": 85034,
           "nombre": "Ranbir Kapoor",
-          "papel": "Prince Rama / Parashurama"
+          "papel": "Rama / Parashurama"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/es8St0vl9otL1XAAZJKYmNpL3Wy.jpg",
           "id": 1293681,
           "nombre": "Yash",
-          "papel": "Ravana"
+          "papel": "Dashanan Ravana"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/qAPdGKUIUEzLibdgVCey7oKvvME.jpg",
@@ -9419,6 +9882,12 @@
           "papel": "King Dashrath"
         },
         {
+          "foto": "https://image.tmdb.org/t/p/w185/t6niRFC3xCV6hJSuyC9ACWLSVXu.jpg",
+          "id": 110298,
+          "nombre": "Shobana",
+          "papel": "Kaikesi"
+        },
+        {
           "foto": "https://image.tmdb.org/t/p/w185/tt0qUlMx7tlDa8XyhBm6OQPurG0.jpg",
           "id": 55063,
           "nombre": "लारा दत्ता",
@@ -9431,16 +9900,10 @@
           "papel": "Surpanakha"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/fbN5eUSX9UjizTfotFh8Ka6NyqV.jpg",
-          "id": 1255589,
-          "nombre": "इंदिरा कृष्णन",
-          "papel": "Kaushalya"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/buTWA0SHsB9ZQwBrgSxotNle0Rf.jpg",
-          "id": 1246534,
-          "nombre": "Sonal Jha",
-          "papel": "Sumitra"
+          "foto": "https://image.tmdb.org/t/p/w185/60T3Q8CsxF4kF6RIHZ1yis2Q0wA.jpg",
+          "id": 85668,
+          "nombre": "Vivek Oberoi",
+          "papel": "Vidyutjihva"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/mqvDNAFiy2kkFZZUJCyIgM46nm1.jpg",
@@ -9450,8 +9913,9 @@
         }
       ],
       "sinopsis": {
+        "ca": "Aquesta epopeia ancestral segueix un jove príncep i una princesa: el seu casament i l'exili posterior marquen l'inici d'un viatge llegendari. La seva història d'amor, deure i destí és el preludi de reptes encara més grans.",
         "en": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-        "es": "¿Buscas películas y series gratis? ¡Busca Vercineo.net en Google!  Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores."
+        "es": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores."
       },
       "titulo": "Ramayana: El Nacimiento de una Leyenda",
       "titulo_ca": null,
@@ -9460,7 +9924,7 @@
       "trailer": "tPf0_b026Ck",
       "wikidata": "Q135196186"
     },
-    "fecha": "2026-11-17"
+    "fecha": "2026-12-03"
   },
   "itt29611136": {
     "datos": {
@@ -10020,10 +10484,11 @@
       "duracion": 129,
       "edad": "16",
       "estreno": "2026-09-28",
-      "fondo": "https://image.tmdb.org/t/p/w1280/vC5IxhgO6cVmw9O4QgkraRzfHvh.jpg",
+      "fondo": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
       "generos": [
         "Comedia",
-        "Drama"
+        "Drama",
+        "Ciencia ficción"
       ],
       "guion": [
         {
@@ -10081,7 +10546,7 @@
           "papel": "President Compson"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/eytKTAVD9fP8kklbW4dMilbceig.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg",
           "id": 7152,
           "nombre": "Sandra Hüller",
           "papel": "Emma"
@@ -10093,7 +10558,7 @@
           "papel": "Vice President"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/og4I51GsuwohdPgoELOHVMMqMre.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg",
           "id": 88124,
           "nombre": "Jesse Plemons",
           "papel": "Kenny"
@@ -10111,7 +10576,7 @@
           "papel": "Lina"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/udgACYWqCSuu6nvtrSjmyU28B0V.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/hGmVCoFhe6FfOEvOQdQFuvEQibg.jpg",
           "id": 39659,
           "nombre": "Burn Gorman",
           "papel": "Defense Secretary Amos"
@@ -10135,7 +10600,7 @@
       "trailer": "xU2jWSsaWY0",
       "wikidata": "Q129677718"
     },
-    "fecha": "2026-11-17"
+    "fecha": "2026-12-03"
   },
   "itt32104007": {
     "datos": {
@@ -10384,6 +10849,124 @@
       "wikidata": "Q131523413"
     },
     "fecha": "2026-11-17"
+  },
+  "itt32432428": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lhvD0FltdzJqrI5xr5IN90nyh6f.jpg",
+          "id": 76927,
+          "nombre": "Tommy Wirkola"
+        }
+      ],
+      "duracion": 110,
+      "edad": "16",
+      "estreno": "2026-12-02",
+      "fondo": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "generos": [
+        "Acción",
+        "Comedia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tAhWI0rojGBVf9ikPcCRCMRLzBu.jpg",
+          "id": 63453,
+          "nombre": "Pat Casey"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/k8nVhTH4AFQvN1uZrXMdNIv48bM.jpg",
+          "id": 63449,
+          "nombre": "Josh Miller"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt32432428",
+      "lema": "…Y a todos, una buena pelea.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8r3uR9LxtCG72l9JS4fjfVc3wdZ.jpg",
+          "id": 1404094,
+          "nombre": "Dominic Lewis"
+        }
+      ],
+      "nota_tmdb": null,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg",
+          "id": 35029,
+          "nombre": "David Harbour",
+          "papel": "Santa Claus"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg",
+          "id": 40462,
+          "nombre": "Kristen Bell",
+          "papel": "Mrs. Claus"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wsKvisvBIGEgFvdxNHu9vRo6NKF.jpg",
+          "id": 1784612,
+          "nombre": "Daniela Melchior",
+          "papel": "Erica"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/r9nIq0jPz1oBm4WwtlZhqlsX8p0.jpg",
+          "id": 15440,
+          "nombre": "Jared Harris",
+          "papel": "Mason"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg",
+          "id": 532,
+          "nombre": "Joe Pantoliano"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aeSCM8zH8ga8Wu7lPNTxur6FEZw.jpg",
+          "id": 2026155,
+          "nombre": "Maxwell Jacob Friedman",
+          "papel": "Denny"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dReXjimiVOydELw2ASQwRcStkbo.jpg",
+          "id": 1350469,
+          "nombre": "Andrew Bachelor",
+          "papel": "Greg"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/q4ZLrqW0pEoCJw8cC9zwdaiOHUN.jpg",
+          "id": 4327121,
+          "nombre": "Maggie Robertson",
+          "papel": "Duff"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aQEVuW5IWam68nWajc7ij6xTyoN.jpg",
+          "id": 55616,
+          "nombre": "David Lawrence Brown",
+          "papel": "Chief Burrowes"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/AtrHWSVfZsgkugqsqgUZ34Skzsb.jpg",
+          "id": 2862934,
+          "nombre": "Sarah Luby",
+          "papel": "Lexi"
+        }
+      ],
+      "sinopsis": {
+        "en": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+        "es": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus."
+      },
+      "titulo": "Noche de paz 2",
+      "titulo_ca": null,
+      "titulo_original": "Violent Night 2",
+      "tmdb": 1078446,
+      "trailer": "kAExvESKk1c",
+      "wikidata": "Q136108814"
+    },
+    "fecha": "2026-12-03"
   },
   "itt32558705": {
     "datos": {
@@ -12664,7 +13247,7 @@
       "duracion": 81,
       "edad": "A",
       "estreno": "2026-09-17",
-      "fondo": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
+      "fondo": "https://image.tmdb.org/t/p/w1280/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
       "generos": [
         "Animación",
         "Ciencia ficción",
@@ -12771,7 +13354,7 @@
       "trailer": "daZMq0AyOMc",
       "wikidata": "Q134694705"
     },
-    "fecha": "2026-11-17"
+    "fecha": "2026-12-03"
   },
   "itt36842933": {
     "datos": {
@@ -12891,6 +13474,110 @@
       "wikidata": "Q138504368"
     },
     "fecha": "2026-12-01"
+  },
+  "itt37063545": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/lNwmSbMqUTGisUb6U9FMbZdAbzl.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/koCFYVAHhB6yopYI17ucwrkrOaT.jpg",
+          "id": 1300690,
+          "nombre": "Laura Alvea"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gldmNKmhDpEQoWPFLrGnQp0gPhG.jpg",
+          "id": 944402,
+          "nombre": "José F. Ortuño"
+        }
+      ],
+      "duracion": null,
+      "edad": null,
+      "estreno": "2026-12-04",
+      "fondo": "https://image.tmdb.org/t/p/w1280/3F71VanuIsgCUSMmwZtiox8WfSU.jpg",
+      "generos": [
+        "Western",
+        "Acción",
+        "Crimen"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/koCFYVAHhB6yopYI17ucwrkrOaT.jpg",
+          "id": 1300690,
+          "nombre": "Laura Alvea"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gldmNKmhDpEQoWPFLrGnQp0gPhG.jpg",
+          "id": 944402,
+          "nombre": "José F. Ortuño"
+        }
+      ],
+      "idioma_original": "es",
+      "imdb": "tt37063545",
+      "lema": null,
+      "musica": [],
+      "nota_tmdb": null,
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/h8cAdDqbDK2ayGIuxQQdNCzyCsb.jpg",
+          "id": 3513082,
+          "nombre": "Gabriela Andrada",
+          "papel": "Trinidad"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fNLlJysFd5f0Q8Lj20EZpU8BiRN.jpg",
+          "id": 3627,
+          "nombre": "Paz Vega"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/yFGxJcm3stSfH6LcNhrIpJUhtfC.jpg",
+          "id": 4115178,
+          "nombre": "Sofía Allepuz"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kD1HfsMqALsge15QY8PxL3de2t4.jpg",
+          "id": 1505938,
+          "nombre": "Karla Sofía Gascón"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/a4ND4q8zjG9vNOPLMk59CmaFXDl.jpg",
+          "id": 2560224,
+          "nombre": "Milena Smit"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/10FzFsvLufEwHt9RZNsMIjA32bM.jpg",
+          "id": 2324578,
+          "nombre": "Guillermo Bedward"
+        },
+        {
+          "id": 4089891,
+          "nombre": "James Giblin"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xyxQzrjy48BvOychob4JHEKnAJb.jpg",
+          "id": 6535,
+          "nombre": "Antonio Dechent"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fA11Qx9dirRfGeB59z6UlUEKV5D.jpg",
+          "id": 1061663,
+          "nombre": "Alfonso Sánchez"
+        }
+      ],
+      "sinopsis": {
+        "en": "Trinidad flees persecution in Spain for the wild west. Along the way, she earns renown for her weapons skills but also becomes a target of enemies, such as the widow Bronson.",
+        "es": "Cuando una joven pistolera recién llegada al Salvaje Oeste es acusada injustamente de un crimen que no ha cometido, ella planea su venganza."
+      },
+      "titulo": "Trinidad",
+      "titulo_ca": null,
+      "titulo_original": "Trinidad",
+      "tmdb": 1489182,
+      "trailer": null,
+      "wikidata": null
+    },
+    "fecha": "2026-12-03"
   },
   "itt37304295": {
     "datos": {
@@ -14323,6 +15010,115 @@
     },
     "fecha": "2026-12-01"
   },
+  "itt38814447": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/tCWAhDOglkW7ChhYvpRnMlLURTJ.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vQtEg8yRvtwIztfpW8PmoFAIgPf.jpg",
+          "id": 71506,
+          "nombre": "Rémi Bezançon"
+        }
+      ],
+      "duracion": 106,
+      "edad": "12",
+      "estreno": "2026-03-11",
+      "fondo": "https://image.tmdb.org/t/p/w1280/jJciPkyc8EcjKkZ9lGgp14VHnp.jpg",
+      "generos": [
+        "Comedia",
+        "Drama",
+        "Crimen"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vQtEg8yRvtwIztfpW8PmoFAIgPf.jpg",
+          "id": 71506,
+          "nombre": "Rémi Bezançon"
+        }
+      ],
+      "idioma_original": "fr",
+      "imdb": "tt38814447",
+      "lema": null,
+      "musica": [],
+      "nota_tmdb": 6.5,
+      "paises": [
+        "FR"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5Ka9nodCWS6TRFJnmosjp9sV3iA.jpg",
+          "id": 54291,
+          "nombre": "Gilles Lellouche",
+          "papel": "François"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6hakGGXWNWJ5VxMd2u8ExVwjRrj.jpg",
+          "id": 119499,
+          "nombre": "Laetitia Casta",
+          "papel": "Colette"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nponKvpwED1CivIY3f2NlQGLWE9.jpg",
+          "id": 6554,
+          "nombre": "Guillaume Gallienne",
+          "papel": "Yann Kerbec"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/A8uyxyOyyc97gxCTrtYUpICtGTp.jpg",
+          "id": 2355348,
+          "nombre": "Isabel Aimé González Sola",
+          "papel": "Emma"
+        },
+        {
+          "id": 3715469,
+          "nombre": "Jenna Knafo",
+          "papel": "Nathalie Kerbec"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zBYC2IoDdltNIILuwQVnlBjbpOM.jpg",
+          "id": 5451234,
+          "nombre": "Katayoon Latif",
+          "papel": "Ida"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/r19Gva0L5UufEFma0QQHmf1uUw3.jpg",
+          "id": 2820692,
+          "nombre": "Matthias Jacquin",
+          "papel": "Sam Frémont"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fATbjmvnCVu5PYZidmduzJBL44C.jpg",
+          "id": 2761666,
+          "nombre": "Bénédicte Choisnet",
+          "papel": "Sophie Frémont"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nSo8Bqm6mGGRC7LsfLRGIxYP2lS.jpg",
+          "id": 586758,
+          "nombre": "Marie-Christine Orry",
+          "papel": "L'éditrice"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/u1kLR9dNX9gm9LdFms4EmZAFXUW.jpg",
+          "id": 563426,
+          "nombre": "Yeelem Jappain",
+          "papel": "Géraldine"
+        }
+      ],
+      "sinopsis": {
+        "ca": "La vida del novel·lista François i de la seva dona, la professora universitària Colette, s’ha tornat avorrida i monòtona, molt lluny de les apassionants novel·les que ell escriu i de les pel·lícules de cinema clàssic que ella ensenya. Quan la Colette comença a sospitar que el seu veí ha assassinat la seva dona, la tranquil·la vida quotidiana de la parella fa un gir de 180 graus.",
+        "en": "Misanthropic novelist François writes gripping crime stories – “Agatha Christie meets The Scarlet Pimpernel” – but outside of the swashbuckling imaginary world of his Marquis la Rose-novels, life is far from thrilling. His partner Colette, a professor at the Sorbonne and world-renowned expert on Alfred Hitchcock, is tired of watching François sit around their apartment in his pyjamas and yearns for the excitement of the classic films she watches with her students. When Colette begins to suspect their flamboyant actor neighbour of murdering his wife, the couple’s mundane lives are turned upside down – and their stale relationship is jolted back to life.",
+        "es": "El novelista misántropo François escribe apasionantes historias de crímenes -una mezcla de Agatha Christie y La Pimpinela Escarlata-, pero fuera del mundo imaginario de capa y espada de sus novelas, la vida dista mucho de ser emocionante. Su mujer, Colette, profesora de la Sorbona y experta mundialmente conocida en Alfred Hitchcock, está harta de ver a François sentado en su apartamento en pijama y añora la emoción de las películas clásicas que ve con sus alumnos. Cuando Colette empieza a sospechar que su extravagante vecino ha asesinado a su esposa, la tranquila vida de la pareja da un vuelco y su relación, que estaba estancada, resurge de golpe."
+      },
+      "titulo": "Asesinato en la 3ª planta",
+      "titulo_ca": "Assassinat a la 3a planta",
+      "titulo_original": "Le Crime du 3e étage",
+      "tmdb": 1471224,
+      "trailer": "w5W9KtBWeVc",
+      "wikidata": "Q138522175"
+    },
+    "fecha": "2026-12-03"
+  },
   "itt38999949": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/dooIbNThUhVNzhZoIw1INzttev.jpg",
@@ -14639,6 +15435,89 @@
     },
     "fecha": "2026-11-17"
   },
+  "itt39627892": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9yLbib2ZdhgCWZWYAfHD5jtrUSY.jpg",
+          "id": 1035833,
+          "nombre": "Vicente Villanueva"
+        }
+      ],
+      "duracion": null,
+      "edad": null,
+      "estreno": "2026-12-04",
+      "fondo": "https://image.tmdb.org/t/p/w1280/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg",
+      "generos": [
+        "Comedia"
+      ],
+      "guion": [],
+      "idioma_original": "es",
+      "imdb": null,
+      "lema": null,
+      "musica": [],
+      "nota_tmdb": null,
+      "paises": [],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/AkOhRbgkzBp9QWUIjb8Bu8SaBPx.jpg",
+          "id": 1205318,
+          "nombre": "Pablo Chiapella"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tY8LRngW7UErcXFEOC69apzreqa.jpg",
+          "id": 224730,
+          "nombre": "Adrián Lastra"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/v3R6t0PyZ8Aqa4KZ6RC3h4xZryX.jpg",
+          "id": 1413918,
+          "nombre": "Salva Reina"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cn4J9UDqNR6YbRnHFZV9UXreOwJ.jpg",
+          "id": 1405734,
+          "nombre": "Cristina Castaño"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/AgXsHxxSBOy9JmtWy5o8y3cKprY.jpg",
+          "id": 588183,
+          "nombre": "Silvia Alonso"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fC5RkbWFw9NPPlJ9FPf1tzzf8YO.jpg",
+          "id": 1401555,
+          "nombre": "Patricia Conde"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/x2tq4GYBlk4e912IBI2mA4u0BhW.jpg",
+          "id": 1316401,
+          "nombre": "Mario Tardón"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wtzi9WP2Oc9DPO3XjNYWfHrAHHw.jpg",
+          "id": 2880274,
+          "nombre": "Mónica Mara"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lyRnwPXHIXwK7PJOXncwImPLjao.jpg",
+          "id": 990817,
+          "nombre": "Elia Galera"
+        }
+      ],
+      "sinopsis": {
+        "es": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?"
+      },
+      "titulo": "Desposados",
+      "titulo_ca": null,
+      "titulo_original": "Desposados",
+      "tmdb": 1648071,
+      "trailer": null,
+      "wikidata": null
+    },
+    "fecha": "2026-12-03"
+  },
   "itt40185366": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/fGMDeRUppQH0GRaw93TV4ynhY6l.jpg",
@@ -14652,27 +15531,99 @@
       "edad": null,
       "estreno": "2026-11-20",
       "fondo": "https://image.tmdb.org/t/p/w1280/1UfGinQhPNMNg9qRY1rcxzLbX1u.jpg",
-      "generos": [],
-      "guion": [],
+      "generos": [
+        "Romance",
+        "Comedia"
+      ],
+      "guion": [
+        {
+          "id": 2476411,
+          "nombre": "Clara Esparrach"
+        }
+      ],
       "idioma_original": "es",
       "imdb": "tt40185366",
       "lema": null,
       "musica": [],
       "nota_tmdb": null,
-      "paises": [],
-      "reparto": [],
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/64AzAHKGF0ncpGMwH6Zyly0Rn5U.jpg",
+          "id": 2646078,
+          "nombre": "Álvaro Mel",
+          "papel": "Miqui"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/szL5HDE6s1mmGyuLBxcvTiMYZnA.jpg",
+          "id": 27461,
+          "nombre": "Natalia Verbeke",
+          "papel": "Mar"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bZCKrxOpNfXQ4vHAf1RcHwwUQQ3.jpg",
+          "id": 96688,
+          "nombre": "Javier Rey",
+          "papel": "Óscar"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6bkzReqPO2medWaeWd8Ihn5n6ei.jpg",
+          "id": 2626035,
+          "nombre": "Ana Valeria Becerril",
+          "papel": "Cleo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/54DlIxxcUz9GbqBCsdhOWms7eah.jpg",
+          "id": 3102083,
+          "nombre": "Christian Checa",
+          "papel": "Teo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/l5NKkykK0R14HpbTGvkBZOqAafM.jpg",
+          "id": 2610318,
+          "nombre": "Berta Castañé",
+          "papel": "Barbs"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dlalc7g1oK1oedaM5xjoIUQc0iC.jpg",
+          "id": 1074587,
+          "nombre": "Oriol Pla",
+          "papel": "Dani"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/v9BA3YRPkEBpfL3ogKkn2Phag6m.jpg",
+          "id": 544004,
+          "nombre": "Susana Abaitua",
+          "papel": "Lúa"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/f2v9JpjuycraoIoMpO7lzUffs2s.jpg",
+          "id": 1074586,
+          "nombre": "Àlex Maruny",
+          "papel": "Gerard"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lWD28ahIslOx6xpeIaVCnaf5gb6.jpg",
+          "id": 1436709,
+          "nombre": "Paula Malia",
+          "papel": "Elena"
+        }
+      ],
       "sinopsis": {
+        "ca": "Una comèdia romàntica que entrellaça quatre històries, realistes i aspiracionals, sobre l'amor contemporani. Amb Barcelona com a escenari, les trames es desenvolupen en una de les dates més emblemàtiques: el dia de Sant Jordi, quan la ciutat s'omple de llibres i roses. Quatre trobades que exploren diferents cares de l'amor contemporani: una infidelitat a punt de descobrir-se, una cita a cegues marcada pels dubtes, un fletxat frustrat que impulsa una recerca i una història que posa a prova els límits del poliamor.",
         "en": "On Sant Jordi in Barcelona, roses and books change hands, but four love stories have yet to learn what they want to receive. Among nervous blind dates and a truth about to surface, the day moves toward a question nobody dares to ask.",
         "es": "Una comedia romántica que entrelaza cuatro historias, realistas y aspiracionales, sobre el amor contemporáneo. Con Barcelona como escenario, las tramas se desarrollan en una de sus fechas más emblemáticas: el día de Sant Jordi, cuando la ciudad se llena de libros y rosas. Cuatro encuentros que exploran distintas caras del amor contemporáneo: una infidelidad al borde de descubrirse, una cita a ciegas marcada por las dudas, un flechazo frustrado que impulsa una búsqueda y una historia que pone a prueba los límites del poliamor."
       },
-      "titulo": "Citas",
+      "titulo": "Citas: la película",
       "titulo_ca": null,
-      "titulo_original": "Citas",
+      "titulo_original": "Citas: la película",
       "tmdb": 1732872,
       "trailer": "WH0pAHGJf04",
       "wikidata": null
     },
-    "fecha": "2026-11-19"
+    "fecha": "2026-12-03"
   },
   "itt41046922": {
     "datos": {
@@ -15827,6 +16778,7 @@
   "p102222": "Q275932",
   "p102742": "Q7147582",
   "p1033661": "Q7836302",
+  "p1035833": "Q6161380",
   "p1038": "Q41351",
   "p1042010": "Q16908467",
   "p1043788": "Q137437386",
@@ -15860,14 +16812,17 @@
   "p1159954": "Q22248002",
   "p1162723": "Q109103688",
   "p1172108": "Q20752077",
+  "p1173984": "Q15069963",
   "p117626": "Q873484",
   "p117629": "Q11538434",
   "p117642": "Q315271",
   "p118545": "Q2315802",
   "p1186042": "Q268154",
   "p1190668": "Q19877770",
+  "p119499": "Q207578",
   "p1200444": "Q23663310",
   "p1205": "Q48410",
+  "p1205318": "Q4883318",
   "p1208946": "Q6161447",
   "p120932": "Q258999",
   "p1209572": "Q47332720",
@@ -15888,6 +16843,7 @@
   "p12513": "Q436769",
   "p12516": "Q232874",
   "p1252841": "Q7296622",
+  "p1253360": "Q14752155",
   "p1257348": "Q10334166",
   "p125825": "Q43723",
   "p1262481": "Q18811838",
@@ -15900,6 +16856,7 @@
   "p1294750": "Q8263584",
   "p1294982": "Q26921822",
   "p1298406": "",
+  "p1300690": "Q127049999",
   "p1302077": "Q52269021",
   "p130640": "Q231726",
   "p1315036": "Q16738674",
@@ -15925,8 +16882,11 @@
   "p140538": "Q6300538",
   "p1405665": "Q27040203",
   "p1405715": "",
+  "p1405734": "Q251636",
   "p1405756": "Q107795320",
   "p140853": "Q5765653",
+  "p141315": "",
+  "p141317": "Q37615",
   "p1413390": "Q95817312",
   "p1413918": "Q20021106",
   "p1423493": "Q5725385",
@@ -15953,16 +16913,19 @@
   "p15007": "Q233536",
   "p15008": "Q241701",
   "p15009": "Q316596",
+  "p1505938": "Q5750470",
   "p15127": "Q13888",
   "p1526350": "Q125755193",
   "p1530910": "",
   "p1537686": "Q47456743",
+  "p15440": "Q362500",
   "p1552436": "Q27049947",
   "p1555603": "Q63198577",
   "p1568360": "",
   "p1569523": "Q11650847",
   "p1572397": "",
   "p1573069": "",
+  "p15735": "Q349391",
   "p1589570": "Q106367065",
   "p1590797": "Q27452406",
   "p1603600": "Q47460321",
@@ -15979,6 +16942,7 @@
   "p1679552": "",
   "p1680263": "Q50587732",
   "p1682625": "",
+  "p16828": "Q178348",
   "p169": "Q67881",
   "p16980": "Q11681419",
   "p17006": "Q264754",
@@ -15989,6 +16953,7 @@
   "p17497": "Q441272",
   "p1760947": "Q100194041",
   "p1768964": "Q30069887",
+  "p1784612": "Q51883189",
   "p1784936": "Q89322300",
   "p1786006": "",
   "p17871": "Q167683",
@@ -16010,6 +16975,8 @@
   "p1904884": "Q113000116",
   "p1912381": "Q102427314",
   "p1925": "Q193504",
+  "p19271": "Q18018415",
+  "p19272": "Q20675767",
   "p19274": "Q220308",
   "p19278": "Q14537",
   "p19360": "Q441676",
@@ -16045,6 +17012,7 @@
   "p2230991": "Q73889193",
   "p2231098": "Q125310919",
   "p224354": "Q6317587",
+  "p224730": "Q5658554",
   "p224871": "",
   "p224874": "Q3698926",
   "p225017": "Q276652",
@@ -16064,6 +17032,7 @@
   "p234352": "Q1924847",
   "p234619": "Q1528739",
   "p234959": "",
+  "p2355348": "Q136543951",
   "p2361932": "",
   "p237076": "Q1204898",
   "p2375591": "Q120931616",
@@ -16081,6 +17050,7 @@
   "p25072": "Q336788",
   "p2524429": "",
   "p2534211": "Q64373644",
+  "p2540332": "",
   "p2543463": "Q123612026",
   "p2545929": "",
   "p2549328": "",
@@ -16088,11 +17058,13 @@
   "p2559506": "Q106873503",
   "p2617257": "",
   "p2623524": "",
+  "p2626035": "Q108487887",
   "p2632889": "",
   "p2636": "Q7374",
   "p2638": "Q83410",
   "p2639": "Q228928",
   "p2640": "Q541270",
+  "p2646078": "Q105697931",
   "p26882": "Q53834",
   "p2690922": "",
   "p2695562": "Q122376075",
@@ -16103,6 +17075,7 @@
   "p2744": "Q234807",
   "p2746": "Q72717",
   "p27460": "Q533571",
+  "p27461": "Q275949",
   "p27462": "Q3326153",
   "p27471": "Q5982905",
   "p2762775": "Q56349283",
@@ -16120,6 +17093,7 @@
   "p2876635": "",
   "p28846": "Q310637",
   "p29021": "Q460987",
+  "p2923195": "Q471154",
   "p2978": "Q360426",
   "p3038957": "",
   "p3054663": "Q123739722",
@@ -16135,6 +17109,7 @@
   "p31422": "Q5923495",
   "p3153596": "Q86694039",
   "p3194501": "Q28699137",
+  "p3223": "Q165219",
   "p3287533": "",
   "p3291": "Q163286",
   "p3292": "Q298347",
@@ -16146,12 +17121,15 @@
   "p3483": "Q2790121",
   "p3489": "Q132616",
   "p34923": "Q1208611",
+  "p35029": "Q391359",
+  "p3513082": "Q131512967",
   "p3516191": "Q135261819",
   "p35515": "Q13560481",
   "p3571802": "",
   "p3578018": "",
   "p3582598": "Q125935843",
   "p3623": "Q240949",
+  "p3627": "Q234618",
   "p36619": "Q60229363",
   "p36662": "Q219655",
   "p3697864": "",
@@ -16178,7 +17156,9 @@
   "p4039084": "",
   "p4039088": "",
   "p40451": "Q418649",
+  "p40462": "Q178882",
   "p40684": "Q5236475",
+  "p4115178": "",
   "p4124423": "",
   "p4323550": "",
   "p4328571": "",
@@ -16186,6 +17166,7 @@
   "p4458960": "",
   "p4487239": "Q124641586",
   "p4487240": "Q131402272",
+  "p45052": "Q349842",
   "p4566": "Q106481",
   "p46593": "Q244678",
   "p46864": "Q5778766",
@@ -16228,6 +17209,7 @@
   "p53240": "Q1861917",
   "p5364687": "",
   "p5372393": "",
+  "p54291": "Q552639",
   "p5443": "Q557272",
   "p544687": "Q83189810",
   "p54472": "Q372394",
@@ -16242,6 +17224,7 @@
   "p5584048": "",
   "p5594317": "",
   "p5602": "Q2071",
+  "p56205": "Q212167",
   "p5650173": "",
   "p5650175": "",
   "p5657044": "",
@@ -16256,6 +17239,7 @@
   "p5743569": "",
   "p578014": "Q6066826",
   "p58285": "Q2372851",
+  "p58804": "Q3094145",
   "p5882480": "",
   "p5883927": "Q139784770",
   "p588973": "Q535622",
@@ -16283,6 +17267,7 @@
   "p6204154": "",
   "p6204155": "",
   "p6213180": "",
+  "p6238": "Q272518",
   "p62831": "Q1319744",
   "p63306": "Q2057920",
   "p64194": "Q1377022",
@@ -16293,7 +17278,10 @@
   "p6421302": "",
   "p6431": "Q192762",
   "p6462200": "Q141857229",
+  "p64712": "Q2439878",
   "p6489158": "",
+  "p65": "Q223091",
+  "p6554": "Q388744",
   "p6574": "Q4488",
   "p6575430": "",
   "p6645": "Q3431161",
@@ -16316,14 +17304,18 @@
   "p7056": "Q168724",
   "p7063": "Q526266",
   "p71070": "Q189226",
+  "p71375": "Q1189113",
+  "p71506": "Q2080043",
   "p7152": "Q70003",
   "p72857": "Q4767265",
   "p72946": "Q3187987",
   "p738": "Q4573",
   "p7399": "Q47100",
+  "p74568": "Q54314",
   "p74943": "Q3701686",
   "p75915": "Q490406",
   "p76556": "Q2013068",
+  "p76927": "Q2669356",
   "p77008": "Q3086808",
   "p77498": "Q462256",
   "p79288": "Q3453612",
@@ -16358,12 +17350,15 @@
   "p938080": "Q8192289",
   "p94155": "Q3497894",
   "p942619": "Q9012655",
+  "p944402": "Q5939592",
   "p955": "Q39666",
   "p95501": "Q55402",
   "p95606": "Q5927386",
   "p964834": "Q943790",
+  "p96688": "Q5928157",
   "p96690": "Q22926984",
   "p971726": "Q19834546",
+  "p98": "Q234212",
   "p9857": "Q94992",
   "wQ100194041": [
     {
@@ -16591,6 +17586,18 @@
     {
       "anio": 1986,
       "premio": "César al mejor actor",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ105697931": [
+    {
+      "anio": 2022,
+      "premio": "Premio Forqué a la mejor interpretación masculina en series",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2022,
+      "premio": "Premio Iris a la mejor interpretación masculina",
       "tipo": "nominado"
     }
   ],
@@ -17078,9 +18085,11 @@
   "wQ106881027": [],
   "wQ107795320": [],
   "wQ1078163": [],
+  "wQ108487887": [],
   "wQ108494222": [],
   "wQ108705997": [],
   "wQ108830043": [],
+  "wQ108940627": [],
   "wQ109103688": [],
   "wQ1091339": [],
   "wQ109228991": [
@@ -17140,6 +18149,7 @@
     }
   ],
   "wQ113164284": [],
+  "wQ113244839": [],
   "wQ113244935": [],
   "wQ11359443": [
     {
@@ -17344,6 +18354,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ1189113": [],
   "wQ1190397": [
     {
       "anio": 2025,
@@ -17643,6 +18654,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ127049999": [],
   "wQ127605787": [],
   "wQ1281916": [
     {
@@ -17766,10 +18778,12 @@
   ],
   "wQ131460936": [],
   "wQ131462624": [],
+  "wQ131512967": [],
   "wQ131523413": [],
   "wQ131547207": [],
   "wQ131753323": [],
   "wQ131900904": [],
+  "wQ131935663": [],
   "wQ1319744": [],
   "wQ131978276": [],
   "wQ132240260": [],
@@ -18364,6 +19378,43 @@
   "wQ135001235": [],
   "wQ135196186": [],
   "wQ135261819": [],
+  "wQ135315": [
+    {
+      "anio": 1997,
+      "premio": "Gran Premio del Jurado",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "National Board of Review a las 10 Películas más Destacadas",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1997,
+      "premio": "Premio Genie a la mejor película",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1997,
+      "premio": "Premi del Festival Internacional de Cinema de Toronto a la millor pel·lícula canadenca",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premio del Jurado Ecuménico",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1998,
+      "premio": "Óscar al mejor director",
+      "tipo": "nominado"
+    },
+    {
+      "anio": null,
+      "premio": "Óscar al mejor guion adaptado",
+      "tipo": "nominado"
+    }
+  ],
   "wQ135436961": [],
   "wQ135438796": [],
   "wQ135509074": [],
@@ -18386,6 +19437,7 @@
   "wQ135906914": [],
   "wQ136002124": [],
   "wQ136027913": [],
+  "wQ136108814": [],
   "wQ136387857": [],
   "wQ136391219": [],
   "wQ136428321": [],
@@ -18396,6 +19448,7 @@
       "tipo": "ganado"
     }
   ],
+  "wQ136543951": [],
   "wQ136563724": [
     {
       "anio": 2026,
@@ -18550,6 +19603,7 @@
   "wQ137829298": [],
   "wQ138504368": [],
   "wQ138509280": [],
+  "wQ138522175": [],
   "wQ13888": [
     {
       "anio": null,
@@ -18759,6 +19813,33 @@
       "tipo": "nominado"
     }
   ],
+  "wQ14752155": [
+    {
+      "anio": 2023,
+      "premio": "MTV Movie Award al millor heroi",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Time 100",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Premio del Sindicato de Actores al mejor actor de televisión - Drama",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2025,
+      "premio": "Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series",
+      "tipo": "ganado"
+    }
+  ],
   "wQ150482": [
     {
       "anio": 2015,
@@ -18781,6 +19862,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ15069963": [],
   "wQ151892": [
     {
       "anio": null,
@@ -19024,6 +20106,113 @@
     {
       "anio": 2016,
       "premio": "Premio del Cine Europeo al mejor actor",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ165219": [
+    {
+      "anio": 2015,
+      "premio": "Salón de la Fama de California",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2010,
+      "premio": "Globo de Oro al mejor actor - Comedia o musical",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1993,
+      "premio": "BAFTA al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1994,
+      "premio": "Premios Globo de Oro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1993,
+      "premio": "Premio Saturn al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2009,
+      "premio": "Premio Saturn al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Premio Saturn al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2019,
+      "premio": "Premio Saturn al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Globo de Oro al mejor actor de reparto de serie, miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Premio del Sindicato de Actores al mejor actor de televisión - Comedia",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1994,
+      "premio": "Premios Saturn",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2019,
+      "premio": "Premios MTV Movie",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2019,
+      "premio": "Leyendas Disney",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2003,
+      "premio": "Premio al mejor actor del Festival de Cine de Sitges",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Globo de Oro al mejor actor de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Premio de la Crítica Cinematográfica al mejor actor de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "BAFTA al mejor actor de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Oscar al mejor actor de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2009,
+      "premio": "Oscar al mejor actor de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1993,
+      "premio": "Óscar al mejor actor",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Oscar al mejor actor de reparto",
       "tipo": "nominado"
     }
   ],
@@ -19768,6 +20957,131 @@
       "tipo": "nominado"
     }
   ],
+  "wQ178348": [
+    {
+      "anio": 2013,
+      "premio": "MTV Movie Award al millor combat",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2015,
+      "premio": "People's Choice Awards de 2015",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2015,
+      "premio": "Premi Teen Choice al lladre d'escena de pel·lícula",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2016,
+      "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2018,
+      "premio": "Broadway.com Audience Awards",
+      "tipo": "ganado"
+    }
+  ],
+  "wQ178882": [
+    {
+      "anio": 2019,
+      "premio": "Estrella del Paseo de la Fama de Hollywood",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2017,
+      "premio": "Premi People's Choice per a l'actriu preferida en una nova sèrie de televisió",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2022,
+      "premio": "Leyendas Disney",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Premi Satellite a la millor actriu de sèrie de televisió dramàtica",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2006,
+      "premio": "Premio Saturn a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2025,
+      "premio": "Time 100",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Premi TCA a l'assoliment individual en drama",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2006,
+      "premio": "Teen Choice Award for Choice TV Actress Drama",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2008,
+      "premio": "Teen Choice Award for Choice Movie Actress – Comedy",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2008,
+      "premio": "Teen Choice Award for Choice Movie Breakout: Female",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2009,
+      "premio": "Saturn Award for Best Guest Starring Role on Television",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2009,
+      "premio": "MTV Movie Award for Best Jaw Dropping Moment",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2009,
+      "premio": "Teen Choice Award for Choice TV Actress Action",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2009,
+      "premio": "Teen Choice Award for Choice Movie Actress – Comedy",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2011,
+      "premio": "Scream Award al mejor cameo",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Teen Choice Award for Choice Movie Actress – Drama",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2017,
+      "premio": "TCA Award al logro individual en comedia",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2018,
+      "premio": "Premio de la Crítica Televisiva a la mejor actriz en serie de comedia",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2019,
+      "premio": "Globo de Oro a la mejor actriz de serie de televisión - Comedia o musical",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ18018415": [],
   "wQ180214": [
     {
       "anio": 2011,
@@ -20697,6 +22011,7 @@
     }
   ],
   "wQ2057920": [],
+  "wQ20675767": [],
   "wQ2067859": [],
   "wQ2071": [
     {
@@ -20808,6 +22123,24 @@
     }
   ],
   "wQ20752077": [],
+  "wQ207578": [
+    {
+      "anio": 2000,
+      "premio": "Marianne",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Caballero de la Orden de las Artes y las Letras",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2021,
+      "premio": "Caballero de la Orden Nacional de la Legión de Honor",
+      "tipo": "ganado"
+    }
+  ],
+  "wQ2080043": [],
   "wQ20856802": [
     {
       "anio": 2017,
@@ -21077,6 +22410,98 @@
       "tipo": "nominado"
     }
   ],
+  "wQ212167": [
+    {
+      "anio": 1999,
+      "premio": "Oficial de la Orden de Canadá",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Ciudadano Honorario de Ereván",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Orden de la Insignia de Honor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2008,
+      "premio": "Premio Dan David",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Doctor honoris causa por la Universidad de Toronto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Caballero de la Orden de las Artes y las Letras",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Medalla del Jubileu d'Or de la Reina Elisabet II",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Medalla del jubileo de diamante de la reina Isabel II",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2015,
+      "premio": "Compañero de la Orden de Canadá",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2015,
+      "premio": "Premi d'Arts Escèniques del Governador General",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Medalla Movses Jorenatsi",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Gran Premio del Jurado",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premi Genie al millor guió",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2004,
+      "premio": "1st Yerevan Golden Apricot International Film Festival",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premio Genie a la mejor película",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Academy of Canadian Cinema and Television Award for Best Achievement in Direction",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1998,
+      "premio": "Óscar al mejor director",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1998,
+      "premio": "Óscar al mejor guion adaptado",
+      "tipo": "nominado"
+    }
+  ],
   "wQ215072": [
     {
       "anio": 2013,
@@ -21295,6 +22720,48 @@
     {
       "anio": 2020,
       "premio": "Óscar a la mejor actriz de reparto",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ223091": [
+    {
+      "anio": null,
+      "premio": "Premio Laurence Olivier",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Comendador de la Orden del Imperio británico",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premios Annie",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1967,
+      "premio": "Premio Tony al mejor actor de reparto en una obra de teatro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1998,
+      "premio": "Knight Bachelor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1969,
+      "premio": "BAFTA al mejor actor de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1982,
+      "premio": "BAFTA al mejor actor de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1982,
+      "premio": "Oscar al mejor actor de reparto",
       "tipo": "nominado"
     }
   ],
@@ -22070,6 +23537,90 @@
     }
   ],
   "wQ233536": [],
+  "wQ234212": [
+    {
+      "anio": null,
+      "premio": "Oficial de la Orden de Canadá",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Premios WGA",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premi d'Arts Escèniques del Governador General",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2010,
+      "premio": "Paseo de la Fama de Canadá",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Canadian Comedy Award a la millor interpretació femenina en un llargmetratge",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premi Claude Jutra",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Óscar al mejor guion adaptado",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2008,
+      "premio": "Óscar al mejor guion adaptado",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2006,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Globo de Oro al mejor guion",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Óscar al mejor guion adaptado",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ234618": [
+    {
+      "anio": null,
+      "premio": "Trophée Chopard",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premios Goya",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Hijo Predilecto de Andalucía",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2004,
+      "premio": "Premio Jameson del público a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2021,
+      "premio": "Premio Berlanga a la mejor actriz",
+      "tipo": "nominado"
+    }
+  ],
   "wQ234807": [
     {
       "anio": 2013,
@@ -22273,6 +23824,13 @@
       "tipo": "nominado"
     }
   ],
+  "wQ2439878": [
+    {
+      "anio": null,
+      "premio": "Premio Dora Mavor Moore",
+      "tipo": "ganado"
+    }
+  ],
   "wQ244678": [],
   "wQ24572561": [
     {
@@ -22292,6 +23850,7 @@
     }
   ],
   "wQ24951694": [],
+  "wQ251636": [],
   "wQ25191": [
     {
       "anio": 2010,
@@ -22579,6 +24138,7 @@
     }
   ],
   "wQ2665604": [],
+  "wQ2669356": [],
   "wQ268154": [
     {
       "anio": null,
@@ -22697,6 +24257,23 @@
       "tipo": "nominado"
     }
   ],
+  "wQ272518": [
+    {
+      "anio": null,
+      "premio": "Premio Laurence Olivier",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Comendador de la Orden del Imperio británico",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1991,
+      "premio": "Premio a la mejor actriz del Festival de Cine de Sitges",
+      "tipo": "ganado"
+    }
+  ],
   "wQ272608": [
     {
       "anio": null,
@@ -22743,6 +24320,7 @@
       "tipo": "ganado"
     }
   ],
+  "wQ275949": [],
   "wQ276652": [
     {
       "anio": 2022,
@@ -23141,6 +24719,7 @@
   "wQ3086808": [],
   "wQ308792": [],
   "wQ30929628": [],
+  "wQ3094145": [],
   "wQ310637": [
     {
       "anio": 2009,
@@ -23721,7 +25300,231 @@
     }
   ],
   "wQ3482797": [],
+  "wQ349391": [
+    {
+      "anio": 2007,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2003,
+      "premio": "Dama comendadora de la Orden del Imperio británico",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1995,
+      "premio": "Theatre World Award",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2015,
+      "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Miembro de la Academia Estadounidense de las Artes y las Ciencias",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Globo de Oro a la mejor actriz - Drama",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "BAFTA a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2006,
+      "premio": "Copa Volpi a la mejor interpretación femenina",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premio del Cine Europeo al Mejor Logro Europeo en el Mundo del Cine",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1999,
+      "premio": "Primetime Emmy a la mejor actriz - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2006,
+      "premio": "Primetime Emmy a la mejor actriz - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Primetime Emmy a la mejor actriz - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Estrella del Paseo de la Fama de Hollywood",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premi Drama Desk a la millor actriu en una obra de teatre",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1994,
+      "premio": "Premio BAFTA a la mejor actriz de televisión",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2004,
+      "premio": "Premis Britannia",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1984,
+      "premio": "Premio del Festival de Cannes a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1995,
+      "premio": "Premio del Festival de Cannes a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1997,
+      "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premi Critics' Circle al servei distingit a les arts",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Evening Standard Theatre Award a la millor actriu",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Hasty Pudding Woman of the Year",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1996,
+      "premio": "Primetime Emmy a la mejor actriz - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Premio del Sindicato de Actores a la mejor actriz de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Sindicato de Actores a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Premio del Sindicato de Actores a la mejor actriz de televisión - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Sindicato de Actores a la mejor actriz de televisión - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2013,
+      "premio": "Premio Laurence Olivier a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2025,
+      "premio": "Premio Cecil B. DeMille",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2026,
+      "premio": "Orden de los Compañeros de Honor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1995,
+      "premio": "Óscar a la mejor actriz de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Óscar a la mejor actriz de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2010,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1995,
+      "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Premio Jameson del público a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2003,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "nominado"
+    }
+  ],
   "wQ3497894": [],
+  "wQ349842": [
+    {
+      "anio": 2011,
+      "premio": "Premio Cultural de la Fundación Príncipe Bernhard",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2004,
+      "premio": "Grote Paul",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Cine Europeo al descubrimiento del año",
+      "tipo": "nominado"
+    }
+  ],
   "wQ3527989": [
     {
       "anio": 2022,
@@ -23984,6 +25787,13 @@
       "anio": 2019,
       "premio": "Oscar al mejor actor de reparto",
       "tipo": "nominado"
+    }
+  ],
+  "wQ362500": [
+    {
+      "anio": 1998,
+      "premio": "Premio al mejor actor del Festival de Cine de Sitges",
+      "tipo": "ganado"
     }
   ],
   "wQ36301": [
@@ -24643,6 +26453,73 @@
       "tipo": "nominado"
     }
   ],
+  "wQ37615": [
+    {
+      "anio": 1992,
+      "premio": "Oficial de la Orden Nacional de la Legión de Honor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1998,
+      "premio": "Premio Grammy a la leyenda",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1998,
+      "premio": "Persona del año MusiCares",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Premio Nansen",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premio Kennedy Center Honors",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2003,
+      "premio": "Comanador de l'Orde del Mèrit Cultural",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1988,
+      "premio": "Caballero Gran Cruz de la Orden al Mérito de la República Italiana",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1980,
+      "premio": "Gran Oficial de la Orden al Mérito de la República italiana",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1976,
+      "premio": "Comendador de la Orden al Mérito de la República Italiana",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Ciutadà d'honor de Sarajevo",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Classic Brit Awards",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1983,
+      "premio": "Razzie al peor actor",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1983,
+      "premio": "Premi Golden Raspberry a la pitjor nova estrella",
+      "tipo": "nominado"
+    }
+  ],
   "wQ37628": [
     {
       "anio": 2011,
@@ -25255,6 +27132,60 @@
       "anio": null,
       "premio": "David de Donatello al mejor actor protagonista",
       "tipo": "ganado"
+    }
+  ],
+  "wQ388744": [
+    {
+      "anio": 2022,
+      "premio": "Comendador de la Orden de las Artes y las Letras",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2013,
+      "premio": "Oficial de la Orden de las Artes y las Letras",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2014,
+      "premio": "César al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Molière Award for Best Supporting Actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Cavaller de l'Orde del Mèrit Cultural",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Caballero de la Orden Nacional del Mérito",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2025,
+      "premio": "Caballero de la Orden Nacional de la Legión de Honor",
+      "tipo": "ganado"
+    }
+  ],
+  "wQ391359": [
+    {
+      "anio": 2026,
+      "premio": "Primetime Emmy al mejor actor de reparto - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Premio Tony al mejor actor de reparto en una obra de teatro",
+      "tipo": "nominado"
+    },
+    {
+      "anio": null,
+      "premio": "Globo de Oro al mejor actor de reparto de serie, miniserie o telefilme",
+      "tipo": "nominado"
     }
   ],
   "wQ39666": [
@@ -26155,6 +28086,13 @@
       "tipo": "ganado"
     }
   ],
+  "wQ471154": [
+    {
+      "anio": 2003,
+      "premio": "Premio Grammy fiduciario",
+      "tipo": "ganado"
+    }
+  ],
   "wQ47300912": [
     {
       "anio": 2020,
@@ -26519,6 +28457,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ4883318": [],
   "wQ490406": [
     {
       "anio": 2011,
@@ -26594,6 +28533,7 @@
   "wQ509777": [],
   "wQ51435379": [],
   "wQ516690": [],
+  "wQ51883189": [],
   "wQ52269021": [
     {
       "anio": 2018,
@@ -26726,6 +28666,68 @@
     }
   ],
   "wQ541270": [],
+  "wQ54314": [
+    {
+      "anio": 2005,
+      "premio": "Logie Award for Most Popular New Male Talent",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2013,
+      "premio": "MTV Movie Award al millor combat",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2021,
+      "premio": "Miembro de la Orden de Australia",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Logie Award for Most Popular New Male Talent",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Logie Award for Most Popular Actor",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2006,
+      "premio": "Logie Award for Most Popular Actor",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "BAFTA a la estrella emergente",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "MTV Movie Award al millor heroi",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2013,
+      "premio": "MTV Movie Award al millor combat",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2014,
+      "premio": "MTV Movie Award al millor heroi",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Teen Choice Award al actor en una película de ciencia ficción/fantasía",
+      "tipo": "nominado"
+    }
+  ],
   "wQ548823": [
     {
       "anio": 2017,
@@ -26927,6 +28929,23 @@
     {
       "anio": 2016,
       "premio": "Óscar a la mejor película",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ552639": [
+    {
+      "anio": null,
+      "premio": "Ciudadano de honor de Fontainebleau",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2018,
+      "premio": "Premi del públic a la millor pel·lícula europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2019,
+      "premio": "Premi del públic a la millor pel·lícula europea",
       "tipo": "nominado"
     }
   ],
@@ -27560,6 +29579,7 @@
   "wQ56243874": [],
   "wQ56349283": [],
   "wQ5658393": [],
+  "wQ5658554": [],
   "wQ5675218": [],
   "wQ57167212": [
     {
@@ -27578,6 +29598,38 @@
       "anio": 2020,
       "premio": "Premio Feroz a la mejor actriz protagonista de una película",
       "tipo": "ganado"
+    }
+  ],
+  "wQ5750470": [
+    {
+      "anio": 2024,
+      "premio": "Premio del Festival de Cannes a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Caballero de la Orden de las Artes y las Letras",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2025,
+      "premio": "Premio Lumière a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2025,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
     }
   ],
   "wQ57584369": [],
@@ -27695,6 +29747,8 @@
       "tipo": "ganado"
     }
   ],
+  "wQ5928157": [],
+  "wQ5939592": [],
   "wQ59824": [
     {
       "anio": 1952,
@@ -27777,6 +29831,7 @@
     }
   ],
   "wQ61473527": [],
+  "wQ6161380": [],
   "wQ6161447": [
     {
       "anio": 2023,
