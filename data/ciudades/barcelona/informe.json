@@ -2,7 +2,7 @@
   "actividades_vigentes": 7004,
   "app": {
     "compra": {
-      "buscadas_hoy": 5,
+      "buscadas_hoy": 1,
       "con_enlace": 323,
       "encontradas": 162,
       "obra": 266,
@@ -16,18 +16,8 @@
       "duracion_nueva": 9,
       "equipo_ampliado": 45,
       "equipo_nuevo": 10,
-      "errores": [
-        "https://www.entrapolis.com/entradas/els-pastorets-de-vallvidrera-mercat-cultural-de-vallvidrera-11122026: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://espaitexas.cat/espectacle/autonomos-el-musical/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://reserva.casalfontdenfargues.cat/activitat/2627_els-pastorets-2026/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://espaitexas.cat/espectacle/rita/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://espaitexas.cat/espectacle/una-historia-certa-sobre-la-mentida/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://espaitexas.cat/espectacle/andres-fajngold-grosso-modo/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://espaitexas.cat/espectacle/acorar/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://espaitexas.cat/espectacle/eloi-vila-de-bales-i-cigrons-corcats/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
-      ],
       "ia_hoy": 0,
-      "leidas_hoy": 10,
+      "leidas_hoy": 0,
       "premios_nuevos": 8
     },
     "fichas_personas": {
@@ -73,9 +63,9 @@
       "pendientes": 93
     },
     "personas": {
-      "buscados_hoy": 74,
+      "buscados_hoy": 53,
       "descartados_por_papel": 29,
-      "encontrados": 107,
+      "encontrados": 110,
       "nombres": 1769,
       "uno_a_uno": true
     },
@@ -89,12 +79,12 @@
     }
   },
   "biografias": {
-    "buscadas_hoy": 11,
-    "cine": 783,
-    "con_ficha": 1043,
+    "buscadas_hoy": 0,
+    "cine": 764,
+    "con_ficha": 1024,
     "escena_encontradas": 260,
     "escena_nombres": 1769,
-    "leidas_hoy": 97
+    "leidas_hoy": 0
   },
   "caducados": 233,
   "cine": {
@@ -105,7 +95,7 @@
         "sesiones": 0
       },
       "Cinema Dididado": {
-        "como": "sin horarios legibles en su web",
+        "como": "su web no permite programas (robots.txt)",
         "sesiones": 0
       },
       "Cinemes Girona": {
@@ -114,7 +104,7 @@
       },
       "Cinemes Verdi": {
         "como": "elqueque",
-        "sesiones": 312
+        "sesiones": 308
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -158,7 +148,7 @@
       },
       "Mooby Arenas": {
         "como": "elqueque",
-        "sesiones": 344
+        "sesiones": 335
       },
       "Mooby Aribau": {
         "como": "elqueque",
@@ -170,11 +160,11 @@
       },
       "Mooby Bosque": {
         "como": "elqueque",
-        "sesiones": 212
+        "sesiones": 210
       },
       "Mooby Glòries": {
         "como": "elqueque",
-        "sesiones": 207
+        "sesiones": 202
       },
       "Mooby Gran Sarrià": {
         "como": "elqueque",
@@ -186,7 +176,7 @@
       },
       "Renoir Floridablanca": {
         "como": "pillalas",
-        "sesiones": 174
+        "sesiones": 175
       },
       "Verdi Park": {
         "como": "elqueque",
@@ -202,15 +192,15 @@
       }
     },
     "con_sesiones_en_cines": 8,
-    "con_tmdb": 74,
+    "con_tmdb": 72,
     "fecha": "2026-12-03",
-    "peliculas": 100,
+    "peliculas": 98,
     "sesiones_agenda": 67,
-    "sesiones_cines": 1898,
+    "sesiones_cines": 1879,
     "tmdb": {
-      "con_premios": 18,
-      "identificadas": 87,
-      "peliculas": 113,
+      "con_premios": 17,
+      "identificadas": 85,
+      "peliculas": 111,
       "sin_identificar": [
         "Hermanas",
         "El cielo es para siempre",
@@ -242,7 +232,7 @@
     },
     "verificacion": {
       "corregidas_por_regla": {},
-      "publicadas": 100
+      "publicadas": 98
     }
   },
   "ciudad": {
@@ -258,7 +248,7 @@
   },
   "clasificado_por": {
     "ia": 828,
-    "señales": 360
+    "señales": 362
   },
   "cobertura": {
     "cines_con_horarios": [
@@ -273,7 +263,7 @@
     ],
     "cines_sin_horarios": {
       "Ateneu Barcelonès": "sin web",
-      "Cinema Dididado": "sin horarios legibles en su web",
+      "Cinema Dididado": "su web no permite programas (robots.txt)",
       "Cinemes Girona": "elqueque",
       "Cinesa Diagonal": "su web no permite programas (robots.txt)",
       "Cinesa Diagonal Mar": "su web no permite programas (robots.txt)",
@@ -310,19 +300,19 @@
     "sin_actividades": 71
   },
   "compra": {
-    "buscadas_hoy": 5,
+    "buscadas_hoy": 1,
     "con_enlace": 323,
     "encontradas": 162,
     "obra": 266,
     "portadas": 219,
     "sala": 57
   },
-  "con_detalle": 1032,
+  "con_detalle": 1034,
   "con_enlace_compra": 386,
   "con_idioma": 57,
-  "con_precio": 1173,
+  "con_precio": 1175,
   "con_publico": 280,
-  "duracion_minutos": 48.8,
+  "duracion_minutos": 18.5,
   "errores": [],
   "fecha": "2026-12-03",
   "fichas_obra": {
@@ -331,18 +321,8 @@
     "duracion_nueva": 9,
     "equipo_ampliado": 45,
     "equipo_nuevo": 10,
-    "errores": [
-      "https://www.entrapolis.com/entradas/els-pastorets-de-vallvidrera-mercat-cultural-de-vallvidrera-11122026: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://espaitexas.cat/espectacle/autonomos-el-musical/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://reserva.casalfontdenfargues.cat/activitat/2627_els-pastorets-2026/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://espaitexas.cat/espectacle/rita/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://espaitexas.cat/espectacle/una-historia-certa-sobre-la-mentida/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://espaitexas.cat/espectacle/andres-fajngold-grosso-modo/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://espaitexas.cat/espectacle/acorar/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://espaitexas.cat/espectacle/eloi-vila-de-bales-i-cigrons-corcats/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
-    ],
     "ia_hoy": 0,
-    "leidas_hoy": 10,
+    "leidas_hoy": 0,
     "premios_nuevos": 8
   },
   "fichas_personas": {
@@ -374,14 +354,14 @@
             "registros": 5562
           }
         },
-        "fecha": "2026-12-03T07:40:56+0000"
+        "fecha": "2026-12-03T15:48:32+0000"
       },
       "equipamientos": 3040,
       "guia": {
         "errores": 0,
-        "fichas_en_cache": 2805,
-        "leidas_hoy": 168,
-        "pendientes": 4507
+        "fichas_en_cache": 2841,
+        "leidas_hoy": 36,
+        "pendientes": 4471
       },
       "por_agenda": {
         "activitats": 2078,
@@ -423,7 +403,7 @@
   "ia": {
     "clasificar": {
       "activa": true,
-      "candidatas": 1853,
+      "candidatas": 1857,
       "detalles": [
         "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
       ],
@@ -437,8 +417,8 @@
         "repetidas_normal": 0
       },
       "modelo": "claude-sonnet-5-5",
-      "pendientes_antes": 473,
-      "pendientes_despues": 473,
+      "pendientes_antes": 477,
+      "pendientes_despues": 477,
       "tarea": "clasificar",
       "tokens_cache": 0,
       "tokens_cache_escritura": 0,
@@ -502,7 +482,7 @@
     "modelo": "claude-haiku-5-5",
     "pendientes": 93
   },
-  "inicio": "2026-12-03T07:40:56+0000",
+  "inicio": "2026-12-03T15:48:32+0000",
   "magia": {
     "incluye": 1,
     "principal": 24,
@@ -513,8 +493,8 @@
     "errores": [
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
-    "eventos": 8,
-    "leidas": 825,
+    "eventos": 7,
+    "leidas": 845,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -524,27 +504,27 @@
     },
     "medios": 39,
     "por_ambito": {
-      "barcelona": 11,
-      "espana": 23,
-      "mundo": 37
+      "barcelona": 10,
+      "espana": 22,
+      "mundo": 33
     },
     "por_canal": {
       "https://barcelonasecreta.com/feed/": 7,
       "https://beteve.cat/cultura/feed/": 15,
-      "https://beteve.cat/tag/festivals/feed/": 6,
+      "https://beteve.cat/tag/festivals/feed/": 7,
       "https://beteve.cat/tag/magia/feed/": 5,
       "https://deadline.com/feed/": 12,
       "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 53,
       "https://geniimagazine.com/feed/": 15,
       "https://playbill.com/rss/news": 10,
       "https://rss.elconfidencial.com/cultura/": 15,
-      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 34,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 41,
       "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 20,
       "https://variety.com/feed/": 10,
-      "https://www.20minutos.es/rss/cinemania/": 71,
+      "https://www.20minutos.es/rss/cinemania/": 74,
       "https://www.20minutos.es/rss/cultura/": 26,
       "https://www.abc.es/rss/2.0/cultura/": 25,
-      "https://www.abc.es/rss/2.0/cultura/teatros/": 14,
+      "https://www.abc.es/rss/2.0/cultura/teatros/": 15,
       "https://www.americantheatre.org/feed/": 24,
       "https://www.ara.cat/rss/cultura/": 64,
       "https://www.elcritic.cat/feed/": 10,
@@ -556,14 +536,14 @@
       "https://www.fotogramas.es/rss/all.xml/": 50,
       "https://www.hollywoodreporter.com/feed/": 10,
       "https://www.indiewire.com/feed/": 12,
-      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 76,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 84,
       "https://www.lavanguardia.com/rss/cultura.xml": 100,
       "https://www.masescena.es/feed/": 10,
       "https://www.revistagodot.com/feed/": 12,
       "https://www.sensacine.com/rss/noticias.xml": 20,
       "https://www.thecircusdiaries.com/feed/": 3,
       "https://www.theguardian.com/film/rss": 19,
-      "https://www.theguardian.com/stage/rss": 21,
+      "https://www.theguardian.com/stage/rss": 23,
       "https://www.vilaweb.cat/categoria/cultura/arts-esceniques/feed/": 1,
       "https://www.vilaweb.cat/etiqueta/circ/feed/": 0,
       "https://www.vilaweb.cat/etiqueta/magia/feed/": 0,
@@ -571,16 +551,16 @@
     },
     "por_tema": {
       "cine": 5,
-      "circo": 8,
+      "circo": 6,
       "magia": 13,
-      "teatro": 45
+      "teatro": 41
     },
-    "publicadas": 71
+    "publicadas": 65
   },
   "personas": {
-    "buscados_hoy": 74,
+    "buscados_hoy": 53,
     "descartados_por_papel": 29,
-    "encontrados": 107,
+    "encontrados": 110,
     "nombres": 1769,
     "uno_a_uno": true
   },
@@ -588,12 +568,12 @@
     "cine": 118,
     "circo": 17,
     "danza": 84,
-    "evento": 465,
+    "evento": 467,
     "magia": 24,
     "musical": 41,
     "teatro": 439
   },
-  "publicadas": 1188,
+  "publicadas": 1190,
   "salas_con_espectaculos": 204,
   "salas_con_nombre": 199,
   "verificacion": {

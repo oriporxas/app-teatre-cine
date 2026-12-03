@@ -3,6 +3,13 @@
   "atribucion": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "caducadas": [
     {
+      "agenda": "open_data_bcn:99400682417",
+      "caducado": "2026-12-02",
+      "gratis": true,
+      "id": "p-t-projeccio-sorda",
+      "titulo": "Projecció ''Sorda"
+    },
+    {
       "agenda": "open_data_bcn:99400786061",
       "anio": 2025,
       "caducado": "2026-12-02",
@@ -173,13 +180,6 @@
       "titulo_original": "L'Olívia i el terratrèmol invisible",
       "tmdb": 676679,
       "trailer": "KLQTF6aHq2M"
-    },
-    {
-      "agenda": "open_data_bcn:99400682417",
-      "caducado": "2026-12-02",
-      "gratis": true,
-      "id": "p-t-projeccio-sorda",
-      "titulo": "Projecció ''Sorda"
     },
     {
       "agenda": "open_data_bcn:99400776949",
@@ -9075,16 +9075,6 @@
       "web": "https://www.moobycinemas.com/glories"
     },
     {
-      "barrio": "Sant Gervasi - la Bonanova",
-      "centro": true,
-      "direccion": "Carrer de Muntaner 544",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via223606-544",
-      "lat": 41.405365338998074,
-      "lon": 2.135308972460361,
-      "nombre": "Centre Cívic Vil·la Florida"
-    },
-    {
       "barrio": "el Barri Gòtic",
       "centro": true,
       "direccion": "Carrer del Pi 5",
@@ -9281,7 +9271,7 @@
       "id": "agenda:barcelona:via7804-15",
       "lat": 41.41860650477411,
       "lon": 2.149915320833742,
-      "nombre": "Centre Cívic El Coll - La Bruguera"
+      "nombre": "Centre Cívic El Coll"
     },
     {
       "barrio": "Ciutat Meridiana",
@@ -9768,16 +9758,6 @@
       ],
       "sesiones": [
         [
-          "95122123236",
-          "2026-12-03",
-          "15:35",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122835&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
           "99400331613",
           "2026-12-03",
           "15:50",
@@ -9804,16 +9784,6 @@
           "Castellano",
           "Sala 06",
           "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119243&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "16:00",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194969&language=esp&theatre=24",
           null,
           1
         ],
@@ -12047,9 +12017,9 @@
           "92086003023",
           "2026-12-04",
           "18:45",
-          "Castellano",
+          "VOSE",
           "Sala 09",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142788&language=esp&theatre=27",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142966&language=esp&theatre=27",
           null,
           1
         ],
@@ -12327,9 +12297,9 @@
           "92086003023",
           "2026-12-05",
           "18:45",
-          "Castellano",
+          "VOSE",
           "Sala 09",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142951&language=esp&theatre=27",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142967&language=esp&theatre=27",
           null,
           1
         ],
@@ -12637,9 +12607,9 @@
           "92086003023",
           "2026-12-06",
           "18:45",
-          "Castellano",
+          "VOSE",
           "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142799&language=esp&theatre=27",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142968&language=esp&theatre=27",
           null,
           1
         ],
@@ -12907,9 +12877,9 @@
           "92086003023",
           "2026-12-07",
           "18:45",
-          "Castellano",
+          "VOSE",
           "Sala 09",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142826&language=esp&theatre=27",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142969&language=esp&theatre=27",
           null,
           1
         ],
@@ -13457,9 +13427,9 @@
           "92086003023",
           "2026-12-09",
           "18:45",
-          "Castellano",
+          "VOSE",
           "Sala 09",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142880&language=esp&theatre=27",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142971&language=esp&theatre=27",
           null,
           1
         ],
@@ -13707,9 +13677,9 @@
           "92086003023",
           "2026-12-10",
           "18:45",
-          "Castellano",
+          "VOSE",
           "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142907&language=esp&theatre=27",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142972&language=esp&theatre=27",
           null,
           1
         ],
@@ -14393,16 +14363,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-12-03",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223094&language=ESP",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-03",
           "15:50",
@@ -14459,16 +14419,6 @@
           "Castellano",
           "Sala 02",
           "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122826&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "16:00",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194974&language=esp&theatre=24",
           null,
           1
         ],
@@ -16164,26 +16114,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-12-03",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223095&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "15:50",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194988&language=esp&theatre=24",
-          null,
-          1
-        ],
         [
           "99217141611",
           "2026-12-03",
@@ -18008,36 +17938,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-12-03",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223090&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194773&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-03",
-          "15:40",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122842&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
           "99217141611",
           "2026-12-03",
           "15:50",
@@ -19674,16 +19574,6 @@
           1
         ],
         [
-          "92086003023",
-          "2026-12-03",
-          "15:55",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142760&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-03",
           "16:00",
@@ -20594,6 +20484,16 @@
           1
         ],
         [
+          "2086161222",
+          "2026-12-08",
+          "19:00",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1100347/",
+          null,
+          1
+        ],
+        [
           "75990131879",
           "2026-12-08",
           "20:00",
@@ -20650,6 +20550,16 @@
           "Castellano",
           "Sala 10",
           "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195214&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-08",
+          "22:00",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1100348/",
           null,
           1
         ],
@@ -23005,26 +22915,6 @@
       ],
       "sesiones": [
         [
-          "95122123236",
-          "2026-12-03",
-          "15:30",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122838&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "15:30",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194975&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "75990131879",
           "2026-12-03",
           "16:00",
@@ -25310,16 +25200,6 @@
           1
         ],
         [
-          "99400267342",
-          "2026-12-03",
-          "15:50",
-          "Castellano",
-          "Sala 12",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194990&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "99400331613",
           "2026-12-03",
           "16:00",
@@ -26176,16 +26056,6 @@
           "Castellano",
           "Sala 3",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1098276/",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-03",
-          "15:55",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142749&language=esp&theatre=27",
           null,
           1
         ],
@@ -28561,16 +28431,6 @@
       ],
       "sesiones": [
         [
-          "99400267342",
-          "2026-12-03",
-          "15:50",
-          "Castellano",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194985&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "99400331613",
           "2026-12-03",
           "16:00",
@@ -29374,26 +29234,6 @@
       ],
       "sesiones": [
         [
-          "95122123236",
-          "2026-12-03",
-          "15:30",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122832&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-03",
-          "15:30",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194980&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "99400331613",
           "2026-12-03",
           "18:30",
@@ -29683,6 +29523,258 @@
       "titulo_original": "Ebenezer",
       "tmdb": 1567605,
       "trailer": "H8awcDUhl84"
+    },
+    {
+      "direccion": [
+        {
+          "nombre": "Pawel Pawlikowski"
+        }
+      ],
+      "duracion": 82,
+      "id": "p-t-fatherland-pawlikowski",
+      "sesiones": [
+        [
+          "2086161222",
+          "2026-12-04",
+          "15:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099753/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-04",
+          "17:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099754/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-04",
+          "20:30",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099801/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-04",
+          "22:10",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099802/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-05",
+          "15:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099755/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-05",
+          "17:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099756/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-05",
+          "20:30",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099809/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-05",
+          "22:10",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099810/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-06",
+          "15:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099757/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-06",
+          "17:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099758/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-06",
+          "20:30",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099817/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-06",
+          "22:10",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099818/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-07",
+          "15:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099759/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-07",
+          "17:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099760/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-07",
+          "20:30",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099825/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-07",
+          "22:10",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099826/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-08",
+          "15:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099761/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-08",
+          "17:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099762/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-08",
+          "20:30",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099833/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-08",
+          "22:10",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099834/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-09",
+          "15:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099763/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-09",
+          "17:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099764/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-09",
+          "20:30",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099841/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-09",
+          "22:10",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099842/",
+          null,
+          1
+        ]
+      ],
+      "titulo": "Fatherland"
     },
     {
       "anio": 2026,
@@ -30159,16 +30251,6 @@
       ],
       "sesiones": [
         [
-          "95122123236",
-          "2026-12-03",
-          "15:30",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122829&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
           "99400331613",
           "2026-12-03",
           "18:30",
@@ -30418,258 +30500,6 @@
       "titulo_original": "The Invite",
       "tmdb": 950028,
       "trailer": "nelkiuezJxg"
-    },
-    {
-      "direccion": [
-        {
-          "nombre": "Pawel Pawlikowski"
-        }
-      ],
-      "duracion": 82,
-      "id": "p-t-fatherland-pawlikowski",
-      "sesiones": [
-        [
-          "2086161222",
-          "2026-12-04",
-          "15:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099753/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-04",
-          "17:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099754/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-04",
-          "20:30",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099801/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-04",
-          "22:10",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099802/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-05",
-          "15:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099755/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-05",
-          "17:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099756/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-05",
-          "20:30",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099809/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-05",
-          "22:10",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099810/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-06",
-          "15:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099757/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-06",
-          "17:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099758/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-06",
-          "20:30",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099817/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-06",
-          "22:10",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099818/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-07",
-          "15:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099759/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-07",
-          "17:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099760/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-07",
-          "20:30",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099825/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-07",
-          "22:10",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099826/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-08",
-          "15:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099761/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-08",
-          "17:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099762/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-08",
-          "20:30",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099833/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-08",
-          "22:10",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099834/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-09",
-          "15:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099763/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-09",
-          "17:45",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099764/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-09",
-          "20:30",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099841/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-09",
-          "22:10",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1099842/",
-          null,
-          1
-        ]
-      ],
-      "titulo": "Fatherland"
     },
     {
       "anio": 2026,
@@ -32414,16 +32244,6 @@
           "VOSE",
           "Sala 04",
           "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190183&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-03",
-          "19:55",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119247&language=esp&theatre=26",
           null,
           1
         ],
@@ -38370,6 +38190,34 @@
       "titulo": "Cinema per a tota la família 'Tot allò que balla"
     },
     {
+      "id": "p-tt116868",
+      "imdb": "tt116868",
+      "sesiones": [
+        [
+          "99217141611",
+          "2026-12-03",
+          "20:00",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119262&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-03",
+          "20:00",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119496&language=esp&theatre=26",
+          null,
+          1
+        ]
+      ],
+      "titulo": "El cielo es para siempre",
+      "titulo_original": "El cielo es para siempre"
+    },
+    {
       "anio": 2021,
       "cartel": "https://image.tmdb.org/t/p/w500/lYt0QlFQk3aySKuUypkYcfcdWv9.jpg",
       "direccion": [
@@ -39056,506 +38904,6 @@
       ],
       "titulo": "Hermanas",
       "titulo_original": "Sisters"
-    },
-    {
-      "anio": 1994,
-      "cartel": "https://image.tmdb.org/t/p/w500/krMt3ttiOFrjKC1P8GPjUMp1jZk.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7Y4mkVstQxhegwlOwAsGRfZfHXC.jpg",
-          "id": 2303,
-          "nombre": "Wim Wenders",
-          "premios": [
-            {
-              "anio": 1982,
-              "premio": "León de Oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1984,
-              "premio": "Palma de Oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1987,
-              "premio": "Premio del Festival de Cannes al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2004,
-              "premio": "Premio Helmut Käutner",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Gran Cruz del Mérito con Estrella de la Orden del Mérito de la República Federal de Alemania",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2006,
-              "premio": "Orden del Mérito de las Ciencias y las Artes",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2004,
-              "premio": "Orden del Mérito de Renania del Norte-Westfalia",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Anillo de Honor de la ciudad de Wuppertal",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Leopardo de Honor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1993,
-              "premio": "Comendador de la Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Comendador de la Orden del Mérito de Portugal",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1988,
-              "premio": "Premio del Cine Europeo al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1999,
-              "premio": "Premio del Cine Europeo al mejor documental",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Premio del Cine Europeo al mejor documental",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1985,
-              "premio": "BAFTA al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Medalla de Oro al Mérito Cultural Gloria Artis",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Pour le Mérite",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Premio Goya a la mejor película documental",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1993,
-              "premio": "Gran Premio del Jurado",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Oso de Oro Honorífico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1976,
-              "premio": "Premio Fipresci",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1984,
-              "premio": "Premio Fipresci",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1984,
-              "premio": "Premio del Jurado Ecuménico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2000,
-              "premio": "Oso de Plata",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Premi Robert Bresson",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Premi Un certain regard",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Premio del Jurado Ecuménico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Premio François Chalais",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "César al mejor documental",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premi Herbert Strate",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Oso de Berlín",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Doctorado honoris causa por la Universidad Sorbona Nueva-París 3",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Premi del Cinema Europeu a la trajectòria",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Orden del Mérito de la República Federal de Alemania",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Orden al Mérito de Berlín",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Orden del Sol Naciente",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla al Mérito Cultural «Gloria Artis»",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Premios Goya",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "5th Yerevan Golden Apricot International Film Festival",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premios César",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Oso de oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Praemium Imperiale",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2026,
-              "premio": "Premio honorario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1988,
-              "premio": "Premio del Cine Europeo a la mejor película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1988,
-              "premio": "Premio del Cine Europeo al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1999,
-              "premio": "Premio del Cine Europeo al mejor documental",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Premio del Cine Europeo a la mejor película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Premio del Cine Europeo al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Premio del Cine Europeo al mejor documental",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premi del públic a la millor pel·lícula europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor película de habla no inglesa",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Óscar al mejor documental largo",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q55411"
-        }
-      ],
-      "duracion": 100,
-      "estreno": "1994-12-16",
-      "fondo": "https://image.tmdb.org/t/p/w1280/hEPUs4yRZE0gFckKPf83OH8sQMp.jpg",
-      "generos": [
-        "Drama",
-        "Música"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7Y4mkVstQxhegwlOwAsGRfZfHXC.jpg",
-          "id": 2303,
-          "nombre": "Wim Wenders"
-        }
-      ],
-      "id": "tmdb-390",
-      "idioma_original": "en",
-      "imdb": "tt0110361",
-      "musica": [
-        {
-          "id": 2308,
-          "nombre": "Jürgen Knieper"
-        }
-      ],
-      "nota": 7.2,
-      "paises": [
-        "DE",
-        "PT",
-        "FR",
-        "ES"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/8q5HOiqdWC2Y23IHjnOnsTeUBX8.jpg",
-          "id": 5266,
-          "nombre": "Rüdiger Vogler",
-          "papel": "Phillip Winter",
-          "premios": [],
-          "wikidata": "Q69705"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kdrFAJJFdfQaYUETTHQw77gim9O.jpg",
-          "id": 5274,
-          "nombre": "Patrick Bauchau",
-          "papel": "Friedrich Monroe",
-          "premios": [],
-          "wikidata": "Q308792"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/phQ4mfVN4CDvg8J9ITorfqZIigt.jpg",
-          "id": 1186042,
-          "nombre": "Teresa Salgueiro",
-          "papel": "Herself",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "Oficial de la Orden del Infante Don Enrique",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q268154"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/lkEY4Amtuyk8hPmNz01EqWYH3Xk.jpg",
-          "id": 81749,
-          "nombre": "Manoel de Oliveira",
-          "papel": "Himself",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "Comendador de la Orden de Ouissam Alaouite",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Gran Cruz de la Orden de Santiago de la Espada",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Gran Cruz de la Orden del Infante Don Enrique",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Comendador de la Orden Militar de Santiago de la Espada",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Sophia",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Globos de Ouro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Doctor honoris causa por la Universidad de Oporto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Premio de la Crítica de la Academia del Cine Europeo",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2002,
-              "premio": "Doctor honoris causa de la Universidad Nueva de Lisboa",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2004,
-              "premio": "Premi Robert Bresson",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2007,
-              "premio": "Medalla de Oro al Mérito en las Bellas Artes",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2007,
-              "premio": "Premio Honorario del Cine Europeo",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2008,
-              "premio": "Palma de Honor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Orden del Mérito Cultural",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Doctor honorario de la Universidad de Trás-os-Montes y Alto Douro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Doctor honoris causa de la Universidad de París-VIII",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Gran Oficial de la Orden Nacional de la Legión de Honor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1988,
-              "premio": "Premio del Cine Europeo al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1988,
-              "premio": "Premio del Cine Europeo al mejor guionista",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q43264"
-        },
-        {
-          "id": 5275,
-          "nombre": "Vasco Sequeira",
-          "papel": "Truck Driver"
-        },
-        {
-          "id": 5276,
-          "nombre": "Joel Cunha Ferreira",
-          "papel": "Zé"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7zpuR78VLZX3A5upXkpToATKs6S.jpg",
-          "id": 5277,
-          "nombre": "Sofia Bénard da Costa",
-          "papel": "Sofia"
-        },
-        {
-          "id": 5278,
-          "nombre": "Vera Cunha Rocha",
-          "papel": "Vera"
-        },
-        {
-          "id": 5279,
-          "nombre": "Elisabete Cunha Rocha",
-          "papel": "Beta"
-        },
-        {
-          "id": 5280,
-          "nombre": "Ricardo Colares",
-          "papel": "Ricardo"
-        }
-      ],
-      "sesiones": [
-        [
-          "75990131879",
-          "2026-12-03",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223091&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-03",
-          "20:25",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222981&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "Wim Wenders' homage to Lisbon and films. A sound engineer obtains a mysterious postcard from a friend who at the moment is filming a film in Lisbon. He sets out across Europe to find him and help him.",
-        "es": "Es un homenaje de Wim Wender a Lisboa y al cine. Un ingeniero de sonido recibe una postal de un amigo que, en ese momento, está rodando una película en Lisboa. Deberá atravesar Europa para encontrarlo y prestarle ayuda."
-      },
-      "titulo": "Historias de Lisboa",
-      "titulo_original": "Lisbon Story",
-      "tmdb": 390
     },
     {
       "anio": 2026,
@@ -42822,24 +42170,6 @@
       "trailer": "xU2jWSsaWY0"
     },
     {
-      "id": "p-tt116868",
-      "imdb": "tt116868",
-      "sesiones": [
-        [
-          "99217141611",
-          "2026-12-03",
-          "20:00",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119262&language=esp&theatre=26",
-          null,
-          1
-        ]
-      ],
-      "titulo": "El cielo es para siempre",
-      "titulo_original": "El cielo es para siempre"
-    },
-    {
       "agenda": "open_data_bcn:99400728778",
       "gratis": true,
       "id": "p-t-el-tresor-de-barracuda",
@@ -42876,269 +42206,494 @@
       "titulo": "En busca del meu propi nom"
     },
     {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/ya8iLCNyoVpBO7B7JrNJVj3g7tK.jpg",
+      "anio": 1994,
+      "cartel": "https://image.tmdb.org/t/p/w500/krMt3ttiOFrjKC1P8GPjUMp1jZk.jpg",
       "direccion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/7JmWK2wg2StEc9eYjY96s7OJgb7.jpg",
-          "id": 19769,
-          "nombre": "David Ayer",
-          "premios": [],
-          "wikidata": "Q1091339"
-        }
-      ],
-      "duracion": 101,
-      "edad": "12",
-      "estreno": "2026-09-23",
-      "fondo": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "generos": [
-        "Aventura",
-        "Suspense"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/sKzOCTbDTWRXG5o67JmAAETSWmY.jpg",
-          "id": 4609220,
-          "nombre": "Cameron Alexander"
-        }
-      ],
-      "id": "tmdb-1263337",
-      "idioma_original": "en",
-      "imdb": "tt7526136",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1Vp1BXTLr2uHkgSyvYi1KPRAPJO.jpg",
-          "id": 4134157,
-          "nombre": "Jared Michael Fry"
-        }
-      ],
-      "nota": 7.9,
-      "paises": [
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg",
-          "id": 287,
-          "nombre": "Brad Pitt",
-          "papel": "James Belmont",
+          "foto": "https://image.tmdb.org/t/p/w185/7Y4mkVstQxhegwlOwAsGRfZfHXC.jpg",
+          "id": 2303,
+          "nombre": "Wim Wenders",
           "premios": [
             {
+              "anio": 1982,
+              "premio": "León de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1984,
+              "premio": "Palma de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1987,
+              "premio": "Premio del Festival de Cannes al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2004,
+              "premio": "Premio Helmut Käutner",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Gran Cruz del Mérito con Estrella de la Orden del Mérito de la República Federal de Alemania",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Orden del Mérito de las Ciencias y las Artes",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2004,
+              "premio": "Orden del Mérito de Renania del Norte-Westfalia",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Anillo de Honor de la ciudad de Wuppertal",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Leopardo de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1993,
+              "premio": "Comendador de la Orden de las Artes y las Letras",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Comendador de la Orden del Mérito de Portugal",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1988,
+              "premio": "Premio del Cine Europeo al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1999,
+              "premio": "Premio del Cine Europeo al mejor documental",
+              "tipo": "ganado"
+            },
+            {
               "anio": 2011,
-              "premio": "Premi Boston Society of Film Critics al millor actor",
+              "premio": "Premio del Cine Europeo al mejor documental",
               "tipo": "ganado"
             },
             {
-              "anio": 2010,
-              "premio": "Premio de la Crítica Cinematográfica al mejor reparto",
+              "anio": 1985,
+              "premio": "BAFTA al mejor director",
               "tipo": "ganado"
             },
             {
-              "anio": 2011,
-              "premio": "National Society of Film Critics Award al millor actor",
+              "anio": 2005,
+              "premio": "Medalla de Oro al Mérito Cultural Gloria Artis",
               "tipo": "ganado"
             },
             {
-              "anio": 2011,
-              "premio": "Premio del Círculo de Críticos de Cine de Nueva York al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Premio de la Sociedad de Críticos de Cine de Phoenix al mejor reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "San Diego Film Critics Society Award for Best Performance by an Ensemble",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premio Rembrandt",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1996,
-              "premio": "Premio Saturn al mejor actor secundario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premio del Sindicato de Actores al mejor reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Óscar a la mejor película",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1996,
-              "premio": "Globo de Oro al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "BAFTA a la mejor película",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2007,
-              "premio": "Copa Volpi al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2020,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2007,
-              "premio": "Time 100",
+              "anio": null,
+              "premio": "Pour le Mérite",
               "tipo": "ganado"
             },
             {
               "anio": 2008,
-              "premio": "Time 100",
+              "premio": "Premio Goya a la mejor película documental",
               "tipo": "ganado"
             },
             {
-              "anio": 2020,
-              "premio": "BAFTA al mejor actor de reparto",
+              "anio": 1993,
+              "premio": "Gran Premio del Jurado",
               "tipo": "ganado"
             },
             {
-              "anio": 2020,
-              "premio": "Globo de Oro al mejor actor de reparto",
+              "anio": 2015,
+              "premio": "Oso de Oro Honorífico",
               "tipo": "ganado"
             },
             {
-              "anio": 1996,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
+              "anio": 1976,
+              "premio": "Premio Fipresci",
+              "tipo": "ganado"
             },
             {
-              "anio": 2009,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
+              "anio": 1984,
+              "premio": "Premio Fipresci",
+              "tipo": "ganado"
             },
             {
-              "anio": 2012,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
+              "anio": 1984,
+              "premio": "Premio del Jurado Ecuménico",
+              "tipo": "ganado"
             },
             {
-              "anio": 2016,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
+              "anio": 2000,
+              "premio": "Oso de Plata",
+              "tipo": "ganado"
             },
             {
-              "anio": 2012,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
+              "anio": 2002,
+              "premio": "Premi Robert Bresson",
+              "tipo": "ganado"
             },
             {
               "anio": 2014,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
+              "premio": "Premi Un certain regard",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Premio del Jurado Ecuménico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Premio François Chalais",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "César al mejor documental",
+              "tipo": "ganado"
             },
             {
               "anio": 2010,
+              "premio": "Premi Herbert Strate",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Oso de Berlín",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Doctorado honoris causa por la Universidad Sorbona Nueva-París 3",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Premi del Cinema Europeu a la trajectòria",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Orden del Mérito de la República Federal de Alemania",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Orden al Mérito de Berlín",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Orden del Sol Naciente",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla al Mérito Cultural «Gloria Artis»",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2008,
+              "premio": "Premios Goya",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2008,
+              "premio": "5th Yerevan Golden Apricot International Film Festival",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premios César",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Oso de oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Praemium Imperiale",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2026,
+              "premio": "Premio honorario",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1988,
+              "premio": "Premio del Cine Europeo a la mejor película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1988,
+              "premio": "Premio del Cine Europeo al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1999,
+              "premio": "Premio del Cine Europeo al mejor documental",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Premio del Cine Europeo a la mejor película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Premio del Cine Europeo al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Premio del Cine Europeo al mejor documental",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2015,
               "premio": "Premi del públic a la millor pel·lícula europea",
               "tipo": "nominado"
             },
             {
-              "anio": 2023,
-              "premio": "Globo de Oro al mejor actor de reparto",
+              "anio": 2024,
+              "premio": "Óscar a la mejor película de habla no inglesa",
               "tipo": "nominado"
             },
             {
-              "anio": 2020,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2026,
-              "premio": "Óscar a la mejor película",
+              "anio": 2015,
+              "premio": "Óscar al mejor documental largo",
               "tipo": "nominado"
             }
           ],
-          "wikidata": "Q35332"
+          "wikidata": "Q55411"
+        }
+      ],
+      "duracion": 100,
+      "estreno": "1994-12-16",
+      "fondo": "https://image.tmdb.org/t/p/w1280/hEPUs4yRZE0gFckKPf83OH8sQMp.jpg",
+      "generos": [
+        "Drama",
+        "Música"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7Y4mkVstQxhegwlOwAsGRfZfHXC.jpg",
+          "id": 2303,
+          "nombre": "Wim Wenders"
+        }
+      ],
+      "id": "tmdb-390",
+      "idioma_original": "en",
+      "imdb": "tt0110361",
+      "musica": [
+        {
+          "id": 2308,
+          "nombre": "Jürgen Knieper"
+        }
+      ],
+      "nota": 7.2,
+      "paises": [
+        "DE",
+        "PT",
+        "FR",
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8q5HOiqdWC2Y23IHjnOnsTeUBX8.jpg",
+          "id": 5266,
+          "nombre": "Rüdiger Vogler",
+          "papel": "Phillip Winter",
+          "premios": [],
+          "wikidata": "Q69705"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg",
-          "id": 18999,
-          "nombre": "J.K. Simmons",
-          "papel": "Watkins",
+          "foto": "https://image.tmdb.org/t/p/w185/kdrFAJJFdfQaYUETTHQw77gim9O.jpg",
+          "id": 5274,
+          "nombre": "Patrick Bauchau",
+          "papel": "Friedrich Monroe",
+          "premios": [],
+          "wikidata": "Q308792"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/phQ4mfVN4CDvg8J9ITorfqZIigt.jpg",
+          "id": 1186042,
+          "nombre": "Teresa Salgueiro",
+          "papel": "Herself",
           "premios": [
             {
-              "anio": 2015,
-              "premio": "Oscar al mejor actor de reparto",
+              "anio": null,
+              "premio": "Oficial de la Orden del Infante Don Enrique",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q268154"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lkEY4Amtuyk8hPmNz01EqWYH3Xk.jpg",
+          "id": 81749,
+          "nombre": "Manoel de Oliveira",
+          "papel": "Himself",
+          "premios": [
+            {
+              "anio": null,
+              "premio": "Comendador de la Orden de Ouissam Alaouite",
               "tipo": "ganado"
             },
             {
-              "anio": 2015,
-              "premio": "BAFTA al mejor actor de reparto",
+              "anio": null,
+              "premio": "Gran Cruz de la Orden de Santiago de la Espada",
               "tipo": "ganado"
             },
             {
-              "anio": 2015,
-              "premio": "Oscar al mejor actor de reparto",
+              "anio": null,
+              "premio": "Gran Cruz de la Orden del Infante Don Enrique",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Comendador de la Orden Militar de Santiago de la Espada",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Sophia",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Globos de Ouro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Doctor honoris causa por la Universidad de Oporto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Premio de la Crítica de la Academia del Cine Europeo",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2002,
+              "premio": "Doctor honoris causa de la Universidad Nueva de Lisboa",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2004,
+              "premio": "Premi Robert Bresson",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2007,
+              "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2007,
+              "premio": "Premio Honorario del Cine Europeo",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2008,
+              "premio": "Palma de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Orden del Mérito Cultural",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Doctor honorario de la Universidad de Trás-os-Montes y Alto Douro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Doctor honoris causa de la Universidad de París-VIII",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Gran Oficial de la Orden Nacional de la Legión de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1988,
+              "premio": "Premio del Cine Europeo al mejor director",
               "tipo": "nominado"
             },
             {
-              "anio": 2022,
-              "premio": "Oscar al mejor actor de reparto",
+              "anio": 1988,
+              "premio": "Premio del Cine Europeo al mejor guionista",
               "tipo": "nominado"
             }
           ],
-          "wikidata": "Q150482"
+          "wikidata": "Q43264"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/cKm5ZnAOVc6nD8KAgSDMJdZclYH.jpg",
-          "id": 2307481,
-          "nombre": "Anna Lambe",
-          "papel": "Amber",
-          "premios": [],
-          "wikidata": "Q61685429"
+          "id": 5275,
+          "nombre": "Vasco Sequeira",
+          "papel": "Truck Driver"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/sE5W8tononGWHKH2Z6GLeUHXeyP.jpg",
-          "id": 2846013,
-          "nombre": "Justin Melnick",
-          "papel": "Military Soldier",
-          "premios": [],
-          "wikidata": "Q112570656"
+          "id": 5276,
+          "nombre": "Joel Cunha Ferreira",
+          "papel": "Zé"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/iORM61n9AM6ldFm7C4t8dm9pRLq.jpg",
-          "id": 6504999,
-          "nombre": "Shaun DeZern",
-          "papel": "Military Soldier"
+          "foto": "https://image.tmdb.org/t/p/w185/7zpuR78VLZX3A5upXkpToATKs6S.jpg",
+          "id": 5277,
+          "nombre": "Sofia Bénard da Costa",
+          "papel": "Sofia"
+        },
+        {
+          "id": 5278,
+          "nombre": "Vera Cunha Rocha",
+          "papel": "Vera"
+        },
+        {
+          "id": 5279,
+          "nombre": "Elisabete Cunha Rocha",
+          "papel": "Beta"
+        },
+        {
+          "id": 5280,
+          "nombre": "Ricardo Colares",
+          "papel": "Ricardo"
         }
       ],
       "sesiones": [
         [
-          "99400267342",
+          "75990131879",
           "2026-12-03",
-          "15:30",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194963&language=esp&theatre=24",
+          "20:25",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=222981&language=ESP",
           null,
           1
         ]
       ],
       "sinopsis": {
-        "ca": "Després d'un terrible accident d'avió, l'oficial de les forces especials James Belmont i el seu gos de combat, Odin, queden aïllats enmig de la natura salvatge d'Alaska. Junts, hauran de lliurar una lluita brutal per sobreviure contra els elements.",
-        "en": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
-        "es": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska."
+        "en": "Wim Wenders' homage to Lisbon and films. A sound engineer obtains a mysterious postcard from a friend who at the moment is filming a film in Lisbon. He sets out across Europe to find him and help him.",
+        "es": "Es un homenaje de Wim Wender a Lisboa y al cine. Un ingeniero de sonido recibe una postal de un amigo que, en ese momento, está rodando una película en Lisboa. Deberá atravesar Europa para encontrarlo y prestarle ayuda."
       },
-      "titulo": "En el corazón de la bestia",
-      "titulo_original": "Heart of the Beast",
-      "tmdb": 1263337,
-      "trailer": "Rh24D89hFMg"
+      "titulo": "Historias de Lisboa",
+      "titulo_original": "Lisbon Story",
+      "tmdb": 390
     },
     {
       "anio": 2026,
@@ -44986,314 +44541,6 @@
       "titulo_original": "Miss Carbón",
       "tmdb": 1321656,
       "trailer": "yb6RMRrXnJ8"
-    },
-    {
-      "anio": 2013,
-      "cartel": "https://image.tmdb.org/t/p/w500/qJIXMitYhKtGnkSVMdJMoDZSqd6.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/d8mwLxuCMxMxcE8Qys9sdUb7UZg.jpg",
-          "id": 13235,
-          "nombre": "Alexander Payne",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "Premios WGA",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Globo de Oro al mejor guion",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "BAFTA al mejor guion adaptado",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Premi de l'Associació de Crítics de Cinema de Dallas-Fort Worth a la millor direcció",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2000,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Óscar al mejor guion adaptado",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Óscar a la mejor película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": null,
-              "premio": "BAFTA a la mejor película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": null,
-              "premio": "BAFTA al mejor guion adaptado",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q313566"
-        }
-      ],
-      "duracion": 115,
-      "estreno": "2013-09-21",
-      "fondo": "https://image.tmdb.org/t/p/w1280/yePsFcldyZ6VnxaBr8ZbVEaOt4W.jpg",
-      "generos": [
-        "Drama",
-        "Aventura"
-      ],
-      "guion": [
-        {
-          "id": 1538366,
-          "nombre": "Bob Nelson"
-        }
-      ],
-      "id": "tmdb-129670",
-      "idioma_original": "en",
-      "imdb": "tt1821549",
-      "lema": "La vida no se trata de ganar o perder. Se trata de cómo llegas allí al final",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3OTbvSoHngSbj6swtBdpJF7FayM.jpg",
-          "id": 41301,
-          "nombre": "Mark Orton"
-        }
-      ],
-      "nota": 7.4,
-      "paises": [
-        "US"
-      ],
-      "premios": [
-        {
-          "anio": null,
-          "premio": "National Board of Review a las 10 Películas más Destacadas",
-          "tipo": "ganado"
-        },
-        {
-          "anio": 2014,
-          "premio": "Óscar a la mejor película",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 2014,
-          "premio": "Óscar a la mejor actriz de reparto",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 2014,
-          "premio": "Óscar al mejor actor",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 2014,
-          "premio": "Óscar al mejor director",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 2014,
-          "premio": "Óscar a la mejor fotografía",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 2014,
-          "premio": "Óscar al mejor guion original",
-          "tipo": "nominado"
-        }
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xh9e0AeDHsaiQWOhs3t7uPuSvb0.jpg",
-          "id": 6905,
-          "nombre": "Bruce Dern",
-          "papel": "Woody Grant",
-          "premios": [
-            {
-              "anio": 1983,
-              "premio": "Oso de Plata a la mejor interpretación masculina",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premio del Festival de Cannes al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1979,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1982,
-              "premio": "Razzie al peor actor",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q357001"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4VEzbkL3HwHTUZAPA5PyypFG2U.jpg",
-          "id": 62831,
-          "nombre": "Will Forte",
-          "papel": "David Grant",
-          "premios": [],
-          "wikidata": "Q1319744"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/957mbkkXpezKmAKpf63WuYeEADJ.jpg",
-          "id": 35515,
-          "nombre": "June Squibb",
-          "papel": "Kate Grant",
-          "premios": [
-            {
-              "anio": 2014,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q13560481"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg",
-          "id": 59410,
-          "nombre": "Bob Odenkirk",
-          "papel": "Ross Grant",
-          "premios": [
-            {
-              "anio": 1993,
-              "premio": "Premio Primetime Emmy a la mejor guion para serie de variedades",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "Premio del Sindicato de Actores al mejor reparto de televisión - Drama",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Emmy",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Globo de Oro al mejor actor de serie de televisión - Drama",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Primetime Emmy al mejor actor - Serie dramática",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q888178"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gtYepb7Vu9bXcdZ62PXm56KalNl.jpg",
-          "id": 825,
-          "nombre": "Stacy Keach",
-          "papel": "Ed Pegram"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/sCWT5ygDqoegJzcZTwt063Dyrsk.jpg",
-          "id": 115767,
-          "nombre": "Mary Louise Wilson",
-          "papel": "Aunt Martha"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rYejoZAvgvy0jyRu9fMH9PBKOWM.jpg",
-          "id": 22250,
-          "nombre": "Rance Howard",
-          "papel": "Uncle Ray"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vtJIZHv9sXB3UF76Bq05hN84Zt1.jpg",
-          "id": 3146273,
-          "nombre": "Tim Driscoll",
-          "papel": "Bart"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/uQAINK3xU0SdJXupMtdxzwGc4CS.jpg",
-          "id": 11516,
-          "nombre": "Devin Ratray",
-          "papel": "Cole"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aUH0nkfG3yK1QnUP6CDAkia3BUa.jpg",
-          "id": 1033573,
-          "nombre": "Angela McEwan",
-          "papel": "Peg Nagy"
-        }
-      ],
-      "sesiones": [
-        [
-          "2086161222",
-          "2026-12-08",
-          "20:00",
-          "VOSE",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/nebraska-wilder-cinema/1098109/",
-          "PASE ESPECIAL",
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "An aging, booze-addled father takes a trip from Montana to Nebraska with his estranged son in order to claim what he believes to be a million-dollar sweepstakes prize.",
-        "es": "Narra el viaje de realizan un padre alcohólico y su distante hijo desde Montana a Nebraska para recoger lo que cree que es un premio de un millón de dólares."
-      },
-      "titulo": "Nebraska",
-      "titulo_ca": "Nebraska",
-      "titulo_original": "Nebraska",
-      "tmdb": 129670,
-      "trailer": "YvW_DmfKfSk"
     },
     {
       "agenda": "open_data_bcn:99400748279",
