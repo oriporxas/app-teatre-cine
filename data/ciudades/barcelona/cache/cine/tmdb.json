@@ -2416,8 +2416,128 @@
     "fecha": "2026-11-25"
   },
   "it:fatherland:pawlikowski": {
-    "datos": null,
-    "fecha": "2026-11-20"
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vzhGoaJpQrJV8arrz2px7J0yMCF.jpg",
+          "id": 64194,
+          "nombre": "Paweł Pawlikowski"
+        }
+      ],
+      "duracion": 82,
+      "edad": null,
+      "estreno": "2026-06-19",
+      "fondo": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "generos": [
+        "Drama",
+        "Historia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vzhGoaJpQrJV8arrz2px7J0yMCF.jpg",
+          "id": 64194,
+          "nombre": "Paweł Pawlikowski"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/krKmenvkf8pYe83qSXILKRt4MLa.jpg",
+          "id": 17549,
+          "nombre": "Hendrik Handloegten"
+        }
+      ],
+      "idioma_original": "pl",
+      "imdb": "tt37304295",
+      "lema": null,
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8siWWSrC78seyFl8KcIEtpUrUlN.jpg",
+          "id": 2158042,
+          "nombre": "Marcin Masecki"
+        }
+      ],
+      "nota_tmdb": 7.2,
+      "paises": [
+        "PL",
+        "DE",
+        "FR",
+        "IT",
+        "GB"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg",
+          "id": 7152,
+          "nombre": "Sandra Hüller",
+          "papel": "Erika Mann"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5O4Dum1OuKI4RMB24xjACkL22iA.jpg",
+          "id": 169,
+          "nombre": "Hanns Zischler",
+          "papel": "Thomas Mann"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tZfdH3EXLr5OmXBtxV1zT8eYbpT.jpg",
+          "id": 6091,
+          "nombre": "August Diehl",
+          "papel": "Klaus Mann"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/AeJzif36VlCz1QqpMhKWnlCugXf.jpg",
+          "id": 72857,
+          "nombre": "Anna Madeley",
+          "papel": "Betty Knox"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dV5Sdfa7ED8gkbof8pWuBfPR7lo.jpg",
+          "id": 6086,
+          "nombre": "Devid Striesow",
+          "papel": "Johannes R. Becher"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wRMjAjsSwFk1HDOFNvH2r2nL9mO.jpg",
+          "id": 1242987,
+          "nombre": "David Menkin",
+          "papel": "Arthur Quint"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/b5ViVvTgKtJXd2z5zPRPRTfYrOF.jpg",
+          "id": 1335455,
+          "nombre": "Joachim Meyerhoff",
+          "papel": "Gustaf Gründgens"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/eqMYiGPl2te8OnMNOdxyQKa3zMS.jpg",
+          "id": 1597840,
+          "nombre": "Enno Trebs",
+          "papel": "Wieland Wagner"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/skAPMfC60KHM17oDlcyq2RhuTuf.jpg",
+          "id": 105775,
+          "nombre": "Theo Trebs",
+          "papel": "Wolfgang Wagner"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9CIngBaUFjdkn1JfMAavMyOno9X.jpg",
+          "id": 27627,
+          "nombre": "Waldemar Kobus",
+          "papel": "Mayor of Frankfurt"
+        }
+      ],
+      "sinopsis": {
+        "ca": "Fatherland se centra en la relació entre l’escriptor i guanyador del Premi Nobel Thomas Mann (Hanns Zischler) i la seva filla Erika Mann (Sandra Huller), actriu, escriptora i pilot de ral·lis. L’estiu del 1949, en plena Guerra Freda, pare i filla emprenen un viatge emocional i ple de reptes en un Buick negre a través d’una Alemanya en ruïnes, des de Frankfurt, sota el domini dels Estats Units, fins a Weimar, controlada per la Unió Soviètica. Després de setze anys d’exili als Estats Units, Thomas Mann haurà d’enfrontar-se no només a una pàtria dividida, sinó també a una profunda fractura dins la seva pròpia família. En començar la pel·lícula, gairebé a tall de pròleg essencial, hi ha una seqüència centrada en Klaus Mann (August Diehl), fill de Thomas i germà de Sandra: ell és a, Canes, mig nu, al costat d'un llit que ha compartit amb un amant i parla per telèfon amb la Sandra...",
+        "en": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+        "es": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría."
+      },
+      "titulo": "Fatherland",
+      "titulo_ca": null,
+      "titulo_original": "Fatherland",
+      "tmdb": 1437696,
+      "trailer": "52zHLYf25M0",
+      "wikidata": "Q135825188"
+    },
+    "fecha": "2026-12-04"
   },
   "it:fiscal elola": {
     "datos": null,
@@ -2644,6 +2764,109 @@
       "wikidata": "Q1212650"
     },
     "fecha": "2026-11-20"
+  },
+  "it:jone batzuetan jone a veces": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/o1jsDGlUrT6A1JGQGXz3XtgR81A.jpg",
+      "direccion": [
+        {
+          "id": 2270948,
+          "nombre": "Sara Fantova"
+        }
+      ],
+      "duracion": 80,
+      "edad": null,
+      "estreno": "2025-09-12",
+      "fondo": "https://image.tmdb.org/t/p/w1280/4Nttep9FdxEOcFJbUCFQoOnmU8p.jpg",
+      "generos": [
+        "Drama",
+        "Romance"
+      ],
+      "guion": [
+        {
+          "id": 2270948,
+          "nombre": "Sara Fantova"
+        },
+        {
+          "id": 5270914,
+          "nombre": "Nuria Martín Esteban"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kNRufOnwzvCg1c2t9jZVnFgvVYq.jpg",
+          "id": 2345851,
+          "nombre": "Núria Dunjó"
+        }
+      ],
+      "idioma_original": "eu",
+      "imdb": "tt29736723",
+      "lema": null,
+      "musica": [
+        {
+          "id": 5270918,
+          "nombre": "Pablo Seijo"
+        },
+        {
+          "id": 5270919,
+          "nombre": "Pablo Seijo"
+        }
+      ],
+      "nota_tmdb": null,
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "id": 4964589,
+          "nombre": "Olaia Aguayo",
+          "papel": "Jone"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gCodSmrUd3ostW5nFwqAqsiy75j.jpg",
+          "id": 2828107,
+          "nombre": "Ainhoa Artetxe",
+          "papel": "Olga"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iTswC5Qjmv8McucuShSDwVl6Smu.jpg",
+          "id": 840814,
+          "nombre": "Josean Bengoetxea",
+          "papel": "Aita"
+        },
+        {
+          "id": 5272192,
+          "nombre": "Adrián Santos",
+          "papel": "Fantasma"
+        },
+        {
+          "id": 5677446,
+          "nombre": "Elorri Arrizabalaga"
+        },
+        {
+          "id": 5692037,
+          "nombre": "Otule Garai"
+        },
+        {
+          "id": 5692038,
+          "nombre": "Irantzu Pérez de Anuzita"
+        },
+        {
+          "id": 5692039,
+          "nombre": "Klaudia Erkiaga"
+        }
+      ],
+      "sinopsis": {
+        "ca": "Bilbao, ple agost. Jone, de 20 anys, viu amb el seu pare i la seva germana petita, la Marta. El pare de la Jone ha hagut de deixar el seu treball a causa de les conseqüències del seu Parkinson. Al mateix temps, comencen les festes de la Setmana Gran de Bilbao, en les quals la Jone s’enamorarà per primera vegada. Durant aquest estiu, la Jone viurà entre la sensació d’immortalitat que transita amb l’Olga, la noia de la qual s’enamora, i la por de quedar-se sola a causa de la malaltia del seu pare.",
+        "en": "Bilbao, August. Jone, 20 years old, lives with her father and younger sister Marta. Aita, Jone's father, had to quit his job due to the consequences of his Parkinson's disease. Meanwhile, Bilbao's Semana Grande festivities kick off, setting the stage for Jone's first experience of love. Throughout this summer, Jone will navigate the dichotomy between the sense of invincibility she shares with Olga, the girl she falls in love with, and the fear of being left alone due to her father's illnes",
+        "es": "Bilbao, pleno agosto. Jone, 20 años, vive con su padre y su hermana pequeña Marta. Aita, el padre de Jone, ha tenido que dejar su trabajo debido a las consecuencias de su Parkinson. Al mismo tiempo, empiezan las fiestas de la Semana Grande de Bilbao en las que Jone se enamorará por primera vez. Durante este verano, Jone vivirá entre la sensación de inmortalidad que transita con Olga, la chica de la que se enamora, y el miedo a quedarse sola debido a la enfermedad de su padre."
+      },
+      "titulo": "Jone, a veces",
+      "titulo_ca": "Jone, a vegades",
+      "titulo_original": "Jone, batzuetan",
+      "tmdb": 1440185,
+      "trailer": "vUmqDgGht4c",
+      "wikidata": "Q133820365"
+    },
+    "fecha": "2026-12-04"
   },
   "it:kiriku i la bruixa": {
     "datos": null,
@@ -3348,6 +3571,86 @@
     },
     "fecha": "2026-11-26"
   },
+  "it:la pieta:andreu": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2lKXLzJp2VC8bAw8KuuVcgOpuxU.jpg",
+          "id": 2203960,
+          "nombre": "Rafa Molés"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zoMw8PpfPiZNrqgQAL8w7UVNpWh.jpg",
+          "id": 2203959,
+          "nombre": "Pepe Andreu"
+        }
+      ],
+      "duracion": 82,
+      "edad": null,
+      "estreno": "2026-12-03",
+      "fondo": "https://image.tmdb.org/t/p/w1280/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg",
+      "generos": [
+        "Documental"
+      ],
+      "guion": [
+        {
+          "id": 6060987,
+          "nombre": "Ólafur Rögnavaldsson"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/oIZZkntuWV2YhAWOW1XAUFUxEfF.jpg",
+          "id": 550068,
+          "nombre": "Arūnas Matelis"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zoMw8PpfPiZNrqgQAL8w7UVNpWh.jpg",
+          "id": 2203959,
+          "nombre": "Pepe Andreu"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2lKXLzJp2VC8bAw8KuuVcgOpuxU.jpg",
+          "id": 2203960,
+          "nombre": "Rafa Molés"
+        }
+      ],
+      "idioma_original": "is",
+      "imdb": "tt40150394",
+      "lema": null,
+      "musica": [],
+      "nota_tmdb": null,
+      "paises": [
+        "ES",
+        "IS",
+        "LT"
+      ],
+      "reparto": [
+        {
+          "id": 1056199,
+          "nombre": "Ragnar Axelsson",
+          "papel": "Himself"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/m7pllSNc0HRorwZmT6flaR3LdRE.jpg",
+          "id": 55584,
+          "nombre": "Ingvar E. Sigurðsson",
+          "papel": "Voiceover"
+        }
+      ],
+      "sinopsis": {
+        "ca": "Fa més d'un segle, Flosi Björnsson i els seus germans es van aïllar als peus de la major glacera d'Islàndia. Cap es va casar ni va tenir fills; van dedicar les seves vides a la glacera abans que ningú parlés del seu desglaç. La seva granja va romandre segellada fins ara. El fotògraf Ragnar Axelsson torna i invoca la veu de Flosi, que atreu a pelegrins. La glacera canta un rèquiem, embolicat en un sudari blanc",
+        "en": "At the foot of Europe’s largest glacier, seven Icelandic siblings once lived in deliberate isolation, dedicating their lives to observing ice and nature long before climate change had a name. Their abandoned farmhouse becomes a living archive, animated by photographs, objects, and a 16mm film that restores gestures, spaces, and a vanished way of being in the world.",
+        "es": "Hace más de un siglo, Flosi Björnsson y sus ocho hermanos se aislaron al pie del Vatnajökull, el glaciar más grande de Islandia. Ninguno de ellos se casó ni tuvo hijos. Consagraron sus vidas al glaciar mucho antes de que nadie hablara de su deshielo.  Como el esqueleto de una ballena varado en la orilla, su granja ha permanecido sellada hasta ahora. El fotógrafo Ragnar Axelsson regresa al lugar donde pasó los veranos de su infancia. Al abrir las puertas de la granja, la voz de Flosi resuena una vez más, llamando invisiblemente a otros peregrinos que acuden al glaciar. Su crujido compone un réquiem. Un inmenso manto blanco cubre la piel del glaciar, como un sudario sobre el cuerpo de un hijo moribundo."
+      },
+      "titulo": "La Pietà",
+      "titulo_ca": null,
+      "titulo_original": "La Pietà",
+      "tmdb": 1648662,
+      "trailer": "-0Ck1TgYl2c",
+      "wikidata": "Q139784875"
+    },
+    "fecha": "2026-12-04"
+  },
   "it:la pieta:ibarra": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
@@ -3827,6 +4130,126 @@
       "wikidata": "Q131978276"
     },
     "fecha": "2026-11-18"
+  },
+  "it:los cazafantasmas:reitman": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/7eZUL4fvjVkmNPbD8IxQT4X9emt.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zqD7JCRwqWVAdFqspDU6kzdqkan.jpg",
+          "id": 8858,
+          "nombre": "Ivan Reitman"
+        }
+      ],
+      "duracion": 107,
+      "edad": "A",
+      "estreno": "1984-06-08",
+      "fondo": "https://image.tmdb.org/t/p/w1280/c6yfABGVKuB5cjoOwdX4AJMlzUz.jpg",
+      "generos": [
+        "Comedia",
+        "Fantasía"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kmTMTxthkDAsygk3Am4IUSVYYRi.jpg",
+          "id": 1524,
+          "nombre": "Harold Ramis"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iVMmeVJx8IpCEjlGBZWzIWvX5Qo.jpg",
+          "id": 707,
+          "nombre": "Dan Aykroyd"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt0087332",
+      "lema": "No temen a ningún fantasma.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3617TFsk3QuDSkuXT6rle9UFcfA.jpg",
+          "id": 7182,
+          "nombre": "Elmer Bernstein"
+        }
+      ],
+      "nota_tmdb": 7.5,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nnCsJc9x3ZiG3AFyiyc3FPehppy.jpg",
+          "id": 1532,
+          "nombre": "Bill Murray",
+          "papel": "Dr. Peter Venkman"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iVMmeVJx8IpCEjlGBZWzIWvX5Qo.jpg",
+          "id": 707,
+          "nombre": "Dan Aykroyd",
+          "papel": "Dr. Raymond Stantz"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg",
+          "id": 10205,
+          "nombre": "Sigourney Weaver",
+          "papel": "Dana Barrett"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kmTMTxthkDAsygk3Am4IUSVYYRi.jpg",
+          "id": 1524,
+          "nombre": "Harold Ramis",
+          "papel": "Dr. Egon Spengler"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/e63UZRzHfQT0Nw4VO7nvDt607O.jpg",
+          "id": 8872,
+          "nombre": "Rick Moranis",
+          "papel": "Louis Tully"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kgAdQA2ItCDVvKXufeDHc6Omiso.jpg",
+          "id": 8874,
+          "nombre": "Ernie Hudson",
+          "papel": "Winston Zeddemore"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nugPVN28qOhOIoHawrDJ6fIfrxR.jpg",
+          "id": 8873,
+          "nombre": "Annie Potts",
+          "papel": "Janine Melnitz"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/d4ArFBoywyW3yZ3RuD1KAC0fXiA.jpg",
+          "id": 7676,
+          "nombre": "William Atherton",
+          "papel": "Walter Peck"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lKXiPu99KCdETOH9XHMgVGg6z8G.jpg",
+          "id": 8875,
+          "nombre": "David Margulies",
+          "papel": "Mayor"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uPRDPTqXcRTNOiJ0rL7XI0zLo5v.jpg",
+          "id": 562314,
+          "nombre": "Slavitza Jovan",
+          "papel": "Gozer"
+        }
+      ],
+      "sinopsis": {
+        "ca": "Els Drs. Venkman, Stantz i Epengler, són tres doctors en parapsicologia que es queden sense ocupació després de quedar exclosos d'una beca universitària de recerca. Llavors decideixen formar l'empresa \"Els Cazafantasmas\", dedicada a netejar Nova York d'ectoplasmes. L'augment sobtat d'aparicions espectrals en la Gran Poma serà el presagi de l'arribada d'un perillós i poderós dimoni.",
+        "en": "After losing their university jobs, three parapsychologists start a ghost-catching business in New York City and uncover a supernatural threat that could destroy the world.",
+        "es": "Los Drs. Venkman, Stantz y Epengler, son tres doctores en parapsicología que se quedan sin empleo tras quedar excluidos de una beca universitaria de investigación. Entonces deciden formar la empresa Cazafantasmas, dedicada a limpiar Nueva York de ectoplasmas. El aumento repentino de apariciones espectrales en la Gran Manzana será el presagio de la llegada de un peligroso y poderoso demonio."
+      },
+      "titulo": "Los Cazafantasmas",
+      "titulo_ca": "Els caçafantasmes",
+      "titulo_original": "Ghostbusters",
+      "tmdb": 620,
+      "trailer": "msq0hZSgZdM",
+      "wikidata": "Q108745"
+    },
+    "fecha": "2026-12-04"
   },
   "it:los domingos": {
     "datos": {
@@ -16775,6 +17198,7 @@
     "fecha": "2026-11-18"
   },
   "p101542": "Q3527989",
+  "p10205": "Q102124",
   "p102222": "Q275932",
   "p102742": "Q7147582",
   "p1033661": "Q7836302",
@@ -16915,8 +17339,10 @@
   "p15009": "Q316596",
   "p1505938": "Q5750470",
   "p15127": "Q13888",
+  "p1524": "Q286890",
   "p1526350": "Q125755193",
   "p1530910": "",
+  "p1532": "Q29250",
   "p1537686": "Q47456743",
   "p15440": "Q362500",
   "p1552436": "Q27049947",
@@ -17019,6 +17445,7 @@
   "p226001": "Q151892",
   "p2269143": "Q17503525",
   "p2269274": "",
+  "p2270948": "",
   "p227454": "Q439314",
   "p2282": "Q173158",
   "p228709": "Q28858393",
@@ -17082,6 +17509,7 @@
   "p27664": "Q2827523",
   "p2769219": "Q95233135",
   "p27740": "Q516690",
+  "p2828107": "Q98803942",
   "p2836518": "",
   "p2845902": "Q108830043",
   "p2846013": "Q112570656",
@@ -17180,6 +17608,7 @@
   "p4845878": "",
   "p48576": "Q928366",
   "p4893226": "",
+  "p4964589": "",
   "p4966": "Q946859",
   "p4985213": "",
   "p500": "Q37079",
@@ -17198,6 +17627,7 @@
   "p52506": "Q6767672",
   "p5266": "Q69705",
   "p5269231": "",
+  "p5272192": "",
   "p5273310": "",
   "p5274": "Q308792",
   "p5284715": "Q137170965",
@@ -17303,6 +17733,7 @@
   "p7018": "Q355300",
   "p7056": "Q168724",
   "p7063": "Q526266",
+  "p707": "Q105221",
   "p71070": "Q189226",
   "p71375": "Q1189113",
   "p71506": "Q2080043",
@@ -17338,6 +17769,7 @@
   "p87310": "Q239240",
   "p88124": "Q1138674",
   "p884": "Q104061",
+  "p8858": "Q380272",
   "p88592": "Q3302455",
   "p90": "Q232273",
   "p90133": "Q264348",
@@ -17365,6 +17797,98 @@
       "anio": 2023,
       "premio": "Out100",
       "tipo": "ganado"
+    }
+  ],
+  "wQ102124": [
+    {
+      "anio": 1988,
+      "premio": "Globo de Oro a la mejor actriz - Drama",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1998,
+      "premio": "BAFTA a la mejor actriz de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1988,
+      "premio": "Globo de Oro a la mejor actriz de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1987,
+      "premio": "Premio Saturn a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2011,
+      "premio": "Premio Rachel Carson",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Estrella del Paseo de la Fama de Hollywood",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1998,
+      "premio": "Hasty Pudding Woman of the Year",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Premio Goya Internacional",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premios Júpiter",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2026,
+      "premio": "Caballero de la Orden Nacional de la Legión de Honor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Óscar a la mejor actriz de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1987,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1980,
+      "premio": "Premio Saturn a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1993,
+      "premio": "Premio Saturn a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1998,
+      "premio": "Premio Saturn a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2000,
+      "premio": "Premio Saturn a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1985,
+      "premio": "Premio Tony a la mejor actriz de reparto en una obra de teatro",
+      "tipo": "nominado"
     }
   ],
   "wQ102427314": [
@@ -17586,6 +18110,88 @@
     {
       "anio": 1986,
       "premio": "César al mejor actor",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ105221": [
+    {
+      "anio": null,
+      "premio": "Miembro de la Orden de Canadá",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1977,
+      "premio": "Premio Primetime Emmy a la mejor guion para serie de variedades",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Paseo de la Fama de Canadá",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Razzie al peor actor de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1992,
+      "premio": "Razzie al peor actor de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio Grandes Inmigrantes",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1990,
+      "premio": "Oscar al mejor actor de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1977,
+      "premio": "Premio Primetime Emmy a la mejor guion para serie de variedades",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1978,
+      "premio": "Premio Primetime Emmy a la mejor guion para serie de variedades",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1985,
+      "premio": "Premio Hugo a la mejor presentación dramática",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1994,
+      "premio": "Razzie a la peor pareja",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1994,
+      "premio": "Razzie al peor actor de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Razzie al peor actor de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1992,
+      "premio": "Razzie al peor actor de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1992,
+      "premio": "Razzie al peor director",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1992,
+      "premio": "Premi Golden Raspberry al pitjor guió",
       "tipo": "nominado"
     }
   ],
@@ -18088,6 +18694,13 @@
   "wQ108487887": [],
   "wQ108494222": [],
   "wQ108705997": [],
+  "wQ108745": [
+    {
+      "anio": 1985,
+      "premio": "Óscar a los mejores efectos visuales",
+      "tipo": "nominado"
+    }
+  ],
   "wQ108830043": [],
   "wQ108940627": [],
   "wQ109103688": [],
@@ -18929,6 +19542,7 @@
   ],
   "wQ132822120": [],
   "wQ133341572": [],
+  "wQ133820365": [],
   "wQ133830798": [],
   "wQ134016229": [
     {
@@ -24561,6 +25175,18 @@
     }
   ],
   "wQ28541392": [],
+  "wQ286890": [
+    {
+      "anio": 1994,
+      "premio": "BAFTA al mejor guion original",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1995,
+      "premio": "Premio Earle Grey",
+      "tipo": "ganado"
+    }
+  ],
   "wQ28699137": [],
   "wQ28708638": [
     {
@@ -24596,6 +25222,48 @@
   ],
   "wQ28858393": [],
   "wQ29000781": [],
+  "wQ29250": [
+    {
+      "anio": 2003,
+      "premio": "Premios Globo de Oro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2003,
+      "premio": "Premio Independent Spirit al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2016,
+      "premio": "Premio de Mark Twain al humor estadounidense",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "BAFTA al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2015,
+      "premio": "Primetime Emmy al mejor actor de reparto - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2004,
+      "premio": "Premio de la Sociedad Internacional de Cinéfilos al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premios Independent Spirit",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2004,
+      "premio": "Óscar al mejor actor",
+      "tipo": "nominado"
+    }
+  ],
   "wQ2933352": [
     {
       "anio": 2015,
@@ -26848,6 +27516,38 @@
     {
       "anio": null,
       "premio": "Óscar a la mejor película de animación",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ380272": [
+    {
+      "anio": null,
+      "premio": "Oficial de la Orden de Canadá",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Paseo de la Fama de Canadá",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Estrella del Paseo de la Fama de Hollywood",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2009,
+      "premio": "Premio Máquina del Tiempo",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2010,
+      "premio": "Óscar a la mejor película",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1983,
+      "premio": "Premio Tony a la mejor dirección en un musical",
       "tipo": "nominado"
     }
   ],
@@ -31564,6 +32264,13 @@
       "anio": 2021,
       "premio": "Premio del Cine Europeo al mejor actor",
       "tipo": "nominado"
+    }
+  ],
+  "wQ98803942": [
+    {
+      "anio": 2013,
+      "premio": "Premio Buero Vallejo",
+      "tipo": "ganado"
     }
   ]
 }

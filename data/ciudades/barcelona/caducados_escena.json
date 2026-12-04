@@ -389,6 +389,38 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400675400": {
+    "barrio": "el Camp d'en Grassot i Gràcia Nova",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professora: Xènia Lanau",
+      "es": "Profesora: Xènia Lanau"
+    },
+    "direccion": "Carrer de Sicília 321",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-iniciacio-a-la-interpretacio-teatral_99400675400.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "19:45"
+      ]
+    ],
+    "id": "open_data_bcn:99400675400",
+    "idioma_textos": "ca",
+    "lat": 41.405576512012246,
+    "lon": 2.167687591797475,
+    "nivel": "iniciación",
+    "nombre": "Iniciació a la interpretació teatral",
+    "precio_max": 85.85,
+    "precio_min": 85.85,
+    "sala": "Centre Cívic La Sedeta",
+    "sala_id": "barcelona:via325005-321",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400675618": {
     "barrio": "el Clot",
     "caducado": "2026-11-30",
@@ -739,6 +771,63 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400689747": {
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-12-03",
+    "direccion": "Carrer del Comerç 36",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-03",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400689747",
+    "idioma_textos": "ca",
+    "lat": 41.38741922402338,
+    "lon": 2.181725967522791,
+    "nombre": "Creació vídeo documental amb tècniques d'animació experimental",
+    "precio_max": 80.13,
+    "precio_min": 80.13,
+    "sala": "Centre Cívic Convent de Sant Agustí",
+    "sala_id": "barcelona:via85400-36",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
+  "open_data_bcn:99400690337": {
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec d'Alba Teixidó.",
+      "es": "A cargo de Alba Teixidó."
+    },
+    "direccion": "Carrer de Viladomat 2",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-de-text_99400690337.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "20:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400690337",
+    "idioma_textos": "ca",
+    "lat": 41.37557224589931,
+    "lon": 2.1629307624189775,
+    "nombre": "Teatre de text",
+    "precio_max": 78.73,
+    "precio_min": 78.73,
+    "sala": "Centre Cívic Cotxeres Borrell",
+    "sala_id": "barcelona:via361406-2",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400696760": {
     "barrio": "la Sagrada Família",
     "caducado": "2026-11-26",
@@ -968,6 +1057,32 @@
     "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
+  },
+  "open_data_bcn:99400704612": {
+    "barrio": "el Camp d'en Grassot i Gràcia Nova",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-12-03",
+    "direccion": "Carrer de Sicília 321",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-03",
+        "17:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400704612",
+    "idioma_textos": "ca",
+    "lat": 41.405576512012246,
+    "lon": 2.167687591797475,
+    "nombre": "Anàlisi cinematogràfica",
+    "precio_max": 85.85,
+    "precio_min": 85.85,
+    "sala": "Centre Cívic La Sedeta",
+    "sala_id": "barcelona:via325005-321",
+    "subtipo": "formación",
+    "tipo": "eventos"
   },
   "open_data_bcn:99400705884": {
     "barrio": "el Camp de l'Arpa del Clot",
@@ -1833,6 +1948,51 @@
     "subtipo": "formación",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400735682": {
+    "barrio": "el Clot",
+    "caducado": "2026-12-03",
+    "compra": "https://farinera.org",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de la cia. Les Heyvan Cada 11 minuts mor per suïcidi una persona menor de 20 anys al món. A partir de la dansa, el text, les projeccions, la música tecno i la performance, set intèrprets construiran un iceberg al·legòric que deixa constància d'aquesta problemàtica. ESPECTACLE DINS EL ESCENA BCN",
+      "es": "A cargo de la cia. Les Heyvan. Cada 11 minutos muere por suicidio una persona menor de 20 años en el mundo. A partir de la danza, el texto, las proyecciones, la música tecno y la performance, siete intérpretes construirán un iceberg alegórico que deja constancia de esta problemática. ESPECTÁCULO DENTRO DEL ESCENA BCN"
+    },
+    "direccion": "Gran Via de les Corts Catalanes 837",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Les Heyvan"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-iceberg_99400735682.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "20:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400735682",
+    "idioma_textos": "ca",
+    "lat": 41.40494645411221,
+    "lon": 2.188461496328564,
+    "nombre": "Iceberg",
+    "sala": "Centre Cultural La Farinera del Clot",
+    "sala_id": "barcelona:via169409-837",
+    "sala_interior": "Teatre",
+    "temas": {
+      "ca": [
+        "suïcidi juvenil"
+      ],
+      "es": [
+        "suicidio juvenil"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400739193": {
     "barrio": "la Font de la Guatlla",
     "caducado": "2026-11-29",
@@ -2037,6 +2197,38 @@
         "técnica clown"
       ]
     },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400740257": {
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-22",
+    "descripcion": {
+      "ca": "Amb Jaume Serra",
+      "es": "Con Jaume Serra"
+    },
+    "direccion": "C Viladomat 2",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-l-imperi-de-la-ficcio-l-antiguitat-a-traves-del-cinema-n_99400740257.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400740257",
+    "idioma_textos": "ca",
+    "lat": 41.375597046640145,
+    "lon": 2.1629492741123486,
+    "nombre": "L'imperi de la ficció: l'antiguitat a través del cinema",
+    "precio_max": 78.73,
+    "precio_min": 78.73,
+    "sala": "Centre Cívic Cotxeres Borrell",
+    "sala_id": "barcelona:via361406-2",
+    "sala_interior": "Espai Escènic Tísner",
+    "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -2468,6 +2660,37 @@
     "publico": "infantil",
     "sala": "Centre Cívic Can Clariana Cultural",
     "sala_id": "barcelona:via121402-222",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400749410": {
+    "barrio": "el Guinardó",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tallerista: Hector Joan",
+      "es": "Tallerista: Hector Joan"
+    },
+    "direccion": "Ronda del Guinardó 113",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-a-mida_99400749410.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400749410",
+    "idioma_textos": "ca",
+    "lat": 41.41607687588995,
+    "lon": 2.1733610333293782,
+    "nombre": "Teatre a mida",
+    "precio_max": 80.83,
+    "precio_min": 80.83,
+    "sala": "Centre Cívic Guinardó",
+    "sala_id": "barcelona:via152905-113",
     "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
@@ -3022,6 +3245,49 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400760805": {
+    "barrio": "les Corts",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de: Grup Teatre de les Corts De: JJ Corrius (versió lliure de Terra Baixa d'Àngel Guimerà) Edat recomanada: Per a tots els públics Durada: 80 min. Idioma: Català Versió lliure de JJ Corrius de l'obra terra baixa d'Àngel Guimerá. En un temps atemporal, els successos de l'obra esdevenen contradictoris. Vosaltres heu de decidir si els fets són tal qual ens han arribat a l'actualitat.",
+      "es": "A cargo de: Grup Teatre de les Corts. De: JJ Corrius (versión libre de Terra Baixa de Àngel Guimerà). Edad recomendada: Para todos los públicos. Duración: 80 min. Idioma: Catalán. Versión libre de JJ Corrius de la obra Terra Baixa de Àngel Guimerà. En un tiempo atemporal, los sucesos de la obra se vuelven contradictorios. Vosotros debéis decidir si los hechos son tal cual nos han llegado a la actualidad."
+    },
+    "direccion": "Carrer de Dolors Masferrer i Bosch 33",
+    "equipo": [
+      [
+        "direcció",
+        "Carles Cuní i JJ Corrius"
+      ],
+      [
+        "a càrrec de",
+        "Grup Teatre"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-quan-la-muntanya-cau_99400760805.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400760805",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "lat": 41.38495205031265,
+    "lon": 2.1281680265887797,
+    "nombre": "Quan la muntanya cau",
+    "publico": "todos los públicos",
+    "sala": "Centre Cívic Tomasa Cuevas",
+    "sala_id": "barcelona:via202708-33",
+    "sala_interior": "Les Corts",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400761327": {
     "barrio": "el Putxet i el Farró",
     "caducado": "2026-11-27",
@@ -3098,6 +3364,53 @@
     "sala_id": "barcelona:via50803-21",
     "subtipo": "formación",
     "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400762088": {
+    "artista": "Cia. Cia Càndida / Sala Flyhard",
+    "barrio": "Sant Martí de Provençals",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-28",
+    "descripcion": {
+      "ca": "La inesperada visita d'una exitosa mentora i influenciadora esdevé una crítica punyent a les teràpies que volen esborrar identitats i sobre la manipulació disfressada d'ajuda. La confusió, idea original de Cia. Cándida amb dramatúrgia de Raquel Loscos i direcció de Jaume Viñas, va fer temporada a la Sala Flyhard entre octubre i desembre del 2025",
+      "es": "La inesperada visita de una exitosa mentora e influencer se convierte en una crítica punzante a las terapias que quieren borrar identidades y sobre la manipulación disfrazada de ayuda. La confusión, idea original de Cia. Cándida con dramaturgia de Raquel Loscos y dirección de Jaume Viñas, hizo temporada en la Sala Flyhard entre octubre y diciembre de 2025."
+    },
+    "direccion": "Pl Angeleta Ferrer 2",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cia. Cia Càndida / Sala Flyhard"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-la-confusio-a-carrec-de-cia-cia-candida-sala-flyhard_99400762088.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400762088",
+    "idioma_textos": "ca",
+    "lat": 41.41623528911216,
+    "lon": 2.199134846582819,
+    "nombre": "La confusió",
+    "sala": "Auditori Sant Martí",
+    "sala_id": "barcelona:via279509-2",
+    "temas": {
+      "ca": [
+        "identitat",
+        "manipulació",
+        "teràpies"
+      ],
+      "es": [
+        "identidad",
+        "manipulación",
+        "terapias"
+      ]
+    },
+    "tipo": "teatro",
     "traducido": "es"
   },
   "open_data_bcn:99400762135": {
@@ -4520,6 +4833,37 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400774218": {
+    "barrio": "la Barceloneta",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tallerista: Claudia Cantone.",
+      "es": "Tallerista: Claudia Cantone."
+    },
+    "direccion": "Carrer de la Conreria 1",
+    "disciplina": "clown",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-capsula-clown-cartografia-de-les-emocions-n_99400774218.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400774218",
+    "idioma_textos": "ca",
+    "lat": 41.38026816937647,
+    "lon": 2.192288054869178,
+    "nombre": "Clown: Cartografia de les emocions",
+    "precio_max": 28.24,
+    "precio_min": 28.24,
+    "sala": "Centre Cívic Barceloneta",
+    "sala_id": "barcelona:via88908-1",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400774244": {
     "barrio": "la Barceloneta",
     "caducado": "2026-11-23",
@@ -5160,6 +5504,55 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400782204": {
+    "artista": "Cia. Circ Cric",
+    "barrio": "la Verneda i la Pau",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Nascuda en una família de circ, la Petita Lu somia dirigir el seu propi circ, un lloc on la imaginació és la veritable protagonista. A través d'històries, cançons, jocs i manipulació d'objectes, presenta els artistes i els amics que l'acompanyen en les seves aventures, convidant el públic a descobrir les disciplines del circ, a participar, a mirar, a escoltar i a deixar-se sorprendre. Un espectacle delicat, proper i participatiu que converteix la primera descoberta del circ en una experiència plena de màgia. Edat recomanada: de 3 a 7 anys",
+      "es": "Nacida en una familia de circo, la Petita Lu sueña con dirigir su propio circo, un lugar donde la imaginación es la verdadera protagonista. A través de historias, canciones, juegos y manipulación de objetos, presenta a los artistas y a los amigos que la acompañan en sus aventuras, invitando al público a descubrir las disciplinas del circo, a participar, a mirar, a escuchar y a dejarse sorprender. Un espectáculo delicado, cercano y participativo que convierte el primer descubrimiento del circo en una experiencia llena de magia. Edad recomendada: de 3 a 7 años"
+    },
+    "direccion": "Plaça de Rosalind Franklin 1",
+    "edad_max": 7,
+    "edad_min": 3,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cia. Circ Cric"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-circ-les-histories-de-la-petita-lu-a-carrec-de-la-cia-circ-cric_99400782204.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "17:15"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400782204",
+    "idioma_textos": "ca",
+    "lat": 41.42386464851146,
+    "lon": 2.208974993143341,
+    "nombre": "Les històries de la petita Lu",
+    "publico": "infantil",
+    "sala": "Escola La Pau",
+    "sala_id": "barcelona:via701938-1",
+    "sala_interior": "Sala La Pau",
+    "temas": {
+      "ca": [
+        "circ",
+        "imaginació"
+      ],
+      "es": [
+        "circo",
+        "imaginación"
+      ]
+    },
+    "tipo": "circo",
+    "traducido": "es"
+  },
   "open_data_bcn:99400782430": {
     "barrio": "el Clot",
     "caducado": "2026-11-26",
@@ -5672,6 +6065,92 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400784034": {
+    "barrio": "la Nova Esquerra de l'Eixample",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-21",
+    "descripcion": {
+      "ca": "El cinema, l'anomenat \"setè art\", es va considerar durant molt de temps un art de síntesi de les arts tradicionals. La pintura era una de les influències més evidents, tant pel que fa a la direcció de fotografia com a l'escenografia o l'ús del color. El cinema es va considerar el miracle de la \"pintura en moviment\" i molts cineastes es van inspirar en quadres per compondre les seves imatges. En aquest curs, analitzarem les relacions d'afinitat i les diferències entre les arts plàstiques i el cinema. També ens centrarem a revisar com alguns pintors han contribuït a l'univers estètic dels grans directors de cinema. Ens espera, doncs, un fascinant viatge pels universos (diferents, encara que sovint complementaris) de les arts plàstiques i el cinema. Professor: Enric Ros",
+      "es": "El cine, llamado el «séptimo arte», se consideró durante mucho tiempo un arte de síntesis de las artes tradicionales. La pintura era una de las influencias más evidentes, tanto en lo que se refiere a la dirección de fotografía como a la escenografía o al uso del color. El cine se consideró el milagro de la «pintura en movimiento» y muchos cineastas se inspiraron en cuadros para componer sus imágenes. En este curso, analizaremos las relaciones de afinidad y las diferencias entre las artes plásticas y el cine. También nos centraremos en revisar cómo algunos pintores han contribuido al universo estético de los grandes directores de cine. Nos espera, pues, un fascinante viaje por los universos (diferentes, aunque a menudo complementarios) de las artes plásticas y el cine. Profesor: Enric Ros"
+    },
+    "direccion": "Carrer del Comte d'Urgell 145",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-cinema-i-pintura-del-quadre-a-la-pantalla-nou_99400784034.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "11:00"
+      ],
+      [
+        "2026-12-03",
+        "13:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400784034",
+    "idioma_textos": "ca",
+    "lat": 41.38689535147527,
+    "lon": 2.152049712385728,
+    "nombre": "Cinema i pintura: del quadre a la pantalla",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cívic Urgell",
+    "sala_id": "barcelona:via349706-145",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "cinema",
+        "pintura"
+      ],
+      "es": [
+        "cine",
+        "pintura"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400784035": {
+    "barrio": "la Nova Esquerra de l'Eixample",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-21",
+    "descripcion": {
+      "ca": "Aquest curs proposa un viatge cronològic de més de tres mil·lennis per la història de l'Antiguitat i el món bíblic utilitzant el cinema no com un simple passatemps, sinó com una eina d'anàlisi cultural. L'objectiu de les sessions és abordar de manera científica l'esquerda existent entre el mite proposat per la ficció comercial i les certeses que ens ofereix la recerca històrica i arqueològica actual. Per fer-ho, ens endinsarem en les entranyes del propi llenguatge cinematogràfic. Desxifrarem com l'estètica d'una seqüència pot ser més reveladora que un text acadèmic, i com les eleccions d'un director determinen la nostra visió del passat. Al llarg del curs, descobrirem com el cinema tendeix a simplificar les estructures socials complexes, a modernitzar els motius de la política antiga i a projectar dilemes contemporanis sobre el marbre del passat.",
+      "es": "Este curso propone un viaje cronológico de más de tres milenios por la historia de la Antigüedad y el mundo bíblico utilizando el cine no como un simple pasatiempo, sino como una herramienta de análisis cultural. El objetivo de las sesiones es abordar de manera científica la brecha existente entre el mito propuesto por la ficción comercial y las certezas que nos ofrece la investigación histórica y arqueológica actual. Para hacerlo, nos adentraremos en las entrañas del propio lenguaje cinematográfico. Descifraremos cómo la estética de una secuencia puede ser más reveladora que un texto académico, y cómo las elecciones de un director determinan nuestra visión del pasado. A lo largo del curso, descubriremos cómo el cine tiende a simplificar las estructuras sociales complejas, a modernizar los motivos de la política antigua y a proyectar dilemas contemporáneos sobre el mármol del pasado."
+    },
+    "direccion": "Carrer del Comte d'Urgell 145",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-l-imperi-de-la-ficcio-l-antiguitat-a-traves-del-cinema-nou_99400784035.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "17:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400784035",
+    "idioma_textos": "ca",
+    "lat": 41.38689535147527,
+    "lon": 2.152049712385728,
+    "nombre": "L'imperi de la ficció: l'antiguitat a través del cinema",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cívic Urgell",
+    "sala_id": "barcelona:via349706-145",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "antiguitat",
+        "cinema com a eina d'anàlisi històrica"
+      ],
+      "es": [
+        "antigüedad",
+        "cine como herramienta de análisis histórico"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400784165": {
     "artista": "companyia Bragacadavra",
     "barrio": "l'Antiga Esquerra de l'Eixample",
@@ -6135,6 +6614,47 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400785123": {
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professor: Joan Méndez Un recorregut apassionant per la intersecció entre filosofia i teatre, entenent l'escena com un espai privilegiat de reflexió. A cada sessió ens centrarem en el comentari i la discussió d'una obra teatral des d'una perspectiva filosòfica, posant en diàleg autors clàssics com Sòfocles, Shakespeare o Calderón de la Barca, amb veus més contemporànies com Samuel Beckett o Yasmina Reza. Una oportunitat per descobrir com, al llarg del temps, el teatre ha estat no només un art de representació, sinó també una forma viva de pensament.",
+      "es": "Profesor: Joan Méndez. Un recorrido apasionante por la intersección entre filosofía y teatro, entendiendo la escena como un espacio privilegiado de reflexión. En cada sesión nos centraremos en el comentario y la discusión de una obra teatral desde una perspectiva filosófica, poniendo en diálogo a autores clásicos como Sófocles, Shakespeare o Calderón de la Barca, con voces más contemporáneas como Samuel Beckett o Yasmina Reza. Una oportunidad para descubrir cómo, a lo largo del tiempo, el teatro ha sido no solo un arte de representación, sino también una forma viva de pensamiento."
+    },
+    "direccion": "Carrer de València 302",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-cultural-filosofia-i-teatre-sofocles-shakespeare-calderon-de-la-barca-bec_99400785123.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400785123",
+    "idioma_textos": "ca",
+    "lat": 41.394518975814755,
+    "lon": 2.165900883899018,
+    "nombre": "Filosofia i teatre: Sòfocles, Shakespeare, Calderón de la Barca, Beckett i Yasmina Reza",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cultural La Casa Elizalde",
+    "sala_id": "barcelona:via350308-302",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "filosofia",
+        "teatre"
+      ],
+      "es": [
+        "filosofía",
+        "teatro"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400785157": {
     "barrio": "la Dreta de l'Eixample",
     "caducado": "2026-11-20",
@@ -6279,6 +6799,45 @@
         "infancia",
         "obediencia",
         "culpa"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400785438": {
+    "barrio": "Hostafrancs",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-17",
+    "descripcion": {
+      "ca": "Un venedor de plantes i remeis ens obrirà el seu lloc de plantes, la seva biografia, per entendre que, com les males herbes, hem de trobar les esquerdes, brollar i expandir-nos des d'aquells racons relegats pel sistema. Entrada gratuïta amb reserva al web des de 15 dies abans.",
+      "es": "Un vendedor de plantas y remedios nos abrirá su puesto de plantas, su biografía, para entender que, como las malas hierbas, hay que encontrar las grietas, brotar y expandirnos desde aquellos rincones relegados por el sistema. Entrada gratuita con reserva en la web desde 15 días antes."
+    },
+    "direccion": "Carrer del Rector Triadó 53",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-malas-hierbas-la-simbiotica_99400785438.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "19:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400785438",
+    "idioma_textos": "ca",
+    "lat": 41.37785911107033,
+    "lon": 2.1432204641619133,
+    "nombre": "Malas hierbas- La Simbiòtica",
+    "sala": "Centre Cívic Casinet d'Hostafrancs",
+    "sala_id": "barcelona:via246703-53",
+    "sala_interior": "Teatre",
+    "temas": {
+      "ca": [
+        "resistència",
+        "marginalitat"
+      ],
+      "es": [
+        "resistencia",
+        "marginalidad"
       ]
     },
     "tipo": "teatro",
@@ -7723,6 +8282,62 @@
       "es": [
         "humor",
         "improvisación"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400787090": {
+    "artista": "Andrés Fajngold",
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-03",
+    "compra": "https://espaitexas.cat/espectacle/andres-fajngold-grosso-modo/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "L'humor d' Andrés Fajngold té el poder d'enganxar des del primer minut. Argentí establert a Barcelona des del 2005, s'ha convertit en una figura imprescindible de la comèdia gràcies a les seves col·laboracions en programes com Està passant, El Consultorio de Berto i Ilustres Ignorantes. Conegut pel seu estil tendre i surrealista, Fajngold és un còmic estimat pels seus companys de professió i cada vegada més reconegut pel gran públic. Amb anys d'experiència en escenaris d'arreu del país, Fajngold ha treballat amb organitzacions com Save the Children i Metges Sense Fronteres. Un monologuista amb cor de clown que no pots deixar escapar. El seu espectacle Grosso Modo és una porta d'entrada perfecta per descobrir un ritme propi que ell anomena \"trepidant\" que et porta a poc a poc fins a l'abisme i a partir d'aquí no pots parar de riure durant una hora imperdible.",
+      "es": "El humor de Andrés Fajngold tiene el poder de engancharte desde el primer minuto. Argentino afincado en Barcelona desde 2005, se ha convertido en una figura imprescindible de la comedia gracias a sus colaboraciones en programas como Està passant, El Consultorio de Berto e Ilustres Ignorantes. Conocido por su estilo tierno y surrealista, Fajngold es un cómico querido por sus compañeros de profesión y cada vez más reconocido por el gran público. Con años de experiencia en escenarios de todo el país, Fajngold ha trabajado con organizaciones como Save the Children y Médicos Sin Fronteras. Un monologuista con corazón de payaso al que no puedes dejar escapar. Su espectáculo Grosso Modo es una puerta de entrada perfecta para descubrir un ritmo propio que él llama \"trepidante\" que te lleva poco a poco hasta el abismo y a partir de ahí no puedes parar de reír durante una hora imperdible."
+    },
+    "direccion": "Carrer de Bailèn 205",
+    "duracion": 60,
+    "equipo": [
+      [
+        "autoria",
+        "Andrés Fajngold"
+      ]
+    ],
+    "ficha_fuente": "https://espaitexas.cat/espectacle/andres-fajngold-grosso-modo/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-grosso-modo-d-andres-fajngold_99400787090.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "21:30"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400787090",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/grosso.760x428.76ae0348.jpg",
+    "lat": 41.40204173467415,
+    "lon": 2.163663388757884,
+    "nombre": "Grosso Modo",
+    "pagina_obra": "https://espaitexas.cat/espectacle/andres-fajngold-grosso-modo/",
+    "precio_max": 22.5,
+    "precio_min": 13.5,
+    "sala": "Espai Texas",
+    "sala_id": "barcelona:via31300-205",
+    "temas": {
+      "ca": [
+        "humor",
+        "monòleg còmic"
+      ],
+      "es": [
+        "humor",
+        "monólogo cómico"
       ]
     },
     "tipo": "teatro",
@@ -9935,6 +10550,90 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400790173": {
+    "artista": "Col·lectiu Corpori",
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-03",
+    "compra": "https://www.daualsecartsesceniques.cat/ca/programacio/c/273-ofec.html",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-17",
+    "descripcion": {
+      "ca": "Un monòleg tragicòmic sobre l'ansietat i la salut mental que ens endinsa en els pensaments d'una protagonista atrapada entre el perfeccionisme i l'esgotament emocional. Amb humor, sensibilitat i una combinació de paraula, gest i visuals, l'obra retrata la lluita quotidiana per sostenir-se i reaprendre a respirar. Ofec parteix d'un text cru i lúcid. La protagonista ens parla com si ens conegués, vorejant la confessió. La força escènica de la proposta rau en el treball de la paraula, intencions i accions de la protagonista, així com en l'exploració de diferents codis escènics. Text, gest, visuals, poesia i humor per explorar amb precisió els matisos del personatge: la ironia, la por, el cansament i el desig de calma. Col·loqui postfunció dissabte 28 amb l'actriu Helena Ruiz Ramírez i la dramaturga Gina Surià Gúdel.",
+      "es": "Un monólogo tragicómico sobre la ansiedad y la salud mental que nos adentra en los pensamientos de una protagonista atrapada entre el perfeccionismo y el agotamiento emocional. Con humor, sensibilidad y una combinación de palabra, gesto y visuales, la obra retrata la lucha cotidiana por sostenerse y reaprender a respirar. Ofec parte de un texto crudo y lúcido. La protagonista nos habla como si nos conociera, rozando la confesión. La fuerza escénica de la propuesta reside en el trabajo de la palabra, las intenciones y acciones de la protagonista, así como en la exploración de diferentes códigos escénicos. Texto, gesto, visuales, poesía y humor para explorar con precisión los matices del personaje: la ironía, el miedo, el cansancio y el deseo de calma. Coloquio postfunción el sábado 28 con la actriz Helena Ruiz Ramírez y la dramaturga Gina Surià Gúdel."
+    },
+    "direccion": "Carrer de Salvà 86",
+    "duracion": 60,
+    "equipo": [
+      [
+        "direcció",
+        "Mònica Molins Duran"
+      ],
+      [
+        "autora",
+        "Gina Surià Gúdel"
+      ],
+      [
+        "intèrpret",
+        "Helena Ruíz Ramírez"
+      ],
+      [
+        "amb la col·laboració de",
+        "Institut del Teatre, Teatres del Farró, Centre Cívic La Marina, La Calòrica i Cassandra Produccions"
+      ],
+      [
+        "companyia",
+        "Col·lectiu Corpori"
+      ],
+      [
+        "ajudant de direcció: miranda gil rodríguez",
+        "Escenografia, vestuari i il·luminació: Mercè Lucchetti"
+      ],
+      [
+        "audiovisuals",
+        "Mònica Molins Duran"
+      ],
+      [
+        "assessora de moviment",
+        "Carlota Malo"
+      ]
+    ],
+    "ficha_fuente": "https://www.daualsecartsesceniques.cat/ca/programacio/c/273-ofec.html",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-ofec-de-collectiu-corpori_99400790173.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "19:30"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "tragicomedia"
+    ],
+    "id": "open_data_bcn:99400790173",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/ProvesCartell.760x428.452e78f0.jpg",
+    "lat": 41.37132495318816,
+    "lon": 2.1648398964617215,
+    "nombre": "OFEC",
+    "pagina_obra": "https://www.daualsecartsesceniques.cat/ca/programacio/c/273-ofec.html",
+    "precio_max": 19.0,
+    "precio_min": 19.0,
+    "sala": "Dau al Sec. Espai d'Arts Escèniques",
+    "sala_id": "barcelona:via294207-86",
+    "temas": {
+      "ca": [
+        "ansietat",
+        "salut mental"
+      ],
+      "es": [
+        "ansiedad",
+        "salud mental"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400790191": {
     "barrio": "Sants",
     "caducado": "2026-11-19",
@@ -10555,6 +11254,39 @@
     },
     "tipo": "magia",
     "traducido": "es"
+  },
+  "open_data_bcn:99400791427": {
+    "artista": "If Circus",
+    "barrio": "Sant Andreu",
+    "caducado": "2026-12-03",
+    "comprobado": "2026-11-26",
+    "descripcion": {
+      "ca": "Teixir és l'art ancestral que inspira la companyia juntament amb la recuperació del saber de les seves àvies. Un diàleg entre cordes teixides a mà que es transformen, es tensen i destensen, es teixeixen i desteixeixen. Cordes que ens sostenen, que ens bressolen."
+    },
+    "direccion": "C Gran de Sant Andreu 484",
+    "equipo": [
+      [
+        "autoria",
+        "If Circus"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/melic-teixint-memories-de-if-circus_99400791427.html",
+    "funciones": [
+      [
+        "2026-12-03",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791427",
+    "idioma_textos": "ca",
+    "lat": 41.444421063133845,
+    "lon": 2.188638562006768,
+    "nombre": "Melic - Teixint memòries",
+    "sala": "Parc Antoni Santiburcio",
+    "sala_id": "barcelona:via296202-484",
+    "tipo": "circo"
   },
   "open_data_bcn:99400791725": {
     "artista": "David El Colillas",

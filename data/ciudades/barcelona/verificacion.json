@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-03",
-    "publicadas": 98
+    "fecha": "2026-12-04",
+    "publicadas": 45
   },
   "escena": {
     "anomalias": [
@@ -296,13 +296,6 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400749410",
-        "id": "open_data_bcn:99400791527",
-        "regla": "repetida",
-        "titulo": "Teatre a mida"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400739044",
         "id": "open_data_bcn:99400792011",
         "regla": "repetida",
@@ -311,10 +304,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 24,
+      "repetida": 23,
       "sala": 1
     },
-    "fecha": "2026-12-03",
-    "publicadas": 657
+    "fecha": "2026-12-04",
+    "publicadas": 638
   }
 }
