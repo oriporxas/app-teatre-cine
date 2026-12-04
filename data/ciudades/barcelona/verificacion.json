@@ -3,10 +3,17 @@
     "anomalias": [],
     "corregidas_por_regla": {},
     "fecha": "2026-12-04",
-    "publicadas": 45
+    "publicadas": 86
   },
   "escena": {
     "anomalias": [
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400675145",
+        "id": "open_data_bcn:99400702140",
+        "regla": "repetida",
+        "titulo": "Impro i comèdia"
+      },
       {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400658401",
@@ -139,13 +146,6 @@
         "id": "open_data_bcn:99400767958",
         "regla": "repetida",
         "titulo": "Mac Mec Mic"
-      },
-      {
-        "accion": "nombre de sala oculto",
-        "detalle": "la sala se llama como la ciudad (Barcelona)",
-        "id": "open_data_bcn:99400770019",
-        "regla": "sala",
-        "titulo": "de Nadal a Nou Barris"
       },
       {
         "accion": "aviso",
@@ -300,14 +300,27 @@
         "id": "open_data_bcn:99400792011",
         "regla": "repetida",
         "titulo": "Impro teatral"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400748778",
+        "id": "open_data_bcn:99400792482",
+        "regla": "repetida",
+        "titulo": "Teatre"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400675253",
+        "id": "open_data_bcn:99400792495",
+        "regla": "repetida",
+        "titulo": "Verticals i equilibris invertits"
       }
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 23,
-      "sala": 1
+      "repetida": 26
     },
     "fecha": "2026-12-04",
-    "publicadas": 638
+    "publicadas": 653
   }
 }

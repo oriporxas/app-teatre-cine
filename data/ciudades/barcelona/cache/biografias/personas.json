@@ -3311,6 +3311,13 @@
       "tmdb": null,
       "v": 1
     },
+    "cia-micro-troupe": {
+      "fecha": "2026-12-04",
+      "motivo": "ninguna",
+      "nombre": "Cia. Micro Troupe",
+      "tmdb": null,
+      "v": 2
+    },
     "cia-microvermut": {
       "fecha": "2026-11-19",
       "motivo": "ninguna",
@@ -11981,6 +11988,13 @@
       "fecha": "2026-11-20",
       "motivo": "ninguna",
       "nombre": "Núria Espinach",
+      "tmdb": null,
+      "v": 2
+    },
+    "nuria-flo": {
+      "fecha": "2026-12-04",
+      "motivo": "ninguna",
+      "nombre": "Núria Flo",
       "tmdb": null,
       "v": 2
     },
@@ -25829,6 +25843,64 @@
       },
       "fecha": "2026-11-26"
     },
+    "12833": {
+      "datos": {
+        "bio": {
+          "en": "Edward Fitzgerald Burns (born January 29, 1968) is an American actor, writer, and filmmaker. He first came to attention for The Brothers McMullen (1995), his ultra low-budget independent film that went on to be a worldwide hit. Other film appearances include Saving Private Ryan (1998), The Holiday (2006), Man on a Ledge (2012), Friends with Kids (2012), and Alex Cross (2012). Burns directed movies such as She's the One (1996), Sidewalks of New York (2001), and The Fitzgerald Family Christmas (2012). On television, he starred as Bugsy Siegel in the TNT crime drama series Mob City and as Terry Muldoon in TNT's Public Morals."
+        },
+        "conocida": [
+          [
+            "Salvar al soldado Ryan",
+            1998,
+            "pelicula",
+            "Private Reiben"
+          ],
+          [
+            "The Holiday (Vacaciones)",
+            2006,
+            "pelicula",
+            "Ethan"
+          ],
+          [
+            "27 vestidos",
+            2008,
+            "pelicula",
+            "George"
+          ],
+          [
+            "Al borde del abismo",
+            2012,
+            "pelicula",
+            "Jack Dougherty"
+          ],
+          [
+            "El vuelo del Fénix",
+            2004,
+            "pelicula",
+            "Screenplay"
+          ],
+          [
+            "15 minutos",
+            2001,
+            "pelicula",
+            "Jordy Warsaw"
+          ]
+        ],
+        "descripcion": {
+          "ca": "actor estatunidenc",
+          "es": "actor y director de cine estadounidense"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/pTLdPUSxDUcdmvy91LGCF3pk0AM.jpg",
+        "lugar": "Woodside, Queens County, New York, USA",
+        "nacimiento": "1968-01-29",
+        "nombre": "Edward Burns",
+        "oficio": "Acting",
+        "tmdb": 12833,
+        "wikidata": "Q314485",
+        "wikipedia": "https://es.wikipedia.org/wiki/Edward_Burns"
+      },
+      "fecha": "2026-12-04"
+    },
     "1283862": {
       "datos": {
         "bio": {
@@ -30029,6 +30101,65 @@
       },
       "fecha": "2026-11-19"
     },
+    "138986": {
+      "datos": {
+        "bio": {
+          "en": "Anthony Dominick Benedetto (August 3, 1926 - July 21, 2023), known professionally as Tony Bennett, was an American singer of popular music, standards, show tunes, and jazz. Raised in New York City, Bennett began singing at an early age. He fought in the final stages of World War II as an infantryman with the U.S. Army in the European Theatre. Afterwards, he developed his singing technique, signed with Columbia Records, and had his first number one popular song with \"Because of You\" in 1951. Several top hits such as \"Rags to Riches\" followed in the early 1950s. Bennett then further refined his approach to encompass jazz singing."
+        },
+        "conocida": [
+          [
+            "Como Dios",
+            2003,
+            "pelicula",
+            "Tony Bennett"
+          ],
+          [
+            "Los Simpson",
+            1989,
+            "serie",
+            "Tony Bennett (voice)"
+          ],
+          [
+            "Una terapia peligrosa",
+            1999,
+            "pelicula",
+            "Tony Bennett"
+          ],
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "Familia de policías",
+            2010,
+            "serie",
+            "Tony Bennett"
+          ],
+          [
+            "El tour de los Muppets",
+            2014,
+            "pelicula",
+            "Tony Bennett"
+          ]
+        ],
+        "descripcion": {
+          "ca": "cantant estatunidenc",
+          "es": "cantante estadounidense"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/gcbLJMKNsbhkvOobTDOT7DfdDZF.jpg",
+        "lugar": "Astoria, Queens, New York City, New York, USA",
+        "muerte": "2023-07-21",
+        "nacimiento": "1926-08-03",
+        "nombre": "Tony Bennett",
+        "oficio": "Acting",
+        "tmdb": 138986,
+        "wikidata": "Q296729",
+        "wikipedia": "https://es.wikipedia.org/wiki/Tony_Bennett"
+      },
+      "fecha": "2026-12-04"
+    },
     "1392137": {
       "datos": {
         "bio": {
@@ -33161,6 +33292,35 @@
         "wikidata": "Q18170644"
       },
       "fecha": "2026-11-19"
+    },
+    "1480431": {
+      "datos": {
+        "conocida": [
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "Classic Albums",
+            1997,
+            "serie",
+            "Self"
+          ]
+        ],
+        "descripcion": {
+          "ca": "cantant britànica",
+          "es": "cantante británica"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/yt7ToSiIC5ffbcxtV7BEc1AVSIa.jpg",
+        "nacimiento": "1983-12-01",
+        "nombre": "Juliette Ashby",
+        "oficio": "Acting",
+        "tmdb": 1480431,
+        "wikidata": "Q17149925"
+      },
+      "fecha": "2026-12-04"
     },
     "1485150": {
       "datos": {
@@ -39170,6 +39330,64 @@
       },
       "fecha": "2026-11-19"
     },
+    "17328": {
+      "datos": {
+        "bio": {
+          "en": "Rufus Frederik Sewell (born 29 October 1967) is an English actor. In film, he has appeared in The Woodlanders, Dangerous Beauty, Dark City, A Knight's Tale, The Illusionist, Tristan and Isolde, and Martha, Meet Frank, Daniel and Laurence. On television, he starred in the 2010 mini-series The Pillars of the Earth. Earlier he played the hero, Will Ladislaw, in the BBC adaptation of George Eliot's Middlemarch. In 2003, he appeared in the lead role in Charles II: The Power and The Passion. He starred in the CBS drama Eleventh Hour which was cancelled in April 2009."
+        },
+        "conocida": [
+          [
+            "The Tourist",
+            2010,
+            "pelicula",
+            "The Englishman"
+          ],
+          [
+            "The Holiday (Vacaciones)",
+            2006,
+            "pelicula",
+            "Jasper"
+          ],
+          [
+            "El ilusionista",
+            2006,
+            "pelicula",
+            "Crown Prince Leopold"
+          ],
+          [
+            "Tiempo",
+            2021,
+            "pelicula",
+            "Charles"
+          ],
+          [
+            "Dioses de Egipto",
+            2016,
+            "pelicula",
+            "Urshu"
+          ],
+          [
+            "Hércules",
+            2014,
+            "pelicula",
+            "Autolycus"
+          ]
+        ],
+        "descripcion": {
+          "ca": "actor anglès",
+          "es": "actor inglés"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/yc2EWyg45GO03YqDttaEhjvegiE.jpg",
+        "lugar": "Twickenham, England, UK",
+        "nacimiento": "1967-10-29",
+        "nombre": "Rufus Sewell",
+        "oficio": "Acting",
+        "tmdb": 17328,
+        "wikidata": "Q299217",
+        "wikipedia": "https://es.wikipedia.org/wiki/Rufus_Sewell"
+      },
+      "fecha": "2026-12-04"
+    },
     "17355": {
       "datos": {
         "bio": {
@@ -39760,6 +39978,170 @@
         "wikipedia": "https://es.wikipedia.org/wiki/Peyton_Elizabeth_Lee"
       },
       "fecha": "2026-11-19"
+    },
+    "17691": {
+      "datos": {
+        "bio": {
+          "en": "Miffy Englefield (born Rebecca Lauren P. Englefield, 20 March 1999 in Basingstoke, Hampshire, England) – British child actress, best known for playing Sophie (Jude Law's daughter) in The Holiday (2006) directed by Nancy Meyers, alongside Cameron Diaz, Kate Winslet, and Jack Black. She also appeared as Amelia Anderson in Casualty (2008–2010, 12 episodes), Ruby in The Whistleblowers (2007), and in the short film Beautiful Enough (2011). She stopped acting around 2011 and has since pursued music and other work. She has a daughter, Frankie, born in 2022."
+        },
+        "conocida": [
+          [
+            "The Holiday (Vacaciones)",
+            2006,
+            "pelicula",
+            "Sophie"
+          ],
+          [
+            "Casualty",
+            1986,
+            "serie",
+            "Amelia"
+          ]
+        ],
+        "descripcion": {
+          "ca": "actriu britànica",
+          "es": "actriz británica"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/bE1hlUbNbaCSjioRPqg5TbLlfUS.jpg",
+        "lugar": "Basingstoke, Hampshire, England, UK",
+        "nacimiento": "1999-03-20",
+        "nombre": "Miffy Englefield",
+        "oficio": "Acting",
+        "tmdb": 17691,
+        "wikidata": "Q3857122"
+      },
+      "fecha": "2026-12-04"
+    },
+    "17692": {
+      "datos": {
+        "conocida": [
+          [
+            "The Holiday (Vacaciones)",
+            2006,
+            "pelicula",
+            "Olivia"
+          ]
+        ],
+        "nombre": "Emma Pritchard",
+        "oficio": "Acting",
+        "tmdb": 17692
+      },
+      "fecha": "2026-12-04"
+    },
+    "17693": {
+      "datos": {
+        "bio": {
+          "en": "Sarah Parish (born 7 June 1968) is an English actress. She is known for her work on television series including The Pillars of the Earth, Peak Practice, Hearts and Bones, Cutting It, Doctor Who, Mistresses, Merlin, Atlantis, Monroe, HBO's Industry, Stay Close, Trollied, W1A and, as the titular character, Bancroft."
+        },
+        "conocida": [
+          [
+            "The Holiday (Vacaciones)",
+            2006,
+            "pelicula",
+            "Hannah"
+          ],
+          [
+            "El día de la boda",
+            2005,
+            "pelicula",
+            "TJ"
+          ],
+          [
+            "Merlín",
+            2008,
+            "serie",
+            "Lady Catrina"
+          ],
+          [
+            "Broadchurch",
+            2013,
+            "serie",
+            "Cath Atwood"
+          ],
+          [
+            "Agatha Christie: Poirot",
+            1989,
+            "serie",
+            "Flossie Monro"
+          ],
+          [
+            "Los pilares de la tierra",
+            2010,
+            "serie",
+            "Regan Hamleigh"
+          ]
+        ],
+        "descripcion": {
+          "es": "actriz británica"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/5GmD0kvvZH6TOEoIxkzj0U1ItUP.jpg",
+        "lugar": "Yeovil, Somerset, England, UK",
+        "nacimiento": "1968-06-07",
+        "nombre": "Sarah Parish",
+        "oficio": "Acting",
+        "tmdb": 17693,
+        "wikidata": "Q500022",
+        "wikipedia": "https://es.wikipedia.org/wiki/Sarah_Parish"
+      },
+      "fecha": "2026-12-04"
+    },
+    "17698": {
+      "datos": {
+        "bio": {
+          "en": "Nancy Jane Meyers (born December 8, 1949) is an American filmmaker. She has written, produced, and directed many critically and commercially successful films. She was nominated for the Academy Award for Best Original Screenplay for Private Benjamin (1980). Her film Baby Boom (1987) was nominated for the Golden Globe Award for Best Motion Picture - Musical or Comedy. She co-wrote Father of the Bride (1991) and Father of the Bride Part II (1995). Both wrote and directed The Parent Trap (1998), What Women Want (2000), Something's Gotta Give (2003), The Holiday (2006), It's Complicated (2009), and The Intern (2015)."
+        },
+        "conocida": [
+          [
+            "El becario",
+            2015,
+            "pelicula",
+            "Director"
+          ],
+          [
+            "The Holiday (Vacaciones)",
+            2006,
+            "pelicula",
+            "Director"
+          ],
+          [
+            "Tú a Londres y yo a California",
+            1998,
+            "pelicula",
+            "Screenplay"
+          ],
+          [
+            "¿En qué piensan las mujeres?",
+            2000,
+            "pelicula",
+            "Director"
+          ],
+          [
+            "Cuando menos te lo esperas...",
+            2003,
+            "pelicula",
+            "Screenplay"
+          ],
+          [
+            "No es tan fácil",
+            2009,
+            "pelicula",
+            "Director"
+          ]
+        ],
+        "descripcion": {
+          "ca": "Directora, productora i guionista dels Estats Units",
+          "es": "directora, productora y guionista estadounidense"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/oguBZ1ubDnY1FTrUXxjULulbXKV.jpg",
+        "lugar": "Philadelphia, Pennsylvania, USA",
+        "nacimiento": "1949-12-08",
+        "nombre": "Nancy Meyers",
+        "oficio": "Writing",
+        "tmdb": 17698,
+        "wikidata": "Q235555",
+        "wikipedia": "https://es.wikipedia.org/wiki/Nancy_Meyers"
+      },
+      "fecha": "2026-12-04"
     },
     "1783148": {
       "datos": {
@@ -43948,6 +44330,64 @@
       },
       "fecha": "2026-11-19"
     },
+    "204": {
+      "datos": {
+        "bio": {
+          "es": "Kate Elizabeth Winslet (nacida el 5 de octubre de 1975) es una actriz inglesa y cantante ocasional. Ella ha recibido multiples premios y nominaciones. Es la persona más joven en acumular seis nominaciones al Premio de la Academia y ganó el Premio de la Academia a la Mejor Actriz por The Reader (2008). Winslet ha sido aclamado por su trabajo dramático y cómico en proyectos que van desde películas de época hasta películas contemporáneas, y desde las principales producciones de Hollywood hasta películas independientes menos publicitadas."
+        },
+        "conocida": [
+          [
+            "Titanic",
+            1997,
+            "pelicula",
+            "Rose DeWitt Bukater"
+          ],
+          [
+            "¡Olvídate de mí!",
+            2004,
+            "pelicula",
+            "Clementine Kruczynski"
+          ],
+          [
+            "Avatar: El sentido del agua",
+            2022,
+            "pelicula",
+            "Ronal"
+          ],
+          [
+            "Divergente",
+            2014,
+            "pelicula",
+            "Jeanine"
+          ],
+          [
+            "La serie Divergente: Insurgente",
+            2015,
+            "pelicula",
+            "Jeanine Matthews"
+          ],
+          [
+            "Contagio",
+            2011,
+            "pelicula",
+            "Erin Mears"
+          ]
+        ],
+        "descripcion": {
+          "ca": "actriu anglesa",
+          "es": "actriz británica"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/cPRq7uH3PIFcHilP15BrMKunink.jpg",
+        "lugar": "Reading, Berkshire, England, UK",
+        "nacimiento": "1975-10-05",
+        "nombre": "Kate Winslet",
+        "oficio": "Acting",
+        "tmdb": 204,
+        "wikidata": "Q202765",
+        "wikipedia": "https://es.wikipedia.org/wiki/Kate_Winslet"
+      },
+      "fecha": "2026-12-04"
+    },
     "2056333": {
       "datos": {
         "bio": {
@@ -44322,6 +44762,63 @@
         "wikipedia": "https://es.wikipedia.org/wiki/Richard_E._Grant"
       },
       "fecha": "2026-11-19"
+    },
+    "208635": {
+      "datos": {
+        "bio": {
+          "en": "Pete Doherty is an English musician, songwriter, actor, poet, writer, and artist. He is best known for being co-frontman of The Libertines, which he formed with Carl Barât in 1997. His other musical projects are indie band Babyshambles and Peter Doherty and the Puta Madres."
+        },
+        "conocida": [
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "Confession of a Child of the Century",
+            2012,
+            "pelicula",
+            "Octave"
+          ],
+          [
+            "Live 8",
+            2005,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "The Last Leg",
+            2013,
+            "serie",
+            "Self"
+          ],
+          [
+            "Quotidien",
+            2016,
+            "serie",
+            "Self - Guest"
+          ],
+          [
+            "Camden, un barrio icónico",
+            2024,
+            "serie",
+            "Self"
+          ]
+        ],
+        "descripcion": {
+          "es": "cantante británico"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/qEkGJHViga2ROaiEJnyUP4HfbnW.jpg",
+        "lugar": "Hexham, Northumberland, England, UK",
+        "nacimiento": "1979-03-12",
+        "nombre": "Pete Doherty",
+        "oficio": "Acting",
+        "tmdb": 208635,
+        "wikidata": "Q311875",
+        "wikipedia": "https://es.wikipedia.org/wiki/Pete_Doherty"
+      },
+      "fecha": "2026-12-04"
     },
     "2091": {
       "datos": {
@@ -56101,6 +56598,68 @@
       },
       "fecha": "2026-11-19"
     },
+    "3152309": {
+      "datos": {
+        "conocida": [
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "Reclaiming Amy",
+            2021,
+            "pelicula",
+            "Self - Amy's Father"
+          ],
+          [
+            "Deadly Love: Amy & Blake",
+            2024,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "Una vida en diez fotos",
+            2021,
+            "serie",
+            "Self - Amy's Father"
+          ]
+        ],
+        "foto": "https://image.tmdb.org/t/p/w185/z0xsTK60uUjYLnEM0TGLjWOe3Ah.jpg",
+        "lugar": "Stoke Newington, London, UK",
+        "nacimiento": "1950-12-04",
+        "nombre": "Mitch Winehouse",
+        "oficio": "Acting",
+        "tmdb": 3152309,
+        "wikidata": "Q15980250"
+      },
+      "fecha": "2026-12-04"
+    },
+    "3152311": {
+      "datos": {
+        "conocida": [
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self"
+          ]
+        ],
+        "descripcion": {
+          "ca": "músic estatunidenc",
+          "es": "músico estadounidense"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/yEw1cmx462BWJqM4jBVCKS0pGt2.jpg",
+        "lugar": "London, England, UK",
+        "nacimiento": "1982-01-05",
+        "nombre": "Tyler James",
+        "oficio": "Acting",
+        "tmdb": 3152311,
+        "wikidata": "Q7860048"
+      },
+      "fecha": "2026-12-04"
+    },
     "3153596": {
       "datos": {
         "bio": {
@@ -56585,6 +57144,64 @@
         "tmdb": 3258938
       },
       "fecha": "2026-11-19"
+    },
+    "3265": {
+      "datos": {
+        "bio": {
+          "ca": "Eli Herschel Wallach (Red Hook, Brooklyn, Nova York, 7 de desembre de 1915 - Manhattan, Nova York, 24 de juny de 2014) va ser un actor estatunidenc. Actor de formació teatral d'una carrera cinematogràfica de més de mig segle, en la qual es distingeix per la seva activitat de papers \"incisius i de gran temperament\". Notable la seva contribució a l'èxit internacional de pel·lícules italianes entre els anys seixanta i setanta, pertanyents sobretot al gènere del spaghetti western. Va estar casat amb l'actriu Anne Jackson."
+        },
+        "conocida": [
+          [
+            "El bueno, el feo y el malo",
+            1966,
+            "pelicula",
+            "Tuco Ramirez"
+          ],
+          [
+            "Mystic River",
+            2003,
+            "pelicula",
+            "Mr. Loonie (uncredited)"
+          ],
+          [
+            "El padrino III",
+            1990,
+            "pelicula",
+            "Don Altobello"
+          ],
+          [
+            "The Holiday (Vacaciones)",
+            2006,
+            "pelicula",
+            "Arthur"
+          ],
+          [
+            "El escritor",
+            2010,
+            "pelicula",
+            "Old man"
+          ],
+          [
+            "Los siete magníficos",
+            1960,
+            "pelicula",
+            "Calvera"
+          ]
+        ],
+        "descripcion": {
+          "es": "actor estadounidense"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/tX1kYpW1K8XjEA3i9FXrgFqNAaw.jpg",
+        "lugar": "Brooklyn, New York City, New York, USA",
+        "muerte": "2014-06-24",
+        "nacimiento": "1915-12-07",
+        "nombre": "Eli Wallach",
+        "oficio": "Acting",
+        "tmdb": 3265,
+        "wikidata": "Q104067",
+        "wikipedia": "https://es.wikipedia.org/wiki/Eli_Wallach"
+      },
+      "fecha": "2026-12-04"
     },
     "3273479": {
       "datos": {
@@ -60870,6 +61487,63 @@
       },
       "fecha": "2026-11-19"
     },
+    "4239": {
+      "datos": {
+        "bio": {
+          "en": "Yasiin Bey (/jæˈsiːn ˈbeɪ/; born Dante Terrell Smith, December 11, 1973), formerly known as Mos Def, is an American rapper, singer-songwriter, and actor. Regarded as one of hip hop's most introspective and insightful artists, Mos Def, has shaped a career that transcends music genres and artistic medium. With the release of \"Universal Magnetic\" (1996), he became an underground favorite in the hip-hop world, leading to his legendary collaboration with Talib Kweli. The two formed Black Star whose debut album, Mos Def and Talib Kweli Are Black Star, would become one of the most critically acclaimed hip-hop albums."
+        },
+        "conocida": [
+          [
+            "House",
+            2004,
+            "serie",
+            "Lee"
+          ],
+          [
+            "The Italian Job",
+            2003,
+            "pelicula",
+            "Left Ear"
+          ],
+          [
+            "Dexter",
+            2006,
+            "serie",
+            "Brother Sam"
+          ],
+          [
+            "Guía del autoestopista galáctico",
+            2005,
+            "pelicula",
+            "Ford Prefect"
+          ],
+          [
+            "Begin Again",
+            2014,
+            "pelicula",
+            "Saul"
+          ],
+          [
+            "16 calles",
+            2006,
+            "pelicula",
+            "Eddie Bunker"
+          ]
+        ],
+        "descripcion": {
+          "es": "rapero y actor estadounidense"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/cu6pZ0ThtrT9Mo3l2cKk3UjYhmE.jpg",
+        "lugar": "Brooklyn, New York City, New York, USA",
+        "nacimiento": "1973-12-11",
+        "nombre": "Yasiin Bey",
+        "oficio": "Acting",
+        "tmdb": 4239,
+        "wikidata": "Q38875",
+        "wikipedia": "https://es.wikipedia.org/wiki/Mos_Def"
+      },
+      "fecha": "2026-12-04"
+    },
     "4247810": {
       "datos": {
         "conocida": [
@@ -62882,6 +63556,22 @@
         "wikipedia": "https://es.wikipedia.org/wiki/Christopher_Walken"
       },
       "fecha": "2026-12-01"
+    },
+    "4725578": {
+      "datos": {
+        "conocida": [
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self"
+          ]
+        ],
+        "nombre": "Nick Shymansky",
+        "oficio": "Production",
+        "tmdb": 4725578
+      },
+      "fecha": "2026-12-04"
     },
     "4743010": {
       "datos": {
@@ -67325,6 +68015,64 @@
       },
       "fecha": "2026-11-19"
     },
+    "55251": {
+      "datos": {
+        "bio": {
+          "en": "Asif Kapadia (born 1972) is a British filmmaker. Kapadia is best known for his trilogy of narratively driven, archive-constructed documentaries: Senna, Amy, and Diego Maradona. Description above from the Wikipedia article Asif Kapadia, licensed under CC-BY-SA, full list of contributors on Wikipedia."
+        },
+        "conocida": [
+          [
+            "MINDHUNTER",
+            2017,
+            "serie",
+            "Director"
+          ],
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Director"
+          ],
+          [
+            "Senna",
+            2010,
+            "pelicula",
+            "Director"
+          ],
+          [
+            "El regreso",
+            2006,
+            "pelicula",
+            "Director"
+          ],
+          [
+            "Diego Maradona",
+            2019,
+            "pelicula",
+            "Director"
+          ],
+          [
+            "2073",
+            2024,
+            "pelicula",
+            "Director"
+          ]
+        ],
+        "descripcion": {
+          "ca": "director de cinema britànic",
+          "es": "director de cine británico"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/5FuAWpePS3R5UcIysUrmeNZEGFe.jpg",
+        "lugar": "Hackney, London, England, UK",
+        "nacimiento": "1972-01-01",
+        "nombre": "Asif Kapadia",
+        "oficio": "Directing",
+        "tmdb": 55251,
+        "wikidata": "Q2318712",
+        "wikipedia": "https://es.wikipedia.org/wiki/Asif_Kapadia"
+      },
+      "fecha": "2026-12-04"
+    },
     "552679": {
       "datos": {
         "conocida": [
@@ -67907,6 +68655,65 @@
         "tmdb": 5584048
       },
       "fecha": "2026-11-19"
+    },
+    "558820": {
+      "datos": {
+        "bio": {
+          "en": "Amy Jade Winehouse (14 September 1983 – 23 July 2011) was a British singer-songwriter known for her powerful contralto vocals and her eclectic mix of musical genres including R&B, soul and jazz. Winehouse's 2003 debut album, Frank, was critically successful in the UK and was nominated for the Mercury Prize. Her 2006 follow-up album, Back to Black, led to six Grammy Award nominations and five wins, tying the record for the most wins by a female artist in a single night, and made Winehouse the first British singer to win five Grammys, including three of the \"Big Four\": Best New Artist, Record of the Year and Song of the Year."
+        },
+        "conocida": [
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self (archive footage)"
+          ],
+          [
+            "The Tonight Show with Jay Leno",
+            1992,
+            "serie",
+            ""
+          ],
+          [
+            "27: Gone Too Soon",
+            2018,
+            "pelicula",
+            "Self (archive footage)"
+          ],
+          [
+            "Never Mind the Buzzcocks",
+            1996,
+            "serie",
+            "Self"
+          ],
+          [
+            "The Sound of 007",
+            2022,
+            "pelicula",
+            "Self (archive footage)"
+          ],
+          [
+            "The Fast Show",
+            1994,
+            "serie",
+            ""
+          ]
+        ],
+        "descripcion": {
+          "ca": "cantautora anglesa",
+          "es": "cantante y compositora británica"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/7Imqp8eqt1je4kMwJrV7WfhAZnW.jpg",
+        "lugar": "London, England, UK",
+        "muerte": "2011-07-23",
+        "nacimiento": "1983-09-14",
+        "nombre": "Amy Winehouse",
+        "oficio": "Acting",
+        "tmdb": 558820,
+        "wikidata": "Q15897",
+        "wikipedia": "https://es.wikipedia.org/wiki/Amy_Winehouse"
+      },
+      "fecha": "2026-12-04"
     },
     "5591839": {
       "datos": {
@@ -70010,6 +70817,46 @@
         "wikipedia": "https://es.wikipedia.org/wiki/Milo_Quifes"
       },
       "fecha": "2026-11-19"
+    },
+    "58853": {
+      "datos": {
+        "bio": {
+          "en": "Salaam Remi Gibbs (born May 14, 1972) is an American record producer. He is most known for producing material for close associates Nas, Amy Winehouse, and Jazmine Sullivan, but has also produced for other mainstream acts including Alicia Keys, Fugees, Doja Cat, Miguel, Fergie, Alessia Cara, Nelly Furtado, and Estelle, among others. Gibbs is noted for his reggae-tinged (often referred to as \"broken-bottle\") approach to production. After ten Grammy Award nominations, Gibbs won Best Compilation Soundtrack for Visual Media for his work on The United States vs. Billie Holiday soundtrack (2021)."
+        },
+        "conocida": [
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "The Tonight Show Starring Jimmy Fallon",
+            2014,
+            "serie",
+            "Self - Musical Guest"
+          ],
+          [
+            "Classic Albums: Amy Winehouse - Back to Black",
+            2018,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "Classic Albums",
+            1997,
+            "serie",
+            "Self"
+          ]
+        ],
+        "lugar": "Queens, NY",
+        "nacimiento": "1972-05-14",
+        "nombre": "Salaam Remi",
+        "oficio": "Crew",
+        "tmdb": 58853,
+        "wikidata": "Q2702027"
+      },
+      "fecha": "2026-12-04"
     },
     "588973": {
       "datos": {
@@ -73819,6 +74666,64 @@
       },
       "fecha": "2026-11-19"
     },
+    "6941": {
+      "datos": {
+        "bio": {
+          "es": "Cameron Michelle Diaz (30 de agosto de 1972) es una actriz de cine y modelo estadounidense retirada. Saltó a la fama en la década de 1990 por sus papeles en películas como La Máscara (1994), La boda de mi mejor amigo (1997) y There's Something About Mary (1998). Otras películas por las que es conocida son Los ángeles de Charlie (2000) y su secuela Los ángeles de Charlie: Al límite (2003), por darle voz a la Princesa Fiona en la franquicia de Shrek (2001-2010), The Holiday (2006), Knight and Day (2010), The Green Hornet (2011), Bad Teacher (2011), The Other Woman (2014) y Annie (2014)."
+        },
+        "conocida": [
+          [
+            "Shrek",
+            2001,
+            "pelicula",
+            "Princess Fiona (voice)"
+          ],
+          [
+            "Shrek 2",
+            2004,
+            "pelicula",
+            "Princess Fiona (voice)"
+          ],
+          [
+            "La máscara",
+            1994,
+            "pelicula",
+            "Tina Carlyle"
+          ],
+          [
+            "Minority Report",
+            2002,
+            "pelicula",
+            "Bus Passenger (uncredited)"
+          ],
+          [
+            "Shrek tercero",
+            2007,
+            "pelicula",
+            "Princess Fiona (voice)"
+          ],
+          [
+            "Shrek, felices para siempre",
+            2010,
+            "pelicula",
+            "Princess Fiona (voice)"
+          ]
+        ],
+        "descripcion": {
+          "ca": "actriu estatunidenca",
+          "es": "actriz y modelo estadounidense"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg",
+        "lugar": "San Diego, California, USA",
+        "nacimiento": "1972-08-30",
+        "nombre": "Cameron Diaz",
+        "oficio": "Acting",
+        "tmdb": 6941,
+        "wikidata": "Q44380",
+        "wikipedia": "https://es.wikipedia.org/wiki/Cameron_Diaz"
+      },
+      "fecha": "2026-12-04"
+    },
     "6949": {
       "datos": {
         "bio": {
@@ -74306,6 +75211,63 @@
         "tmdb": 707,
         "wikidata": "Q105221",
         "wikipedia": "https://es.wikipedia.org/wiki/Dan_Aykroyd"
+      },
+      "fecha": "2026-12-04"
+    },
+    "70851": {
+      "datos": {
+        "bio": {
+          "es": "Thomas Jacob Black (Santa Mónica, California, 28 de agosto de 1969), más conocido como Jack Black, es un actor, músico, comediante y productor estadounidense. Entre su extensa filmografía, Black ha protagonizado películas tales como Amor ciego, King Kong, Nacho Libre, Tropic Thunder, The Holiday, Goosebumps, Bernie o Kung Fu Panda. También es considerado un miembro del grupo de actores cómicos llamado Frat Pack, que desde muy temprana edad han aparecido juntos en varias películas de Hollywood. Black fue nominado a dos Premios Globo de Oro. Además, es vocalista de la banda de rock Tenacious D, que formó en 1994, junto con su amigo Kyle Gass."
+        },
+        "conocida": [
+          [
+            "Jumanji: Bienvenidos a la jungla",
+            2017,
+            "pelicula",
+            "Bethany"
+          ],
+          [
+            "Ice Age: La edad de hielo",
+            2002,
+            "pelicula",
+            "Zeke (voice)"
+          ],
+          [
+            "Kung Fu Panda",
+            2008,
+            "pelicula",
+            "Po (voice)"
+          ],
+          [
+            "Rick y Morty",
+            2013,
+            "serie",
+            "Lithdor (voice)"
+          ],
+          [
+            "The Mandalorian",
+            2019,
+            "serie",
+            "Captain Bombardier"
+          ],
+          [
+            "Super Mario Bros: La película",
+            2023,
+            "pelicula",
+            "Bowser (voice)"
+          ]
+        ],
+        "descripcion": {
+          "es": "actor, cantante, músico, comediante y productor estadounidense"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg",
+        "lugar": "Santa Monica, California, USA",
+        "nacimiento": "1969-08-28",
+        "nombre": "Jack Black",
+        "oficio": "Acting",
+        "tmdb": 70851,
+        "wikidata": "Q483907",
+        "wikipedia": "https://es.wikipedia.org/wiki/Jack_Black"
       },
       "fecha": "2026-12-04"
     },
@@ -75841,6 +76803,64 @@
         "wikidata": "Q3086808"
       },
       "fecha": "2026-11-19"
+    },
+    "77071": {
+      "datos": {
+        "bio": {
+          "en": "Mark Daniel Ronson (born 4 September 1975) is a British-American DJ, record producer, remixer, and songwriter. He has won eight Grammy Awards, including Producer of the Year for Amy Winehouse's album Back to Black (2006), as well as two for Record of the Year with her 2006 single \"Rehab\" and his own 2014 single \"Uptown Funk\" (featuring Bruno Mars). He has also won an Academy Award for Best Original Song, a Golden Globe and a Grammy Award for co-writing \"Shallow\" (performed by Lady Gaga and Bradley Cooper) for the film A Star Is Born (2018)."
+        },
+        "conocida": [
+          [
+            "Zoolander (Un descerebrado de moda)",
+            2001,
+            "pelicula",
+            "Mark Ronson"
+          ],
+          [
+            "Espías con disfraz",
+            2019,
+            "pelicula",
+            "Agency Control Room Technician (voice)"
+          ],
+          [
+            "Amy (La chica detrás del nombre)",
+            2015,
+            "pelicula",
+            "Self"
+          ],
+          [
+            "Gaga: Five Foot Two",
+            2017,
+            "pelicula",
+            "Self - Music Producer"
+          ],
+          [
+            "Saturday Night Live",
+            1975,
+            "serie",
+            "Self - Musical Guest"
+          ],
+          [
+            "The Tonight Show Starring Jimmy Fallon",
+            2014,
+            "serie",
+            "Self - Musical Guest"
+          ]
+        ],
+        "descripcion": {
+          "ca": "músic britànic",
+          "es": "músico británico"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/8GTi2eUkcirPDtYMh1GlvjACvTv.jpg",
+        "lugar": "Notting Hill, London, England, UK",
+        "nacimiento": "1975-09-04",
+        "nombre": "Mark Ronson",
+        "oficio": "Sound",
+        "tmdb": 77071,
+        "wikidata": "Q425821",
+        "wikipedia": "https://es.wikipedia.org/wiki/Mark_Ronson"
+      },
+      "fecha": "2026-12-04"
     },
     "7708": {
       "datos": {
@@ -80276,6 +81296,64 @@
       },
       "fecha": "2026-11-26"
     },
+    "9642": {
+      "datos": {
+        "bio": {
+          "es": "David Jude Heyworth Law (nacido en Lewisham, Londres, el 29 de diciembre de 1972), más conocido como Jude Law, es un actor de cine y teatro británico. Después de una breve carrera en el teatro y la televisión, como en la serie Families (1990) que lo lanzó a la fama en su país natal, Jude Law se inicia en la gran pantalla en 1994 con el filme de ciencia ficción Shopping (1994), dirigido por Paul W.S. Anderson. Pero no fue hasta tres años más tarde, con la película Gattaca (1997) de Andrew Niccol, cuando realmente se dio a conocer al público en general."
+        },
+        "conocida": [
+          [
+            "Capitana Marvel",
+            2019,
+            "pelicula",
+            "Yon-Rogg"
+          ],
+          [
+            "El gran hotel Budapest",
+            2014,
+            "pelicula",
+            "Young Author"
+          ],
+          [
+            "Sherlock Holmes",
+            2009,
+            "pelicula",
+            "Dr. John Watson"
+          ],
+          [
+            "Animales fantásticos II. Los crímenes de Grindelwald",
+            2018,
+            "pelicula",
+            "Albus Dumbledore"
+          ],
+          [
+            "Sherlock Holmes: Juego de sombras",
+            2011,
+            "pelicula",
+            "Dr. John Watson"
+          ],
+          [
+            "La invención de Hugo",
+            2011,
+            "pelicula",
+            "Hugo's Father"
+          ]
+        ],
+        "descripcion": {
+          "ca": "actor anglès",
+          "es": "actor británico"
+        },
+        "foto": "https://image.tmdb.org/t/p/w185/6UadpSbfC39WMChAcdnNunzwDxv.jpg",
+        "lugar": "Lewisham, London, England, UK",
+        "nacimiento": "1972-12-29",
+        "nombre": "Jude Law",
+        "oficio": "Acting",
+        "tmdb": 9642,
+        "wikidata": "Q160432",
+        "wikipedia": "https://es.wikipedia.org/wiki/Jude_Law"
+      },
+      "fecha": "2026-12-04"
+    },
     "96481": {
       "datos": {
         "bio": {
@@ -81174,6 +82252,13 @@
       },
       "fecha": "2026-11-23",
       "wikipedia": "https://es.wikipedia.org/wiki/Steve_Buscemi"
+    },
+    "Q104067": {
+      "descripcion": {
+        "es": "actor estadounidense"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Eli_Wallach"
     },
     "Q104741807": {
       "descripcion": {
@@ -82827,6 +83912,14 @@
       "fecha": "2026-11-23",
       "wikipedia": "https://es.wikipedia.org/wiki/Adelfa_Calvo"
     },
+    "Q15897": {
+      "descripcion": {
+        "ca": "cantautora anglesa",
+        "es": "cantante y compositora británica"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Amy_Winehouse"
+    },
     "Q1592579": {
       "descripcion": {
         "ca": "director i guionista de cinema"
@@ -82840,6 +83933,11 @@
       },
       "fecha": "2026-12-01",
       "wikipedia": "https://es.wikipedia.org/wiki/Destin_Daniel_Cretton"
+    },
+    "Q15980250": {
+      "descripcion": null,
+      "fecha": "2026-12-04",
+      "wikipedia": null
     },
     "Q159832": {
       "descripcion": {
@@ -82856,6 +83954,14 @@
       },
       "fecha": "2026-11-23",
       "wikipedia": null
+    },
+    "Q160432": {
+      "descripcion": {
+        "ca": "actor anglès",
+        "es": "actor británico"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Jude_Law"
     },
     "Q1605036": {
       "descripcion": null,
@@ -83108,6 +84214,14 @@
       },
       "fecha": "2026-12-01",
       "wikipedia": "https://ca.wikipedia.org/wiki/Joan_Carreras_i_Valldeperes"
+    },
+    "Q17149925": {
+      "descripcion": {
+        "ca": "cantant britànica",
+        "es": "cantante británica"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": null
     },
     "Q1715146": {
       "descripcion": {
@@ -83542,6 +84656,14 @@
       },
       "fecha": "2026-11-23",
       "wikipedia": "https://es.wikipedia.org/wiki/Tom_Holland"
+    },
+    "Q202765": {
+      "descripcion": {
+        "ca": "actriu anglesa",
+        "es": "actriz británica"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Kate_Winslet"
     },
     "Q203205": {
       "descripcion": {
@@ -84043,6 +85165,14 @@
       "fecha": "2026-11-24",
       "wikipedia": "https://es.wikipedia.org/wiki/Hailee_Steinfeld"
     },
+    "Q2318712": {
+      "descripcion": {
+        "ca": "director de cinema britànic",
+        "es": "director de cine británico"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Asif_Kapadia"
+    },
     "Q232120": {
       "descripcion": {
         "ca": "actriu estatunidenca",
@@ -84098,6 +85228,14 @@
       },
       "fecha": "2026-11-27",
       "wikipedia": "https://es.wikipedia.org/wiki/Carmen_Maura"
+    },
+    "Q235555": {
+      "descripcion": {
+        "ca": "Directora, productora i guionista dels Estats Units",
+        "es": "directora, productora y guionista estadounidense"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Nancy_Meyers"
     },
     "Q2356576": {
       "descripcion": {
@@ -84580,6 +85718,11 @@
       "fecha": "2026-11-23",
       "wikipedia": "https://es.wikipedia.org/wiki/Taylor_Russell"
     },
+    "Q2702027": {
+      "descripcion": null,
+      "fecha": "2026-12-04",
+      "wikipedia": null
+    },
     "Q27040203": {
       "descripcion": {
         "ca": "director de cinema estatunidenc",
@@ -84993,6 +86136,14 @@
       "fecha": "2026-11-23",
       "wikipedia": null
     },
+    "Q296729": {
+      "descripcion": {
+        "ca": "cantant estatunidenc",
+        "es": "cantante estadounidense"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Tony_Bennett"
+    },
     "Q296843": {
       "descripcion": {
         "ca": "actor britànic",
@@ -85032,6 +86183,14 @@
       },
       "fecha": "2026-11-23",
       "wikipedia": "https://es.wikipedia.org/wiki/Aaron_Sorkin"
+    },
+    "Q299217": {
+      "descripcion": {
+        "ca": "actor anglès",
+        "es": "actor inglés"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Rufus_Sewell"
     },
     "Q3002875": {
       "descripcion": {
@@ -85163,6 +86322,13 @@
       "fecha": "2026-11-23",
       "wikipedia": "https://es.wikipedia.org/wiki/Peter_Dinklage"
     },
+    "Q311875": {
+      "descripcion": {
+        "es": "cantante británico"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Pete_Doherty"
+    },
     "Q312098": {
       "descripcion": {
         "ca": "actor, director i guionista porto-riquenc",
@@ -85185,6 +86351,14 @@
       },
       "fecha": "2026-12-02",
       "wikipedia": "https://es.wikipedia.org/wiki/Alexander_Payne"
+    },
+    "Q314485": {
+      "descripcion": {
+        "ca": "actor estatunidenc",
+        "es": "actor y director de cine estadounidense"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Edward_Burns"
     },
     "Q315090": {
       "descripcion": {
@@ -85812,6 +86986,14 @@
       "fecha": "2026-11-26",
       "wikipedia": "https://es.wikipedia.org/wiki/Michele_Riondino"
     },
+    "Q3857122": {
+      "descripcion": {
+        "ca": "actriu britànica",
+        "es": "actriz británica"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": null
+    },
     "Q388744": {
       "descripcion": {
         "ca": "actor francès",
@@ -85819,6 +87001,13 @@
       },
       "fecha": "2026-12-03",
       "wikipedia": "https://es.wikipedia.org/wiki/Guillaume_Gallienne"
+    },
+    "Q38875": {
+      "descripcion": {
+        "es": "rapero y actor estadounidense"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Mos_Def"
     },
     "Q389728": {
       "descripcion": {
@@ -85896,6 +87085,14 @@
       },
       "fecha": "2026-12-04",
       "wikipedia": null
+    },
+    "Q425821": {
+      "descripcion": {
+        "ca": "músic britànic",
+        "es": "músico británico"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Mark_Ronson"
     },
     "Q4306829": {
       "descripcion": {
@@ -86002,6 +87199,14 @@
       },
       "fecha": "2026-12-01",
       "wikipedia": "https://es.wikipedia.org/wiki/Dave_Bautista"
+    },
+    "Q44380": {
+      "descripcion": {
+        "ca": "actriu estatunidenca",
+        "es": "actriz y modelo estadounidense"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Cameron_Diaz"
     },
     "Q448475": {
       "descripcion": {
@@ -86212,6 +87417,13 @@
       "fecha": "2026-11-23",
       "wikipedia": null
     },
+    "Q483907": {
+      "descripcion": {
+        "es": "actor, cantante, músico, comediante y productor estadounidense"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Jack_Black"
+    },
     "Q48410": {
       "descripcion": {
         "ca": "actor estatunidenc",
@@ -86375,6 +87587,13 @@
       },
       "fecha": "2026-11-23",
       "wikipedia": "https://es.wikipedia.org/wiki/Tracy_Reed_%28actriz_brit%C3%A1nica%29"
+    },
+    "Q500022": {
+      "descripcion": {
+        "es": "actriz británica"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": "https://es.wikipedia.org/wiki/Sarah_Parish"
     },
     "Q50143082": {
       "descripcion": {
@@ -87743,6 +88962,14 @@
       "descripcion": null,
       "fecha": "2026-11-23",
       "wikipedia": "https://es.wikipedia.org/wiki/Travis_Knight_%28animador%29"
+    },
+    "Q7860048": {
+      "descripcion": {
+        "ca": "músic estatunidenc",
+        "es": "músico estadounidense"
+      },
+      "fecha": "2026-12-04",
+      "wikipedia": null
     },
     "Q78779834": {
       "descripcion": {

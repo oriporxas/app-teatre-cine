@@ -1,12 +1,18 @@
 {
   "cines_con_horarios": [
+    "Cinemes Verdi",
+    "Mooby Arenas",
+    "Mooby Aribau",
+    "Mooby Balmes",
+    "Mooby Bosque",
+    "Mooby Glòries",
+    "Mooby Gran Sarrià",
     "Renoir Floridablanca"
   ],
   "cines_sin_horarios": {
     "Ateneu Barcelonès": "sin web",
     "Cinema Dididado": "sin horarios legibles en su web",
-    "Cinemes Girona": "sin horarios legibles en su web",
-    "Cinemes Verdi": "sin horarios legibles en su web",
+    "Cinemes Girona": "elqueque",
     "Cinesa Diagonal": "su web no permite programas (robots.txt)",
     "Cinesa Diagonal Mar": "su web no permite programas (robots.txt)",
     "Cinesa SOM Multiespai": "su web no permite programas (robots.txt)",
@@ -17,27 +23,21 @@
     "Fàbrica de Creació Ateneu Popular 9 Barris": "sin horarios legibles en su web",
     "Institut Français de Barcelone": "sin horarios legibles en su web",
     "Institut Italià de Cultura de Barcelona": "sin horarios legibles en su web",
-    "Mooby Arenas": "sin horarios legibles en su web",
-    "Mooby Aribau": "sin horarios legibles en su web",
-    "Mooby Balmes": "sin horarios legibles en su web",
-    "Mooby Bosque": "sin horarios legibles en su web",
-    "Mooby Glòries": "sin horarios legibles en su web",
-    "Mooby Gran Sarrià": "sin horarios legibles en su web",
     "Recursos d'Animació Intercultural RAI": "sin horarios legibles en su web",
-    "Verdi Park": "sin horarios legibles en su web",
+    "Verdi Park": "elqueque",
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 89,
+  "con_actividades": 91,
   "fecha": "2026-12-04",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
-      "sin_actividades": 8
+      "sin_actividades": 7
     },
     "cine": {
       "oficiales": 25,
-      "sin_actividades": 18
+      "sin_actividades": 17
     },
     "teatro": {
       "oficiales": 121,
@@ -45,7 +45,7 @@
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 72,
+  "sin_actividades": 70,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -59,22 +59,6 @@
       "lon": 2.1909833351708046,
       "nombre": "Auditori Universitat Pompeu Fabra *R T Fargas",
       "numero": "23",
-      "tipo": [
-        "auditorio"
-      ]
-    },
-    {
-      "actividades": 0,
-      "barrio": "el Raval",
-      "calle": "C Montalegre",
-      "clave": "via216906-7",
-      "codigo_postal": "08001",
-      "distrito": "Ciutat Vella",
-      "id": "99400061518",
-      "lat": 41.38391450226559,
-      "lon": 2.1668129104163323,
-      "nombre": "Centre d'Estudis i Recursos Culturals - Pati Manning",
-      "numero": "7",
       "tipo": [
         "auditorio"
       ]
@@ -396,22 +380,6 @@
       "lon": 2.1925213552739606,
       "nombre": "Mooby Glòries Multicines",
       "numero": "208",
-      "tipo": [
-        "cine"
-      ]
-    },
-    {
-      "actividades": 0,
-      "barrio": "Hostafrancs",
-      "calle": "Carrer de Béjar",
-      "clave": "via37601-53",
-      "codigo_postal": "08014",
-      "distrito": "Sants-Montjuïc",
-      "id": "99400589817",
-      "lat": 41.3773796666311,
-      "lon": 2.145083420619182,
-      "nombre": "Zumzeig Cinecooperativa",
-      "numero": "53",
       "tipo": [
         "cine"
       ]

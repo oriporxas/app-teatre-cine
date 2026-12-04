@@ -701,37 +701,6 @@
     "tipo": "eventos",
     "traducido": "es"
   },
-  "open_data_bcn:99400688059": {
-    "barrio": "la Barceloneta",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Tallerista: Glòria Sirvent.",
-      "es": "Tallerista: Glòria Sirvent."
-    },
-    "direccion": "Carrer de la Conreria 1",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-impro-teatre_99400688059.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "19:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400688059",
-    "idioma_textos": "ca",
-    "lat": 41.38026816937647,
-    "lon": 2.192288054869178,
-    "nombre": "Impro teatre",
-    "precio_max": 70.6,
-    "precio_min": 70.6,
-    "sala": "Centre Cívic Barceloneta",
-    "sala_id": "barcelona:via88908-1",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400688511": {
     "barrio": "Navas",
     "caducado": "2026-12-02",
@@ -825,49 +794,6 @@
     "sala": "Centre Cívic Cotxeres Borrell",
     "sala_id": "barcelona:via361406-2",
     "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400696760": {
-    "barrio": "la Sagrada Família",
-    "caducado": "2026-11-26",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "càrrec d'Associació Cultural Bosc Escènic Un espai per divertir-se, expres sar-se i guanyar confiança a través del teatre. No cal tenir experiència prèvia, només curio sitat i ganes de gaudir aprenent en grup. Adreçat a persones majors de 18 anys.",
-      "es": "a cargo de la Asociación Cultural Bosc Escènic. Un espacio para divertirse, expresarse y ganar confianza a través del teatro. No hace falta tener experiencia previa, solo curiosidad y ganas de disfrutar aprendiendo en grupo. Dirigido a personas mayores de 18 años."
-    },
-    "direccion": "Carrer de Provença 480",
-    "disciplina": "teatro",
-    "edad_min": 18,
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-de-teatre-n_99400696760.html",
-    "funciones": [
-      [
-        "2026-11-26",
-        "20:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400696760",
-    "idioma_textos": "ca",
-    "lat": 41.40541560676076,
-    "lon": 2.1767746457391186,
-    "nombre": "de teatre *N*",
-    "precio_max": 78.73,
-    "precio_min": 78.73,
-    "publico": "adultos",
-    "sala": "Centre Cívic Sagrada Família",
-    "sala_id": "barcelona:via268003-480",
-    "subtipo": "formación",
-    "temas": {
-      "ca": [
-        "iniciació al teatre",
-        "confiança"
-      ],
-      "es": [
-        "iniciación al teatro",
-        "confianza personal"
-      ]
-    },
     "tipo": "eventos",
     "traducido": "es"
   },
