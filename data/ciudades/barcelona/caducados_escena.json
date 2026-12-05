@@ -389,6 +389,41 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400675253": {
+    "barrio": "la Barceloneta",
+    "caducado": "2026-12-04",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tallerista Tomás Taboada",
+      "es": "Tallerista Tomás Taboada"
+    },
+    "direccion": "Carrer de la Conreria 1",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-verticals-i-equilibris-invertits_99400675253.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "18:00"
+      ],
+      [
+        "2026-12-04",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400675253",
+    "idioma_textos": "ca",
+    "lat": 41.38026816937647,
+    "lon": 2.192288054869178,
+    "nombre": "Verticals i equilibris invertits",
+    "precio_max": 70.6,
+    "precio_min": 70.6,
+    "sala": "Centre Cívic Barceloneta",
+    "sala_id": "barcelona:via88908-1",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400675400": {
     "barrio": "el Camp d'en Grassot i Gràcia Nova",
     "caducado": "2026-12-03",
@@ -550,6 +585,45 @@
     "sala_id": "barcelona:via169409-491",
     "subtipo": "formación",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400684122": {
+    "barrio": "el Camp d'en Grassot i Gràcia Nova",
+    "caducado": "2026-12-04",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Cinc sessions quinzenals per analitzar l'escena de la ciutat. Entrades a càrrec de l'alumnat. Professor: Nan Vidal",
+      "es": "Cinco sesiones quincenales para analizar la escena de la ciudad. Entradas a cargo del alumnado. Profesor: Nan Vidal"
+    },
+    "direccion": "Carrer de Sicília 321",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-anem-al-teatre_99400684122.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400684122",
+    "idioma_textos": "ca",
+    "lat": 41.405576512012246,
+    "lon": 2.167687591797475,
+    "nombre": "Anem al teatre",
+    "precio_max": 42.92,
+    "precio_min": 42.92,
+    "sala": "Centre Cívic La Sedeta",
+    "sala_id": "barcelona:via325005-321",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "anàlisi escènica"
+      ],
+      "es": [
+        "análisis escénico"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
   },
   "open_data_bcn:99400684767": {
     "barrio": "el Besòs i el Maresme",
@@ -1702,6 +1776,69 @@
     "tipo": "circo",
     "traducido": "es"
   },
+  "open_data_bcn:99400732266": {
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-04",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professora: Júlia Reiffs Descobreix el món del teatre amb tècniques que et permetran jugar, i descobrir un gran ventall de recursos interpretatius, per treballar la creació de personatges i acostar-nos a la posada en escena.",
+      "es": "Profesora: Júlia Reiffs Descubre el mundo del teatro con técnicas que te permitirán jugar y descubrir un gran abanico de recursos interpretativos, para trabajar la creación de personajes y acercarnos a la puesta en escena."
+    },
+    "direccion": "Carrer de València 302",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-iniciacio-al-teatre_99400732266.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "17:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400732266",
+    "idioma_textos": "ca",
+    "lat": 41.394518975814755,
+    "lon": 2.165900883899018,
+    "nivel": "iniciación",
+    "nombre": "Iniciació al teatre",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cultural La Casa Elizalde",
+    "sala_id": "barcelona:via350308-302",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400732267": {
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-04",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professora: Júlia Reiffs Improvisar és jugar. El joc és una porta cap a l'exercici de l'escolta, la creativitat, la imaginació, l'observació, el sentit de l'humor, la memòria, la concentració i la capacitat de comunicació. Ens dona la possibilitat de desenvolupar rols i/o actituds no habituals i d'entrenar-nos en les respostes socials. Crearem, a cada sessió, històries, fets, personatges i situacions úniques, personals i irrepetibles.",
+      "es": "Profesora: Júlia Reiffs\nImprovisar es jugar. El juego es una puerta hacia el ejercicio de la escucha, la creatividad, la imaginación, la observación, el sentido del humor, la memoria, la concentración y la capacidad de comunicación. Nos da la posibilidad de desarrollar roles y/o actitudes no habituales y de entrenarnos en las respuestas sociales. Crearemos, en cada sesión, historias, hechos, personajes y situaciones únicas, personales e irrepetibles."
+    },
+    "direccion": "Carrer de València 302",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-improvisacio-teatral_99400732267.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400732267",
+    "idioma_textos": "ca",
+    "lat": 41.394518975814755,
+    "lon": 2.165900883899018,
+    "nombre": "Improvisació teatral",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cultural La Casa Elizalde",
+    "sala_id": "barcelona:via350308-302",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400732578": {
     "barrio": "Sarrià",
     "caducado": "2026-11-25",
@@ -2023,6 +2160,44 @@
       "es": [
         "existencia",
         "casualidad"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400739664": {
+    "barrio": "la Trinitat Vella",
+    "caducado": "2026-12-04",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Lloc: Sala d'Actes (C/Alt, 1) A càrrec: Alquimistes Teatre A partir dels 9 anys \"Pinocchio\" és una adaptació escènica i una activitat interactiva reivindicativa, reflexiva, lúdica i emotiva que revisita el clàssic des d'una mirada contemporània i necessària. A través del personatge de Pinocchio, explorem què significa ser assenyalat, jutjat o exclòs per no encaixar dins els models normatius.",
+      "es": "Lugar: Sala de Actos (C/Alt, 1) A cargo de: Alquimistes Teatre A partir de los 9 años \"Pinocchio\" es una adaptación escénica y una actividad interactiva reivindicativa, reflexiva, lúdica y emotiva que revisita el clásico desde una mirada contemporánea y necesaria. A través del personaje de Pinocchio, exploramos qué significa ser señalado, juzgado o excluido por no encajar dentro de los modelos normativos."
+    },
+    "direccion": "Carrer de la Foradada 36",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-pinocchio_99400739664.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "18:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400739664",
+    "idioma_textos": "ca",
+    "lat": 41.45161792860212,
+    "lon": 2.191188136259515,
+    "nombre": "Pinocchio",
+    "sala": "Centre Cívic Trinitat Vella",
+    "sala_id": "barcelona:via131100-36",
+    "temas": {
+      "ca": [
+        "exclusió social",
+        "normativitat"
+      ],
+      "es": [
+        "exclusión social",
+        "normatividad"
       ]
     },
     "tipo": "teatro",
@@ -4066,6 +4241,47 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400768857": {
+    "barrio": "la Nova Esquerra de l'Eixample",
+    "caducado": "2026-12-04",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Treballarem els diferents processos creatius des de la teatralitat. Es mostraran alguns mitjans d´afinar l´instrument corporal, de manera que es faci més sensible, receptiu i fluït a l'hora d'encarar un personatge, una escena o una improvisació. Realitzarem exercicis que potencien la nostra imaginació i també exercicis encaminats a conèixer millor les nostres possibilitats d'expressió quan volem transmetre sensacions, estats d'ànim, o emocions. Professora: Natalia Barraza",
+      "es": "Trabajaremos los diferentes procesos creativos desde la teatralidad. Se mostrarán algunos medios para afinar el instrumento corporal, de manera que se vuelva más sensible, receptivo y fluido a la hora de abordar un personaje, una escena o una improvisación. Realizaremos ejercicios que potencian nuestra imaginación y también ejercicios encaminados a conocer mejor nuestras posibilidades de expresión cuando queremos transmitir sensaciones, estados de ánimo o emociones. Profesora: Natalia Barraza"
+    },
+    "direccion": "Carrer del Comte d'Urgell 145",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-el-joc-teatral_99400768857.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "19:45"
+      ]
+    ],
+    "id": "open_data_bcn:99400768857",
+    "idioma_textos": "ca",
+    "lat": 41.38689535147527,
+    "lon": 2.152049712385728,
+    "nombre": "Teatre: El Joc teatral",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cívic Urgell",
+    "sala_id": "barcelona:via349706-145",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "expressió corporal",
+        "expressió d'emocions"
+      ],
+      "es": [
+        "expresión corporal",
+        "expresión de emociones"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400769078": {
     "barrio": "Sant Antoni",
     "caducado": "2026-12-02",
@@ -4440,6 +4656,46 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400770934": {
+    "barrio": "el Congrés i els Indians",
+    "caducado": "2026-12-04",
+    "comprobado": "2026-11-17",
+    "descripcion": {
+      "ca": "Mostra de treball en procés com a sortida de residència. Who Cares for Whom? és una performance participativa que investiga les relacions de confiança, suport, cura i negociació entre persones que no es coneixen. La peça parteix d'una relació de suspensió i contrapès per obrir unes preguntes col·lectives: qui sosté qui?, qui decideix?, qui cuida? Entre cos, text coral i participació del públic, Who Cares for Whom? construeix una situació compartida on la veu, l'escolta i la responsabilitat circulen entre les persones presents. La cura hi apareix en temps real com una pràctica situada, a través de les decisions, els gestos i les formes d'atenció que es generen dins del dispositiu. A càrrec de: Zed Zanzu Durada: 30 minuts Espectacle recomenat a partir de 12 anys",
+      "es": "Muestra de trabajo en proceso como salida de residencia. Who Cares for Whom? es una performance participativa que investiga las relaciones de confianza, apoyo, cuidado y negociación entre personas que no se conocen. La pieza parte de una relación de suspensión y contrapeso para abrir unas preguntas colectivas: ¿quién sostiene a quién?, ¿quién decide?, ¿quién cuida? Entre cuerpo, texto coral y participación del público, Who Cares for Whom? construye una situación compartida donde la voz, la escucha y la responsabilidad circulan entre las personas presentes. El cuidado aparece en tiempo real como una práctica situada, a través de las decisiones, los gestos y las formas de atención que se generan dentro del dispositivo. A cargo de: Zed Zanzu Duración: 30 minutos Espectáculo recomendado a partir de 12 años"
+    },
+    "direccion": "Carrer de Felip II 222",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-who-cares-for-whom-qui-cuida-de-qui-work-in-progress_99400770934.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400770934",
+    "idioma_textos": "ca",
+    "lat": 41.42755131086321,
+    "lon": 2.1784411209301746,
+    "nombre": "Who Cares for Whom? (Qui cuida de qui?)",
+    "sala": "Centre Cívic Can Clariana Cultural",
+    "sala_id": "barcelona:via121402-222",
+    "subtipo": "ensayo abierto",
+    "temas": {
+      "ca": [
+        "cura",
+        "confiança"
+      ],
+      "es": [
+        "cuidado",
+        "confianza"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400771784": {
@@ -4876,6 +5132,47 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400775137": {
+    "barrio": "la Nova Esquerra de l'Eixample",
+    "caducado": "2026-12-04",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "La improvisació és la tècnica on les participants representen alguna cosa imprevista, partint d'unes petites pautes de preparació i inventant al calor de l'acció. Serveix com a procediment didàctic desenvolupant les capacitats de comunicació, d'expressió, i de locució. La base del taller de teatre d'improvisació serà, per tant, la realització d'exercicis i d'escenes amb els quals es potencien la nostra creativitat, les nostres habilitats personals i la nostra imaginació; s'estimula, a més, l'espontaneïtat i s'augmenta la nostra percepció i sensibilitat. Professora: Natalia Barraza",
+      "es": "La improvisación es la técnica en la que las participantes representan algo imprevisto, partiendo de unas pequeñas pautas de preparación e inventando al calor de la acción. Sirve como procedimiento didáctico desarrollando las capacidades de comunicación, de expresión y de locución. La base del taller de teatro de improvisación será, por tanto, la realización de ejercicios y de escenas con los que se potencian nuestra creatividad, nuestras habilidades personales y nuestra imaginación; se estimula, además, la espontaneidad y se aumenta nuestra percepción y sensibilidad. Profesora: Natalia Barraza"
+    },
+    "direccion": "Carrer del Comte d'Urgell 145",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-improvisacio-teatral_99400775137.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "18:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400775137",
+    "idioma_textos": "ca",
+    "lat": 41.38689535147527,
+    "lon": 2.152049712385728,
+    "nombre": "Improvisació teatral",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cívic Urgell",
+    "sala_id": "barcelona:via349706-145",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "improvisació",
+        "comunicació"
+      ],
+      "es": [
+        "improvisación",
+        "comunicación"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400775196": {
@@ -9530,6 +9827,78 @@
     "sala_interior": "Sala Cafè Teatre",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400789394": {
+    "artista": "Sergi Armentano",
+    "artista_ficha": {
+      "fuentes": [
+        "https://sjdespi.cat/es/bloque-informativo/agenda/cultura/noches-de-comedia-illusions-con-sergi-armentano",
+        "https://www.telecinco.es/noticias/catalunya/20240624/sergi-armentano-magia-jason-derulo-tour_18_012770653.html"
+      ],
+      "nombre": "Sergi Armentano",
+      "premios": [
+        {
+          "anio": 2019,
+          "fuente": "https://sjdespi.cat/es/bloque-informativo/agenda/cultura/noches-de-comedia-illusions-con-sergi-armentano",
+          "premio": "Premio Nacional de Magia"
+        }
+      ],
+      "trayectoria": {
+        "ca": "Sergi Armentano és un mag català amb més de disset anys d'experiència i més de dues mil actuacions, que va debutar als 8 anys. Protagonitza el programa Wowzzy Baboom! del Canal 33 i va ser assessor de màgia a la gira de l'artista Jason Derulo. Va guanyar el Premi Nacional de Màgia el 2019.",
+        "es": "Sergi Armentano es un mago catalán con más de diecisiete años de experiencia y más de dos mil actuaciones, que debutó a los 8 años. Protagoniza el programa Wowzzy Baboom! de Canal 33 y fue asesor de magia en la gira del artista Jason Derulo. Ganó el Premio Nacional de Magia en 2019."
+      }
+    },
+    "barrio": "la Sagrada Família",
+    "caducado": "2026-12-04",
+    "compra": "https://teatregaudibarcelona.koobin.com/ca/detalls-",
+    "compra_sala": "https://teatregaudibarcelona.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-22",
+    "descripcion": {
+      "ca": "Què passa quan la màgia deixa d'estar dalt d'un escenari i succeeix a pocs centímetres dels teus ulls? La màgia de prop té un problema. Que no hi ha excuses. No hi ha música èpica, ni fum, ni efectes especials. Només tu, una taula, una baralla de cartes i una pregunta que es repeteix una vegada i una altra: «Què collons acaba de passar?» A DETALLS, Sergi Armentano t'asseu a primera fila. Però tan a primera fila que acabes formant part de l'espectacle. Durant una hora i quart, Sergi Armentano encadena impossibles a un ritme que no dona treva. Cartes, prediccions, decisions impossibles i molt d'humor. Molt. Perquè quan la gent no està flipant, està rient. Però la sorpresa més gran no és la màgia. El més increïble és que entres en una sala plena de desconeguts i surts amb la sensació d'haver compartit alguna cosa amb tots ells. Tothom participa. Tothom té el seu moment.",
+      "es": "¿Qué pasa cuando la magia deja de estar sobre un escenario y sucede a pocos centímetros de tus ojos? La magia de cerca tiene un problema. Que no hay excusas. No hay música épica, ni humo, ni efectos especiales. Solo tú, una mesa, una baraja de cartas y una pregunta que se repite una y otra vez: «¿Qué coño acaba de pasar?» En DETALLS, Sergi Armentano te sienta en primera fila. Pero tan en primera fila que acabas formando parte del espectáculo. Durante una hora y cuarto, Sergi Armentano encadena imposibles a un ritmo que no da tregua. Cartas, predicciones, decisiones imposibles y mucho humor. Mucho. Porque cuando la gente no está flipando, está riendo. Pero la sorpresa más grande no es la magia. Lo más increíble es que entras en una sala llena de desconocidos y sales con la sensación de haber compartido algo con todos ellos. Todo el mundo participa. Todo el mundo tiene su momento."
+    },
+    "direccion": "C Sant Antoni Maria Claret 120",
+    "duracion": 75,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Sergi Armentano"
+      ]
+    ],
+    "ficha_fuente": "https://teatregaudibarcelona.com/calendari/detalls/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-magia-detalls-a-carrec-de-sergi-armentano_99400789394.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "19:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400789394",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/detalls.760x428.3dd7cb4b.jpg",
+    "lat": 41.40746054572432,
+    "lon": 2.169520254468011,
+    "nombre": "Detalls",
+    "pagina_obra": "https://teatregaudibarcelona.com/calendari/detalls/",
+    "precio_max": 24.0,
+    "precio_min": 24.0,
+    "sala": "Teatre Gaudí de Barcelona",
+    "sala_id": "barcelona:via297001-120",
+    "subtipo": "magia de cerca",
+    "temas": {
+      "ca": [
+        "màgia",
+        "humor"
+      ],
+      "es": [
+        "magia",
+        "humor"
+      ]
+    },
+    "tipo": "magia",
+    "traducido": "es"
+  },
   "open_data_bcn:99400789410": {
     "barrio": "la Vila de Gràcia",
     "caducado": "2026-11-17",
@@ -9741,6 +10110,54 @@
         "humor",
         "relaciones de pareja",
         "vida cotidiana"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400789512": {
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-12-04",
+    "compra": "https://teatrebalmes.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-26",
+    "descripcion": {
+      "ca": "És Shakespeare el déu a qui reses? T'adorms al primer \"Oh\"? No has llegit mai ni un vers seu? Tant se val si tens una tesi en pentàmetre iàmbic, com si no tens ni idea del que és això; si les tragèdies romàntiques et fan cringe, com si moriries per morir d'amor; si la ficció històrica t'avorreix, com si et saps tota la genealogia dels monarques anglesos de memòria. No tens excusa. Aquest espectacle és per a tu. Tres actors es proposen un objectiu delirant: condensar les trenta-vuit obres de William Shakespeare, més els seus sonets, en una funció de menys de dues hores. En aquest espectacle híbrid entre teatre, paròdia i improvisació, l'humor i el joc són el motor de principi a fi, la quarta paret desapareix, el públic interactua i el ritme no dona treva, oferint una experiència teatral única i plena d'energia. Una cursa impossible a través de tot el cànon shakespearià.",
+      "es": "¿Es Shakespeare el dios al que rezas? ¿Te duermes en el primer «Oh»? ¿No has leído nunca ni un verso suyo? Da igual si tienes una tesis en pentámetro yámbico, como si no tienes ni idea de qué es eso; si las tragedias románticas te dan cringe, como si morirías por morir de amor; si la ficción histórica te aburre, como si te supieras toda la genealogía de los monarcas ingleses de memoria. No tienes excusa. Este espectáculo es para ti. Tres actores se proponen un objetivo delirante: condensar las treinta y ocho obras de William Shakespeare, más sus sonetos, en una función de menos de dos horas. En este espectáculo híbrido entre teatro, parodia e improvisación, el humor y el juego son el motor de principio a fin, la cuarta pared desaparece, el público interactúa y el ritmo no da tregua, ofreciendo una experiencia teatral única y llena de energía. Una carrera imposible a través de todo el canon shakespeariano."
+    },
+    "direccion": "Carrer de Balmes 137",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-les-obres-completes-de-william-shakespeare-abreujades_99400789512.html",
+    "funciones": [
+      [
+        "2026-12-04",
+        "22:00"
+      ]
+    ],
+    "generos": [
+      "improvisación",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400789512",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/abreujades.760x428.d14a397c.jpg",
+    "lat": 41.39362271652966,
+    "lon": 2.15675429900674,
+    "nombre": "Les obres completes de William Shakespeare (abreujades)",
+    "precio_max": 22.0,
+    "precio_min": 20.0,
+    "sala": "Balmes Teatre",
+    "sala_id": "barcelona:via32700-137",
+    "temas": {
+      "ca": [
+        "humor",
+        "paròdia",
+        "obres de Shakespeare"
+      ],
+      "es": [
+        "humor",
+        "parodia",
+        "obras de Shakespeare"
       ]
     },
     "tipo": "teatro",

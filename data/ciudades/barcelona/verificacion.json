@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-04",
-    "publicadas": 86
+    "fecha": "2026-12-05",
+    "publicadas": 89
   },
   "escena": {
     "anomalias": [
@@ -23,13 +23,6 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400684122",
-        "id": "open_data_bcn:99400730235",
-        "regla": "repetida",
-        "titulo": "Anem al teatre"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400696571",
         "id": "open_data_bcn:99400730261",
         "regla": "repetida",
@@ -39,20 +32,6 @@
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400593220",
         "id": "open_data_bcn:99400730268",
-        "regla": "repetida",
-        "titulo": "Improvisació teatral"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400701959",
-        "id": "open_data_bcn:99400732266",
-        "regla": "repetida",
-        "titulo": "Iniciació al teatre"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400696211",
-        "id": "open_data_bcn:99400732267",
         "regla": "repetida",
         "titulo": "Improvisació teatral"
       },
@@ -167,13 +146,6 @@
         "id": "open_data_bcn:99400774907",
         "regla": "repetida",
         "titulo": "Anem al teatre"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400695519",
-        "id": "open_data_bcn:99400775137",
-        "regla": "repetida",
-        "titulo": "Improvisació teatral"
       },
       {
         "accion": "aviso",
@@ -307,20 +279,13 @@
         "id": "open_data_bcn:99400792482",
         "regla": "repetida",
         "titulo": "Teatre"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400675253",
-        "id": "open_data_bcn:99400792495",
-        "regla": "repetida",
-        "titulo": "Verticals i equilibris invertits"
       }
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 26
+      "repetida": 21
     },
-    "fecha": "2026-12-04",
-    "publicadas": 653
+    "fecha": "2026-12-05",
+    "publicadas": 644
   }
 }
