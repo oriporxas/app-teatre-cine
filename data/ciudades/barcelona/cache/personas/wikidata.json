@@ -28,6 +28,7 @@
     "wQ106640317": [],
     "wQ106647551": [],
     "wQ107417017": [],
+    "wQ107452777": [],
     "wQ107656777": [],
     "wQ107997975": [],
     "wQ108198113": [],
@@ -2777,6 +2778,12 @@
     "nombre": "Benjamín Conesa",
     "v": 3
   },
+  "benjamin-montes": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Benjamín Montes",
+    "v": 3
+  },
   "benny-andersson": {
     "datos": {},
     "fecha": "2026-11-21",
@@ -3579,6 +3586,12 @@
     "nombre": "Christian Fontaine",
     "v": 3
   },
+  "cia-accidentat-teatre": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Cia. Accidentat Teatre",
+    "v": 3
+  },
   "cia-anigami": {
     "datos": {},
     "fecha": "2026-12-03",
@@ -3667,6 +3680,12 @@
     "datos": {},
     "fecha": "2026-12-01",
     "nombre": "Cia. Fil Vermell",
+    "v": 3
+  },
+  "cia-humancia": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Cia. Humancia",
     "v": 3
   },
   "cia-inspira-teatre": {
@@ -3818,6 +3837,12 @@
     "fecha": "2026-11-18",
     "nombre": "Cia. Peixospeixeres",
     "v": 2
+  },
+  "cia-silvia-batet": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Cia. Silvia Batet",
+    "v": 3
   },
   "cia-susanna-barranco": {
     "datos": {},
@@ -4084,6 +4109,12 @@
     "nombre": "Col·lectiu Desasosiego (Alex Solsona",
     "v": 3
   },
+  "collectiu-tercer-asalto": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Col·lectiu Tercer Asalto",
+    "v": 3
+  },
   "colors-up": {
     "datos": {},
     "fecha": "2026-11-27",
@@ -4148,6 +4179,12 @@
     "datos": {},
     "fecha": "2026-11-20",
     "nombre": "Companyia Morts de Gana",
+    "v": 3
+  },
+  "companyia-senyor-masters": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Companyia Senyor Màsters",
     "v": 3
   },
   "consuelo-barrera": {
@@ -6516,6 +6553,12 @@
     "nombre": "Irene Vicente",
     "v": 3
   },
+  "irene-vicente-salas": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Irene Vicente Salas",
+    "v": 3
+  },
   "isa-joaniquet": {
     "datos": {},
     "fecha": "2026-12-03",
@@ -7942,6 +7985,12 @@
     "nombre": "Júlia Simó",
     "v": 3
   },
+  "julia-simo-puyo": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Júlia Simó Puyo",
+    "v": 3
+  },
   "julia-truyol": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -8129,10 +8178,22 @@
     "nombre": "La Central de Circ",
     "v": 3
   },
+  "la-crispeta-col": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "La Crispeta. Col",
+    "v": 3
+  },
   "la-jarra-azul": {
     "datos": {},
     "fecha": "2026-11-23",
     "nombre": "La Jarra Azul",
+    "v": 3
+  },
+  "la-llave-sal": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "La Llave Sal",
     "v": 3
   },
   "la-maquineta-produccions": {
@@ -11473,6 +11534,25 @@
     "nombre": "Paco Mir",
     "v": 3
   },
+  "paco-zarzoso": {
+    "datos": {
+      "descripcion": {
+        "ca": "dramaturg, actor i director valencià",
+        "es": "dramaturgo, actor y director español"
+      },
+      "foto": null,
+      "oficios": [
+        "Q214917",
+        "Q2259451",
+        "Q3387717"
+      ],
+      "wikidata": "Q107452777",
+      "wikipedia": "https://ca.wikipedia.org/wiki/Paco_Zarzoso"
+    },
+    "fecha": "2026-12-05",
+    "nombre": "Paco Zarzoso",
+    "v": 3
+  },
   "padi-padilla": {
     "datos": {},
     "fecha": "2026-12-02",
@@ -11495,6 +11575,12 @@
     "datos": {},
     "fecha": "2026-11-19",
     "nombre": "Para Feruzi",
+    "v": 3
+  },
+  "paraiso-cero": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Paraíso Cero",
     "v": 3
   },
   "pascualin-estructures": {
@@ -11740,6 +11826,12 @@
     "datos": {},
     "fecha": "2026-11-20",
     "nombre": "Paula Vilardell",
+    "v": 3
+  },
+  "pea-green-boat": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Pea Green Boat",
     "v": 3
   },
   "pedro-chalkho": {
@@ -12746,6 +12838,12 @@
     "datos": {},
     "fecha": "2026-11-25",
     "nombre": "Ruth Rubio",
+    "v": 3
+  },
+  "sala-atrium": {
+    "datos": {},
+    "fecha": "2026-12-05",
+    "nombre": "Sala Atrium",
     "v": 3
   },
   "sala-flyhard": {

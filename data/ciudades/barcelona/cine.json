@@ -12389,7 +12389,8 @@
       "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
       "id": "agenda:barcelona:via268003-450",
       "lat": 41.40395313063026,
-      "lon": 2.173925859874078
+      "lon": 2.173925859874078,
+      "nombre": "Temple Expiatori de la Sagrada Família"
     },
     {
       "barrio": "les Corts",
@@ -12787,7 +12788,7 @@
       "id": "agenda:barcelona:via44200-17",
       "lat": 41.39243891008077,
       "lon": 2.1977274463120198,
-      "nombre": "Arxiu Municipal del Districte de Sant Martí"
+      "nombre": "Biblioteca La Vila Olímpica"
     },
     {
       "barrio": "la Barceloneta",
@@ -12946,16 +12947,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-12-05",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223390&language=ESP",
-          null,
-          1
-        ],
         [
           "2086161222",
           "2026-12-05",
@@ -16852,16 +16843,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-12-05",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223388&language=ESP",
-          null,
-          1
-        ],
         [
           "2086161222",
           "2026-12-05",
@@ -23096,8 +23077,8 @@
           "2026-12-17",
           "15:40",
           "VOSE",
-          "Sala 04",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=192516&language=esp&theatre=24",
+          "Sala 05",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=193249&language=esp&theatre=24",
           null,
           1
         ],
@@ -23106,8 +23087,8 @@
           "2026-12-17",
           "15:40",
           "VOSE",
-          "Sala 05",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=193249&language=esp&theatre=24",
+          "Sala 04",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=192516&language=esp&theatre=24",
           null,
           1
         ],
@@ -26504,16 +26485,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-12-05",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223389&language=ESP",
-          null,
-          1
-        ],
-        [
           "95122123236",
           "2026-12-05",
           "15:30",
@@ -27440,16 +27411,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-12-05",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223391&language=ESP",
-          null,
-          1
-        ],
         [
           "75990131879",
           "2026-12-05",
@@ -39389,201 +39350,6 @@
       "tmdb": 1707785
     },
     {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/tCWAhDOglkW7ChhYvpRnMlLURTJ.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vQtEg8yRvtwIztfpW8PmoFAIgPf.jpg",
-          "id": 71506,
-          "nombre": "Rémi Bezançon",
-          "premios": [],
-          "wikidata": "Q2080043"
-        }
-      ],
-      "duracion": 106,
-      "edad": "12",
-      "estreno": "2026-03-11",
-      "fondo": "https://image.tmdb.org/t/p/w1280/jJciPkyc8EcjKkZ9lGgp14VHnp.jpg",
-      "generos": [
-        "Comedia",
-        "Drama",
-        "Crimen"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vQtEg8yRvtwIztfpW8PmoFAIgPf.jpg",
-          "id": 71506,
-          "nombre": "Rémi Bezançon"
-        }
-      ],
-      "id": "tmdb-1471224",
-      "idioma_original": "fr",
-      "imdb": "tt38814447",
-      "nota": 6.5,
-      "paises": [
-        "FR"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5Ka9nodCWS6TRFJnmosjp9sV3iA.jpg",
-          "id": 54291,
-          "nombre": "Gilles Lellouche",
-          "papel": "François",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "Ciudadano de honor de Fontainebleau",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2018,
-              "premio": "Premi del públic a la millor pel·lícula europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Premi del públic a la millor pel·lícula europea",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q552639"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/6hakGGXWNWJ5VxMd2u8ExVwjRrj.jpg",
-          "id": 119499,
-          "nombre": "Laetitia Casta",
-          "papel": "Colette",
-          "premios": [
-            {
-              "anio": 2000,
-              "premio": "Marianne",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2012,
-              "premio": "Caballero de la Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Caballero de la Orden Nacional de la Legión de Honor",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q207578"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/nponKvpwED1CivIY3f2NlQGLWE9.jpg",
-          "id": 6554,
-          "nombre": "Guillaume Gallienne",
-          "papel": "Yann Kerbec",
-          "premios": [
-            {
-              "anio": 2022,
-              "premio": "Comendador de la Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Oficial de la Orden de las Artes y las Letras",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2014,
-              "premio": "César al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Molière Award for Best Supporting Actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Cavaller de l'Orde del Mèrit Cultural",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Caballero de la Orden Nacional del Mérito",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Caballero de la Orden Nacional de la Legión de Honor",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q388744"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/A8uyxyOyyc97gxCTrtYUpICtGTp.jpg",
-          "id": 2355348,
-          "nombre": "Isabel Aimé González Sola",
-          "papel": "Emma",
-          "premios": [],
-          "wikidata": "Q136543951"
-        },
-        {
-          "id": 3715469,
-          "nombre": "Jenna Knafo",
-          "papel": "Nathalie Kerbec"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/zBYC2IoDdltNIILuwQVnlBjbpOM.jpg",
-          "id": 5451234,
-          "nombre": "Katayoon Latif",
-          "papel": "Ida"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/r19Gva0L5UufEFma0QQHmf1uUw3.jpg",
-          "id": 2820692,
-          "nombre": "Matthias Jacquin",
-          "papel": "Sam Frémont"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fATbjmvnCVu5PYZidmduzJBL44C.jpg",
-          "id": 2761666,
-          "nombre": "Bénédicte Choisnet",
-          "papel": "Sophie Frémont"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/nSo8Bqm6mGGRC7LsfLRGIxYP2lS.jpg",
-          "id": 586758,
-          "nombre": "Marie-Christine Orry",
-          "papel": "L'éditrice"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/u1kLR9dNX9gm9LdFms4EmZAFXUW.jpg",
-          "id": 563426,
-          "nombre": "Yeelem Jappain",
-          "papel": "Géraldine"
-        }
-      ],
-      "sesiones": [
-        [
-          "75990131879",
-          "2026-12-05",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223392&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "La vida del novel·lista François i de la seva dona, la professora universitària Colette, s’ha tornat avorrida i monòtona, molt lluny de les apassionants novel·les que ell escriu i de les pel·lícules de cinema clàssic que ella ensenya. Quan la Colette comença a sospitar que el seu veí ha assassinat la seva dona, la tranquil·la vida quotidiana de la parella fa un gir de 180 graus.",
-        "en": "Misanthropic novelist François writes gripping crime stories – “Agatha Christie meets The Scarlet Pimpernel” – but outside of the swashbuckling imaginary world of his Marquis la Rose-novels, life is far from thrilling. His partner Colette, a professor at the Sorbonne and world-renowned expert on Alfred Hitchcock, is tired of watching François sit around their apartment in his pyjamas and yearns for the excitement of the classic films she watches with her students. When Colette begins to suspect their flamboyant actor neighbour of murdering his wife, the couple’s mundane lives are turned upside down – and their stale relationship is jolted back to life.",
-        "es": "El novelista misántropo François escribe apasionantes historias de crímenes -una mezcla de Agatha Christie y La Pimpinela Escarlata-, pero fuera del mundo imaginario de capa y espada de sus novelas, la vida dista mucho de ser emocionante. Su mujer, Colette, profesora de la Sorbona y experta mundialmente conocida en Alfred Hitchcock, está harta de ver a François sentado en su apartamento en pijama y añora la emoción de las películas clásicas que ve con sus alumnos. Cuando Colette empieza a sospechar que su extravagante vecino ha asesinado a su esposa, la tranquila vida de la pareja da un vuelco y su relación, que estaba estancada, resurge de golpe."
-      },
-      "titulo": "Asesinato en la 3ª planta",
-      "titulo_ca": "Assassinat a la 3a planta",
-      "titulo_original": "Le Crime du 3e étage",
-      "tmdb": 1471224,
-      "trailer": "w5W9KtBWeVc"
-    },
-    {
       "agenda": "open_data_bcn:99400739130",
       "gratis": true,
       "id": "p-t-atelier-of-witch-hat",
@@ -43931,6 +43697,7 @@
     },
     {
       "agenda": "open_data_bcn:99400792414",
+      "cartel": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/26jr_cartel.760x428.cb62debf.jpg",
       "gratis": true,
       "id": "p-t-pyrformance",
       "sesiones": [
@@ -43939,12 +43706,15 @@
           "2026-12-10",
           "19:00",
           null,
-          null,
-          null,
+          "Xavier Benguerel",
+          "https://guia.barcelona.cat/ca/detall/espectacle-pyrformance-de-cloenda-cinema-viu-a-carrec-de-ma-jose-angles_99400792414.html",
           null,
           0
         ]
       ],
+      "sinopsis": {
+        "ca": "Cinema viu, l'acte de cloenda del festival, és una sessió d'animació abstracta en directe: un petit espectacle experimental en què les imatges i els sons creats als tallers es barregen amb d'altres que neixen allà mateix, davant del públic.\nEls infants prenen els comandaments, amb la guia creativa de Dibuixar Música, i obren les portes de la cuina perquè tothom vegi com es fa una pel·lícula en temps real. I ho fan a la Biblioteca Vila Olímpica – Xavier Benguerel, especialitzada en cinema: l'escenari ideal perquè les imatges cobrin vida."
+      },
       "titulo": "PyRformance"
     },
     {

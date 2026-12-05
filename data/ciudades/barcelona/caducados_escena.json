@@ -840,37 +840,6 @@
     "subtipo": "formación",
     "tipo": "eventos"
   },
-  "open_data_bcn:99400690337": {
-    "barrio": "Sant Antoni",
-    "caducado": "2026-12-03",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A càrrec d'Alba Teixidó.",
-      "es": "A cargo de Alba Teixidó."
-    },
-    "direccion": "Carrer de Viladomat 2",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-de-text_99400690337.html",
-    "funciones": [
-      [
-        "2026-12-03",
-        "20:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400690337",
-    "idioma_textos": "ca",
-    "lat": 41.37557224589931,
-    "lon": 2.1629307624189775,
-    "nombre": "Teatre de text",
-    "precio_max": 78.73,
-    "precio_min": 78.73,
-    "sala": "Centre Cívic Cotxeres Borrell",
-    "sala_id": "barcelona:via361406-2",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400699115": {
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
     "caducado": "2026-11-19",
@@ -3437,36 +3406,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400761740": {
-    "barrio": "el Parc i la Llacuna del Poblenou",
-    "caducado": "2026-11-24",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A càrrec de Carme Canet",
-      "es": "A cargo de Carme Canet"
-    },
-    "direccion": "Carrer de Buenaventura Muñoz 21",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-radio-teatre_99400761740.html",
-    "funciones": [
-      [
-        "2026-11-24",
-        "17:30"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400761740",
-    "idioma_textos": "ca",
-    "lat": 41.39174570900244,
-    "lon": 2.184766821590944,
-    "nombre": "Radio Teatre",
-    "sala": "Centre Cívic Parc Sandaru",
-    "sala_id": "barcelona:via50803-21",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400762088": {
     "artista": "Cia. Cia Càndida / Sala Flyhard",
     "barrio": "Sant Martí de Provençals",
@@ -4553,36 +4492,6 @@
     "sala": "Centre Cívic La Sagrera La Barraca",
     "sala_id": "barcelona:via201308-29",
     "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400770277": {
-    "barrio": "el Poblenou",
-    "caducado": "2026-11-17",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "L'entrada a cada espectacle anirà a càrrec dels participants. Taler per als amants del teatre que volen aprofundir en el coneixement de les obres teatrals. Gaudirem de tres peces de diferents estils i les comentarem, amb una sessió posterior a Can Felipa per contextualitzar l'obra, el seu rerefons. Compartirem materials complementaris per a una milor comprensió de cada obra. Impartit per: Companyia de teatre El Eje. Calendari del taller: Octubre: dimarts 13 introducció a l'espectacle i sortida al teatre, divendres 16; Novembre: dimarts 10 introducció a l'espectacle i sortida al teatre, divendres 13; Desembre: dimarts 15 introducció a l'espectacle i sortida al teatre, divendres 18.",
-      "es": "La entrada a cada espectáculo correrá a cargo de los participantes. Taller para los amantes del teatro que quieren profundizar en el conocimiento de las obras teatrales. Disfrutaremos de tres piezas de diferentes estilos y las comentaremos, con una sesión posterior en Can Felipa para contextualizar la obra, su trasfondo. Compartiremos materiales complementarios para una mejor comprensión de cada obra. Impartido por: Companyia de teatre El Eje. Calendario del taller: Octubre: martes 13 introducción al espectáculo y salida al teatre, viernes 16; Noviembre: martes 10 introducción al espectáculo y salida al teatre, viernes 13; Diciembre: martes 15 introducción al espectáculo y salida al teatre, viernes 18."
-    },
-    "direccion": "Plaça de Josep Maria Huertas Claveria 1",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-anem-al-teatre_99400770277.html",
-    "funciones": [
-      [
-        "2026-11-17",
-        "19:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400770277",
-    "idioma_textos": "ca",
-    "lat": 41.40367975860696,
-    "lon": 2.20050971216533,
-    "nombre": "Anem al teatre!",
-    "sala": "Centre Cívic Can Felipa",
-    "sala_id": "barcelona:via700802-1",
-    "subtipo": "formación",
-    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400770668": {

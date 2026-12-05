@@ -3,7 +3,7 @@
     "anomalias": [],
     "corregidas_por_regla": {},
     "fecha": "2026-12-05",
-    "publicadas": 89
+    "publicadas": 88
   },
   "escena": {
     "anomalias": [
@@ -125,6 +125,20 @@
         "id": "open_data_bcn:99400767958",
         "regla": "repetida",
         "titulo": "Mac Mec Mic"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400753780",
+        "id": "open_data_bcn:99400769783",
+        "regla": "repetida",
+        "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
+      },
+      {
+        "accion": "nombre de sala oculto",
+        "detalle": "la sala se llama como la ciudad (Barcelona)",
+        "id": "open_data_bcn:99400770019",
+        "regla": "sala",
+        "titulo": "de Nadal a Nou Barris"
       },
       {
         "accion": "aviso",
@@ -279,13 +293,21 @@
         "id": "open_data_bcn:99400792482",
         "regla": "repetida",
         "titulo": "Teatre"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400753780",
+        "id": "open_data_bcn:99400792736",
+        "regla": "repetida",
+        "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
       }
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 21
+      "repetida": 23,
+      "sala": 1
     },
     "fecha": "2026-12-05",
-    "publicadas": 644
+    "publicadas": 685
   }
 }

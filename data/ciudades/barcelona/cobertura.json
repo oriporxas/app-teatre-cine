@@ -28,7 +28,7 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 91,
+  "con_actividades": 92,
   "fecha": "2026-12-05",
   "por_tipo": {
     "auditorio": {
@@ -37,7 +37,7 @@
     },
     "cine": {
       "oficiales": 25,
-      "sin_actividades": 17
+      "sin_actividades": 16
     },
     "teatro": {
       "oficiales": 121,
@@ -45,7 +45,7 @@
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 70,
+  "sin_actividades": 69,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -252,22 +252,6 @@
       "lon": 2.1373766143053032,
       "nombre": "Cinesa Diagonal *C. Lúdic Diagonal",
       "numero": "18",
-      "tipo": [
-        "cine"
-      ]
-    },
-    {
-      "actividades": 0,
-      "barrio": "Diagonal Mar i el Front Marítim del Poblenou",
-      "calle": "Avinguda Diagonal",
-      "clave": "via144601-3",
-      "codigo_postal": "08019",
-      "distrito": "Sant Martí",
-      "id": "1317124759",
-      "lat": 41.4110058350133,
-      "lon": 2.2185977535691412,
-      "nombre": "Cinesa Diagonal Mar",
-      "numero": "3",
       "tipo": [
         "cine"
       ]
