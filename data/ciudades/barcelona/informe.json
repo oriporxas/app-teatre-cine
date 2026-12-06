@@ -1,27 +1,27 @@
 {
-  "actividades_vigentes": 7532,
+  "actividades_vigentes": 7541,
   "app": {
     "compra": {
-      "buscadas_hoy": 48,
+      "buscadas_hoy": 8,
       "con_enlace": 316,
-      "encontradas": 160,
-      "obra": 265,
+      "encontradas": 161,
+      "obra": 266,
       "portadas": 211,
-      "sala": 51
+      "sala": 50
     },
     "espectaculos_app": 688,
     "fichas_obra": {
       "cartel_nuevo": 0,
-      "con_pagina": 261,
+      "con_pagina": 262,
       "duracion_nueva": 9,
       "equipo_ampliado": 44,
       "equipo_nuevo": 10,
       "errores": [
-        "https://www.espairandom.cat/daniel-arbones-random-off-magia/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.espairandom.cat/iconic-de-daniel-arbones/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+        "https://teatrebalmes.com/ca/humor/barcelona/digamelon: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+        "https://teatrebalmes.com/ca/artes-escenicas/barcelona/hipnonautas-el-show-de-hipnosis-de-jorge-astyaro: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
       ],
       "ia_hoy": 0,
-      "leidas_hoy": 3,
+      "leidas_hoy": 2,
       "premios_nuevos": 7
     },
     "fichas_personas": {
@@ -80,8 +80,8 @@
       "pendientes": 153
     },
     "personas": {
-      "buscados_hoy": 76,
-      "descartados_por_papel": 33,
+      "buscados_hoy": 52,
+      "descartados_por_papel": 35,
       "encontrados": 120,
       "nombres": 1854,
       "uno_a_uno": true
@@ -96,9 +96,9 @@
     }
   },
   "biografias": {
-    "buscadas_hoy": 94,
-    "cine": 651,
-    "con_ficha": 912,
+    "buscadas_hoy": 0,
+    "cine": 588,
+    "con_ficha": 849,
     "escena_encontradas": 261,
     "escena_nombres": 1854,
     "leidas_hoy": 0
@@ -121,7 +121,7 @@
       },
       "Cinemes Verdi": {
         "como": "elqueque",
-        "sesiones": 200
+        "sesiones": 195
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -165,7 +165,7 @@
       },
       "Mooby Arenas": {
         "como": "elqueque",
-        "sesiones": 263
+        "sesiones": 251
       },
       "Mooby Aribau": {
         "como": "elqueque",
@@ -173,7 +173,7 @@
       },
       "Mooby Balmes": {
         "como": "elqueque",
-        "sesiones": 220
+        "sesiones": 208
       },
       "Mooby Bosque": {
         "como": "elqueque",
@@ -185,7 +185,7 @@
       },
       "Mooby Gran Sarrià": {
         "como": "elqueque",
-        "sesiones": 172
+        "sesiones": 164
       },
       "Recursos d'Animació Intercultural RAI": {
         "como": "sin horarios legibles en su web",
@@ -209,15 +209,15 @@
       }
     },
     "con_sesiones_en_cines": 8,
-    "con_tmdb": 61,
+    "con_tmdb": 55,
     "fecha": "2026-12-06",
-    "peliculas": 89,
+    "peliculas": 83,
     "sesiones_agenda": 80,
-    "sesiones_cines": 1387,
+    "sesiones_cines": 1350,
     "tmdb": {
       "con_premios": 17,
-      "identificadas": 74,
-      "peliculas": 102,
+      "identificadas": 68,
+      "peliculas": 96,
       "sin_identificar": [
         "El tresor de Barracuda",
         "Atelier of witch hat",
@@ -251,7 +251,7 @@
     },
     "verificacion": {
       "corregidas_por_regla": {},
-      "publicadas": 89
+      "publicadas": 83
     }
   },
   "ciudad": {
@@ -319,33 +319,33 @@
     "sin_actividades": 71
   },
   "compra": {
-    "buscadas_hoy": 48,
+    "buscadas_hoy": 8,
     "con_enlace": 316,
-    "encontradas": 160,
-    "obra": 265,
+    "encontradas": 161,
+    "obra": 266,
     "portadas": 211,
-    "sala": 51
+    "sala": 50
   },
   "con_detalle": 1092,
   "con_enlace_compra": 378,
   "con_idioma": 61,
   "con_precio": 1241,
   "con_publico": 292,
-  "duracion_minutos": 48.2,
+  "duracion_minutos": 13.6,
   "errores": [],
   "fecha": "2026-12-06",
   "fichas_obra": {
     "cartel_nuevo": 0,
-    "con_pagina": 261,
+    "con_pagina": 262,
     "duracion_nueva": 9,
     "equipo_ampliado": 44,
     "equipo_nuevo": 10,
     "errores": [
-      "https://www.espairandom.cat/daniel-arbones-random-off-magia/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.espairandom.cat/iconic-de-daniel-arbones/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+      "https://teatrebalmes.com/ca/humor/barcelona/digamelon: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+      "https://teatrebalmes.com/ca/artes-escenicas/barcelona/hipnonautas-el-show-de-hipnosis-de-jorge-astyaro: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
     ],
     "ia_hoy": 0,
-    "leidas_hoy": 3,
+    "leidas_hoy": 2,
     "premios_nuevos": 7
   },
   "fichas_personas": {
@@ -364,36 +364,37 @@
   },
   "fuentes": {
     "open_data_bcn": {
-      "actividades_vigentes": 7532,
+      "actividades_vigentes": 7541,
       "descarga": {
         "agendas": {
           "activitats": {
             "conjunto": "agenda-diaria",
             "fichero_json_completo": "bloqueado (403)",
-            "registros": 5004
+            "registros": 4945
           },
           "cultural": {
             "conjunto": "agenda-cultural",
             "fichero_json_completo": "bloqueado (403)",
-            "registros": 5555
+            "registros": 5431
           }
         },
-        "fecha": "2026-12-06T06:13:49+0000"
+        "fecha": "2026-12-06T14:16:26+0000"
       },
       "equipamientos": 3040,
       "guia": {
         "errores": 0,
         "fichas_en_cache": 3047,
-        "leidas_hoy": 168,
-        "pendientes": 4782
+        "leidas_hoy": 36,
+        "pendientes": 4899
       },
       "por_agenda": {
-        "activitats": 2227,
-        "activitats+cultural": 2346,
-        "cultural": 2959
+        "activitats": 2236,
+        "activitats+cultural": 2350,
+        "cultural": 2955
       }
     },
     "webs_salas": {
+      "aviso": "sin tiempo: el resto, mañana",
       "con_web": 18,
       "descartadas": 3,
       "errores": [
@@ -410,9 +411,7 @@
         "https://teatrometamorfosis.com/es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://teatrometamorfosis.com/es/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://teatrometamorfosis.com/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.teatredelraval.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
@@ -420,14 +419,14 @@
       "funciones": 0,
       "leidas_ia": 0,
       "obras": 0,
-      "paginas": 27,
-      "salas_sin_agenda": 33
+      "paginas": 25,
+      "salas_sin_agenda": 34
     }
   },
   "ia": {
     "clasificar": {
       "activa": true,
-      "candidatas": 2009,
+      "candidatas": 2010,
       "detalles": [
         "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
       ],
@@ -441,8 +440,8 @@
         "repetidas_normal": 0
       },
       "modelo": "claude-sonnet-5-5",
-      "pendientes_antes": 730,
-      "pendientes_despues": 730,
+      "pendientes_antes": 729,
+      "pendientes_despues": 729,
       "tarea": "clasificar",
       "tokens_cache": 0,
       "tokens_cache_escritura": 0,
@@ -518,7 +517,7 @@
     "modelo": "claude-haiku-5-5",
     "pendientes": 153
   },
-  "inicio": "2026-12-06T06:13:49+0000",
+  "inicio": "2026-12-06T14:16:26+0000",
   "magia": {
     "incluye": 2,
     "principal": 24,
@@ -530,7 +529,7 @@
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
     "eventos": 6,
-    "leidas": 838,
+    "leidas": 843,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -550,14 +549,14 @@
       "https://beteve.cat/tag/festivals/feed/": 6,
       "https://beteve.cat/tag/magia/feed/": 6,
       "https://deadline.com/feed/": 12,
-      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 52,
+      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 53,
       "https://geniimagazine.com/feed/": 15,
       "https://playbill.com/rss/news": 10,
       "https://rss.elconfidencial.com/cultura/": 15,
       "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 42,
       "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 20,
       "https://variety.com/feed/": 10,
-      "https://www.20minutos.es/rss/cinemania/": 71,
+      "https://www.20minutos.es/rss/cinemania/": 74,
       "https://www.20minutos.es/rss/cultura/": 26,
       "https://www.abc.es/rss/2.0/cultura/": 25,
       "https://www.abc.es/rss/2.0/cultura/teatros/": 16,
@@ -580,7 +579,7 @@
       "https://www.thecircusdiaries.com/feed/": 3,
       "https://www.theguardian.com/film/rss": 19,
       "https://www.theguardian.com/stage/rss": 22,
-      "https://www.vilaweb.cat/categoria/cultura/arts-esceniques/feed/": 1,
+      "https://www.vilaweb.cat/categoria/cultura/arts-esceniques/feed/": 2,
       "https://www.vilaweb.cat/etiqueta/circ/feed/": 0,
       "https://www.vilaweb.cat/etiqueta/magia/feed/": 0,
       "https://www.zirkolika.com/feed/": 10
@@ -594,8 +593,8 @@
     "publicadas": 45
   },
   "personas": {
-    "buscados_hoy": 76,
-    "descartados_por_papel": 33,
+    "buscados_hoy": 52,
+    "descartados_por_papel": 35,
     "encontrados": 120,
     "nombres": 1854,
     "uno_a_uno": true
