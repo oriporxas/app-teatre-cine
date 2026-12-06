@@ -28,8 +28,8 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 92,
-  "fecha": "2026-12-05",
+  "con_actividades": 90,
+  "fecha": "2026-12-06",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
@@ -37,15 +37,15 @@
     },
     "cine": {
       "oficiales": 25,
-      "sin_actividades": 16
+      "sin_actividades": 17
     },
     "teatro": {
       "oficiales": 121,
-      "sin_actividades": 49
+      "sin_actividades": 50
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 69,
+  "sin_actividades": 71,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -364,6 +364,22 @@
       "lon": 2.1925213552739606,
       "nombre": "Mooby Glòries Multicines",
       "numero": "208",
+      "tipo": [
+        "cine"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "Hostafrancs",
+      "calle": "Carrer de Béjar",
+      "clave": "via37601-53",
+      "codigo_postal": "08014",
+      "distrito": "Sants-Montjuïc",
+      "id": "99400589817",
+      "lat": 41.3773796666311,
+      "lon": 2.145083420619182,
+      "nombre": "Zumzeig Cinecooperativa",
+      "numero": "53",
       "tipo": [
         "cine"
       ]
@@ -1118,6 +1134,22 @@
       "lon": 2.1645576876862607,
       "nombre": "Teatre Metamorfosis",
       "numero": "12",
+      "tipo": [
+        "teatro"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "el Raval",
+      "calle": "Carrer de Sant Antoni Abat",
+      "clave": "via296600-10",
+      "codigo_postal": "08001",
+      "distrito": "Ciutat Vella",
+      "id": "92168176523",
+      "lat": 41.37937097353427,
+      "lon": 2.165207612136417,
+      "nombre": "Teatre del  Raval",
+      "numero": "10",
       "tipo": [
         "teatro"
       ]
