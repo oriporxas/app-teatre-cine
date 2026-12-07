@@ -13330,8 +13330,8 @@
           "2026-12-17",
           "15:40",
           "VOSE",
-          "Sala 05",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=193249&language=esp&theatre=24",
+          "Sala 04",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=192516&language=esp&theatre=24",
           null,
           1
         ],
@@ -13340,8 +13340,8 @@
           "2026-12-17",
           "15:40",
           "VOSE",
-          "Sala 04",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=192516&language=esp&theatre=24",
+          "Sala 05",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=193249&language=esp&theatre=24",
           null,
           1
         ],
@@ -17134,16 +17134,6 @@
           1
         ],
         [
-          "95122123236",
-          "2026-12-10",
-          "18:00",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123017&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
           "99217141611",
           "2026-12-10",
           "18:10",
@@ -17260,16 +17250,6 @@
           "VOSE",
           "Sala 08",
           "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190344&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-10",
-          "21:10",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123018&language=esp&theatre=25",
           null,
           1
         ],
@@ -17776,16 +17756,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-12-07",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223419&language=ESP",
-          null,
-          1
-        ],
         [
           "2086161222",
           "2026-12-07",
@@ -24881,16 +24851,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-12-07",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223420&language=ESP",
-          null,
-          1
-        ],
-        [
           "99400267342",
           "2026-12-07",
           "15:30",
@@ -25507,16 +25467,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-12-07",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223417&language=ESP",
-          null,
-          1
-        ],
         [
           "75990131879",
           "2026-12-07",
@@ -34674,6 +34624,93 @@
       "titulo": "When Harry met Sally"
     },
     {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/iBsQMPcxq2gLZ8CB4A2YSR66mdh.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bfxF0B3uDdVCrPFld1b7uRUa7sR.jpg",
+          "id": 31008,
+          "nombre": "Salvatore Mereu",
+          "premios": [],
+          "wikidata": "Q3946134"
+        }
+      ],
+      "duracion": 180,
+      "estreno": "2026-10-29",
+      "fondo": "https://image.tmdb.org/t/p/w1280/rpu9jgHa1M4fvXsz3OdmSgD9rLy.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "id": 4051324,
+          "nombre": "Alberto Capitta"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bfxF0B3uDdVCrPFld1b7uRUa7sR.jpg",
+          "id": 31008,
+          "nombre": "Salvatore Mereu"
+        },
+        {
+          "id": 4051324,
+          "nombre": "Alberto Capitta"
+        }
+      ],
+      "id": "tmdb-1123892",
+      "idioma_original": "it",
+      "imdb": "tt43663444",
+      "paises": [
+        "IT"
+      ],
+      "reparto": [
+        {
+          "id": 3390898,
+          "nombre": "Romeo Alexander Perrone"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aGrdWwaqEStwAqOlcS0h9iT5rEf.jpg",
+          "id": 3410868,
+          "nombre": "Giulia Maenza",
+          "premios": [],
+          "wikidata": "Q47009872"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mwyi149Lwnt7KxubmPFohLqYXZf.jpg",
+          "id": 1051058,
+          "nombre": "Lorenzo Richelmy",
+          "premios": [],
+          "wikidata": "Q3837061"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/sjGd1G9qZR8I2799QKvU60VX1ez.jpg",
+          "id": 3527074,
+          "nombre": "Lupo Barbiero"
+        },
+        {
+          "id": 6337865,
+          "nombre": "Edoardo Raiola"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-15",
+          "21:30",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223440&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "Piero and his son Giuliano live alone, on the edge of town, in a farmhouse filled with injured animals they collect and care for. The Nonne, local notables, want to drive them out because they live like vagrants. During a snowfall, Piero disappears and the animals are killed. Giuliano has no choice but to search for his father."
+      },
+      "titulo": "Alberi erranti",
+      "titulo_original": "Alberi erranti",
+      "tmdb": 1123892
+    },
+    {
       "anio": 2015,
       "cartel": "https://image.tmdb.org/t/p/w500/AjzrnMUZsEYfXwDjkzzxq6ODRxC.jpg",
       "direccion": [
@@ -35130,6 +35167,266 @@
       "titulo_original": "Amy",
       "tmdb": 331781,
       "trailer": "fq4oqmUs92U"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/lFiawC2A157N6qfmCmvaIc5rOXX.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9JXhKgbeIPOEijFconr8O4re8Bs.jpg",
+          "id": 1700001,
+          "nombre": "Dario Albertini"
+        }
+      ],
+      "duracion": 104,
+      "estreno": "2026-08-06",
+      "fondo": "https://image.tmdb.org/t/p/w1280/kg867eHBGrvrPmGtrBJs6JWtEZD.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9JXhKgbeIPOEijFconr8O4re8Bs.jpg",
+          "id": 1700001,
+          "nombre": "Dario Albertini"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9JXhKgbeIPOEijFconr8O4re8Bs.jpg",
+          "id": 1700001,
+          "nombre": "Dario Albertini"
+        },
+        {
+          "id": 3230301,
+          "nombre": "Simone Ranucci"
+        }
+      ],
+      "id": "tmdb-1729677",
+      "idioma_original": "it",
+      "imdb": "tt38947841",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9JXhKgbeIPOEijFconr8O4re8Bs.jpg",
+          "id": 1700001,
+          "nombre": "Dario Albertini"
+        },
+        {
+          "id": 4973182,
+          "nombre": "Ivo Parlati"
+        }
+      ],
+      "paises": [
+        "IT"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tE7JkSuyv2N8vtEN0YypsCAxW9B.jpg",
+          "id": 56843,
+          "nombre": "Valerio Mastandrea",
+          "premios": [
+            {
+              "anio": 2010,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "David de Donatello al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2007,
+              "premio": "David de Donatello al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2009,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2010,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2012,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2013,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2013,
+              "premio": "David de Donatello al mejor actor de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q1052746"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dYbYNxMnqhNyAJyrPU7e2C9jcRz.jpg",
+          "id": 18514,
+          "nombre": "Asia Argento",
+          "premios": [
+            {
+              "anio": 1994,
+              "premio": "David de Donatello a la mejor actriz protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "David de Donatello a la mejor actriz protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento europeu",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - Best Lead Actress",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1996,
+              "premio": "Grolla d'oro for Best Leading Actress",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Premi Un certain regard",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2006,
+              "premio": "Premi Scream a la millor actriu revelació",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q232052"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/w8y0bYJ9QWvRbfNP70yDjigonAx.jpg",
+          "id": 3202657,
+          "nombre": "Clara Tramontano"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mfqcHHrBH6NdhjiMozCwhaR9oqo.jpg",
+          "id": 27163,
+          "nombre": "Ornella Muti",
+          "premios": [
+            {
+              "anio": 1976,
+              "premio": "Targa d'Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Comendador de la Orden al Mérito de la República Italiana",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento a la millor actriu",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - Best Lead Actress",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Globo d'oro a la carrera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1970,
+              "premio": "Grolla d'oro for Best New Actress",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1979,
+              "premio": "Grolla d'oro for Best Leading Actress",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Grolla d'oro for Lifetime Achievement",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Taormina Arte Award",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio Pasinetti",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Orden al Mérito de la República Italiana",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1988,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q166562"
+        },
+        {
+          "id": 6322181,
+          "nombre": "Aurora Cherchi",
+          "papel": "Carlotta"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bkf83iCwg7YL3uMGbFRT4QHxYNq.jpg",
+          "id": 1570257,
+          "nombre": "Elena Lietti"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lUjUffdd1U96r3fGwRHnELoCe8c.jpg",
+          "id": 545137,
+          "nombre": "Nando Paone"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wMKUVfasAhfUGMHcvahSJry54DB.jpg",
+          "id": 4820,
+          "nombre": "Pamela Schettino",
+          "papel": "Pamela"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-12",
+          "22:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223434&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "Armony, a 55-year-old solitary truck driver, finds himself taking responsibility for his six-year-old niece Carlotta after the disappearance of his sister. By his side are Pamela, an elderly transgender woman, and Jenny, a neighbor who is expecting a baby. When social services threaten to take the child away, Armony is forced to fight with all his strength to obtain legal guardianship."
+      },
+      "titulo": "Armony",
+      "titulo_original": "Armony",
+      "tmdb": 1729677
     },
     {
       "agenda": "open_data_bcn:99400739130",
@@ -36013,6 +36310,186 @@
       "trailer": "j7avfamNcXE"
     },
     {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/tj7kgHJsIQIu9Ly4tsLLBER76BX.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/70VGX7qY2mMiYHdwfwxPUq9u3gj.jpg",
+          "id": 1274996,
+          "nombre": "Pif",
+          "premios": [
+            {
+              "anio": 2014,
+              "premio": "Premio del Cine Europeo a la mejor comedia",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "David de Donatello al mejor director debutante",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premi David Jove",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento a la millor direcció novella",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento al millor tema",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Premio del Cine Europeo a la mejor comedia",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q3904894"
+        }
+      ],
+      "duracion": 113,
+      "estreno": "2026-04-02",
+      "fondo": "https://image.tmdb.org/t/p/w1280/8q3KfFYAlAk0ldhA7JJTAR0eupo.jpg",
+      "generos": [
+        "Comedia",
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/70VGX7qY2mMiYHdwfwxPUq9u3gj.jpg",
+          "id": 1274996,
+          "nombre": "Pif"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/70VGX7qY2mMiYHdwfwxPUq9u3gj.jpg",
+          "id": 1274996,
+          "nombre": "Pif"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/imUN5ey3ov5HCo33QG1kUuA0fwJ.jpg",
+          "id": 1276764,
+          "nombre": "Michele Astori"
+        }
+      ],
+      "id": "tmdb-1508701",
+      "idioma_original": "it",
+      "imdb": "tt38681843",
+      "musica": [
+        {
+          "id": 1276769,
+          "nombre": "Santi Pulvirenti"
+        }
+      ],
+      "nota": 6.2,
+      "paises": [
+        "IT"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/70VGX7qY2mMiYHdwfwxPUq9u3gj.jpg",
+          "id": 1274996,
+          "nombre": "Pif",
+          "papel": "Arturo",
+          "premios": [
+            {
+              "anio": 2014,
+              "premio": "Premio del Cine Europeo a la mejor comedia",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "David de Donatello al mejor director debutante",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premi David Jove",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento a la millor direcció novella",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento al millor tema",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2014,
+              "premio": "Premio del Cine Europeo a la mejor comedia",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q3904894"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9DgrnvitGxgfVhpBIByxiXBDJ7M.jpg",
+          "id": 585725,
+          "nombre": "Carlos Hipólito",
+          "papel": "Pope Francis",
+          "premios": [
+            {
+              "anio": 2020,
+              "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q5750591"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/w0A3OcYfzq0HsC5tEa1KFrmVVW2.jpg",
+          "id": 1488760,
+          "nombre": "Giusy Buscemi",
+          "papel": "Flora",
+          "premios": [],
+          "wikidata": "Q568216"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4LCgKcfHfyeN8xQhEtwQC6xeGIT.jpg",
+          "id": 1330099,
+          "nombre": "Lollo Franco",
+          "papel": "Notaio Mancuso",
+          "premios": [],
+          "wikidata": "Q19984744"
+        },
+        {
+          "id": 2541771,
+          "nombre": "Alessandro Lui",
+          "papel": "Pippo"
+        },
+        {
+          "id": 6337145,
+          "nombre": "Giuseppe Menzo",
+          "papel": "Roberto"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-11",
+          "19:30",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223431&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "Arturo is a lonely, gluttonous, and disillusioned Sicilian real estate agent. His mundane life finally finds its spark through his one true passion: Sicilian pastries. It’s over a tray of cannoli that he meets his soulmate, Flora. She is everything he ever dreamed of—beautiful, witty, and brilliant. To top it off, she’s a pastry chef.  However, a divine obstacle stands between them: God.  While Flora is a devout, fervent Catholic, Arturo abandoned his faith as a child. Desperate not to lose the woman of his dreams, he decides to \"fake it 'til he makes it,\" pretending to be a man of deep conviction. Guiding Arturo on this chaotic journey toward truth, faith, and Flora’s heart is an unlikely mentor and friend: Pope Francis himself."
+      },
+      "titulo": "Dios perdona a todo el mundo",
+      "titulo_original": "...che Dio perdona a tutti",
+      "tmdb": 1508701
+    },
+    {
       "agenda": "open_data_bcn:99400753553",
       "id": "p-t-el-aprendiz-de-papa-noel",
       "sesiones": [
@@ -36067,6 +36544,84 @@
         "ca": "Edat recomanada: a partir de 5 anys.\nCinema d'animació.. Durada: 71 min\nInspirant-se en la seva àvia, la Susanna assumeix el paper de narradora, creant contes encantadors per recuperar la calidesa del seu avi que està distant des de que va morir la seva àvia."
       },
       "titulo": "Els misteriosos contes del pomer"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/8S9N2UWB5q97lDZvXV5ubofKQQm.jpg",
+      "direccion": [
+        {
+          "id": 3410714,
+          "nombre": "Margherita Ferrari"
+        }
+      ],
+      "duracion": 86,
+      "estreno": "2026-10-08",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "id": 5418071,
+          "nombre": "Anita Della Cioppa"
+        },
+        {
+          "id": 3410714,
+          "nombre": "Margherita Ferrari"
+        },
+        {
+          "id": 3462507,
+          "nombre": "Veronica Penserini"
+        }
+      ],
+      "id": "tmdb-1694201",
+      "idioma_original": "it",
+      "imdb": "tt41950118",
+      "paises": [
+        "IT"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qPPB1oBvu6Rk3HbTsdhdOXiDLEk.jpg",
+          "id": 5002337,
+          "nombre": "Gaia Ravina",
+          "papel": "Nicole"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pC7hRdXqKptVXiQnVbDGkUtt2Uy.jpg",
+          "id": 1471089,
+          "nombre": "Gabriele Falsetta",
+          "premios": [],
+          "wikidata": "Q125573354"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/w8y0bYJ9QWvRbfNP70yDjigonAx.jpg",
+          "id": 3202657,
+          "nombre": "Clara Tramontano"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pPwrA4czNSWuvU4Na36DEWx7e32.jpg",
+          "id": 4986184,
+          "nombre": "Iker Urgoiti"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-12",
+          "16:30",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223432&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "Nicole, alone at home while pregnant during the G8 demonstrations in Genoa, unwisely opens the door to a group of protesters. During the forced cohabitation, the private world of the woman and the public world of the boys collide and end up changing each other."
+      },
+      "titulo": "Föa - C'era una volta il futuro",
+      "titulo_original": "Föa - C'era una volta il futuro",
+      "tmdb": 1694201
     },
     {
       "anio": 2004,
@@ -36254,6 +36809,238 @@
       "titulo_original": "イノセンス",
       "tmdb": 12140,
       "trailer": "0XkATpPvqEA"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/n4o1cMtCP2Wl9PjARCcHshUFD9C.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/a79ytzrIaMbgAKnejfN0Wk9UXNl.jpg",
+          "id": 1657676,
+          "nombre": "Irene Dionisio",
+          "premios": [],
+          "wikidata": "Q29516684"
+        }
+      ],
+      "duracion": 93,
+      "estreno": "2026-09-11",
+      "fondo": "https://image.tmdb.org/t/p/w1280/bHc09fkG4CS8fuA6yPLlbSbsV7W.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/a79ytzrIaMbgAKnejfN0Wk9UXNl.jpg",
+          "id": 1657676,
+          "nombre": "Irene Dionisio"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7hmMPZvWVOnL3HEH5yUAsLIsFte.jpg",
+          "id": 2258101,
+          "nombre": "Marco Borromei"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/a79ytzrIaMbgAKnejfN0Wk9UXNl.jpg",
+          "id": 1657676,
+          "nombre": "Irene Dionisio"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7hmMPZvWVOnL3HEH5yUAsLIsFte.jpg",
+          "id": 2258101,
+          "nombre": "Marco Borromei"
+        }
+      ],
+      "id": "tmdb-1341804",
+      "idioma_original": "it",
+      "imdb": "tt29303855",
+      "musica": [
+        {
+          "id": 3833277,
+          "nombre": "Matteo Marini"
+        },
+        {
+          "id": 3833276,
+          "nombre": "Gabriele Concas"
+        }
+      ],
+      "paises": [
+        "IT"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kMN9VjbZrlNEFWpSGJyD9GnemVm.jpg",
+          "id": 2865221,
+          "nombre": "Tecla Insolia",
+          "papel": "Adele"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2tT5redcYdVbsgjd4kXXM4NspgU.jpg",
+          "id": 2635684,
+          "nombre": "Romana Maggiora Vergano",
+          "papel": "Sofia",
+          "premios": [],
+          "wikidata": "Q123267387"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nOrnhwbzyaDop28nFS3JwKvO09J.jpg",
+          "id": 1949402,
+          "nombre": "Giuseppe De Domenico",
+          "papel": "Salvatore",
+          "premios": [],
+          "wikidata": "Q134397020"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fhMkrwta2hN1wc41s0y0QUUYfIJ.jpg",
+          "id": 4102272,
+          "nombre": "Mati Galey",
+          "papel": "Florian"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-13",
+          "19:15",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223436&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "Adele and Sofia, childhood friends now in their thirties, reunite after years apart to fulfill a dream they once shared: reaching the summit of Mount Etna. But something feels off, and a bitter confrontation breaks out, opening old wounds and unveiling deeply buried secrets. They separate just as the volcano begins to tremble. Adele presses on alone, haunted by the wish that she had turned back and reached the crater together with Sofia to listen to the mountain’s magical breathing."
+      },
+      "titulo": "Idda",
+      "titulo_original": "Idda",
+      "tmdb": 1341804
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/6xPJFirqwhJgTyZhuN5Cv68pphr.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dyGgZxPv0LwOooYRZIjvXjTWnzg.jpg",
+          "id": 1425014,
+          "nombre": "Sergio Castro San Martín"
+        }
+      ],
+      "duracion": 99,
+      "estreno": "2026-08-27",
+      "fondo": "https://image.tmdb.org/t/p/w1280/quXjiEmkuMLaYi007vQN5j71B2O.jpg",
+      "generos": [
+        "Drama",
+        "Historia"
+      ],
+      "guion": [
+        {
+          "id": 2284775,
+          "nombre": "Simona Nobile"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dyGgZxPv0LwOooYRZIjvXjTWnzg.jpg",
+          "id": 1425014,
+          "nombre": "Sergio Castro San Martín"
+        }
+      ],
+      "id": "tmdb-1715722",
+      "idioma_original": "it",
+      "imdb": "tt13885990",
+      "musica": [
+        {
+          "id": 2175091,
+          "nombre": "Zeno Gabaglio"
+        }
+      ],
+      "paises": [
+        "IT",
+        "CL",
+        "CH"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/s9AjB8qUXeZsGL3gMerOD0oHCMw.jpg",
+          "id": 3353845,
+          "nombre": "Camilo Arancibia",
+          "papel": "Aldo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/p2p9INcMpvs8IeDNJpnPPR5ssft.jpg",
+          "id": 1171457,
+          "nombre": "Sara Serraiocco",
+          "papel": "Luciana",
+          "premios": [],
+          "wikidata": "Q17417280"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2mZJtu1TXqnUozLERvgdcE8AAcq.jpg",
+          "id": 35103,
+          "nombre": "Gaetano Bruno",
+          "papel": "Russo",
+          "premios": [],
+          "wikidata": "Q3756916"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qepa32ifK3fMTAjrjms5zxaDgoj.jpg",
+          "id": 1579717,
+          "nombre": "Andrew Bargsted",
+          "papel": "Chapa",
+          "premios": [],
+          "wikidata": "Q112437119"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mwyi149Lwnt7KxubmPFohLqYXZf.jpg",
+          "id": 1051058,
+          "nombre": "Lorenzo Richelmy",
+          "papel": "Enrico"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ftg5TO6txxQbbaxgefMncLIDDhD.jpg",
+          "id": 2689361,
+          "nombre": "Sara Becker",
+          "papel": "Meche"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hns4itBBSDVvQl0YZ86RIPUBQoK.jpg",
+          "id": 1601877,
+          "nombre": "Riccardo Lombardo",
+          "papel": "Giuseppe"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bYM8i65GD01n7PG9lwleDhk39DB.jpg",
+          "id": 2852407,
+          "nombre": "Carlo Alberto Cravino",
+          "papel": "Marco"
+        },
+        {
+          "id": 1136018,
+          "nombre": "Jasmin Mattei",
+          "papel": "Claire"
+        },
+        {
+          "id": 3499213,
+          "nombre": "Jacopo Demetrio Massara",
+          "papel": "Attilio"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-15",
+          "19:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223439&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "1976, Aldo, an explosives expert, is exiled to Italy after mining protests. There he meets Luciana, an anarchist doctor who offers to reunite him with his family, but only if he takes up his old trade: making bombs for revolutionaries."
+      },
+      "titulo": "Il Cileno",
+      "titulo_original": "Il Cileno",
+      "tmdb": 1715722
     },
     {
       "anio": 2026,
@@ -36642,90 +37429,6 @@
       "trailer": "vUmqDgGht4c"
     },
     {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/46JlZfqiFSYR8wkgIVI6DMcfQ3F.jpg",
-      "direccion": [
-        {
-          "id": 6421297,
-          "nombre": "Eugenio Tardón"
-        },
-        {
-          "id": 6421298,
-          "nombre": "Carla Cañellas"
-        }
-      ],
-      "duracion": 76,
-      "estreno": "2026-11-27",
-      "fondo": "https://image.tmdb.org/t/p/w1280/A4gCvTsikqzVXPLIRmmd3nZFJxx.jpg",
-      "id": "tmdb-1752136",
-      "idioma_original": "es",
-      "imdb": "tt48783320",
-      "reparto": [
-        {
-          "id": 6421299,
-          "nombre": "Jien Shizuka"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rgX9ZW7HsSeKT0uUmiwPUef7Spk.jpg",
-          "id": 1626246,
-          "nombre": "Yuki Tsuchiya"
-        },
-        {
-          "id": 6421301,
-          "nombre": "Doukan Yano"
-        },
-        {
-          "id": 6421302,
-          "nombre": "Yoichi Fujimori"
-        },
-        {
-          "id": 5303751,
-          "nombre": "Chiyomi Tanaka"
-        },
-        {
-          "id": 6421305,
-          "nombre": "Atsushi Nagano"
-        },
-        {
-          "id": 6421307,
-          "nombre": "Isao Yamaguchi"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/z8ex5ABsZjGVwenZTZVB5uHKgyv.jpg",
-          "id": 1623101,
-          "nombre": "Jorge López"
-        },
-        {
-          "id": 6421308,
-          "nombre": "Mariló Rodriguez"
-        },
-        {
-          "id": 4751565,
-          "nombre": "María José Tardón"
-        }
-      ],
-      "sesiones": [
-        [
-          "75990131879",
-          "2026-12-07",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223418&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "lnari sets out on a journey to discover the meaning of Kotodama, delving into Japanese art and calligraphy, while following the routes of the Camino de Santiago, in Spain, and the Shikoku Henro, in Japan. On his way, the action of walking and the calligraphic line reveal themselves to be the expressions of a same idea: the way as a process. Pilgrims, monks, artisans and calligraphers become the voices of a universal history, creating a bridge between the past and the present, East and West.",
-        "es": "La artista lnari Kūko emprende un viaje transformador guiada por el misterioso significado del término japonés Kotodama. En su búsqueda, se adentra en el arte del shodō, la caligrafía tradicional japonesa, mientras recorre dos rutas de peregrinación milenarias: el Camino de Santiago, en España, y el Shikoku Henro, en Japón.  A lo largo de su recorrido, el acto de caminar y el gesto del trazo caligráfico se revelan como expresiones de una misma idea: el camino entendido no solo como destino, sino como proceso. En esta travesía, peregrinos, monjes, artesanos y calígrafos se convierten en voces de una historia universal, tendiendo un puente entre pasado y presente, Oriente y Occidente."
-      },
-      "titulo": "Kotodama, el Camino del Espejo",
-      "titulo_original": "Kotodama, el Camino del Espejo",
-      "tmdb": 1752136,
-      "trailer": "QVIttgjMWoE"
-    },
-    {
       "agenda": "open_data_bcn:99400777824",
       "id": "p-t-l-emilie-i-el-secret-de-les-tempestes",
       "sesiones": [
@@ -36743,6 +37446,151 @@
       "titulo": "L'Emilie i el secret de les tempestes"
     },
     {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/opBholBwfUmPISED5muouubQPq3.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/c08babJ7NHwn2Ptgsal8mIhuewe.jpg",
+          "id": 125489,
+          "nombre": "Edoardo Gabbriellini",
+          "premios": [],
+          "wikidata": "Q676233"
+        }
+      ],
+      "duracion": 103,
+      "estreno": "2026-10-01",
+      "fondo": "https://image.tmdb.org/t/p/w1280/1j1nQ4bE2mdBFaQo1RsxGjeBCtn.jpg",
+      "generos": [
+        "Drama",
+        "Suspense"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/c08babJ7NHwn2Ptgsal8mIhuewe.jpg",
+          "id": 125489,
+          "nombre": "Edoardo Gabbriellini"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/spVft9MLNuQhgZk42RwGyPQeonl.jpg",
+          "id": 1899683,
+          "nombre": "Nicola Lagioia"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/chANadZnQi3rPbrBd2bS8TSKofy.jpg",
+          "id": 1664304,
+          "nombre": "Damiano D'Innocenzo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3d6jE84EXyrNOlJ7fM2SpthvVG7.jpg",
+          "id": 1664305,
+          "nombre": "Fabio D'Innocenzo"
+        }
+      ],
+      "id": "tmdb-1632103",
+      "idioma_original": "it",
+      "imdb": "tt40071725",
+      "paises": [
+        "IT"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fbtKs2bKR339Gwudq3aOFO5UmuS.jpg",
+          "id": 3177849,
+          "nombre": "Emanuele Maria Di Stefano",
+          "papel": "Luca",
+          "premios": [],
+          "wikidata": "Q115871143"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tE7JkSuyv2N8vtEN0YypsCAxW9B.jpg",
+          "id": 56843,
+          "nombre": "Valerio Mastandrea",
+          "premios": [
+            {
+              "anio": 2010,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "David de Donatello al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2007,
+              "premio": "David de Donatello al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2009,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2010,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2012,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2013,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2013,
+              "premio": "David de Donatello al mejor actor de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q1052746"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nAB3OCRC3twWIFyKSiTLvQS94fM.jpg",
+          "id": 1822183,
+          "nombre": "Simona Senzacqua"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/oEXmUHiTtKVmwQUrWLCdXRWqQZx.jpg",
+          "id": 1507975,
+          "nombre": "Roberta Mattei",
+          "premios": [],
+          "wikidata": "Q23908034"
+        },
+        {
+          "id": 6101259,
+          "nombre": "Gaia Merlonghi"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-12",
+          "19:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223433&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "Luca is twenty-three years old. He lives with an adoptive family who loves him. He moves between the suburbs and the city center with his friends and has a girlfriend with whom he shares a love that is young, yet significant for them both. Luca is searching for his path at an age when everything still feels possible and, at the same time, already lost; in this pursuit, he leads a double life. One night, after a seemingly chance encounter, the trajectory of Luca’s life is shattered, colliding with blind and senseless violence."
+      },
+      "titulo": "La città dei vivi",
+      "titulo_original": "La città dei vivi",
+      "tmdb": 1632103
+    },
+    {
       "agenda": "open_data_bcn:99400749720",
       "id": "p-t-la-meva-mare-es-un-goril-la",
       "sesiones": [
@@ -36758,6 +37606,560 @@
         ]
       ],
       "titulo": "La meva mare és un goril·la"
+    },
+    {
+      "anio": 1990,
+      "cartel": "https://image.tmdb.org/t/p/w500/8zesuL6GxUUvw3MZD0IyqfZYO71.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/r0GTpMWUrxgPRbMmv38mNggOBvA.jpg",
+          "id": 4415,
+          "nombre": "Federico Fellini",
+          "premios": [
+            {
+              "anio": 1990,
+              "premio": "Praemium Imperiale",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1991,
+              "premio": "Óscar honorífico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "BAFTA al mejor diseño de producción",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Blue Ribbon Award a la millor pel·lícula estrangera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio Bodil",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Palma de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "David de Donatello al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "David Luchino Visconti",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "David di Donatello a la millor escenografia original",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "David René Clair",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Sindicato de directores de Estados Unidos",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Premi del Cinema Europeu a la trajectòria",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Film at Lincoln Center",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premi del Sindicat Francès de la Crítica de Cinema i dels Telefilms",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento a la millor direcció",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento al millor guió",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento al millor tema",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Kansas City Film Critics Circle Award 1966",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Kinema Junpō",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premis del Festival Internacional de Cinema de Moscou",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios del Círculo de Críticos de Cine de Nueva York",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio Sant Jordi de Cine",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "SESC Film Festival",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "León de Plata - Gran Premio del Jurado",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "León de Oro por la carrera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Caballero Gran Cruz de la Orden al Mérito de la República Italiana",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Comandante de la Orden Nacional de la Legión de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1953,
+              "premio": "León de Plata a la mejor dirección",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1957,
+              "premio": "Óscar a la mejor película de habla no inglesa",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1950,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1962,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1964,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1971,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1976,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1957,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1958,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1962,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1964,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1976,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1947,
+              "premio": "Óscar al mejor guion adaptado",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1977,
+              "premio": "Óscar al mejor guion adaptado",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q7371"
+        }
+      ],
+      "duracion": 120,
+      "estreno": "1990-03-05",
+      "fondo": "https://image.tmdb.org/t/p/w1280/cq6So4kDrMRQQS284qLxrTwy69d.jpg",
+      "generos": [
+        "Aventura",
+        "Comedia",
+        "Fantasía"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/h6gGlywMZ8Mvyic1ZRGWM1TxsTD.jpg",
+          "id": 937244,
+          "nombre": "Ermanno Cavazzoni"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/r0GTpMWUrxgPRbMmv38mNggOBvA.jpg",
+          "id": 4415,
+          "nombre": "Federico Fellini"
+        }
+      ],
+      "id": "tmdb-59050",
+      "idioma_original": "it",
+      "imdb": "tt0098606",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/56tRfEIn4RBPhjJ7JOGCOtTZApU.jpg",
+          "id": 9245,
+          "nombre": "Nicola Piovani"
+        }
+      ],
+      "nota": 6.7,
+      "paises": [
+        "FR",
+        "IT"
+      ],
+      "premios": [
+        {
+          "anio": null,
+          "premio": "David de Donatello al mejor director",
+          "tipo": "nominado"
+        }
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ba1Sg02XxCphu6E1dWDMAH1GzeE.jpg",
+          "id": 4818,
+          "nombre": "Roberto Benigni",
+          "papel": "Ivo Salvini",
+          "premios": [
+            {
+              "anio": 1999,
+              "premio": "BAFTA al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1987,
+              "premio": "Nastro d'argento al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1992,
+              "premio": "Nastro d'argento al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Nastro d'argento al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio del Sindicato de Actores al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Caballero Gran Cruz de la Orden al Mérito de la República Italiana",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1999,
+              "premio": "Óscar al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1998,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2007,
+              "premio": "Doctor honoris causa per la Katholieke Universiteit Leuven",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de Oro al Mérito de la Cultura y del Arte",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Premio del Cine Europeo a la mejor película",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Premio del Cine Europeo al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2000,
+              "premio": "Premio del Cine Europeo al Mejor Logro Europeo en el Mundo del Cine",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2021,
+              "premio": "León de Oro por la carrera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio David di Donatello al logro de vida",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "David de Donatello al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "David di Donatello a la millor escenografia original",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premio David Scuola",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - Best Lead Actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - best supporting actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Globo d'oro for best film",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Globo d'oro for best screenplay",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Globo d'oro a la carrera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento al millor tema",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento al millor actor no protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento al millor guió",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2020,
+              "premio": "Premio Lumière de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1999,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1999,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1999,
+              "premio": "Óscar al mejor guion original",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Premio del Cine Europeo a la mejor película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1998,
+              "premio": "Premio del Cine Europeo al mejor actor",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q23301"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/teLgBlbIGoToECSfwwkjaehPUPr.jpg",
+          "id": 27433,
+          "nombre": "Paolo Villaggio",
+          "papel": "Gonnella",
+          "premios": [
+            {
+              "anio": null,
+              "premio": "Comendador de la Orden al Mérito de la República Italiana",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Premio David di Donatello al logro de vida",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'argento al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2000,
+              "premio": "Leopardo de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "León de Oro por la carrera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2012,
+              "premio": "Premio Chiara",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q471328"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/jBq3clYrezW0QWenr0j3fqQDxgW.jpg",
+          "id": 225252,
+          "nombre": "Angelo Orlando",
+          "papel": "Nestore",
+          "premios": [
+            {
+              "anio": null,
+              "premio": "David de Donatello al mejor actor de reparto",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q6423720"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kked5kQCA1remOS2h4mLYXXTgtg.jpg",
+          "id": 937240,
+          "nombre": "Nadia Ottaviani",
+          "papel": "Aldina"
+        },
+        {
+          "id": 937241,
+          "nombre": "Marisa Tomasi",
+          "papel": "Marisa"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/oWeOsFnRjNpeMSmVqUrjbWvAOEn.jpg",
+          "id": 937242,
+          "nombre": "Syusy Blady",
+          "papel": "Susy"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/FiFHoEylXGakmYVXAjr29eEr4L.jpg",
+          "id": 937243,
+          "nombre": "Dario Ghirardi",
+          "papel": "Journalist"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/llmT4MOHSSp9JNYkx4gKIYQtWSO.jpg",
+          "id": 1879383,
+          "nombre": "Nigel Harris",
+          "papel": "Giuanin Micheluzzi"
+        },
+        {
+          "id": 97062,
+          "nombre": "Dominique Chevalier",
+          "papel": "Terzio Micheluzzi"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ekEV1EJ1ajAuufKSDo8zQePAU76.jpg",
+          "id": 1308462,
+          "nombre": "Eraldo Turra",
+          "papel": "l'avvocato"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-14",
+          "19:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223438&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "Odd couple Ivo Salvini, recently released from a mental asylum, and former prefect Gonnella wander through the countryside and discover a dystopia made of television commercials, beauty pageants, rock music, Catholicism, and pagan rituals.",
+        "es": "Una parábola sobre los susurros del alma que solo los locos y los vagabundos son capaces de escuchar. La extraña pareja Ivo Salvini, recientemente liberada de un manicomio, y el ex prefecto Gonnella deambulan por el campo y descubren una distopía hecha de comerciales de televisión, concursos de belleza, música rock, catolicismo y rituales paganos."
+      },
+      "titulo": "La voz de la Luna",
+      "titulo_original": "La voce della luna",
+      "tmdb": 59050
     },
     {
       "agenda": "open_data_bcn:99400772031",
@@ -38545,6 +39947,301 @@
       "titulo_original": "Ruido",
       "tmdb": 1390154,
       "trailer": "S17HKz9cPg8"
+    },
+    {
+      "anio": 2027,
+      "cartel": "https://image.tmdb.org/t/p/w500/cfEh2dtTd8t8V0VQrtrvbm6aqrH.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/Aa9hYSoeabZaKqV1r8DgF3kMiC0.jpg",
+          "id": 225109,
+          "nombre": "Mario Martone",
+          "premios": [
+            {
+              "anio": 1995,
+              "premio": "David de Donatello al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2011,
+              "premio": "David de Donatello a la mejor película",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Orden al Mérito de la República Italiana",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1992,
+              "premio": "León de Plata - Gran Premio del Jurado",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - Best first work by an Italian director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - Best screenplay",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Flaiano Prizes for Theatre",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ubu Prize",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - best director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - best motion picture",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Alabarda d'Oro Award",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento a la millor direcció novella",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento for best director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento al millor guió",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1995,
+              "premio": "David de Donatello al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1995,
+              "premio": "David de Donatello a la mejor película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1998,
+              "premio": "David de Donatello al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "David de Donatello al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Premi David Jove",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2011,
+              "premio": "David de Donatello a la mejor película",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q1008154"
+        }
+      ],
+      "duracion": 116,
+      "estreno": "2027-01-28",
+      "fondo": "https://image.tmdb.org/t/p/w1280/geMWEz1FVrfNJU1sJjuli4dTBGi.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/Aa9hYSoeabZaKqV1r8DgF3kMiC0.jpg",
+          "id": 225109,
+          "nombre": "Mario Martone"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mbubwUghSMjItS7PeesnjYBrDlg.jpg",
+          "id": 129646,
+          "nombre": "Domenico Starnone"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/38igBBrFo3KtVZGXmnXpy9aPGz8.jpg",
+          "id": 2093468,
+          "nombre": "Ippolita Di Majo"
+        }
+      ],
+      "id": "tmdb-1606776",
+      "idioma_original": "it",
+      "imdb": "tt35326815",
+      "musica": [
+        {
+          "id": 570369,
+          "nombre": "Valerio Vigliar"
+        }
+      ],
+      "paises": [
+        "IT"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zHMSH7YrfQJFcdPNbZ42l5sZRLn.jpg",
+          "id": 72782,
+          "nombre": "Toni Servillo",
+          "papel": "Daniele Mallarico",
+          "premios": [
+            {
+              "anio": 2008,
+              "premio": "Premio del Cine Europeo al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premio del Cine Europeo al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'argento al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento especial",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Nastro d'Argento a la trajectòria",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ciak d'oro - Best Lead Actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Ubu Prize",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Hystrio Award",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Flaiano Prizes for Theatre",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Copa Volpi al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2026,
+              "premio": "Premi CineMerit",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Premio Jameson del público al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2008,
+              "premio": "Premio del Cine Europeo al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premio del Cine Europeo al mejor actor",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q603089"
+        },
+        {
+          "id": 6066231,
+          "nombre": "Lorenzo Perrotta",
+          "papel": "Mario Mallarico"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8g5oni4UHJ8IHXSDAWgF2QBUO6R.jpg",
+          "id": 1127659,
+          "nombre": "Serena Rossi",
+          "papel": "Betta",
+          "premios": [],
+          "wikidata": "Q3955856"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ebEfmmTSHDOcXkkBRgFijC5wEj9.jpg",
+          "id": 2403633,
+          "nombre": "Leonardo Lidi",
+          "papel": "Saverio",
+          "premios": [],
+          "wikidata": "Q55280998"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/25pnBoBIYPG54VSRD4ufPp9tQ9C.jpg",
+          "id": 232665,
+          "nombre": "Gianluca Di Gennaro",
+          "papel": "Ghost"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1OsdLgywScdMjrLm8cUGnEBIKsa.jpg",
+          "id": 556729,
+          "nombre": "Giovanni Ludeno"
+        },
+        {
+          "id": 5010141,
+          "nombre": "Patricia Pimenta",
+          "papel": "Salli"
+        },
+        {
+          "id": 2978650,
+          "nombre": "Diego Pleuteri",
+          "papel": "Editor"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-13",
+          "21:30",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=223437&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "Successful illustrator Daniele Mallarico travels to Naples to look after his four-year-old grand-son while his daughter is away for a few days. What begins as a simple babysitting job turns into a subtle psychological duel, as the child’s boundless imagination slowly unsettles him. Trapped together in the apartment, Daniele is forced to confront something far more disturbing than a mischievous child: the fear of aging and the loss of creativity. Through this strange encounter, he may rediscover the power of imagination he thought he had lost."
+      },
+      "titulo": "Scherzetto",
+      "titulo_original": "Scherzetto",
+      "tmdb": 1606776
     },
     {
       "agenda": "open_data_bcn:99400787998",
