@@ -29,7 +29,7 @@
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
   "con_actividades": 90,
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
@@ -49,22 +49,6 @@
   "sin_actividades_detalle": [
     {
       "actividades": 0,
-      "barrio": "la Vila Olímpica del Poblenou",
-      "calle": "Ramon Trias Fargas",
-      "clave": "via132908-23",
-      "codigo_postal": "08005",
-      "distrito": "Sant Martí",
-      "id": "98357090249",
-      "lat": 41.38924681822701,
-      "lon": 2.1909833351708046,
-      "nombre": "Auditori Universitat Pompeu Fabra *R T Fargas",
-      "numero": "23",
-      "tipo": [
-        "auditorio"
-      ]
-    },
-    {
-      "actividades": 0,
       "barrio": "la Maternitat i Sant Ramon",
       "calle": "Av Diagonal",
       "clave": "via144601-643",
@@ -75,6 +59,22 @@
       "lon": 2.1197872902346204,
       "nombre": "Facultat de Biologia - UB",
       "numero": "643",
+      "tipo": [
+        "auditorio"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Vila Olímpica del Poblenou",
+      "calle": "Ramon Trias Fargas",
+      "clave": "via132908-23",
+      "codigo_postal": "08005",
+      "distrito": "Sant Martí",
+      "id": "97035175013",
+      "lat": 41.38924681822701,
+      "lon": 2.1909833351708046,
+      "nombre": "Facultat de Ciències Econòmiques i Empresarials - UPF",
+      "numero": "23",
       "tipo": [
         "auditorio"
       ]
@@ -391,9 +391,9 @@
       "clave": "via162400-25",
       "codigo_postal": "08017",
       "distrito": "Sarrià-Sant Gervasi",
-      "id": "92086006075",
-      "lat": 41.40692032299082,
-      "lon": 2.124704428980365,
+      "id": "92086006074",
+      "lat": 41.40676677858444,
+      "lon": 2.124410250419051,
       "nombre": "Escola Pia de Sarrià-Calassanç",
       "numero": "25",
       "tipo": [

@@ -30,6 +30,7 @@
     "wQ106647551": [],
     "wQ107417017": [],
     "wQ107452777": [],
+    "wQ107485262": [],
     "wQ107656777": [],
     "wQ107997975": [],
     "wQ108198113": [],
@@ -139,6 +140,7 @@
     "wQ121032132": [],
     "wQ124310647": [],
     "wQ124504327": [],
+    "wQ124734629": [],
     "wQ125219887": [],
     "wQ126477722": [],
     "wQ126540336": [],
@@ -253,6 +255,28 @@
       }
     ],
     "wQ16188785": [],
+    "wQ16189606": [
+      {
+        "anio": 2020,
+        "premio": "Cruz de San Jorge",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2017,
+        "premio": "Premio Ciudad de Barcelona",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2018,
+        "premio": "Premio Memorial Margarita Xirgu",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 1999,
+        "premio": "Premio Butaca a la mejor actriz de reparto",
+        "tipo": "ganado"
+      }
+    ],
     "wQ16191306": [],
     "wQ16300962": [
       {
@@ -653,6 +677,7 @@
         "tipo": "ganado"
       }
     ],
+    "wQ442512": [],
     "wQ46925173": [
       {
         "anio": 2018,
@@ -788,6 +813,13 @@
       }
     ],
     "wQ580414": [],
+    "wQ5913690": [
+      {
+        "anio": null,
+        "premio": "Premios Ondas",
+        "tipo": "ganado"
+      }
+    ],
     "wQ5927618": [],
     "wQ5935779": [],
     "wQ5956204": [],
@@ -847,6 +879,7 @@
     "wQ62995677": [],
     "wQ63041345": [],
     "wQ63983789": [],
+    "wQ66795432": [],
     "wQ6774168": [
       {
         "anio": 2003,
@@ -1108,10 +1141,22 @@
     "wQ99373506": [],
     "wQ99518233": []
   },
+  "a-carrec-de-sinofos-teatre": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "A càrrec de Sinofos teatre",
+    "v": 3
+  },
   "a-determinar": {
     "datos": {},
     "fecha": "2026-11-27",
     "nombre": "A determinar",
+    "v": 3
+  },
+  "a-partir-de-12-anys": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "A partir de 12 anys",
     "v": 3
   },
   "abel-folk": {
@@ -1313,6 +1358,12 @@
     "datos": {},
     "fecha": "2026-12-06",
     "nombre": "Agnès Jabbour",
+    "v": 3
+  },
+  "agrupacio-nova-vecchi": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Agrupació Nova Vecchi",
     "v": 3
   },
   "agrupacion-senor-serrano": {
@@ -1665,6 +1716,12 @@
     "datos": {},
     "fecha": "2026-12-04",
     "nombre": "Aleix Vidal",
+    "v": 3
+  },
+  "alejandro-curiel": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Alejandro Curiel",
     "v": 3
   },
   "alejandro-lento": {
@@ -2071,6 +2128,12 @@
     "nombre": "Anaele Jan Kerguistel",
     "v": 3
   },
+  "analia-serenelli": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Analía Serenelli",
+    "v": 3
+  },
   "andrea-castellanos": {
     "datos": {},
     "fecha": "2026-11-21",
@@ -2277,6 +2340,29 @@
     "datos": {},
     "fecha": "2026-12-03",
     "nombre": "Àngel Monlleó",
+    "v": 3
+  },
+  "angelica-liddell": {
+    "datos": {
+      "descripcion": {
+        "ca": "dramaturga i actriu catalana",
+        "es": "escritora española"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Escanear0061.jpg?width=300",
+      "oficios": [
+        "Q1323191",
+        "Q212980",
+        "Q214917",
+        "Q2707485",
+        "Q3387717",
+        "Q33999",
+        "Q36180"
+      ],
+      "wikidata": "Q442512",
+      "wikipedia": "https://es.wikipedia.org/wiki/Ang%C3%A9lica_Liddell"
+    },
+    "fecha": "2026-12-07",
+    "nombre": "Angélica Liddell",
     "v": 3
   },
   "angelo-orlando-una": {
@@ -2615,6 +2701,12 @@
     "datos": {},
     "fecha": "2026-12-01",
     "nombre": "Aran Broggi",
+    "v": 3
+  },
+  "arenal-teatre": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Arenal Teatre",
     "v": 3
   },
   "ares-lara": {
@@ -3201,6 +3293,12 @@
     "nombre": "Blood brothers",
     "v": 3
   },
+  "bob-alaia-moschini": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Bob : Alaia Moschini",
+    "v": 3
+  },
   "borja-calvo": {
     "datos": {},
     "fecha": "2026-11-20",
@@ -3307,6 +3405,12 @@
     "datos": {},
     "fecha": "2026-11-22",
     "nombre": "Carla Diego",
+    "v": 3
+  },
+  "carla-moix": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Carla Moix",
     "v": 3
   },
   "carla-pizan": {
@@ -3530,6 +3634,12 @@
     "nombre": "Carlota Ricart",
     "v": 3
   },
+  "carme-gonzalez": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Carme González",
+    "v": 3
+  },
   "carme-negrie": {
     "datos": {},
     "fecha": "2026-12-03",
@@ -3553,6 +3663,12 @@
     },
     "fecha": "2026-11-18",
     "nombre": "Carme Pla",
+    "v": 3
+  },
+  "carme-sanchez-roca": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Carme Sànchez Roca",
     "v": 3
   },
   "carmelo-lorenzo": {
@@ -3608,10 +3724,22 @@
     "nombre": "Carolina Llacher",
     "v": 3
   },
+  "carolina-manero": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Carolina Manero",
+    "v": 3
+  },
   "carolina-noriega": {
     "datos": {},
     "fecha": "2026-11-27",
     "nombre": "Carolina Noriega",
+    "v": 3
+  },
+  "carolina-pau-suriol": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Carolina Pau Suriol",
     "v": 3
   },
   "caroline-gonce": {
@@ -3933,6 +4061,12 @@
     "nombre": "Cia. La Canina",
     "v": 3
   },
+  "cia-la-dona-calba": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Cia La Dona calba",
+    "v": 3
+  },
   "cia-la-fatal": {
     "datos": {},
     "fecha": "2026-11-29",
@@ -3961,6 +4095,12 @@
     "datos": {},
     "fecha": "2026-11-25",
     "nombre": "Cia. La Puntual - Néstor Navarro",
+    "v": 3
+  },
+  "cia-la-s-o-s-tenible": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Cia La S.O.S.tenible",
     "v": 3
   },
   "cia-la-superexcursio": {
@@ -4035,6 +4175,12 @@
     "nombre": "Cia. Movimentarium",
     "v": 3
   },
+  "cia-muneca-de-trapo": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Cia. Muñeca de Trapo",
+    "v": 3
+  },
   "cia-nostra": {
     "datos": {},
     "fecha": "2026-11-21",
@@ -4075,6 +4221,12 @@
     "datos": {},
     "fecha": "2026-12-06",
     "nombre": "Cia. Planeta Trampolí",
+    "v": 3
+  },
+  "cia-rauxa": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Cia. Rauxa",
     "v": 3
   },
   "cia-sifo": {
@@ -4396,6 +4548,12 @@
     "nombre": "Compañía Non Sin Tri",
     "v": 3
   },
+  "companyia-arenal-teatre": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Companyia: Arenal Teatre",
+    "v": 3
+  },
   "companyia-brota": {
     "datos": {},
     "fecha": "2026-11-27",
@@ -4448,6 +4606,24 @@
     "datos": {},
     "fecha": "2026-11-26",
     "nombre": "Coproducció Mercat de les Flors",
+    "v": 3
+  },
+  "coreograf-deinar-ramirez": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Coreògraf: Deinar Ramírez",
+    "v": 3
+  },
+  "cre-art-guinardo": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Cre-Art Guinardó",
+    "v": 3
+  },
+  "creacio-judit-np": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Creació: Judit Np",
     "v": 3
   },
   "creative-europe": {
@@ -4727,6 +4903,12 @@
     "nombre": "Daniela Brown",
     "v": 3
   },
+  "daniela-de-vecchi": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Daniela De Vecchi",
+    "v": 3
+  },
   "daniela-feixas": {
     "datos": {},
     "fecha": "2026-11-23",
@@ -4822,6 +5004,12 @@
     "datos": {},
     "fecha": "2026-12-01",
     "nombre": "David Gol",
+    "v": 3
+  },
+  "david-h": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "David H",
     "v": 3
   },
   "david-leon": {
@@ -5071,6 +5259,12 @@
     "nombre": "Direcció d'Escenografia",
     "v": 3
   },
+  "direccio-original-sergi-pompermayer": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Direcció original: Sergi Pompermayer",
+    "v": 3
+  },
   "direccio-planeta-trampoli": {
     "datos": {},
     "fecha": "2026-12-06",
@@ -5186,6 +5380,12 @@
     "nombre": "Dúo Fàcil",
     "v": 3
   },
+  "ebenezer-scrooge-jordi-vicente": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Ebenezer Scrooge: Jordi Vicente",
+    "v": 3
+  },
   "edat-recomanada": {
     "datos": {},
     "fecha": "2026-12-06",
@@ -5208,6 +5408,12 @@
     "datos": {},
     "fecha": "2026-12-01",
     "nombre": "Edu Buch",
+    "v": 3
+  },
+  "edu-de-guirior": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Edu de Guirior",
     "v": 3
   },
   "edu-lacueva": {
@@ -5512,6 +5718,12 @@
     "datos": {},
     "fecha": "2026-12-03",
     "nombre": "Eloi Vila",
+    "v": 3
+  },
+  "eloy-cabacas": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Eloy Cabacas",
     "v": 3
   },
   "els-amics-de-les-arts": {
@@ -6001,6 +6213,12 @@
     "nombre": "Federico García Lorca",
     "v": 3
   },
+  "felipe-cabezas": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Felipe Cabezas",
+    "v": 3
+  },
   "felipe-ramos": {
     "datos": {},
     "fecha": "2026-11-22",
@@ -6225,6 +6443,25 @@
     "nombre": "Franca Rame",
     "v": 3
   },
+  "francesc-cuellar": {
+    "datos": {
+      "descripcion": {
+        "ca": "actor català"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/5_de_juliol_de_2019_Jornades_sobre_la_desobedi%C3%A8ncia_civil_%2848241046001%29_%28cropped%29.jpg?width=300",
+      "oficios": [
+        "Q214917",
+        "Q2526255",
+        "Q3387717",
+        "Q33999"
+      ],
+      "wikidata": "Q66795432",
+      "wikipedia": null
+    },
+    "fecha": "2026-12-07",
+    "nombre": "Francesc Cuéllar",
+    "v": 3
+  },
   "francesc-gomez": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -6311,6 +6548,12 @@
     "nombre": "Fred Hocké",
     "v": 3
   },
+  "fred-joan-mateo": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Fred: Joan Mateo",
+    "v": 3
+  },
   "freddie-salas": {
     "datos": {},
     "fecha": "2026-11-20",
@@ -6345,6 +6588,12 @@
     "datos": {},
     "fecha": "2026-12-03",
     "nombre": "Gabriela Galup",
+    "v": 3
+  },
+  "gabriela-marsal": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Gabriela Marsal",
     "v": 3
   },
   "gabriela-salaverri": {
@@ -6530,6 +6779,26 @@
     "datos": {},
     "fecha": "2026-11-18",
     "nombre": "Gisela Juanet",
+    "v": 3
+  },
+  "gloria-ribera": {
+    "datos": {
+      "descripcion": {
+        "ca": "actriu, cupletista i directora teatral catalana",
+        "es": "cupletista catalana"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/%C2%A9Dani_Codina_%C3%92mnium_%2852883491300%29.jpg?width=300",
+      "oficios": [
+        "Q3178518",
+        "Q32945212",
+        "Q3387717",
+        "Q33999"
+      ],
+      "wikidata": "Q124734629",
+      "wikipedia": "https://es.wikipedia.org/wiki/Gl%C3%B2ria_Ribera"
+    },
+    "fecha": "2026-12-07",
+    "nombre": "Glòria Ribera",
     "v": 3
   },
   "gloria-solsona-puntos": {
@@ -6853,6 +7122,26 @@
     "nombre": "Ignasi Paredes",
     "v": 3
   },
+  "ignatius-farray": {
+    "datos": {
+      "descripcion": {
+        "ca": "humorista espanyol",
+        "es": "comediante, escritor, monologuista, actor, guionista y cantante español"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignatius_Farray%2C_2022_%28cropped%29.jpg?width=300",
+      "oficios": [
+        "Q177220",
+        "Q18545066",
+        "Q28389",
+        "Q33999"
+      ],
+      "wikidata": "Q5913690",
+      "wikipedia": "https://es.wikipedia.org/wiki/Ignatius_Farray"
+    },
+    "fecha": "2026-12-07",
+    "nombre": "Ignatius Farray",
+    "v": 3
+  },
   "igor-pinto": {
     "datos": {},
     "fecha": "2026-12-04",
@@ -6871,10 +7160,35 @@
     "nombre": "Iker Rañé",
     "v": 3
   },
+  "illuminacio-luis-portillo-vallet": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Il·luminació: Luis Portillo Vallet",
+    "v": 3
+  },
   "imma-capell": {
     "datos": {},
     "fecha": "2026-11-26",
     "nombre": "Imma Capell",
+    "v": 3
+  },
+  "imma-colomer": {
+    "datos": {
+      "descripcion": {
+        "ca": "actriu i directora catalana de teatre, televisió i cinema",
+        "es": "actriz española"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Colomer-G%C3%A0miz-Balagu%C3%A9.jpg?width=300",
+      "oficios": [
+        "Q2526255",
+        "Q33999",
+        "Q37226"
+      ],
+      "wikidata": "Q16189606",
+      "wikipedia": "https://es.wikipedia.org/wiki/Imma_Colomer"
+    },
+    "fecha": "2026-12-07",
+    "nombre": "Imma Colomer",
     "v": 3
   },
   "imma-ebjol": {
@@ -6929,6 +7243,36 @@
     "datos": {},
     "fecha": "2026-11-25",
     "nombre": "Institut Ramon Llull",
+    "v": 3
+  },
+  "interpretacio-adriana-segurado": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Interpretació: Adriana Segurado",
+    "v": 3
+  },
+  "interpretacio-judit-np": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Interpretació: Judit Np",
+    "v": 3
+  },
+  "interpretacio-montse-alcoverro": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Interpretació: Montse Alcoverro",
+    "v": 3
+  },
+  "interpretacio-toni-lopez-belinchon": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Interpretació: Toñi López Belinchón",
+    "v": 3
+  },
+  "interpretacio-xavi-sanchez": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Interpretació: Xavi Sánchez",
     "v": 3
   },
   "interprets-alvaro-garcia": {
@@ -7323,6 +7667,12 @@
     "nombre": "Javier Naval",
     "v": 3
   },
+  "javier-priegue-paradiso": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Javier Priegue Paradiso",
+    "v": 3
+  },
   "javier-ruiz-de-alegria": {
     "datos": {},
     "fecha": "2026-11-29",
@@ -7344,6 +7694,24 @@
     },
     "fecha": "2026-11-22",
     "nombre": "Jazmín Abuín",
+    "v": 3
+  },
+  "jean-anouilh": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Jean Anouilh",
+    "v": 3
+  },
+  "jean-cocteau": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Jean Cocteau",
+    "v": 3
+  },
+  "jean-paul-sartre": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Jean-Paul Sartre",
     "v": 3
   },
   "jeff-blim": {
@@ -7516,6 +7884,12 @@
     "datos": {},
     "fecha": "2026-11-24",
     "nombre": "Joan Marmaneu",
+    "v": 3
+  },
+  "joan-martinez": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Joan Martínez",
     "v": 3
   },
   "joan-mateo": {
@@ -8093,6 +8467,12 @@
     "nombre": "Jose Pérez-Ocaña",
     "v": 3
   },
+  "jose-saiz-hercules-poirot": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "JOSE SAIZ – Hércules Poirot",
+    "v": 3
+  },
   "josep-castells-planas": {
     "datos": {},
     "fecha": "2026-12-03",
@@ -8261,6 +8641,12 @@
     "datos": {},
     "fecha": "2026-11-22",
     "nombre": "Juan José Rivero",
+    "v": 3
+  },
+  "juan-mayorga": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Juan Mayorga",
     "v": 3
   },
   "juan-navarro": {
@@ -8495,6 +8881,12 @@
     "nombre": "Julia Pérez",
     "v": 3
   },
+  "julia-rocha": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Julià Rocha",
+    "v": 3
+  },
   "julia-santacana": {
     "datos": {},
     "fecha": "2026-11-25",
@@ -8634,6 +9026,12 @@
     "nombre": "Kiara Santos",
     "v": 3
   },
+  "kike-blanco": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Kike Blanco",
+    "v": 3
+  },
   "kike-torres": {
     "datos": {},
     "fecha": "2026-11-22",
@@ -8698,6 +9096,12 @@
     "datos": {},
     "fecha": "2026-11-19",
     "nombre": "La Central de Circ",
+    "v": 3
+  },
+  "la-copla-de-wisconsin": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "La Copla de Wisconsin",
     "v": 3
   },
   "la-crispeta-col": {
@@ -8842,6 +9246,12 @@
     "datos": {},
     "fecha": "2026-11-24",
     "nombre": "Land Steiermark Kultur",
+    "v": 3
+  },
+  "las-madres-del-circo": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Las Madres del Circo",
     "v": 3
   },
   "laura-aubert": {
@@ -9336,6 +9746,12 @@
     "datos": {},
     "fecha": "2026-12-03",
     "nombre": "Lorena Toda",
+    "v": 3
+  },
+  "los-detectives": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Los Detectives",
     "v": 3
   },
   "louise-marcia-blevins": {
@@ -10241,6 +10657,12 @@
     "nombre": "Maria Molist",
     "v": 3
   },
+  "maria-oliver": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Maria Oliver",
+    "v": 3
+  },
   "maria-palazon": {
     "datos": {},
     "fecha": "2026-11-19",
@@ -10396,6 +10818,12 @@
     "nombre": "Marina Guarch",
     "v": 3
   },
+  "marina-lozano": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Marina Lozano",
+    "v": 3
+  },
   "marina-marcos": {
     "datos": {},
     "fecha": "2026-11-28",
@@ -10498,10 +10926,22 @@
     "nombre": "Mariona Sanchez",
     "v": 3
   },
+  "mariona-signes": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Mariona Signes",
+    "v": 3
+  },
   "mariona-trias": {
     "datos": {},
     "fecha": "2026-12-01",
     "nombre": "Mariona Trias",
+    "v": 3
+  },
+  "mariona-ubia": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Mariona Ubia",
     "v": 3
   },
   "marissa-josa": {
@@ -10581,6 +11021,12 @@
     "datos": {},
     "fecha": "2026-12-04",
     "nombre": "Marta Corredor",
+    "v": 3
+  },
+  "marta-diez": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Marta Díez",
     "v": 3
   },
   "marta-duran": {
@@ -10906,6 +11352,12 @@
     "fecha": "2026-11-18",
     "nombre": "Mercè Vila Godoy",
     "v": 2
+  },
+  "meri-llort": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Meri Llort",
+    "v": 3
   },
   "meri-notario": {
     "datos": {},
@@ -11443,6 +11895,12 @@
     "nombre": "Moon Ribas",
     "v": 3
   },
+  "moreno-bernardi": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Moreno Bernardi",
+    "v": 3
+  },
   "mpc-management": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -11471,6 +11929,12 @@
     },
     "fecha": "2026-11-18",
     "nombre": "Muntsa Alcañiz",
+    "v": 3
+  },
+  "musica-jesus-acebedo": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Música: Jesús Acebedo",
     "v": 3
   },
   "musics-arnau-martin-saura": {
@@ -11569,6 +12033,12 @@
     "nombre": "Neil Simon",
     "v": 3
   },
+  "nelson-rodrigues": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Nelson Rodrigues",
+    "v": 3
+  },
   "nelson-valente": {
     "datos": {},
     "fecha": "2026-11-26",
@@ -11597,6 +12067,12 @@
     "datos": {},
     "fecha": "2026-11-18",
     "nombre": "Neus Abellan",
+    "v": 3
+  },
+  "neus-anna-galiseto": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Neus: Anna Galiseto",
     "v": 3
   },
   "neus-ballbe": {
@@ -11987,6 +12463,12 @@
     "nombre": "Oriol Rafí",
     "v": 3
   },
+  "oscar-bujia": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Óscar Bujía",
+    "v": 3
+  },
   "oscar-constanti-bosch": {
     "datos": {},
     "fecha": "2026-11-28",
@@ -12021,6 +12503,12 @@
     "datos": {},
     "fecha": "2026-11-25",
     "nombre": "Òscar Roig",
+    "v": 3
+  },
+  "oscar-sanchez": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Òscar Sánchez",
     "v": 3
   },
   "ovidi-llorente": {
@@ -12464,6 +12952,18 @@
     "nombre": "Paula Guardiola",
     "v": 3
   },
+  "paula-lozano-castrillo": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Paula Lozano Castrillo",
+    "v": 3
+  },
+  "paula-ruedas": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Paula Ruedas",
+    "v": 3
+  },
   "paula-s-viteri": {
     "datos": {},
     "fecha": "2026-11-23",
@@ -12685,6 +13185,12 @@
     "datos": {},
     "fecha": "2026-11-22",
     "nombre": "Perla 29",
+    "v": 3
+  },
+  "petit-ensayo": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Petit Ensayo",
     "v": 3
   },
   "petite-lorena": {
@@ -13001,6 +13507,12 @@
     "nombre": "Raimon Mató",
     "v": 3
   },
+  "raimon-molins": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Raimon Molins",
+    "v": 3
+  },
   "raimon-rius": {
     "datos": {},
     "fecha": "2026-11-28",
@@ -13024,6 +13536,12 @@
     "fecha": "2026-11-18",
     "nombre": "Ramón cómico",
     "v": 2
+  },
+  "ramon-escale": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Ramon Escalé",
+    "v": 3
   },
   "ramon-godino": {
     "datos": {
@@ -13098,6 +13616,12 @@
     "nombre": "Raquel Ferri",
     "v": 3
   },
+  "raquel-gonta": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Raquel Gonta",
+    "v": 3
+  },
   "raquel-loscos": {
     "datos": {
       "descripcion": {
@@ -13152,10 +13676,22 @@
     "nombre": "Raúl Cimas",
     "v": 3
   },
+  "raul-varez": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Raúl Varez",
+    "v": 3
+  },
   "raul-viana": {
     "datos": {},
     "fecha": "2026-11-18",
     "nombre": "Raul Viana",
+    "v": 3
+  },
+  "rauxa-cia": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Rauxa Cia.",
     "v": 3
   },
   "rebecca-praga": {
@@ -13186,6 +13722,12 @@
     "datos": {},
     "fecha": "2026-11-27",
     "nombre": "Remi Flaubert",
+    "v": 3
+  },
+  "res-a-veure-cia-teatre": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "RES A VEURE Cia. Teatre",
     "v": 3
   },
   "resta-de-l-equip-en-curs": {
@@ -13340,6 +13882,12 @@
     "fecha": "2026-11-18",
     "nombre": "Roger Muñoz",
     "v": 2
+  },
+  "roger-orra": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Roger Orra",
+    "v": 3
   },
   "roger-pelaez": {
     "datos": {
@@ -13957,6 +14505,26 @@
     "nombre": "Sílvia Delagneau",
     "v": 3
   },
+  "silvia-ferrando": {
+    "datos": {
+      "descripcion": {
+        "ca": "professora, directora d'escena, dramaturga i actriu catalana",
+        "es": "profesora, directora de escena, dramaturga y actriz española"
+      },
+      "foto": null,
+      "oficios": [
+        "Q1650915",
+        "Q214917",
+        "Q3387717",
+        "Q33999"
+      ],
+      "wikidata": "Q107485262",
+      "wikipedia": "https://es.wikipedia.org/wiki/S%C3%ADlvia_Ferrando"
+    },
+    "fecha": "2026-12-07",
+    "nombre": "Sílvia Ferrando",
+    "v": 3
+  },
   "silvia-merce": {
     "datos": {},
     "fecha": "2026-11-21",
@@ -14007,6 +14575,12 @@
     "nombre": "Silvina Falcón",
     "v": 3
   },
+  "sin-memoriam-teatre-band": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Sin Memoriam Teatre Band",
+    "v": 3
+  },
   "sira-abenoza": {
     "datos": {},
     "fecha": "2026-11-23",
@@ -14037,10 +14611,22 @@
     "nombre": "Sofia Sinelli",
     "v": 3
   },
+  "soledad-cardigni": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Soledad Cardigni",
+    "v": 3
+  },
   "som-produce": {
     "datos": {},
     "fecha": "2026-11-22",
     "nombre": "SOM Produce",
+    "v": 3
+  },
+  "sonia-espinosa-munoz": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Sonia Espinosa Muñoz",
     "v": 3
   },
   "sonia-masuda": {
@@ -14065,6 +14651,12 @@
     "datos": {},
     "fecha": "2026-11-24",
     "nombre": "Stef Stessel",
+    "v": 3
+  },
+  "stefanie-mieth": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Stefanie Mieth",
     "v": 3
   },
   "steph-pyne": {
@@ -14358,6 +14950,12 @@
     "nombre": "Teresa Alabèrnia",
     "v": 3
   },
+  "teresa-ferret": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Teresa Ferret",
+    "v": 3
+  },
   "teresa-lozano": {
     "datos": {},
     "fecha": "2026-11-19",
@@ -14628,6 +15226,12 @@
     "datos": {},
     "fecha": "2026-12-04",
     "nombre": "Una producció de Heartbreak Hotel",
+    "v": 3
+  },
+  "una-produccio-de-sala-fenix": {
+    "datos": {},
+    "fecha": "2026-12-07",
+    "nombre": "Una producció de Sala Fènix",
     "v": 3
   },
   "unax-homar": {
