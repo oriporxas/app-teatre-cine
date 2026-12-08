@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-07",
-    "publicadas": 90
+    "fecha": "2026-12-08",
+    "publicadas": 53
   },
   "escena": {
     "anomalias": [
@@ -155,20 +155,6 @@
         "titulo": "Anem al teatre"
       },
       {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400725068",
-        "id": "open_data_bcn:99400775158",
-        "regla": "repetida",
-        "titulo": "Companyia de teatre Pere Quart"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400702516",
-        "id": "open_data_bcn:99400775161",
-        "regla": "repetida",
-        "titulo": "Teatre"
-      },
-      {
         "accion": "función quitada",
         "detalle": "2027-01-03 fuera del periodo 2026-12-04–2026-12-18",
         "id": "open_data_bcn:99400783776",
@@ -297,9 +283,9 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 23
+      "repetida": 21
     },
-    "fecha": "2026-12-07",
-    "publicadas": 680
+    "fecha": "2026-12-08",
+    "publicadas": 678
   }
 }

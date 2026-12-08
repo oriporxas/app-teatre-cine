@@ -953,6 +953,38 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400702516": {
+    "barrio": "la Maternitat i Sant Ramon",
+    "caducado": "2026-12-07",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Et reptem a provar aquest art i endinsar-te en l'aventura de crear. Ho farem a través del joc i l'acte de conèixer-nos millor a partir de diferents exercicis teatrals i petites escenes. Tots els nivells són benvinguts.",
+      "es": "Te retamos a probar este arte y a sumergirte en la aventura de crear. Lo haremos a través del juego y del acto de conocernos mejor a partir de diferentes ejercicios teatrales y pequeñas escenas. Todos los niveles son bienvenidos."
+    },
+    "direccion": "Carrer del Comandant Benítez 6",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre_99400702516.html",
+    "funciones": [
+      [
+        "2026-12-07",
+        "19:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400702516",
+    "idioma_textos": "ca",
+    "lat": 41.37933180540103,
+    "lon": 2.127776128826079,
+    "nombre": "Teatre",
+    "precio_max": 125.91,
+    "precio_min": 125.91,
+    "sala": "Centre Cívic Joan Oliver",
+    "sala_id": "barcelona:via84703-6",
+    "sala_interior": "Pere Quart",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400702919": {
     "barrio": "el Parc i la Llacuna del Poblenou",
     "caducado": "2026-11-18",
@@ -1455,6 +1487,38 @@
     "publico": "infantil",
     "sala": "Centre Cívic Trinitat Vella",
     "sala_id": "barcelona:via131100-36",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400725068": {
+    "barrio": "la Maternitat i Sant Ramon",
+    "caducado": "2026-12-07",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "*Taller amb preu d'interès territorial per promoure la inclusió. El teatre és la disciplina en què millor s'aprecia la relació entre la cultura i la felicitat. Des d'aquesta visió, continuem fent teatre com una eina de comunicació i un espai de relació sense barreres.",
+      "es": "*Taller con precio de interés territorial para promover la inclusión. El teatro es la disciplina en la que mejor se aprecia la relación entre la cultura y la felicidad. Desde esta visión, seguimos haciendo teatro como una herramienta de comunicación y un espacio de relación sin barreras."
+    },
+    "direccion": "Carrer del Comandant Benítez 6",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-companyia-de-teatre-pere-quart_99400725068.html",
+    "funciones": [
+      [
+        "2026-12-07",
+        "17:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400725068",
+    "idioma_textos": "ca",
+    "lat": 41.37933180540103,
+    "lon": 2.127776128826079,
+    "nombre": "Companyia de teatre Pere Quart",
+    "precio_max": 79.33,
+    "precio_min": 79.33,
+    "sala": "Centre Cívic Joan Oliver",
+    "sala_id": "barcelona:via84703-6",
+    "sala_interior": "Pere Quart",
     "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
