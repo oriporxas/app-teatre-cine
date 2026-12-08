@@ -3,7 +3,7 @@
     "anomalias": [],
     "corregidas_por_regla": {},
     "fecha": "2026-12-08",
-    "publicadas": 53
+    "publicadas": 100
   },
   "escena": {
     "anomalias": [
@@ -132,6 +132,13 @@
         "id": "open_data_bcn:99400769783",
         "regla": "repetida",
         "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
+      },
+      {
+        "accion": "nombre de sala oculto",
+        "detalle": "la sala se llama como la ciudad (Barcelona)",
+        "id": "open_data_bcn:99400770019",
+        "regla": "sala",
+        "titulo": "de Nadal a Nou Barris"
       },
       {
         "accion": "aviso",
@@ -283,9 +290,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 21
+      "repetida": 21,
+      "sala": 1
     },
     "fecha": "2026-12-08",
-    "publicadas": 678
+    "publicadas": 684
   }
 }

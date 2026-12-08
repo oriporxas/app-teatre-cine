@@ -1,15 +1,15 @@
 {
-  "actividades_vigentes": 7398,
+  "actividades_vigentes": 7612,
   "app": {
     "compra": {
-      "buscadas_hoy": 62,
+      "buscadas_hoy": 8,
       "con_enlace": 307,
       "encontradas": 156,
       "obra": 256,
       "portadas": 207,
       "sala": 51
     },
-    "espectaculos_app": 678,
+    "espectaculos_app": 684,
     "fichas_obra": {
       "cartel_nuevo": 0,
       "con_pagina": 252,
@@ -17,12 +17,10 @@
       "equipo_ampliado": 39,
       "equipo_nuevo": 10,
       "errores": [
-        "https://www.eixampleteatre.cat/es/Bonobos: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://teatregaudibarcelona.com/calendari/lluis-i-jordi/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.atrium.cat/ca/programacio/c/196-el-arte-de-la-entrevista.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+        "https://teatreapolo.com/ca/cartellera/comandante-lara-cia-los-3-tenores-2/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
       ],
       "ia_hoy": 0,
-      "leidas_hoy": 8,
+      "leidas_hoy": 1,
       "premios_nuevos": 6
     },
     "fichas_personas": {
@@ -73,34 +71,36 @@
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
+        "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
       ],
-      "fichas_con_texto": 613,
+      "fichas_con_texto": 619,
       "hechas": 0,
       "modelo": "claude-haiku-5-5",
-      "pendientes": 154
+      "pendientes": 160
     },
     "personas": {
-      "buscados_hoy": 4,
+      "buscados_hoy": 2,
       "descartados_por_papel": 33,
       "encontrados": 124,
-      "nombres": 1764
+      "nombres": 1766
     },
     "verificacion": {
       "corregidas_por_regla": {
         "fecha": 18,
-        "repetida": 21
+        "repetida": 21,
+        "sala": 1
       },
-      "publicadas": 678
+      "publicadas": 684
     }
   },
   "biografias": {
-    "buscadas_hoy": 0,
-    "cine": 273,
-    "con_ficha": 527,
+    "buscadas_hoy": 1,
+    "cine": 747,
+    "con_ficha": 1001,
     "escena_encontradas": 254,
-    "escena_nombres": 1764,
-    "leidas_hoy": 33
+    "escena_nombres": 1766,
+    "leidas_hoy": 13
   },
   "caducados": 277,
   "cine": {
@@ -115,12 +115,12 @@
         "sesiones": 0
       },
       "Cinemes Girona": {
-        "como": "sin horarios legibles en su web",
+        "como": "elqueque",
         "sesiones": 0
       },
       "Cinemes Verdi": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 128
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -163,28 +163,28 @@
         "sesiones": 0
       },
       "Mooby Arenas": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 403
       },
       "Mooby Aribau": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 83
       },
       "Mooby Balmes": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 340
       },
       "Mooby Bosque": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 114
       },
       "Mooby Glòries": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 267
       },
       "Mooby Gran Sarrià": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 120
       },
       "Recursos d'Animació Intercultural RAI": {
         "como": "sin horarios legibles en su web",
@@ -195,11 +195,11 @@
         "sesiones": 182
       },
       "Verdi Park": {
-        "como": "sin horarios legibles en su web",
+        "como": "elqueque",
         "sesiones": 0
       },
       "Yelmo La Maquinista": {
-        "como": "sin horarios legibles en su web",
+        "como": "su web no permite programas (robots.txt)",
         "sesiones": 0
       },
       "Zumzeig Cinecooperativa": {
@@ -207,17 +207,18 @@
         "sesiones": 0
       }
     },
-    "con_sesiones_en_cines": 1,
-    "con_tmdb": 25,
+    "con_sesiones_en_cines": 8,
+    "con_tmdb": 71,
     "fecha": "2026-12-08",
-    "peliculas": 53,
+    "peliculas": 100,
     "sesiones_agenda": 74,
-    "sesiones_cines": 182,
+    "sesiones_cines": 1637,
     "tmdb": {
-      "con_premios": 7,
-      "identificadas": 28,
-      "peliculas": 56,
+      "con_premios": 18,
+      "identificadas": 85,
+      "peliculas": 114,
       "sin_identificar": [
+        "MCIB Cortometrajes",
         "El tresor de Barracuda",
         "Projeccions de Nadal: Anem al circ!",
         "Atelier of witch hat",
@@ -250,7 +251,7 @@
     },
     "verificacion": {
       "corregidas_por_regla": {},
-      "publicadas": 53
+      "publicadas": 100
     }
   },
   "ciudad": {
@@ -266,17 +267,23 @@
   },
   "clasificado_por": {
     "ia": 736,
-    "señales": 494
+    "señales": 508
   },
   "cobertura": {
     "cines_con_horarios": [
+      "Cinemes Verdi",
+      "Mooby Arenas",
+      "Mooby Aribau",
+      "Mooby Balmes",
+      "Mooby Bosque",
+      "Mooby Glòries",
+      "Mooby Gran Sarrià",
       "Renoir Floridablanca"
     ],
     "cines_sin_horarios": {
       "Ateneu Barcelonès": "sin web",
       "Cinema Dididado": "sin horarios legibles en su web",
-      "Cinemes Girona": "sin horarios legibles en su web",
-      "Cinemes Verdi": "sin horarios legibles en su web",
+      "Cinemes Girona": "elqueque",
       "Cinesa Diagonal": "su web no permite programas (robots.txt)",
       "Cinesa Diagonal Mar": "su web no permite programas (robots.txt)",
       "Cinesa SOM Multiespai": "su web no permite programas (robots.txt)",
@@ -287,15 +294,9 @@
       "Fàbrica de Creació Ateneu Popular 9 Barris": "sin horarios legibles en su web",
       "Institut Français de Barcelone": "sin horarios legibles en su web",
       "Institut Italià de Cultura de Barcelona": "sin horarios legibles en su web",
-      "Mooby Arenas": "sin horarios legibles en su web",
-      "Mooby Aribau": "sin horarios legibles en su web",
-      "Mooby Balmes": "sin horarios legibles en su web",
-      "Mooby Bosque": "sin horarios legibles en su web",
-      "Mooby Glòries": "sin horarios legibles en su web",
-      "Mooby Gran Sarrià": "sin horarios legibles en su web",
       "Recursos d'Animació Intercultural RAI": "sin horarios legibles en su web",
-      "Verdi Park": "sin horarios legibles en su web",
-      "Yelmo La Maquinista": "sin horarios legibles en su web",
+      "Verdi Park": "elqueque",
+      "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
       "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
     },
     "con_actividades": 90,
@@ -318,19 +319,19 @@
     "sin_actividades": 71
   },
   "compra": {
-    "buscadas_hoy": 62,
+    "buscadas_hoy": 8,
     "con_enlace": 307,
     "encontradas": 156,
     "obra": 256,
     "portadas": 207,
     "sala": 51
   },
-  "con_detalle": 1071,
-  "con_enlace_compra": 367,
-  "con_idioma": 59,
-  "con_precio": 1217,
-  "con_publico": 290,
-  "duracion_minutos": 39.7,
+  "con_detalle": 1080,
+  "con_enlace_compra": 368,
+  "con_idioma": 60,
+  "con_precio": 1231,
+  "con_publico": 294,
+  "duracion_minutos": 11.4,
   "errores": [],
   "fecha": "2026-12-08",
   "fichas_obra": {
@@ -340,12 +341,10 @@
     "equipo_ampliado": 39,
     "equipo_nuevo": 10,
     "errores": [
-      "https://www.eixampleteatre.cat/es/Bonobos: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://teatregaudibarcelona.com/calendari/lluis-i-jordi/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.atrium.cat/ca/programacio/c/196-el-arte-de-la-entrevista.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+      "https://teatreapolo.com/ca/cartellera/comandante-lara-cia-los-3-tenores-2/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
     ],
     "ia_hoy": 0,
-    "leidas_hoy": 8,
+    "leidas_hoy": 1,
     "premios_nuevos": 6
   },
   "fichas_personas": {
@@ -364,37 +363,38 @@
   },
   "fuentes": {
     "open_data_bcn": {
-      "actividades_vigentes": 7398,
+      "actividades_vigentes": 7612,
       "descarga": {
         "agendas": {
           "activitats": {
             "conjunto": "agenda-diaria",
             "fichero_json_completo": "bloqueado (403)",
-            "registros": 4886
+            "registros": 4947
           },
           "cultural": {
             "conjunto": "agenda-cultural",
             "fichero_json_completo": "bloqueado (403)",
-            "registros": 5399
+            "registros": 5557
           }
         },
-        "fecha": "2026-12-08T06:19:56+0000"
+        "fecha": "2026-12-08T14:34:44+0000"
       },
       "equipamientos": 3038,
       "guia": {
         "errores": 0,
-        "fichas_en_cache": 3198,
-        "leidas_hoy": 168,
-        "pendientes": 4465
+        "fichas_en_cache": 3228,
+        "leidas_hoy": 36,
+        "pendientes": 4649
       },
       "por_agenda": {
-        "activitats": 2201,
-        "activitats+cultural": 2329,
-        "cultural": 2868
+        "activitats": 2250,
+        "activitats+cultural": 2374,
+        "cultural": 2988
       }
     },
     "webs_salas": {
-      "con_web": 19,
+      "aviso": "sin tiempo: el resto, mañana",
+      "con_web": 18,
       "descartadas": 3,
       "errores": [
         "https://www.cityhallbarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
@@ -413,22 +413,19 @@
         "https://www.teatredelraval.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
       ],
       "funciones": 0,
       "leidas_ia": 0,
       "obras": 0,
-      "paginas": 28,
+      "paginas": 25,
       "salas_sin_agenda": 34
     }
   },
   "ia": {
     "clasificar": {
       "activa": true,
-      "candidatas": 1985,
+      "candidatas": 2017,
       "detalles": [
         "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
       ],
@@ -442,8 +439,8 @@
         "repetidas_normal": 0
       },
       "modelo": "claude-sonnet-5-5",
-      "pendientes_antes": 747,
-      "pendientes_despues": 747,
+      "pendientes_antes": 775,
+      "pendientes_despues": 775,
       "tarea": "clasificar",
       "tokens_cache": 0,
       "tokens_cache_escritura": 0,
@@ -451,10 +448,10 @@
       "tokens_salida": 0
     },
     "eventos_cine": {
-      "candidatas": 236,
+      "candidatas": 240,
       "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
       "eventos": 36,
-      "pendientes": 99
+      "pendientes": 103
     },
     "revisar_dudosos": {
       "activa": true,
@@ -512,14 +509,15 @@
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
+      "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
-    "fichas_con_texto": 613,
+    "fichas_con_texto": 619,
     "hechas": 0,
     "modelo": "claude-haiku-5-5",
-    "pendientes": 154
+    "pendientes": 160
   },
-  "inicio": "2026-12-08T06:19:56+0000",
+  "inicio": "2026-12-08T14:34:44+0000",
   "magia": {
     "incluye": 2,
     "principal": 24,
@@ -531,7 +529,7 @@
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
     "eventos": 6,
-    "leidas": 828,
+    "leidas": 836,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -555,14 +553,14 @@
       "https://geniimagazine.com/feed/": 15,
       "https://playbill.com/rss/news": 10,
       "https://rss.elconfidencial.com/cultura/": 15,
-      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 41,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 40,
       "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 20,
       "https://variety.com/feed/": 10,
-      "https://www.20minutos.es/rss/cinemania/": 69,
+      "https://www.20minutos.es/rss/cinemania/": 72,
       "https://www.20minutos.es/rss/cultura/": 26,
       "https://www.abc.es/rss/2.0/cultura/": 25,
       "https://www.abc.es/rss/2.0/cultura/teatros/": 16,
-      "https://www.americantheatre.org/feed/": 20,
+      "https://www.americantheatre.org/feed/": 21,
       "https://www.ara.cat/rss/cultura/": 65,
       "https://www.elcritic.cat/feed/": 10,
       "https://www.eldiario.es/rss/cultura/teatro": 9,
@@ -573,7 +571,7 @@
       "https://www.fotogramas.es/rss/all.xml/": 50,
       "https://www.hollywoodreporter.com/feed/": 10,
       "https://www.indiewire.com/feed/": 12,
-      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 76,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 81,
       "https://www.lavanguardia.com/rss/cultura.xml": 100,
       "https://www.masescena.es/feed/": 10,
       "https://www.revistagodot.com/feed/": 12,
@@ -595,28 +593,29 @@
     "publicadas": 40
   },
   "personas": {
-    "buscados_hoy": 4,
+    "buscados_hoy": 2,
     "descartados_por_papel": 33,
     "encontrados": 124,
-    "nombres": 1764
+    "nombres": 1766
   },
   "por_tipo": {
-    "cine": 122,
+    "cine": 125,
     "circo": 20,
-    "danza": 89,
-    "evento": 491,
+    "danza": 90,
+    "evento": 496,
     "magia": 24,
     "musical": 42,
-    "teatro": 442
+    "teatro": 447
   },
-  "publicadas": 1230,
-  "salas_con_espectaculos": 206,
-  "salas_con_nombre": 202,
+  "publicadas": 1244,
+  "salas_con_espectaculos": 209,
+  "salas_con_nombre": 205,
   "verificacion": {
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 21
+      "repetida": 21,
+      "sala": 1
     },
-    "publicadas": 678
+    "publicadas": 684
   }
 }
