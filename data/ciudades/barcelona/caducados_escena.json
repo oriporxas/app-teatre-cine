@@ -4357,6 +4357,54 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400767958": {
+    "artista": "Perla 29",
+    "barrio": "Sant Andreu",
+    "caducado": "2026-12-08",
+    "comprobado": "2026-11-22",
+    "descripcion": {
+      "ca": "Després del gran èxit de la temporada passada, el Mic i els seus amics, la Mosca, el Cargol i en Cincsegons, tornen al SAT! acompanyats de la Lula, una noia que canta i fa ballar quan toca l'ukelele. Un espectacle de La Perla 29 que trasllada la màgia del Mic al teatre.",
+      "es": "Después del gran éxito de la temporada pasada, el Mic y sus amigos, la Mosca, el Caracol y en Cincosegundos, vuelven al SAT! acompañados de la Lula, una chica que canta y hace bailar cuando toca el ukelele. Un espectáculo de La Perla 29 que traslada la magia del Mic al teatro."
+    },
+    "direccion": "C Neopàtria 54",
+    "duracion": 45,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Perla 29"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-titelles-mac-mec-mic-a-carrec-de-la-perla-29_99400767958.html",
+    "funciones": [
+      [
+        "2026-12-08",
+        "10:30"
+      ],
+      [
+        "2026-12-08",
+        "12:30"
+      ],
+      [
+        "2026-12-08",
+        "16:30"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "id": "open_data_bcn:99400767958",
+    "idioma_textos": "ca",
+    "lat": 41.43061427405158,
+    "lon": 2.1889212140974257,
+    "nombre": "Mac Mec Mic",
+    "precio_max": 16.0,
+    "precio_min": 16.0,
+    "sala": "Sant Andreu Teatre",
+    "sala_id": "barcelona:via227301-54",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400768857": {
     "barrio": "la Nova Esquerra de l'Eixample",
     "caducado": "2026-12-04",
@@ -8321,6 +8369,58 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400786279": {
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-08",
+    "compra": "https://www.teatreneu.com/ca/cartellera/c/654-un-somni-pirata.html",
+    "compra_sala": "https://www.teatreneu.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "Teatre. Un viatge trepidant dissenyat per a tota la família on el saló de casa es transforma en un oceà de llibre. La Meri i la Berta són dues germanes que tenen poques coses en comú. La Meri treu molt bones notes, li agrada molt ballar i sempre vol ser la millor en tot. La Berta es aventurera, li agrada molt fer esport, però el que més li agrada són les històries de pirates. Una nit, sense que cap de les dues s'ho esperi, es troben dins d' Un Somni Pirata. S'endinsaran en una trepidant aventura en la que es necessitaran l'una a l'altra per salvar el món de Piratalàndia. No els serà fàcil. Es trobaran entrebancs, perills, trampes i complicades aventures, on l'ajuda dels nens serà imprescindible per complir la seva missió. Edat recomanada: a partir de 3 anys. Espectacle en català. Durada: 55 minuts.",
+      "es": "Teatro. Un viaje trepidante diseñado para toda la familia donde el salón de casa se transforma en un océano de libro. Meri y Berta son dos hermanas que tienen pocas cosas en común. Meri saca muy buenas notas, le gusta mucho bailar y siempre quiere ser la mejor en todo. Berta es aventurera, le gusta mucho hacer deporte, pero lo que más le gusta son las historias de piratas. Una noche, sin que ninguna de las dos lo espere, se encuentran dentro de Un Sueño Pirata. Se adentrarán en una trepidante aventura en la que se necesitarán la una a la otra para salvar el mundo de Piratalandia. No les será fácil. Encontrarán obstáculos, peligros, trampas y complicadas aventuras, donde la ayuda de los niños será imprescindible para cumplir su misión. Edad recomendada: a partir de 3 años. Espectáculo en catalán. Duración: 55 minutos."
+    },
+    "direccion": "C Terol 26",
+    "duracion": 60,
+    "edad_min": 3,
+    "ficha_fuente": "https://www.teatreneu.com/ca/cartellera/c/654-un-somni-pirata.html",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-un-somni-pirata_99400786279.html",
+    "funciones": [
+      [
+        "2026-12-08",
+        "17:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400786279",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/somnipirata.760x428.51df1dc6.jpg",
+    "lat": 41.40328337926498,
+    "lon": 2.1585803536335804,
+    "nombre": "Un somni pirata",
+    "pagina_obra": "https://www.teatreneu.com/ca/cartellera/c/654-un-somni-pirata.html",
+    "precio_max": 18.0,
+    "precio_min": 10.5,
+    "publico": "familiar",
+    "sala": "Teatreneu Multisales",
+    "sala_id": "barcelona:via334902-26",
+    "sala_interior": "Sala Xavier Fàbregas",
+    "temas": {
+      "ca": [
+        "germanor",
+        "aventura"
+      ],
+      "es": [
+        "hermandad",
+        "aventura"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786324": {
     "artista": "Cia. Deliri",
     "barrio": "Sant Martí de Provençals",
@@ -9199,6 +9299,64 @@
       "es": [
         "humor",
         "improvisación"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400787059": {
+    "artista": "Oye Sherman",
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-08",
+    "compra": "https://espaitexas.cat/espectacle/una-historia-certa-sobre-la-mentida/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Què diu de nosaltres el fet que mentim? I si la mentida, més que l'oposat de la veritat, fos una de les formes més sofisticades de comprendre-la? Una història certa sobre la mentida és un monòleg intel·ligent i ple d'humor d' Oye Sherman que s'endinsa a l'univers de la mentida un viatge per la història del pensament, la literatura, el cinema i la cultura contemporània. A través de personatges, mites i figures tan diverses com Ulisses, Pinotxo, Oscar Wilde, Nietzsche, Sant Agustí o Enric Marco, la humorista i escriptora dibuixa un mapa de les múltiples cares de la mentida: la que protegeix, la que sedueix, la que manipula, la que consola o la que acaba construint una identitat. També hi apareixen les fake news, la indústria de la cosmètica o les grans ficcions de Hollywood, en una reflexió que combina rigor, ironia i esperit crític.",
+      "es": "¿Qué dice de nosotros el hecho de que mintamos? ¿Y si la mentira, más que lo opuesto de la verdad, fuera una de las formas más sofisticadas de comprenderla? Una historia cierta sobre la mentira es un monólogo inteligente y lleno de humor de Oye Sherman que se adentra en el universo de la mentira, un viaje por la historia del pensamiento, la literatura, el cine y la cultura contemporánea. A través de personajes, mitos y figuras tan diversas como Ulises, Pinocho, Oscar Wilde, Nietzsche, San Agustín o Enric Marco, la humorista y escritora dibuja un mapa de las múltiples caras de la mentira: la que protege, la que seduce, la que manipula, la que consuela o la que acaba construyendo una identidad. También aparecen las fake news, la industria de la cosmética o las grandes ficciones de Hollywood, en una reflexión que combina rigor, ironía y espíritu crítico."
+    },
+    "direccion": "Carrer de Bailèn 205",
+    "duracion": 60,
+    "equipo": [
+      [
+        "amb",
+        "Oye Sherman"
+      ]
+    ],
+    "ficha_fuente": "https://espaitexas.cat/espectacle/una-historia-certa-sobre-la-mentida/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-una-historia-certa-sobre-la-mentida-amb-oye-sherman_99400787059.html",
+    "funciones": [
+      [
+        "2026-12-08",
+        "20:00"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400787059",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/historia.760x428.0f3a8811.jpg",
+    "lat": 41.40204173467415,
+    "lon": 2.163663388757884,
+    "nombre": "Una història certa sobre la mentida",
+    "pagina_obra": "https://espaitexas.cat/espectacle/una-historia-certa-sobre-la-mentida/",
+    "precio_max": 22.5,
+    "precio_min": 13.5,
+    "sala": "Espai Texas",
+    "sala_id": "barcelona:via31300-205",
+    "temas": {
+      "ca": [
+        "mentida",
+        "identitat",
+        "fake news"
+      ],
+      "es": [
+        "mentira",
+        "identidad",
+        "fake news"
       ]
     },
     "tipo": "teatro",

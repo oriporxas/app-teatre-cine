@@ -2,38 +2,17 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-08",
-    "publicadas": 100
+    "fecha": "2026-12-09",
+    "publicadas": 105
   },
   "escena": {
     "anomalias": [
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400675145",
-        "id": "open_data_bcn:99400702140",
-        "regla": "repetida",
-        "titulo": "Impro i comèdia"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400658401",
-        "id": "open_data_bcn:99400702277",
-        "regla": "repetida",
-        "titulo": "Anem al Teatre"
-      },
       {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400696571",
         "id": "open_data_bcn:99400730261",
         "regla": "repetida",
         "titulo": "Joc teatral"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400593220",
-        "id": "open_data_bcn:99400730268",
-        "regla": "repetida",
-        "titulo": "Improvisació teatral"
       },
       {
         "accion": "función quitada",
@@ -121,31 +100,10 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400761370",
-        "id": "open_data_bcn:99400767958",
-        "regla": "repetida",
-        "titulo": "Mac Mec Mic"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400753780",
         "id": "open_data_bcn:99400769783",
         "regla": "repetida",
         "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
-      },
-      {
-        "accion": "nombre de sala oculto",
-        "detalle": "la sala se llama como la ciudad (Barcelona)",
-        "id": "open_data_bcn:99400770019",
-        "regla": "sala",
-        "titulo": "de Nadal a Nou Barris"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400718672",
-        "id": "open_data_bcn:99400770493",
-        "regla": "repetida",
-        "titulo": "Teles i trapezis"
       },
       {
         "accion": "aviso",
@@ -153,13 +111,6 @@
         "id": "open_data_bcn:99400773935",
         "regla": "repetida",
         "titulo": "Teatre"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400754564",
-        "id": "open_data_bcn:99400774907",
-        "regla": "repetida",
-        "titulo": "Anem al teatre"
       },
       {
         "accion": "función quitada",
@@ -219,20 +170,6 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400747753",
-        "id": "open_data_bcn:99400790463",
-        "regla": "repetida",
-        "titulo": "Teatre i creació escènica"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400774488",
-        "id": "open_data_bcn:99400790850",
-        "regla": "repetida",
-        "titulo": "Improvisació teatral"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400770456",
         "id": "open_data_bcn:99400791172",
         "regla": "repetida",
@@ -240,45 +177,10 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400683059",
-        "id": "open_data_bcn:99400791174",
-        "regla": "repetida",
-        "titulo": "Circ júnior"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400675213",
-        "id": "open_data_bcn:99400791176",
-        "regla": "repetida",
-        "titulo": "Teatre júnior"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400755244",
-        "id": "open_data_bcn:99400791180",
-        "regla": "repetida",
-        "titulo": "Teatre amateur"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400791112",
         "id": "open_data_bcn:99400791494",
         "regla": "repetida",
         "titulo": "Catxalot"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400739044",
-        "id": "open_data_bcn:99400792011",
-        "regla": "repetida",
-        "titulo": "Impro teatral"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400748778",
-        "id": "open_data_bcn:99400792482",
-        "regla": "repetida",
-        "titulo": "Teatre"
       },
       {
         "accion": "aviso",
@@ -290,10 +192,9 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 21,
-      "sala": 1
+      "repetida": 8
     },
-    "fecha": "2026-12-08",
-    "publicadas": 684
+    "fecha": "2026-12-09",
+    "publicadas": 589
   }
 }

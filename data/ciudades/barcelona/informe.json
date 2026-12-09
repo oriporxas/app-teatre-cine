@@ -1,26 +1,29 @@
 {
-  "actividades_vigentes": 7612,
+  "actividades_vigentes": 5019,
   "app": {
     "compra": {
-      "buscadas_hoy": 8,
-      "con_enlace": 307,
-      "encontradas": 156,
-      "obra": 256,
-      "portadas": 207,
+      "buscadas_hoy": 18,
+      "con_enlace": 305,
+      "encontradas": 155,
+      "obra": 254,
+      "portadas": 206,
       "sala": 51
     },
-    "espectaculos_app": 684,
+    "espectaculos_app": 589,
     "fichas_obra": {
       "cartel_nuevo": 0,
-      "con_pagina": 252,
-      "duracion_nueva": 5,
-      "equipo_ampliado": 39,
+      "con_pagina": 250,
+      "duracion_nueva": 4,
+      "equipo_ampliado": 38,
       "equipo_nuevo": 10,
       "errores": [
-        "https://teatreapolo.com/ca/cartellera/comandante-lara-cia-los-3-tenores-2/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+        "https://www.lluisosteatre.cat/esdeveniments/la-mama-dels-arbres/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+        "https://www.lluisosteatre.cat/esdeveniments/el-lleo-no-em-fa-por-2/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+        "https://www.salabeckett.cat/espectacle/el-forat-blanc/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+        "https://espaitexas.cat/espectacle/no-ho-hauria-de-fer/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
       ],
       "ia_hoy": 0,
-      "leidas_hoy": 1,
+      "leidas_hoy": 5,
       "premios_nuevos": 6
     },
     "fichas_personas": {
@@ -39,15 +42,8 @@
     },
     "ia_fichas": {
       "con_premios": 15,
-      "con_traduccion": 459,
+      "con_traduccion": 425,
       "errores": [
-        "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-        "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-        "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-        "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-        "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-        "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-        "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
@@ -74,37 +70,36 @@
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
         "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
       ],
-      "fichas_con_texto": 619,
+      "fichas_con_texto": 547,
       "hechas": 0,
       "modelo": "claude-haiku-5-5",
-      "pendientes": 160
+      "pendientes": 122
     },
     "personas": {
-      "buscados_hoy": 2,
-      "descartados_por_papel": 33,
-      "encontrados": 124,
-      "nombres": 1766
+      "buscados_hoy": 0,
+      "descartados_por_papel": 34,
+      "encontrados": 123,
+      "nombres": 1764
     },
     "verificacion": {
       "corregidas_por_regla": {
         "fecha": 18,
-        "repetida": 21,
-        "sala": 1
+        "repetida": 8
       },
-      "publicadas": 684
+      "publicadas": 589
     }
   },
   "biografias": {
-    "buscadas_hoy": 1,
-    "cine": 747,
-    "con_ficha": 1001,
+    "buscadas_hoy": 0,
+    "cine": 801,
+    "con_ficha": 1055,
     "escena_encontradas": 254,
-    "escena_nombres": 1766,
-    "leidas_hoy": 13
+    "escena_nombres": 1764,
+    "leidas_hoy": 55
   },
-  "caducados": 277,
+  "caducados": 280,
   "cine": {
-    "caducadas": 94,
+    "caducadas": 93,
     "cines": {
       "Ateneu Barcelonès": {
         "como": "sin web",
@@ -120,7 +115,7 @@
       },
       "Cinemes Verdi": {
         "como": "elqueque",
-        "sesiones": 128
+        "sesiones": 298
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -164,27 +159,27 @@
       },
       "Mooby Arenas": {
         "como": "elqueque",
-        "sesiones": 403
+        "sesiones": 356
       },
       "Mooby Aribau": {
         "como": "elqueque",
-        "sesiones": 83
+        "sesiones": 136
       },
       "Mooby Balmes": {
         "como": "elqueque",
-        "sesiones": 340
+        "sesiones": 315
       },
       "Mooby Bosque": {
         "como": "elqueque",
-        "sesiones": 114
+        "sesiones": 228
       },
       "Mooby Glòries": {
         "como": "elqueque",
-        "sesiones": 267
+        "sesiones": 236
       },
       "Mooby Gran Sarrià": {
         "como": "elqueque",
-        "sesiones": 120
+        "sesiones": 247
       },
       "Recursos d'Animació Intercultural RAI": {
         "como": "sin horarios legibles en su web",
@@ -192,7 +187,7 @@
       },
       "Renoir Floridablanca": {
         "como": "pillalas",
-        "sesiones": 182
+        "sesiones": 183
       },
       "Verdi Park": {
         "como": "elqueque",
@@ -208,15 +203,15 @@
       }
     },
     "con_sesiones_en_cines": 8,
-    "con_tmdb": 71,
-    "fecha": "2026-12-08",
-    "peliculas": 100,
-    "sesiones_agenda": 74,
-    "sesiones_cines": 1637,
+    "con_tmdb": 75,
+    "fecha": "2026-12-09",
+    "peliculas": 105,
+    "sesiones_agenda": 77,
+    "sesiones_cines": 1999,
     "tmdb": {
-      "con_premios": 18,
-      "identificadas": 85,
-      "peliculas": 114,
+      "con_premios": 19,
+      "identificadas": 91,
+      "peliculas": 121,
       "sin_identificar": [
         "MCIB Cortometrajes",
         "El tresor de Barracuda",
@@ -233,6 +228,7 @@
         "Los Goonies",
         "Petits moments màgics",
         "Curtmetratges contra l'edatisme",
+        "Petit Pantalla",
         "Planetari Postals d’uns altres mons",
         "Planetari Forats negres",
         "Planetari Kiru i el misteri de la Lluna perduda",
@@ -251,7 +247,7 @@
     },
     "verificacion": {
       "corregidas_por_regla": {},
-      "publicadas": 100
+      "publicadas": 105
     }
   },
   "ciudad": {
@@ -266,8 +262,8 @@
     "zona_horaria": "Europe/Madrid"
   },
   "clasificado_por": {
-    "ia": 736,
-    "señales": 508
+    "ia": 598,
+    "señales": 367
   },
   "cobertura": {
     "cines_con_horarios": [
@@ -300,7 +296,7 @@
       "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
     },
     "con_actividades": 90,
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "por_tipo": {
       "auditorio": {
         "oficiales": 26,
@@ -319,32 +315,35 @@
     "sin_actividades": 71
   },
   "compra": {
-    "buscadas_hoy": 8,
-    "con_enlace": 307,
-    "encontradas": 156,
-    "obra": 256,
-    "portadas": 207,
+    "buscadas_hoy": 18,
+    "con_enlace": 305,
+    "encontradas": 155,
+    "obra": 254,
+    "portadas": 206,
     "sala": 51
   },
-  "con_detalle": 1080,
-  "con_enlace_compra": 368,
-  "con_idioma": 60,
-  "con_precio": 1231,
-  "con_publico": 294,
-  "duracion_minutos": 11.4,
+  "con_detalle": 830,
+  "con_enlace_compra": 366,
+  "con_idioma": 57,
+  "con_precio": 952,
+  "con_publico": 277,
+  "duracion_minutos": 42.9,
   "errores": [],
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "fichas_obra": {
     "cartel_nuevo": 0,
-    "con_pagina": 252,
-    "duracion_nueva": 5,
-    "equipo_ampliado": 39,
+    "con_pagina": 250,
+    "duracion_nueva": 4,
+    "equipo_ampliado": 38,
     "equipo_nuevo": 10,
     "errores": [
-      "https://teatreapolo.com/ca/cartellera/comandante-lara-cia-los-3-tenores-2/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+      "https://www.lluisosteatre.cat/esdeveniments/la-mama-dels-arbres/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+      "https://www.lluisosteatre.cat/esdeveniments/el-lleo-no-em-fa-por-2/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+      "https://www.salabeckett.cat/espectacle/el-forat-blanc/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+      "https://espaitexas.cat/espectacle/no-ho-hauria-de-fer/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
     ],
     "ia_hoy": 0,
-    "leidas_hoy": 1,
+    "leidas_hoy": 5,
     "premios_nuevos": 6
   },
   "fichas_personas": {
@@ -363,43 +362,42 @@
   },
   "fuentes": {
     "open_data_bcn": {
-      "actividades_vigentes": 7612,
+      "actividades_vigentes": 5019,
       "descarga": {
         "agendas": {
           "activitats": {
             "conjunto": "agenda-diaria",
             "fichero_json_completo": "bloqueado (403)",
-            "registros": 4947
+            "registros": 4953
           },
           "cultural": {
             "conjunto": "agenda-cultural",
             "fichero_json_completo": "bloqueado (403)",
-            "registros": 5557
+            "registros": 750
           }
         },
-        "fecha": "2026-12-08T14:34:44+0000"
+        "fecha": "2026-12-09T19:03:53+0000"
       },
       "equipamientos": 3038,
       "guia": {
         "errores": 0,
-        "fichas_en_cache": 3228,
-        "leidas_hoy": 36,
-        "pendientes": 4649
+        "fichas_en_cache": 2382,
+        "leidas_hoy": 168,
+        "pendientes": 2849
       },
       "por_agenda": {
-        "activitats": 2250,
-        "activitats+cultural": 2374,
-        "cultural": 2988
+        "activitats": 4295,
+        "activitats+cultural": 325,
+        "cultural": 399
       }
     },
     "webs_salas": {
-      "aviso": "sin tiempo: el resto, mañana",
-      "con_web": 18,
+      "con_web": 19,
       "descartadas": 3,
       "errores": [
         "https://www.cityhallbarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.cityhallbarcelona.com/event-details/alessa-aprile-eline-secret-room-techno: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.cityhallbarcelona.com/event-details/jow-moor-friends-main-room: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.cityhallbarcelona.com/event-details/nalgotika-city-hall-barcelona-main-room-2026-12-09-23-59-2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.cityhallbarcelona.com/event-details/roberta-secret-room-techno-all-night-long: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "http://www.iccic.edu: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "http://www.laperla29.cat: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://www.laperla29.cat/ca/temporada/c/temporada-2627-27.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
@@ -413,19 +411,22 @@
         "https://www.teatredelraval.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
       ],
       "funciones": 0,
       "leidas_ia": 0,
       "obras": 0,
-      "paginas": 25,
+      "paginas": 28,
       "salas_sin_agenda": 34
     }
   },
   "ia": {
     "clasificar": {
       "activa": true,
-      "candidatas": 2017,
+      "candidatas": 1665,
       "detalles": [
         "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
       ],
@@ -439,8 +440,8 @@
         "repetidas_normal": 0
       },
       "modelo": "claude-sonnet-5-5",
-      "pendientes_antes": 775,
-      "pendientes_despues": 775,
+      "pendientes_antes": 607,
+      "pendientes_despues": 607,
       "tarea": "clasificar",
       "tokens_cache": 0,
       "tokens_cache_escritura": 0,
@@ -448,14 +449,14 @@
       "tokens_salida": 0
     },
     "eventos_cine": {
-      "candidatas": 240,
+      "candidatas": 206,
       "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-      "eventos": 36,
-      "pendientes": 103
+      "eventos": 32,
+      "pendientes": 76
     },
     "revisar_dudosos": {
       "activa": true,
-      "candidatas": 119,
+      "candidatas": 107,
       "disponible": true,
       "enviadas": 0,
       "errores": 0,
@@ -477,15 +478,8 @@
   },
   "ia_fichas": {
     "con_premios": 15,
-    "con_traduccion": 459,
+    "con_traduccion": 425,
     "errores": [
-      "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-      "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-      "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-      "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-      "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-      "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-      "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
@@ -512,16 +506,16 @@
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
       "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
-    "fichas_con_texto": 619,
+    "fichas_con_texto": 547,
     "hechas": 0,
     "modelo": "claude-haiku-5-5",
-    "pendientes": 160
+    "pendientes": 122
   },
-  "inicio": "2026-12-08T14:34:44+0000",
+  "inicio": "2026-12-09T19:03:53+0000",
   "magia": {
     "incluye": 2,
     "principal": 24,
-    "tema": 7
+    "tema": 5
   },
   "noticias": {
     "clasificadas_hoy": 0,
@@ -529,7 +523,7 @@
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
     "eventos": 6,
-    "leidas": 836,
+    "leidas": 832,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -540,28 +534,28 @@
     "medios": 39,
     "por_ambito": {
       "barcelona": 4,
-      "espana": 14,
-      "mundo": 22
+      "espana": 10,
+      "mundo": 21
     },
     "por_canal": {
       "https://barcelonasecreta.com/feed/": 8,
       "https://beteve.cat/cultura/feed/": 15,
-      "https://beteve.cat/tag/festivals/feed/": 7,
+      "https://beteve.cat/tag/festivals/feed/": 6,
       "https://beteve.cat/tag/magia/feed/": 6,
       "https://deadline.com/feed/": 12,
-      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 54,
+      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 55,
       "https://geniimagazine.com/feed/": 15,
       "https://playbill.com/rss/news": 10,
       "https://rss.elconfidencial.com/cultura/": 15,
-      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 40,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 30,
       "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 20,
       "https://variety.com/feed/": 10,
-      "https://www.20minutos.es/rss/cinemania/": 72,
+      "https://www.20minutos.es/rss/cinemania/": 84,
       "https://www.20minutos.es/rss/cultura/": 26,
       "https://www.abc.es/rss/2.0/cultura/": 25,
-      "https://www.abc.es/rss/2.0/cultura/teatros/": 16,
+      "https://www.abc.es/rss/2.0/cultura/teatros/": 14,
       "https://www.americantheatre.org/feed/": 21,
-      "https://www.ara.cat/rss/cultura/": 65,
+      "https://www.ara.cat/rss/cultura/": 66,
       "https://www.elcritic.cat/feed/": 10,
       "https://www.eldiario.es/rss/cultura/teatro": 9,
       "https://www.elespanol.com/rss/cultura/": 0,
@@ -569,16 +563,16 @@
       "https://www.espinof.com/index.xml": 20,
       "https://www.europapress.es/rss/rss.aspx?ch=00126": 10,
       "https://www.fotogramas.es/rss/all.xml/": 50,
-      "https://www.hollywoodreporter.com/feed/": 10,
+      "https://www.hollywoodreporter.com/feed/": 0,
       "https://www.indiewire.com/feed/": 12,
-      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 81,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 85,
       "https://www.lavanguardia.com/rss/cultura.xml": 100,
       "https://www.masescena.es/feed/": 10,
       "https://www.revistagodot.com/feed/": 12,
       "https://www.sensacine.com/rss/noticias.xml": 20,
       "https://www.thecircusdiaries.com/feed/": 3,
       "https://www.theguardian.com/film/rss": 19,
-      "https://www.theguardian.com/stage/rss": 20,
+      "https://www.theguardian.com/stage/rss": 21,
       "https://www.vilaweb.cat/categoria/cultura/arts-esceniques/feed/": 3,
       "https://www.vilaweb.cat/etiqueta/circ/feed/": 0,
       "https://www.vilaweb.cat/etiqueta/magia/feed/": 0,
@@ -586,36 +580,35 @@
     },
     "por_tema": {
       "cine": 1,
-      "circo": 4,
+      "circo": 2,
       "magia": 13,
-      "teatro": 22
+      "teatro": 19
     },
-    "publicadas": 40
+    "publicadas": 35
   },
   "personas": {
-    "buscados_hoy": 2,
-    "descartados_por_papel": 33,
-    "encontrados": 124,
-    "nombres": 1766
+    "buscados_hoy": 0,
+    "descartados_por_papel": 34,
+    "encontrados": 123,
+    "nombres": 1764
   },
   "por_tipo": {
     "cine": 125,
     "circo": 20,
-    "danza": 90,
-    "evento": 496,
+    "danza": 89,
+    "evento": 222,
     "magia": 24,
     "musical": 42,
-    "teatro": 447
+    "teatro": 443
   },
-  "publicadas": 1244,
-  "salas_con_espectaculos": 209,
-  "salas_con_nombre": 205,
+  "publicadas": 965,
+  "salas_con_espectaculos": 197,
+  "salas_con_nombre": 195,
   "verificacion": {
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 21,
-      "sala": 1
+      "repetida": 8
     },
-    "publicadas": 684
+    "publicadas": 589
   }
 }
