@@ -3,86 +3,23 @@
     "anomalias": [],
     "corregidas_por_regla": {},
     "fecha": "2026-12-10",
-    "publicadas": 101
+    "publicadas": 97
   },
   "escena": {
     "anomalias": [
       {
-        "accion": "función quitada",
-        "detalle": "2027-01-23 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400675145",
+        "id": "open_data_bcn:99400702140",
+        "regla": "repetida",
+        "titulo": "Impro i comèdia"
       },
       {
-        "accion": "función quitada",
-        "detalle": "2027-02-06 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-02-12 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-02-20 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-02-26 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-03-06 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-03-13 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-03-20 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-04-02 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-04-09 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-04-17 fuera del periodo 2026-11-28–2027-01-09",
-        "id": "open_data_bcn:99400750190",
-        "regla": "fecha",
-        "titulo": "No me toques el cuento"
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400658401",
+        "id": "open_data_bcn:99400702277",
+        "regla": "repetida",
+        "titulo": "Anem al Teatre"
       },
       {
         "accion": "aviso",
@@ -94,9 +31,23 @@
       {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400753780",
+        "id": "open_data_bcn:99400769734",
+        "regla": "repetida",
+        "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400753780",
         "id": "open_data_bcn:99400769783",
         "regla": "repetida",
         "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400718672",
+        "id": "open_data_bcn:99400770493",
+        "regla": "repetida",
+        "titulo": "Teles i trapezis"
       },
       {
         "accion": "aviso",
@@ -106,46 +57,32 @@
         "titulo": "Teatre"
       },
       {
-        "accion": "función quitada",
-        "detalle": "2027-01-03 fuera del periodo 2026-12-04–2026-12-18",
-        "id": "open_data_bcn:99400783776",
-        "regla": "fecha",
-        "titulo": "Stand Up Comedy"
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400754564",
+        "id": "open_data_bcn:99400774907",
+        "regla": "repetida",
+        "titulo": "Anem al teatre"
       },
       {
-        "accion": "función quitada",
-        "detalle": "2027-01-09 fuera del periodo 2026-12-04–2026-12-18",
-        "id": "open_data_bcn:99400783776",
-        "regla": "fecha",
-        "titulo": "Stand Up Comedy"
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400776438",
+        "id": "open_data_bcn:99400776441",
+        "regla": "repetida",
+        "titulo": "Teatre adults"
       },
       {
-        "accion": "función quitada",
-        "detalle": "2027-01-10 fuera del periodo 2026-12-04–2026-12-18",
-        "id": "open_data_bcn:99400783776",
-        "regla": "fecha",
-        "titulo": "Stand Up Comedy"
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400776438",
+        "id": "open_data_bcn:99400776443",
+        "regla": "repetida",
+        "titulo": "Teatre adults"
       },
       {
-        "accion": "función quitada",
-        "detalle": "2027-02-05 fuera del periodo 2026-12-04–2026-12-18",
-        "id": "open_data_bcn:99400783776",
-        "regla": "fecha",
-        "titulo": "Stand Up Comedy"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-02-14 fuera del periodo 2026-12-04–2026-12-18",
-        "id": "open_data_bcn:99400783776",
-        "regla": "fecha",
-        "titulo": "Stand Up Comedy"
-      },
-      {
-        "accion": "función quitada",
-        "detalle": "2027-03-14 fuera del periodo 2026-12-04–2026-12-18",
-        "id": "open_data_bcn:99400783776",
-        "regla": "fecha",
-        "titulo": "Stand Up Comedy"
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400763006",
+        "id": "open_data_bcn:99400776448",
+        "regla": "repetida",
+        "titulo": "Teatre: Impro!"
       },
       {
         "accion": "aviso",
@@ -163,10 +100,38 @@
       },
       {
         "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400774488",
+        "id": "open_data_bcn:99400790850",
+        "regla": "repetida",
+        "titulo": "Improvisació teatral"
+      },
+      {
+        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400770456",
         "id": "open_data_bcn:99400791172",
         "regla": "repetida",
         "titulo": "Circ menuts/des"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400683059",
+        "id": "open_data_bcn:99400791174",
+        "regla": "repetida",
+        "titulo": "Circ júnior"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400675213",
+        "id": "open_data_bcn:99400791176",
+        "regla": "repetida",
+        "titulo": "Teatre júnior"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400755244",
+        "id": "open_data_bcn:99400791180",
+        "regla": "repetida",
+        "titulo": "Teatre amateur"
       },
       {
         "accion": "aviso",
@@ -177,17 +142,45 @@
       },
       {
         "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400739044",
+        "id": "open_data_bcn:99400792011",
+        "regla": "repetida",
+        "titulo": "Impro teatral"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400748778",
+        "id": "open_data_bcn:99400792482",
+        "regla": "repetida",
+        "titulo": "Teatre"
+      },
+      {
+        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400753780",
         "id": "open_data_bcn:99400792736",
         "regla": "repetida",
         "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400673370",
+        "id": "open_data_bcn:99400793132",
+        "regla": "repetida",
+        "titulo": "Interpretació de monòlegs"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400776438",
+        "id": "open_data_bcn:99400793137",
+        "regla": "repetida",
+        "titulo": "Teatre adults"
       }
     ],
     "corregidas_por_regla": {
-      "fecha": 18,
-      "repetida": 7
+      "fecha": 1,
+      "repetida": 23
     },
     "fecha": "2026-12-10",
-    "publicadas": 582
+    "publicadas": 690
   }
 }

@@ -28,7 +28,7 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 90,
+  "con_actividades": 91,
   "fecha": "2026-12-10",
   "por_tipo": {
     "auditorio": {
@@ -41,11 +41,11 @@
     },
     "teatro": {
       "oficiales": 121,
-      "sin_actividades": 50
+      "sin_actividades": 49
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 71,
+  "sin_actividades": 70,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -862,22 +862,6 @@
       "lon": 2.15883709685629,
       "nombre": "El Teatre Més Petit",
       "numero": "25",
-      "tipo": [
-        "teatro"
-      ]
-    },
-    {
-      "actividades": 0,
-      "barrio": "la Bordeta",
-      "calle": "Rbla Badal",
-      "clave": "via30602-113",
-      "codigo_postal": "08014",
-      "distrito": "Sants-Montjuïc",
-      "id": "99400108472",
-      "lat": 41.37105397510644,
-      "lon": 2.1319459303712893,
-      "nombre": "Escola Cavall Bernat",
-      "numero": "113",
       "tipo": [
         "teatro"
       ]

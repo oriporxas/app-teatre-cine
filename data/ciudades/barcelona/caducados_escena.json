@@ -1319,49 +1319,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400718093": {
-    "barrio": "Sants",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Taller de teatre centrat en el treball de textos i escenes teatrals. A través d'exercicis de veu, cos i tècnica actoral, explorarem la construcció del personatge, les accions físiques i la veritat escènica, aprofundint en les eines bàsiques de l'actor. Professor: Diego (Tot Arts Teatre",
-      "es": "Taller de teatro centrado en el trabajo de textos y escenas teatrales. A través de ejercicios de voz, cuerpo y técnica actoral, exploraremos la construcción del personaje, las acciones físicas y la verdad escénica, profundizando en las herramientas básicas del actor. Profesor: Diego (Tot Arts Teatre"
-    },
-    "direccion": "Carrer de Sants 79",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-i-text-nou_99400718093.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "11:00"
-      ],
-      [
-        "2026-12-01",
-        "12:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400718093",
-    "idioma_textos": "ca",
-    "lat": 41.375272523368885,
-    "lon": 2.1368778656415803,
-    "nombre": "Teatre i text",
-    "precio_max": 88.38,
-    "precio_min": 88.38,
-    "sala": "Centre Cívic Cotxeres de Sants",
-    "sala_id": "barcelona:via312400-79",
-    "subtipo": "formación",
-    "temas": {
-      "ca": [
-        "tècnica actoral"
-      ],
-      "es": [
-        "técnica actoral"
-      ]
-    },
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400720613": {
     "barrio": "el Barri Gòtic",
     "caducado": "2026-11-23",
@@ -5597,60 +5554,6 @@
     },
     "tipo": "teatro",
     "traducido": "es"
-  },
-  "open_data_bcn:99400776441": {
-    "barrio": "Sants",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-12-01",
-    "direccion": "Carrer de Cros 6",
-    "disciplina": "teatro",
-    "fuente": "Open Data BCN · Agenda cultural",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
-    "funciones": [
-      [
-        "2026-12-01",
-        "19:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400776441",
-    "idioma_textos": "ca",
-    "lat": 41.37470597248805,
-    "lon": 2.1379430340161627,
-    "nivel": "intermedio",
-    "nombre": "Teatre adults",
-    "precio_max": 88.38,
-    "precio_min": 88.38,
-    "publico": "adultos",
-    "sala_id": "barcelona:via94401-6",
-    "subtipo": "formación",
-    "tipo": "eventos"
-  },
-  "open_data_bcn:99400776443": {
-    "barrio": "Sants",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-12-01",
-    "direccion": "Carrer de Cros 6",
-    "disciplina": "teatro",
-    "fuente": "Open Data BCN · Agenda cultural",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
-    "funciones": [
-      [
-        "2026-12-01",
-        "18:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400776443",
-    "idioma_textos": "ca",
-    "lat": 41.37470597248805,
-    "lon": 2.1379430340161627,
-    "nivel": "avanzado",
-    "nombre": "Teatre adults",
-    "precio_max": 88.38,
-    "precio_min": 88.38,
-    "publico": "adultos",
-    "sala_id": "barcelona:via94401-6",
-    "subtipo": "formación",
-    "tipo": "eventos"
   },
   "open_data_bcn:99400776977": {
     "artista": "Isabel Rey",
