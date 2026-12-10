@@ -1777,6 +1777,37 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400730261": {
+    "barrio": "el Camp d'en Grassot i Gràcia Nova",
+    "caducado": "2026-12-09",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professor: David Franch",
+      "es": "Profesor: David Franch"
+    },
+    "direccion": "Carrer de Sicília 321",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-joc-teatral_99400730261.html",
+    "funciones": [
+      [
+        "2026-12-09",
+        "19:45"
+      ]
+    ],
+    "id": "open_data_bcn:99400730261",
+    "idioma_textos": "ca",
+    "lat": 41.405576512012246,
+    "lon": 2.167687591797475,
+    "nombre": "Joc teatral",
+    "precio_max": 85.85,
+    "precio_min": 85.85,
+    "sala": "Centre Cívic La Sedeta",
+    "sala_id": "barcelona:via325005-321",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400731205": {
     "barrio": "la Barceloneta",
     "caducado": "2026-11-26",
@@ -2412,6 +2443,45 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400741454": {
+    "barrio": "Baró de Viver",
+    "caducado": "2026-12-09",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "El Servei de Rehabilitació Comunitària de Sant Andreu (Fundació Vidal i Barraquer) celebra la cinquena edició del concurs de curtmetratges REC I ACCIÓ, que promou la reflexió sobre la salut mental a través del videoart. El Centre Cívic de Baró de Viver acollirà la gala de lliurament de premis, amb la presentació dels curtmetratges guanyadors. Organitza SRC del Servei de Salut Mental de Sant Andreu",
+      "es": "El Servicio de Rehabilitación Comunitaria de Sant Andreu (Fundació Vidal i Barraquer) celebra la quinta edición del concurso de cortometrajes REC I ACCIÓ, que promueve la reflexión sobre la salud mental a través del videoarte. El Centro Cívico de Baró de Viver acogerá la gala de entrega de premios, con la presentación de los cortometrajes ganadores. Organiza SRC del Servicio de Salud Mental de Sant Andreu"
+    },
+    "direccion": "Carrer de Quito 8",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/entrega-de-premis-rec-i-accio_99400741454.html",
+    "funciones": [
+      [
+        "2026-12-09",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400741454",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.760x428.feccd8a7.jpg",
+    "lat": 41.4462918208594,
+    "lon": 2.200290194498161,
+    "nombre": "Rec i acció",
+    "sala": "Centre Cívic Baró de Viver",
+    "sala_id": "barcelona:via273003-8",
+    "subtipo": "premios",
+    "temas": {
+      "ca": [
+        "salut mental"
+      ],
+      "es": [
+        "salud mental"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400741467": {
     "barrio": "les Roquetes",
     "caducado": "2026-11-26",
@@ -2727,6 +2797,47 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400747753": {
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-09",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tallerista: Adrià Borillo El taller de teatre és un espai d'investigació artística on tenim l'oportunitat de sorprendre'ns i divertir-nos mentre adquirim les eines essencials de la interpretació. Al llarg del curs desenvoluparem la tècnica vocal, l'expressió corporal i diferents tècniques d'improvisació, interpretació i creació de personatges. El taller culminarà amb la creació d'un projecte escènic que es presentarà en una representació final.",
+      "es": "Tallerista: Adrià Borillo. El taller de teatro es un espacio de investigación artística donde tenemos la oportunidad de sorprendernos y divertirnos mientras adquirimos las herramientas esenciales de la interpretación. A lo largo del curso desarrollaremos la técnica vocal, la expresión corporal y diferentes técnicas de improvisación, interpretación y creación de personajes. El taller culminará con la creación de un proyecto escénico que se presentará en una representación final."
+    },
+    "direccion": "Plaça del Sortidor 12",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-i-creacio-escenica_99400747753.html",
+    "funciones": [
+      [
+        "2026-12-09",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400747753",
+    "idioma_textos": "ca",
+    "lat": 41.372098413253546,
+    "lon": 2.162548299594534,
+    "nombre": "Teatre i creació escènica",
+    "precio_max": 88.9,
+    "precio_min": 88.9,
+    "sala": "Centre Cívic El Sortidor",
+    "sala_id": "barcelona:via43309-12",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "teatre",
+        "interpretació"
+      ],
+      "es": [
+        "teatro",
+        "interpretación"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400747789": {
@@ -6726,6 +6837,73 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400784279": {
+    "artista": "Lluís Homar",
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-09",
+    "compra": "https://www.teatrelliure.com/ca/entrades",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "L'actor, director i fundador del Teatre Lliure Lluís Homar posarà el focus en com la paraula, element essencial del Lliure des de l'inici, ha configurat al llarg de 50 anys un home de teatre i el seu particular viatge cap al ser, individual i col·lectiu. Una trobada intergeneracional amb la música de Clara Aguilar i la dansa d'Unax Homar. CANÇONS Sílvia Pérez Cruz",
+      "es": "El actor, director y fundador del Teatre Lliure Lluís Homar pondrá el foco en cómo la palabra, elemento esencial del Lliure desde sus inicios, ha configurado a lo largo de 50 años un hombre de teatro y su particular viaje hacia el ser, individual y colectivo. Un encuentro intergeneracional con la música de Clara Aguilar y la danza de Unax Homar. CANCIONES Sílvia Pérez Cruz"
+    },
+    "direccion": "Pg Santa Madrona 40",
+    "equipo": [
+      [
+        "autoria",
+        "Lluís Homar"
+      ],
+      [
+        "intèrprets",
+        "Lluís Homar, Unax Homar i Matilda Bonet"
+      ],
+      [
+        "assessorament dramatúrgic",
+        "Xavier Albertí"
+      ],
+      [
+        "vestuari",
+        "Nídia Tusal"
+      ],
+      [
+        "espai sonor",
+        "Clara Aguila"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-un-home-de-teatre-de-lluis-homar_99400784279.html",
+    "funciones": [
+      [
+        "2026-12-09",
+        "19:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400784279",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/36a1ade6a06e01063746355a30598522_1198349.760x428.242e6859.jpg",
+    "lat": 41.370538264069474,
+    "lon": 2.157271883570921,
+    "nombre": "Un home de teatre",
+    "pagina_obra": "https://www.teatrelliure.com/ca/entrades",
+    "precio_max": 24.0,
+    "precio_min": 14.0,
+    "sala": "Teatre Lliure",
+    "sala_id": "barcelona:via316809-40",
+    "sala_interior": "Sala Fabià Puigserver",
+    "temas": {
+      "ca": [
+        "la paraula al teatre",
+        "identitat individual i col·lectiva"
+      ],
+      "es": [
+        "la palabra en el teatro",
+        "identidad individual y colectiva"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400784980": {
     "artista": "Miki Esparbé",
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
@@ -9169,6 +9347,33 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400787041": {
+    "barrio": "la Font d'en Fargues",
+    "caducado": "2026-12-09",
+    "comprobado": "2026-12-09",
+    "direccion": "Carrer de Pedrell 67",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda d'actes i activitats",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
+    "funciones": [
+      [
+        "2026-12-09",
+        "17:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400787041",
+    "idioma_textos": "ca",
+    "lat": 41.42430368720732,
+    "lon": 2.165216440288791,
+    "nombre": "Teatre infantil",
+    "precio_max": 78.0,
+    "precio_min": 78.0,
+    "publico": "infantil",
+    "sala": "Casal de Barri Comunitari Font d'en Fargues",
+    "sala_id": "barcelona:via248800-67",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400787044": {
     "barrio": "el Raval",
     "caducado": "2026-11-29",
@@ -10989,6 +11194,64 @@
       ]
     },
     "tipo": "magia",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400789395": {
+    "artista": "Henrik Ibsen",
+    "barrio": "la Sagrada Família",
+    "caducado": "2026-12-09",
+    "compra": "https://teatregaudibarcelona.koobin.com/ca/ghosts",
+    "compra_sala": "https://teatregaudibarcelona.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Avui és un bon dia per a la Helene Alving. El seu fill, un pintor, ha tornat a casa després de dues dècades a l'estranger. Està a punt d'obrir un orfenat en nom del seu difunt marit: un monument i un final. Creu que finalment s'ha alliberat del passat. S'equivoca. \"Ghost\" és Henrik Ibsen en el seu estat més pur: una llar construïda sobre el silenci, i allò que se li demana a aquest silenci que contingui —ansietat, jerarquia, injustícia—, tot conduït sota el nom del deure. El passat no es manté enterrat. Torna parlant en temps present. Recomanat a partir de 13 anys.",
+      "es": "Hoy es un buen día para Helene Alving. Su hijo, un pintor, ha vuelto a casa tras dos décadas en el extranjero. Está a punto de abrir un orfanato en nombre de su difunto marido: un monumento y un final. Cree que por fin se ha liberado del pasado. Se equivoca. \"Ghosts\" es Henrik Ibsen en su estado más puro: un hogar construido sobre el silencio, y aquello que se le pide a ese silencio que contenga —ansiedad, jerarquía, injusticia—, todo conducido bajo el nombre del deber. El pasado no se mantiene enterrado. Vuelve hablando en tiempo presente. Recomendado a partir de 13 años."
+    },
+    "direccion": "C Sant Antoni Maria Claret 120",
+    "duracion": 145,
+    "edad_min": 13,
+    "equipo": [
+      [
+        "autoria",
+        "Henrik Ibsen"
+      ]
+    ],
+    "ficha_fuente": "https://teatregaudibarcelona.com/calendari/ghosts/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-ghosts-de-henrik-ibsen_99400789395.html",
+    "funciones": [
+      [
+        "2026-12-09",
+        "20:00"
+      ]
+    ],
+    "generos": [
+      "drama"
+    ],
+    "id": "open_data_bcn:99400789395",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/ghosts.760x428.3b5d255a.jpg",
+    "lat": 41.40746054572432,
+    "lon": 2.169520254468011,
+    "nombre": "Ghosts",
+    "pagina_obra": "https://teatregaudibarcelona.com/calendari/ghosts/",
+    "precio_max": 24.0,
+    "precio_min": 24.0,
+    "publico": "juvenil y adultos",
+    "sala": "Teatre Gaudí de Barcelona",
+    "sala_id": "barcelona:via297001-120",
+    "temas": {
+      "ca": [
+        "passat familiar",
+        "deure"
+      ],
+      "es": [
+        "pasado familiar",
+        "deber"
+      ]
+    },
+    "tipo": "teatro",
     "traducido": "es"
   },
   "open_data_bcn:99400789402": {

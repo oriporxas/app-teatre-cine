@@ -206,6 +206,13 @@
     "id": "p-t-road-movies-el-hidalgo-de-los-mares-raoul-walsh-1951",
     "titulo": "Road movies. El hidalgo de los mares (Raoul Walsh, 1951)"
   },
+  "p-t-road-movies-la-princesa-prometida-rob-reiner-1987": {
+    "agenda": "open_data_bcn:99400792081",
+    "caducado": "2026-12-09",
+    "gratis": true,
+    "id": "p-t-road-movies-la-princesa-prometida-rob-reiner-1987",
+    "titulo": "Road movies. La princesa prometida (Rob Reiner, 1987)"
+  },
   "p-t-salta": {
     "agenda": "open_data_bcn:99400789372",
     "caducado": "2026-12-06",
@@ -2373,6 +2380,131 @@
     "tmdb": 1240889,
     "trailer": "UsIpCaOBCIQ"
   },
+  "tmdb-1280400": {
+    "agenda": "open_data_bcn:99400788851",
+    "anio": 2024,
+    "caducado": "2026-12-09",
+    "cartel": "https://image.tmdb.org/t/p/w500/csifAGt9yVtA8pbVj1lceNn2ZKI.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tYn2nOGuWMq1QqsrKZO1mFDL2fK.jpg",
+        "id": 1157587,
+        "nombre": "David Baute",
+        "premios": [],
+        "wikidata": "Q135001235"
+      }
+    ],
+    "duracion": 83,
+    "estreno": "2024-12-05",
+    "fondo": "https://image.tmdb.org/t/p/w1280/xMK07gd5QTamApBpfAJqN5rWEcp.jpg",
+    "generos": [
+      "Animación",
+      "Documental"
+    ],
+    "gratis": true,
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mLXN2CKGxRc2yMdeKBaF6qQ0Q7r.jpg",
+        "id": 4640765,
+        "nombre": "Yaiza Berrocal"
+      }
+    ],
+    "id": "tmdb-1280400",
+    "idioma_original": "es",
+    "imdb": "tt28061840",
+    "lema": "Una teoría para algunos. Una realidad para millones",
+    "musica": [
+      {
+        "id": 1500276,
+        "nombre": "Diego Navarro"
+      }
+    ],
+    "paises": [
+      "PA",
+      "ES"
+    ],
+    "premios": [
+      {
+        "anio": 2025,
+        "premio": "Premio Gaudí a la mejor película de animación",
+        "tipo": "ganado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xdZFWQmttxlpG2aKCYdM7PanDZ2.jpg",
+        "id": 1443612,
+        "nombre": "Laura Gómez",
+        "papel": "Valeria (voice)",
+        "premios": [],
+        "wikidata": "Q24951694"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/yDg336M3ETLWpZjgZ0OaeK8zO0s.jpg",
+        "id": 1072088,
+        "nombre": "Bella Agossou",
+        "papel": "Tanit (voice)",
+        "premios": [],
+        "wikidata": "Q75015745"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zS6sF8fwulKUz29ILxPoiSF34tF.jpg",
+        "id": 1679552,
+        "nombre": "Miranda Gas",
+        "papel": "Shaila (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/aTXwoHJdrp3ZGwjHB3duzaG0w3T.jpg",
+        "id": 4328571,
+        "nombre": "David Comrie",
+        "papel": "César (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/77RH14fRCa8Rg7D5Icbp22kiAl.jpg",
+        "id": 1993065,
+        "nombre": "Jaume Villanueva",
+        "papel": "Emuron/Agente Calcuta/Proxeneta/Hombre Turkana (voice) (as Jaime Villanueva)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/oQMNxiNXTrjzWcuEhMeSlQFRawk.jpg",
+        "id": 4776463,
+        "nombre": "Maria Jesús Lleonart",
+        "papel": "Kaira (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/bqexL0mwynTRqZkxvJR1KrYZTHq.jpg",
+        "id": 1146027,
+        "nombre": "Bernat Quintana",
+        "papel": "Aalik/Hombre Turkana (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/5EOZvbsUofBu3rJqV5mhLvUlspi.jpg",
+        "id": 1013013,
+        "nombre": "Mercè Montalà",
+        "papel": "Priyanka/Enfermera 1 (voice)"
+      },
+      {
+        "id": 4776464,
+        "nombre": "Miranda Guerrero Vargas",
+        "papel": "Dayana (voice)"
+      },
+      {
+        "id": 4776465,
+        "nombre": "Nicolás Infante Franco",
+        "papel": "Hennrick (voice)"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Segueix la vida de tres dones que a causa del canvi climàtic han d'abandonar els seus punts d'origen, el Carib, Kènia i l'Índia, i afrontar un panorama desolador de precarietat laboral i agressions als països on emigren.",
+      "en": "Tanit, Valeria and Shaila are three women from very different parts of the world who face the same problem: climate change. They will lose everything because of global warming effects and they will be forced to emigrate to survive.",
+      "es": "El viaje de tres mujeres que huyen de un terreno inhabitable hacia nuevas vidas que distan mucho de ser acogedoras."
+    },
+    "titulo": "Mariposas negras",
+    "titulo_ca": "Papallones negres",
+    "titulo_original": "Mariposas negras",
+    "tmdb": 1280400,
+    "trailer": "FpMYYjljEnk"
+  },
   "tmdb-1281331": {
     "anio": 2026,
     "caducado": "2026-11-25",
@@ -3483,6 +3615,122 @@
     "tmdb": 1320471,
     "trailer": "SlmD8vaSzZc"
   },
+  "tmdb-1321656": {
+    "agenda": "open_data_bcn:99400770506",
+    "anio": 2025,
+    "caducado": "2026-12-09",
+    "cartel": "https://image.tmdb.org/t/p/w500/fOqlr3OXH5H4eFtfkf1ykWTLgCA.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/pneY595BwPbgskHxfeX1bbja51a.jpg",
+        "id": 2133155,
+        "nombre": "Agustina Macri",
+        "premios": [],
+        "wikidata": "Q116055498"
+      }
+    ],
+    "duracion": 90,
+    "estreno": "2025-06-12",
+    "fondo": "https://image.tmdb.org/t/p/w1280/sW1GJaDtMrbT2phMNgIk4Zwje7b.jpg",
+    "generos": [
+      "Drama"
+    ],
+    "gratis": true,
+    "guion": [
+      {
+        "id": 1970518,
+        "nombre": "Erika Halvorsen"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/aH7NtZ0A5ybZ8eSxUXtFRhvrkdN.jpg",
+        "id": 1976655,
+        "nombre": "Mara Pescio"
+      }
+    ],
+    "id": "tmdb-1321656",
+    "idioma_original": "es",
+    "imdb": "tt32832410",
+    "lema": "Inspirada en la historia real de Carlita Rodríguez",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6drys8BpV1BVzKUz0VGfMjeoozT.jpg",
+        "id": 1990790,
+        "nombre": "Maite Arroitajauregi"
+      }
+    ],
+    "paises": [
+      "AR",
+      "ES"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/Yxf9KXHd2rGcsOGMpj26xxu5fn.jpg",
+        "id": 1966008,
+        "nombre": "Lux Pascal",
+        "papel": "Carlita Rodríguez",
+        "premios": [],
+        "wikidata": "Q33123460"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/diatIIBLLjMP7HWRdGwIhe6QuHt.jpg",
+        "id": 2022317,
+        "nombre": "Laura Grandinetti",
+        "papel": "Violeta"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/cMvSOQCMi3vLVremtFfrF4RAhjm.jpg",
+        "id": 2385817,
+        "nombre": "Romina Escobar",
+        "papel": "Lohana"
+      },
+      {
+        "id": 1568360,
+        "nombre": "Simone Mercado",
+        "papel": "Diana"
+      },
+      {
+        "id": 5299960,
+        "nombre": "Federico Marzullo",
+        "papel": "Cóndor"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dC0rZ1ZETZcpRBT1suyU8z8auDn.jpg",
+        "id": 3998193,
+        "nombre": "Agostina Innella",
+        "papel": "Tami"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dZd0Z3mUgXrE0y21KknLp40Ivuk.jpg",
+        "id": 224870,
+        "nombre": "Paco León",
+        "papel": "Antonio, ingeniero"
+      },
+      {
+        "id": 5229369,
+        "nombre": "Delphina Bianco",
+        "papel": "Marcela"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/oZXcL3q3aqWucJygtu6LfUM9GFx.jpg",
+        "id": 1566871,
+        "nombre": "Gabriela Pastor",
+        "papel": "Sonia"
+      },
+      {
+        "id": 3945190,
+        "nombre": "Lautaro Zera",
+        "papel": "Cristian"
+      }
+    ],
+    "sinopsis": {
+      "en": "A young trans girl growing up in a small Patagonian mining town secures her dream job as a coal miner as soon as she turns 18, challenging an old superstition rooted in a folk tale that for 80 years forbid all women from entering the mine's underground galleries, fearing that their mere presence could trigger a collapse.",
+      "es": "Carlita logró ser la primera mujer minera en un pueblo donde las mujeres tenían prohibida la entrada a la fuente principal de ingresos de la región: la mina de carbón. Una superstición consideraba que las mujeres eran amenaza de derrumbe y el trabajo minero se les reservaba a los hombres. Carlita, como mujer trans, logró ingresar en la mina rompiendo el sistema desde dentro y prendiendo la chispa de una revolución."
+    },
+    "titulo": "Miss Carbón",
+    "titulo_original": "Miss Carbón",
+    "tmdb": 1321656,
+    "trailer": "yb6RMRrXnJ8"
+  },
   "tmdb-1327447": {
     "agenda": "open_data_bcn:99400742472",
     "anio": 2026,
@@ -4204,6 +4452,77 @@
     "titulo_original": "Llueve sobre Babel",
     "tmdb": 1388977,
     "trailer": "mLSZjalFco0"
+  },
+  "tmdb-1390154": {
+    "agenda": "open_data_bcn:99400741659",
+    "anio": 2025,
+    "caducado": "2026-12-09",
+    "cartel": "https://image.tmdb.org/t/p/w500/dG0Ts4NTE7QQoaabfuz1xzubLcf.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/oK4ufGSoJzlvTJ9rnz6zOIkxqUp.jpg",
+        "id": 2876635,
+        "nombre": "Ingride Santos Piñol"
+      }
+    ],
+    "duracion": 85,
+    "edad": "12",
+    "estreno": "2025-11-28",
+    "fondo": "https://image.tmdb.org/t/p/w1280/sfozbnbUPvZHLLblRXdzGrRdPKS.jpg",
+    "generos": [
+      "Drama",
+      "Música"
+    ],
+    "gratis": true,
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/oK4ufGSoJzlvTJ9rnz6zOIkxqUp.jpg",
+        "id": 2876635,
+        "nombre": "Ingride Santos Piñol"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3tgQlfFFf4NkQP4GpPphrZjSrZK.jpg",
+        "id": 1436742,
+        "nombre": "Lluís Segura"
+      }
+    ],
+    "id": "tmdb-1390154",
+    "idioma_original": "es",
+    "imdb": "tt34678593",
+    "paises": [
+      "ES"
+    ],
+    "reparto": [
+      {
+        "id": 5068639,
+        "nombre": "Latifa Drame",
+        "papel": "Lati"
+      },
+      {
+        "id": 5068640,
+        "nombre": "Judith Álvarez",
+        "papel": "Judy"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/pJO25OPMh8Yx1OKD5OoT3LeCpvy.jpg",
+        "id": 2690922,
+        "nombre": "Asaari Bibang"
+      },
+      {
+        "id": 5273310,
+        "nombre": "Lobo Estepario"
+      }
+    ],
+    "sinopsis": {
+      "ca": "La Lati va trobar refugi en el rap després de la mort del seu pare i, dos anys més tard, somia triomfar en el món de les batalles de freestyle. Tanmateix, la seva mare, una dona rigorosa, no tolera aquesta vocació perquè la considera perillosa i vulgar. La Lati entrenarà d’amagat amb la Judy, una antiga promesa del freestyle que l’ajudarà a enfrontar-se als seus propis límits, descobrint que la veritable batalla no es lliura només a l’escenari, sinó també al seu interior.",
+      "en": "Lati, a young rapper of African descent, must confront her mother to succeed in the world of freestyle.",
+      "es": "Lati encontró refugio en el rap tras la muerte de su padre y, dos años después, sueña con triunfar en el mundo de las batallas de freestyle. Sin embargo, su madre, una mujer rigurosa, no tolera esa vocación al considerarla peligrosa y vulgar. Lati entrenará a escondidas con Judy, una antigua promesa del freestyle que la ayudará a enfrentarse a sus propios límites, descubriendo que la verdadera batalla no se libra solo en el escenario, sino también en su interior."
+    },
+    "titulo": "Ruido",
+    "titulo_ca": "Soroll",
+    "titulo_original": "Ruido",
+    "tmdb": 1390154,
+    "trailer": "S17HKz9cPg8"
   },
   "tmdb-1423191": {
     "anio": 2026,
@@ -9741,6 +10060,726 @@
     "titulo_original": "L'Olívia i el terratrèmol invisible",
     "tmdb": 676679,
     "trailer": "KLQTF6aHq2M"
+  },
+  "tmdb-693134": {
+    "anio": 2024,
+    "caducado": "2026-12-09",
+    "cartel": "https://image.tmdb.org/t/p/w500/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg",
+        "id": 137427,
+        "nombre": "Denis Villeneuve",
+        "premios": [
+          {
+            "anio": 2017,
+            "premio": "Oficial de la Orden de Canadá",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Company de l'Ordre des arts et des lettres du Québec",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premi d'Arts Escèniques del Governador General",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premi Genie al millor guió",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Premios Hugo",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premi Genie al millor guió",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Academy of Canadian Cinema and Television Award for Best Achievement in Direction",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2010,
+            "premio": "Academy of Canadian Cinema and Television Award for Best Achievement in Direction",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Academy of Canadian Cinema and Television Award for Best Achievement in Direction",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Caballero de la Orden de las Artes y las Letras",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Doctor honoris causa per la Universitat del Quebec a Montreal",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Caballero de la Orden Nacional de Quebec",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio Ray Bradbury",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Óscar a la mejor película",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Óscar al mejor guion adaptado",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Óscar a la mejor película",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q548823"
+      }
+    ],
+    "duracion": 167,
+    "edad": "12",
+    "estreno": "2024-02-27",
+    "fondo": "https://image.tmdb.org/t/p/w1280/l6b9YZEokZl1nt7q0pprrur6btG.jpg",
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg",
+        "id": 137427,
+        "nombre": "Denis Villeneuve"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1uE09gzcwXMjCfXZfXXwNDIHaXG.jpg",
+        "id": 12506,
+        "nombre": "Frank Herbert"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/n5JF0cYCWe8AUqb4Sto042rnG4e.jpg",
+        "id": 564940,
+        "nombre": "Jon Spaihts"
+      }
+    ],
+    "id": "tmdb-693134",
+    "idioma_original": "en",
+    "imdb": "tt15239678",
+    "lema": "Larga vida a los guerreros.",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tpQnDeHY15szIXvpnhlprufz4d.jpg",
+        "id": 947,
+        "nombre": "Hans Zimmer"
+      }
+    ],
+    "nota": 8.1,
+    "paises": [
+      "US"
+    ],
+    "premios": [
+      {
+        "anio": 2025,
+        "premio": "Premio Hugo a la mejor presentación dramática, formato largo",
+        "tipo": "ganado"
+      },
+      {
+        "anio": null,
+        "premio": "Premio Ray Bradbury",
+        "tipo": "ganado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg",
+        "id": 1190668,
+        "nombre": "Timothée Chalamet",
+        "papel": "Paul Atreides",
+        "premios": [
+          {
+            "anio": 2018,
+            "premio": "Gold Derby Awards",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Premios Gotham",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Premis de Cinema de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premis de Cinema de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio Independent Spirit al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "National Board of Review Award a la millor interpretació revelació",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Lucille Lortel Award for Outstanding Lead Actor in a Play",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Premio del Sindicato de Actores al mejor actor protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Premio de la Crítica Cinematográfica al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Globo de Oro al mejor actor - Comedia o musical",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "BAFTA al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Globo de Oro al mejor actor - Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio del Sindicato de Actores al mejor actor protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": null,
+            "premio": "Óscar a la mejor película",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q19877770"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg",
+        "id": 505710,
+        "nombre": "Zendaya",
+        "papel": "Chani",
+        "premios": [
+          {
+            "anio": 2020,
+            "premio": "Emmy a la mejor actriz - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Black Reel Award a la millor actriu d'una sèrie dramàtica",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Kids' Choice Awards a la actriz de televisión favorita",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Kids' Choice Awards a la actriz de televisión favorita",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Kids' Choice Awards a la actriz de televisión favorita",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Premi Satellite a la millor actriu de sèrie de televisió dramàtica",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premio Saturn a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Emmy a la mejor actriz - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Time 100",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2021,
+            "premio": "Premio Cristal",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q189489"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lJloTOheuQSirSLXNA3JHsrMNfH.jpg",
+        "id": 933238,
+        "nombre": "Rebecca Ferguson",
+        "papel": "Jessica",
+        "premios": [],
+        "wikidata": "Q4947838"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg",
+        "id": 3810,
+        "nombre": "Javier Bardem",
+        "papel": "Stilgar",
+        "premios": [
+          {
+            "anio": 2008,
+            "premio": "Oscar al mejor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Premio del Sindicato de Actores al mejor reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Globo de Oro al mejor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Premio Goya a la mejor interpretación masculina de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1996,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Premio del Sindicato de Actores al mejor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Satellite al mejor actor de reparto - drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2000,
+            "premio": "National Board of Review al Mejor Actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Premio de la Crítica Cinematográfica al mejor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2010,
+            "premio": "Premio del Festival de Cannes al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2000,
+            "premio": "National Society of Film Critics Award al millor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2008,
+            "premio": "BAFTA al mejor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premio Independent Spirit al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Premios Ondas",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1997,
+            "premio": "Premio Jameson del público al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Premio del Cine Europeo al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Premio Feroz al mejor actor protagonista de una película",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Premio Sant Jordi al mejor actor en película española",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2021,
+            "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2021,
+            "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor actor protagonista del año",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Premi Forqué a la millor interpretació masculina",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Copa Volpi al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Oscar al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "Teen Choice Award al mejor villano",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Satellite al mejor actor de reparto - drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Satellite al mejor actor - Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Globo de Oro al mejor actor - Comedia o musical",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2010,
+            "premio": "Satellite al mejor actor - Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2000,
+            "premio": "National Society of Film Critics Award al millor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premio Independent Spirit al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2011,
+            "premio": "BAFTA al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2009,
+            "premio": "Premio Independent Spirit al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Globo de Oro al mejor actor - Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Premio de la Crítica Cinematográfica al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Globo de Oro al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "MTV Movie Awards al mejor villano",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "MTV Movie Award for Best Jaw Dropping Moment",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Premio del Sindicato de Actores al mejor reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Premio Goya a la mejor interpretación masculina de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "MTV Movie Awards al mejor villano",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Premio del Sindicato de Actores al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1998,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2007,
+            "premio": "National Society of Film Critics Award al millor actor de repartiment",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1993,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Satellite al mejor actor de reparto - drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1996,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "BAFTA al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2000,
+            "premio": "Globo de Oro al mejor actor - Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Premio de la Crítica Cinematográfica al mejor reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "BAFTA al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio de la Crítica Cinematográfica al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "Premio del Sindicato de Actores al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Premio de la Crítica Cinematográfica al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1998,
+            "premio": "Premio del Cine Europeo al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2002,
+            "premio": "Premio del Cine Europeo al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Premio Jameson del público al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Premio del Cine Europeo al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q134895"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
+        "id": 16851,
+        "nombre": "Josh Brolin",
+        "papel": "Gurney Halleck"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg",
+        "id": 86654,
+        "nombre": "Austin Butler",
+        "papel": "Feyd-Rautha"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
+        "id": 1373737,
+        "nombre": "Florence Pugh",
+        "papel": "Princess Irulan"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg",
+        "id": 543530,
+        "nombre": "Dave Bautista",
+        "papel": "Beast Rabban"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ApgDL7nudR9T2GpjCG4vESgymO2.jpg",
+        "id": 4690,
+        "nombre": "Christopher Walken",
+        "papel": "Emperor"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/4q6xqqWLLleQrFjeqeYYV8B0fwE.jpg",
+        "id": 121529,
+        "nombre": "Léa Seydoux",
+        "papel": "Lady Margot Fenring"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Segueix el viatge mític de Paul Atreides mentre s'uneix a Chani i els Fremen en una guerra de venjança contra els conspiradors que van destruir la família. En enfrontar-se a una elecció entre l'amor de la seva vida i el destí de l'univers conegut, Paul s'esforça per evitar un futur terrible que només pot preveure ell.",
+      "en": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "es": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever."
+    },
+    "titulo": "Dune: Parte dos",
+    "titulo_ca": "Dune: Part dos",
+    "titulo_original": "Dune: Part Two",
+    "tmdb": 693134,
+    "trailer": "nWzes49-2DA"
   },
   "tmdb-702": {
     "anio": 1951,

@@ -2,18 +2,11 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-09",
-    "publicadas": 105
+    "fecha": "2026-12-10",
+    "publicadas": 101
   },
   "escena": {
     "anomalias": [
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400696571",
-        "id": "open_data_bcn:99400730261",
-        "regla": "repetida",
-        "titulo": "Joc teatral"
-      },
       {
         "accion": "función quitada",
         "detalle": "2027-01-23 fuera del periodo 2026-11-28–2027-01-09",
@@ -192,9 +185,9 @@
     ],
     "corregidas_por_regla": {
       "fecha": 18,
-      "repetida": 8
+      "repetida": 7
     },
-    "fecha": "2026-12-09",
-    "publicadas": 589
+    "fecha": "2026-12-10",
+    "publicadas": 582
   }
 }
