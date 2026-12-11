@@ -1,18 +1,12 @@
 {
   "cines_con_horarios": [
-    "Cinemes Verdi",
-    "Mooby Arenas",
-    "Mooby Aribau",
-    "Mooby Balmes",
-    "Mooby Bosque",
-    "Mooby Glòries",
-    "Mooby Gran Sarrià",
     "Renoir Floridablanca"
   ],
   "cines_sin_horarios": {
     "Ateneu Barcelonès": "sin web",
     "Cinema Dididado": "sin horarios legibles en su web",
-    "Cinemes Girona": "elqueque",
+    "Cinemes Girona": "sin horarios legibles en su web",
+    "Cinemes Verdi": "sin horarios legibles en su web",
     "Cinesa Diagonal": "su web no permite programas (robots.txt)",
     "Cinesa Diagonal Mar": "su web no permite programas (robots.txt)",
     "Cinesa SOM Multiespai": "su web no permite programas (robots.txt)",
@@ -22,13 +16,19 @@
     "Filmoteca de Catalunya": "sin horarios legibles en su web",
     "Fàbrica de Creació Ateneu Popular 9 Barris": "sin horarios legibles en su web",
     "Institut Français de Barcelone": "sin horarios legibles en su web",
-    "Institut Italià de Cultura de Barcelona": "sin horarios legibles en su web",
+    "Institut Italià de Cultura de Barcelona": "su web no permite programas (robots.txt)",
+    "Mooby Arenas": "sin horarios legibles en su web",
+    "Mooby Aribau": "sin horarios legibles en su web",
+    "Mooby Balmes": "sin horarios legibles en su web",
+    "Mooby Bosque": "sin horarios legibles en su web",
+    "Mooby Glòries": "sin horarios legibles en su web",
+    "Mooby Gran Sarrià": "sin horarios legibles en su web",
     "Recursos d'Animació Intercultural RAI": "sin horarios legibles en su web",
-    "Verdi Park": "elqueque",
-    "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
+    "Verdi Park": "sin horarios legibles en su web",
+    "Yelmo La Maquinista": "sin horarios legibles en su web",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 91,
+  "con_actividades": 93,
   "fecha": "2026-12-11",
   "por_tipo": {
     "auditorio": {
@@ -41,11 +41,11 @@
     },
     "teatro": {
       "oficiales": 121,
-      "sin_actividades": 49
+      "sin_actividades": 47
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 70,
+  "sin_actividades": 68,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -628,22 +628,6 @@
     },
     {
       "actividades": 0,
-      "barrio": "el Clot",
-      "calle": "C València",
-      "clave": "via350308-680",
-      "codigo_postal": "08027",
-      "distrito": "Sant Martí",
-      "id": "92086013951",
-      "lat": 41.41312587670282,
-      "lon": 2.1907051871870453,
-      "nombre": "Centre Educatiu Jesuïtes del Clot",
-      "numero": "680",
-      "tipo": [
-        "teatro"
-      ]
-    },
-    {
-      "actividades": 0,
       "barrio": "Sant Andreu",
       "calle": "C Sant Sebastià",
       "clave": "via310904-55",
@@ -942,22 +926,6 @@
       "lon": 2.1571399134598694,
       "nombre": "Espai Escènic Ruqueria Querubí",
       "numero": "11",
-      "tipo": [
-        "teatro"
-      ]
-    },
-    {
-      "actividades": 0,
-      "barrio": "Horta",
-      "calle": "C Alt de Mariner",
-      "clave": "via12000-15",
-      "codigo_postal": "08032",
-      "distrito": "Horta-Guinardó",
-      "id": "92086005606",
-      "lat": 41.43100927363023,
-      "lon": 2.159483634861552,
-      "nombre": "Foment Hortenc",
-      "numero": "15",
       "tipo": [
         "teatro"
       ]

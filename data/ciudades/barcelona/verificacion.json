@@ -3,7 +3,7 @@
     "anomalias": [],
     "corregidas_por_regla": {},
     "fecha": "2026-12-11",
-    "publicadas": 91
+    "publicadas": 44
   },
   "escena": {
     "anomalias": [
@@ -139,13 +139,27 @@
         "id": "open_data_bcn:99400793137",
         "regla": "repetida",
         "titulo": "Teatre adults"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400777004",
+        "id": "open_data_bcn:99400793173",
+        "regla": "repetida",
+        "titulo": "Circ per a infants (per 4 i 5 anys)"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400673396",
+        "id": "open_data_bcn:99400793179",
+        "regla": "repetida",
+        "titulo": "Màgia"
       }
     ],
     "corregidas_por_regla": {
       "fecha": 1,
-      "repetida": 18
+      "repetida": 20
     },
     "fecha": "2026-12-11",
-    "publicadas": 679
+    "publicadas": 713
   }
 }
