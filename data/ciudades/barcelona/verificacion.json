@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-10",
-    "publicadas": 97
+    "fecha": "2026-12-11",
+    "publicadas": 91
   },
   "escena": {
     "anomalias": [
@@ -51,13 +51,6 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400739401",
-        "id": "open_data_bcn:99400773935",
-        "regla": "repetida",
-        "titulo": "Teatre"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400754564",
         "id": "open_data_bcn:99400774907",
         "regla": "repetida",
@@ -65,24 +58,10 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400776438",
-        "id": "open_data_bcn:99400776441",
-        "regla": "repetida",
-        "titulo": "Teatre adults"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400776438",
+        "detalle": "mismo título y sala que open_data_bcn:99400776441",
         "id": "open_data_bcn:99400776443",
         "regla": "repetida",
         "titulo": "Teatre adults"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400763006",
-        "id": "open_data_bcn:99400776448",
-        "regla": "repetida",
-        "titulo": "Teatre: Impro!"
       },
       {
         "accion": "aviso",
@@ -142,13 +121,6 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400739044",
-        "id": "open_data_bcn:99400792011",
-        "regla": "repetida",
-        "titulo": "Impro teatral"
-      },
-      {
-        "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400748778",
         "id": "open_data_bcn:99400792482",
         "regla": "repetida",
@@ -163,14 +135,7 @@
       },
       {
         "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400673370",
-        "id": "open_data_bcn:99400793132",
-        "regla": "repetida",
-        "titulo": "Interpretació de monòlegs"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400776438",
+        "detalle": "mismo título y sala que open_data_bcn:99400776441",
         "id": "open_data_bcn:99400793137",
         "regla": "repetida",
         "titulo": "Teatre adults"
@@ -178,9 +143,9 @@
     ],
     "corregidas_por_regla": {
       "fecha": 1,
-      "repetida": 23
+      "repetida": 18
     },
-    "fecha": "2026-12-10",
-    "publicadas": 690
+    "fecha": "2026-12-11",
+    "publicadas": 679
   }
 }

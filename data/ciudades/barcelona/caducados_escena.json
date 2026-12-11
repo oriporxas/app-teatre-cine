@@ -389,6 +389,32 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400673370": {
+    "barrio": "Sants",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-12-10",
+    "direccion": "Carrer de Sants 79",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-10",
+        "16:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400673370",
+    "idioma_textos": "ca",
+    "lat": 41.375272523368885,
+    "lon": 2.1368778656415803,
+    "nombre": "Interpretació de monòlegs",
+    "precio_max": 98.25,
+    "precio_min": 98.25,
+    "sala": "Centre Cívic Cotxeres de Sants",
+    "sala_id": "barcelona:via312400-79",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400675253": {
     "barrio": "la Barceloneta",
     "caducado": "2026-12-04",
@@ -2123,6 +2149,32 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400739044": {
+    "barrio": "les Corts",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-12-10",
+    "direccion": "Carrer de Dolors Masferrer i Bosch 33",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-10",
+        "10:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400739044",
+    "idioma_textos": "ca",
+    "lat": 41.38495205031265,
+    "lon": 2.1281680265887797,
+    "nombre": "Impro teatral",
+    "precio_max": 57.2,
+    "precio_min": 57.2,
+    "sala": "Centre Cívic Tomasa Cuevas",
+    "sala_id": "barcelona:via202708-33",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400739193": {
     "barrio": "la Font de la Guatlla",
     "caducado": "2026-11-29",
@@ -2835,6 +2887,50 @@
       "es": [
         "documental",
         "relato audiovisual"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400748324": {
+    "barrio": "les Corts",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Endinsa't en l'univers del cabaret a través del joc, la interpretació, la veu i el moviment. Un taller per explorar l'humor, la provocació i la complicitat amb el públic, sense necessitat d'experiència prèvia. Vine a descobrir el teu costat més lliure i escènic! Professional: Shakespeare & Friends",
+      "es": "Adéntrate en el universo del cabaret a través del juego, la interpretación, la voz y el movimiento. Un taller para explorar el humor, la provocación y la complicidad con el público, sin necesidad de experiencia previa. ¡Ven a descubrir tu lado más libre y escénico! Profesional: Shakespeare & Friends"
+    },
+    "direccion": "Carrer de Dolors Masferrer i Bosch 33",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-willkommen-un-tastet-de-cabaret-nou_99400748324.html",
+    "funciones": [
+      [
+        "2026-12-10",
+        "11:30"
+      ],
+      [
+        "2026-12-10",
+        "12:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400748324",
+    "idioma_textos": "ca",
+    "lat": 41.38495205031265,
+    "lon": 2.1281680265887797,
+    "nombre": "Willkommen! Un tastet de cabaret",
+    "precio_max": 57.2,
+    "precio_min": 57.2,
+    "sala": "Centre Cívic Tomasa Cuevas",
+    "sala_id": "barcelona:via202708-33",
+    "sala_interior": "Les Corts",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "cabaret"
+      ],
+      "es": [
+        "cabaret"
       ]
     },
     "tipo": "eventos",
@@ -5217,6 +5313,37 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400773935": {
+    "barrio": "Vallvidrera, el Tibidabo i les Planes",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "De 5 a 7 anys Mitjançant jocs, contes i exercicis diferents, els nens i nenes descobriran noves maneres d'expressar-se, treballar en equip i deixar volar la imaginació. L'últim dia del trimestre es farà una petita mostra del que s'ha treballat en forma de representació teatral. És necessari tenir inscripció a l'espai infantil i firmar l'autorització de l'activitat concreta per realitzar l'activitat.",
+      "es": "De 5 a 7 años Mediante juegos, cuentos y ejercicios diferentes, los niños y niñas descubrirán nuevas maneras de expresarse, trabajar en equipo y dejar volar la imaginación. El último día del trimestre se hará una pequeña muestra de lo trabajado en forma de representación teatral. Es necesario tener inscripción en el espacio infantil y firmar la autorización de la actividad concreta para realizar la actividad."
+    },
+    "direccion": "Carrer d'Elisa Moragas i Badia 16",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-infantil-teatre_99400773935.html",
+    "funciones": [
+      [
+        "2026-12-10",
+        "17:45"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400773935",
+    "idioma_textos": "ca",
+    "lat": 41.41539106451315,
+    "lon": 2.102545331836101,
+    "nombre": "Teatre",
+    "publico": "infantil",
+    "sala": "Centre Cívic Vallvidrera Vázquez Montalbán",
+    "sala_id": "barcelona:via280803-16",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400774218": {
     "barrio": "la Barceloneta",
     "caducado": "2026-12-03",
@@ -5554,6 +5681,58 @@
     },
     "tipo": "teatro",
     "traducido": "es"
+  },
+  "open_data_bcn:99400776438": {
+    "barrio": "Sants",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-12-10",
+    "direccion": "Carrer de Cros 6",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-10",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400776438",
+    "idioma_textos": "ca",
+    "lat": 41.37470597248805,
+    "lon": 2.1379430340161627,
+    "nivel": "iniciación",
+    "nombre": "Teatre adults",
+    "precio_max": 98.25,
+    "precio_min": 88.47,
+    "publico": "adultos",
+    "sala_id": "barcelona:via94401-6",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
+  "open_data_bcn:99400776448": {
+    "barrio": "Sants",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-12-10",
+    "direccion": "Carrer de Cros 6",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-10",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400776448",
+    "idioma_textos": "ca",
+    "lat": 41.37470597248805,
+    "lon": 2.1379430340161627,
+    "nombre": "Teatre: Impro!",
+    "precio_max": 98.25,
+    "precio_min": 98.25,
+    "sala_id": "barcelona:via94401-6",
+    "subtipo": "formación",
+    "tipo": "eventos"
   },
   "open_data_bcn:99400776977": {
     "artista": "Isabel Rey",
@@ -6523,6 +6702,35 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400783879": {
+    "barrio": "Horta",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-12-10",
+    "direccion": "Carrer de Feliu i Codina 43",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-10",
+        "11:30"
+      ],
+      [
+        "2026-12-10",
+        "13:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400783879",
+    "idioma_textos": "ca",
+    "lat": 41.434457575812424,
+    "lon": 2.1616916331559097,
+    "nombre": "Impro-teatre",
+    "sala": "Espai de Persones Grans d'Horta *Feliu i Codina",
+    "sala_id": "barcelona:via122303-43",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400784034": {
     "barrio": "la Nova Esquerra de l'Eixample",
     "caducado": "2026-12-03",
@@ -6608,6 +6816,31 @@
     },
     "tipo": "eventos",
     "traducido": "es"
+  },
+  "open_data_bcn:99400784064": {
+    "barrio": "Sant Genís dels Agudells",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-12-10",
+    "direccion": "Carrer de Naïm 10",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-10",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400784064",
+    "idioma_textos": "ca",
+    "lat": 41.42596467160077,
+    "lon": 2.138071440353443,
+    "nombre": "Grup de teatre social (Impacta't teatre)",
+    "sala": "Espai de Persones Grans de Sant Genís dels Agudells",
+    "sala_id": "barcelona:via225204-10",
+    "subtipo": "formación",
+    "tipo": "eventos"
   },
   "open_data_bcn:99400784165": {
     "artista": "companyia Bragacadavra",
@@ -7853,6 +8086,46 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400785787": {
+    "barrio": "Sant Genís dels Agudells",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Taller teatral participatiu que utilitza el joc de rol per crear un espai segur on abordar els conflictes derivats del racisme i la discriminació. A través del Teatre Fòrum, les participants experimentaran diferents dilemes, i es posaran a la pell dels personatges per dialogar i proposar alternatives per transformar la història. En col·laboració amb la Xarxa BCN Antirumors Activitat per a públic escolar",
+      "es": "Taller teatral participativo que utiliza el juego de rol para crear un espacio seguro donde abordar los conflictos derivados del racismo y la discriminación. A través del Teatro Foro, las participantes experimentarán diferentes dilemas, y se pondrán en la piel de los personajes para dialogar y proponer alternativas para transformar la historia. En colaboración con la Xarxa BCN Antirumors Actividad para público escolar"
+    },
+    "direccion": "Avinguda del Jordà 27",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-creant-comunitat-teatre-forum_99400785787.html",
+    "funciones": [
+      [
+        "2026-12-10",
+        "11:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400785787",
+    "idioma_textos": "ca",
+    "lat": 41.42689816008589,
+    "lon": 2.1374633929572053,
+    "nombre": "Creant comunitat: Teatre fòrum",
+    "sala": "Centre Cívic Casa Groga",
+    "sala_id": "barcelona:via168803-27",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "racisme",
+        "discriminació"
+      ],
+      "es": [
+        "racismo",
+        "discriminación"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400785805": {
     "barrio": "Sant Gervasi - la Bonanova",
     "caducado": "2026-11-19",
@@ -8764,6 +9037,78 @@
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400786493": {
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "L'Alba i en Godai són de la Plana. Cadascuna de la seva, ell la de Vic, ella la de Lleida. Els uneixen varies coses, sobretot l'eix transversal, la indústria porcina i una visió de l'àrea metropolitana que no agrada a l'àrea metropolitana. Ara els hi han deixat un micròfon, un entrepanet i una hora d'escenari, amb això fan i de sobres, són austers. Els hi pagarien una nit d'hotel, però la gent de comarques sempre torna a dormir al seu terrenu. Veure'ls actuar és un esdeveniment de la natura efímer i impactant com la brama del cérvol, les llàgrimes de Sant Llorenç o la migració dels autobusos Sagalés.",
+      "es": "Alba y Godai son de La Plana. Cada uno por su lado, él de Vic, ella de Lleida. Los une varias cosas, sobre todo el eje transversal, la industria porcina y una visión del área metropolitana que no le gusta al área metropolitana. Ahora les han dejado un micrófono, un bocadillo y una hora de escenario; con eso hacen y de sobra, son austeros. Les pagarían una noche de hotel, pero la gente de comarcas siempre vuelve a dormir a su terreno. Verlos actuar es un acontecimiento de la naturaleza efímero e impactante, como la berrea del ciervo, las lágrimas de San Lorenzo o la migración de los autobuses Sagalés."
+    },
+    "direccion": "Carrer de Bailèn 205",
+    "duracion": 65,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-eix-transversal_99400786493.html",
+    "funciones": [
+      [
+        "2026-12-10",
+        "21:30"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400786493",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/eixtransversal.760x428.441156e8.jpg",
+    "lat": 41.40204173467415,
+    "lon": 2.163663388757884,
+    "nombre": "Eix transversal",
+    "precio_max": 22.5,
+    "precio_min": 13.5,
+    "sala": "Espai Texas",
+    "sala_id": "barcelona:via31300-205",
+    "temas": {
+      "ca": [
+        "identitat territorial",
+        "món rural"
+      ],
+      "es": [
+        "identidad territorial",
+        "mundo rural"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400786500": {
+    "barrio": "les Roquetes",
+    "caducado": "2026-12-10",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec del grup de teatre Canela en rama, de l'Espai de persones grans Vilapicina i la Torre Llobeta",
+      "es": "A cargo del grupo de teatro Canela en rama, del Espacio de personas mayores Vilapicina y la Torre Llobeta"
+    },
+    "direccion": "Plaça dels Titellaires 1",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-teatre-al-casal_99400786500.html",
+    "funciones": [
+      [
+        "2026-12-10",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786500",
+    "idioma_textos": "ca",
+    "lat": 41.446167856874666,
+    "lon": 2.174660521309507,
+    "nombre": "Teatre al Casal",
+    "sala": "Casal de Gent Gran Les Roquetes",
+    "sala_id": "barcelona:via701545-1",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786559": {
     "artista": "Portàtil",
     "barrio": "el Poblenou",
@@ -9354,6 +9699,64 @@
         "cuerpo",
         "presión estética",
         "gordofobia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400787048": {
+    "artista": "Roger Coma",
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-10",
+    "compra": "https://espaitexas.cat/espectacle/no-ho-hauria-de-fer/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-25",
+    "descripcion": {
+      "ca": "Humor. El viatge en primera persona des que rep l’encàrrec de fer el discurs d’un funeral fins que arriba el dia. Sinopsi Al Roger li encarreguen de fer un discurs d'un funeral que evidentment no vol fer i que evidentment farà. Com es pot resumir la totalitat de kilos viscuts de la persona en un link in bio? Un difunt és idealitzat immediatament per haver adquirit la categoria premium de cadàver. Però és realment just i necessari? Un enterro no és una mica com un casament a cegues definitiu? És la celebració del final. Perdoneu, he sentit celebració? Amb un humor que reflexiona sobre el comportament i els motius gravíssims que s'amaguen en les accions mundanes, rere el gest desagradable i mal considerat, per exemple d'ensumar-se les aixelles en públic, hi veiem que no deixa de ser un gest de pertinença social, \"m'ensumo per ser la millor versió de mi\", m'ensumo per estimar-vos.",
+      "es": "Humor. El viaje en primera persona desde que recibe el encargo de hacer el discurso de un funeral hasta que llega el día. Sinopsis: A Roger le encargan hacer un discurso de un funeral que evidentemente no quiere hacer y que evidentemente hará. ¿Cómo se puede resumir la totalidad de kilos vividos de la persona en un link in bio? Un difunto es idealizado inmediatamente por haber adquirido la categoría premium de cadáver. Pero ¿es realmente justo y necesario? ¿Un entierro no es un poco como una cita a ciegas definitiva? Es la celebración del final. Perdonen, ¿he dicho celebración? Con un humor que reflexiona sobre el comportamiento y los motivos gravísimos que se esconden tras las acciones mundanas, tras el gesto desagradable y mal considerado, por ejemplo olerse las axilas en público, vemos que no deja de ser un gesto de pertenencia social, «me huelo para ser la mejor versión de mí», me huelo para amaros."
+    },
+    "direccion": "Carrer de Bailèn 205",
+    "equipo": [
+      [
+        "autoria",
+        "Roger Coma"
+      ]
+    ],
+    "ficha_fuente": "https://espaitexas.cat/espectacle/no-ho-hauria-de-fer/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-no-ho-hauria-de-fer-de-roger-coma_99400787048.html",
+    "funciones": [
+      [
+        "2026-12-10",
+        "21:30"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400787048",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/No_ho_hauria_de_fer.760x428.a8746b56.jpg",
+    "lat": 41.40204173467415,
+    "lon": 2.163663388757884,
+    "nombre": "No ho hauria de fer",
+    "pagina_obra": "https://espaitexas.cat/espectacle/no-ho-hauria-de-fer/",
+    "precio_max": 22.5,
+    "precio_min": 13.5,
+    "sala": "Espai Texas",
+    "sala_id": "barcelona:via31300-205",
+    "temas": {
+      "ca": [
+        "humor",
+        "mort"
+      ],
+      "es": [
+        "humor",
+        "muerte"
       ]
     },
     "tipo": "teatro",

@@ -55,6 +55,13 @@
     "id": "p-t-cinema-participatiu",
     "titulo": "Cinema participatiu"
   },
+  "p-t-curtmetratges-contra-l-edatisme": {
+    "agenda": "open_data_bcn:99400773565",
+    "caducado": "2026-12-10",
+    "gratis": true,
+    "id": "p-t-curtmetratges-contra-l-edatisme",
+    "titulo": "Curtmetratges contra l'edatisme"
+  },
   "p-t-deep-listening-la-historia-de-pauline-oliveros": {
     "agenda": "open_data_bcn:99400760845",
     "caducado": "2026-11-19",
@@ -114,6 +121,13 @@
     "id": "p-t-l-oliva-i-el-terratremol-invisible",
     "titulo": "L'Oliva i el terratrèmol invisible"
   },
+  "p-t-merce-d-horta": {
+    "agenda": "open_data_bcn:99400792329",
+    "caducado": "2026-12-10",
+    "gratis": true,
+    "id": "p-t-merce-d-horta",
+    "titulo": "Mercè d'Horta"
+  },
   "p-t-natura-sagrada": {
     "agenda": "open_data_bcn:99400766552",
     "caducado": "2026-11-27",
@@ -154,6 +168,13 @@
     "gratis": true,
     "id": "p-t-numakage-public-pool-ota",
     "titulo": "Numakage Public Pool"
+  },
+  "p-t-palestinian-vibes": {
+    "agenda": "open_data_bcn:99400748279",
+    "caducado": "2026-12-10",
+    "gratis": true,
+    "id": "p-t-palestinian-vibes",
+    "titulo": "Palestinian vibes"
   },
   "p-t-petits-moments-magics-curtmetratges": {
     "agenda": "open_data_bcn:99400749863",
@@ -198,6 +219,17 @@
     "caducado": "2026-11-20",
     "id": "p-t-projeccions-al-zumzeig",
     "titulo": "Projeccions al Zumzeig"
+  },
+  "p-t-pyrformance": {
+    "agenda": "open_data_bcn:99400792414",
+    "caducado": "2026-12-10",
+    "cartel": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/26jr_cartel.760x428.cb62debf.jpg",
+    "gratis": true,
+    "id": "p-t-pyrformance",
+    "sinopsis": {
+      "ca": "Cinema viu, l'acte de cloenda del festival, és una sessió d'animació abstracta en directe: un petit espectacle experimental en què les imatges i els sons creats als tallers es barregen amb d'altres que neixen allà mateix, davant del públic.\nEls infants prenen els comandaments, amb la guia creativa de Dibuixar Música, i obren les portes de la cuina perquè tothom vegi com es fa una pel·lícula en temps real. I ho fan a la Biblioteca Vila Olímpica – Xavier Benguerel, especialitzada en cinema: l'escenari ideal perquè les imatges cobrin vida."
+    },
+    "titulo": "PyRformance"
   },
   "p-t-road-movies-el-hidalgo-de-los-mares-raoul-walsh-1951": {
     "agenda": "open_data_bcn:99400789292",
@@ -824,6 +856,107 @@
     "titulo_original": "Chinas",
     "tmdb": 1034387,
     "trailer": "5hAZTaPypPY"
+  },
+  "tmdb-1120607": {
+    "agenda": "open_data_bcn:99400772031",
+    "anio": 2024,
+    "caducado": "2026-12-10",
+    "cartel": "https://image.tmdb.org/t/p/w500/zYo0VTQDKntlYEOHqFvsQ86sF2c.jpg",
+    "direccion": [
+      {
+        "id": 2192826,
+        "nombre": "Venci Kostov",
+        "premios": [],
+        "wikidata": "Q77825529"
+      }
+    ],
+    "duracion": 109,
+    "estreno": "2024-03-28",
+    "fondo": "https://image.tmdb.org/t/p/w1280/2drwCOu9zfV7iTXdlpuUz2ORsy5.jpg",
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "gratis": true,
+    "guion": [
+      {
+        "id": 2192826,
+        "nombre": "Venci Kostov"
+      }
+    ],
+    "id": "tmdb-1120607",
+    "idioma_original": "bg",
+    "imdb": "tt14734810",
+    "paises": [
+      "BG",
+      "ES"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/vOKQgOuntuDqo2G8Nof3jU33wQk.jpg",
+        "id": 1710188,
+        "nombre": "Dimitar Nikolov",
+        "papel": "Victor"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3E8cTEgfkFQasDWppQ1awCuHuS6.jpg",
+        "id": 4039084,
+        "nombre": "Bojidar Iankov Asenov",
+        "papel": "Liuben"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7vcZksEbJ8Nwzm5k0wXdtmcoIHG.jpg",
+        "id": 1614488,
+        "nombre": "Димитър Баненкин",
+        "papel": "Kaloyán"
+      },
+      {
+        "id": 4039088,
+        "nombre": "Stoyan Radev",
+        "papel": "Milen"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/367MTgtoDfUYXZCaSB2l7axPGHV.jpg",
+        "id": 1268453,
+        "nombre": "Стефан Денолюбов",
+        "papel": "Dimitar"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/A4rhAimrDiTfTVsXNqiJ2clVpx4.jpg",
+        "id": 961,
+        "nombre": "Antonia San Juan",
+        "papel": "Ralitsa"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/huvyWwyEUzWMNm6fBwrE9F4R1Vq.jpg",
+        "id": 1043904,
+        "nombre": "Ramón Esquinas",
+        "papel": "José"
+      },
+      {
+        "id": 4632997,
+        "nombre": "Ivan Matev",
+        "papel": "Milko"
+      },
+      {
+        "id": 4633000,
+        "nombre": "Nadyara Dimcheva",
+        "papel": "Iliyana"
+      },
+      {
+        "id": 4633001,
+        "nombre": "Velizar Iliev",
+        "papel": "Fazan"
+      }
+    ],
+    "sinopsis": {
+      "en": "Victor has a nice life in Madrid with his partner, José. However, after returning to his childhood home in the mountains of Bulgaria for his grandfather's funeral, he decides to stay for the summer. While reconnecting with his father and the village way of life, he unexpectedly finds love in the form of Liuben, an 18-year-old Roma boy. Despite their differences, and the conflicts surrounding them, Victor and Liuben find refuge in each other, while a romance begins to take form.",
+      "es": "Víctor, un joven criado en Málaga, decide regresar a su pueblo de Bulgaria durante las vacaciones de verano. En su viaje, conoce a Liuben, un adolescente huérfano de etnia gitana que se gana la vida vendiendo frutas junto a una carretera."
+    },
+    "titulo": "Liuben",
+    "titulo_original": "Любен",
+    "tmdb": 1120607,
+    "trailer": "K_o2hYTU7gU"
   },
   "tmdb-11621": {
     "anio": 1992,
@@ -1895,6 +2028,319 @@
     "titulo_original": "Calladita",
     "tmdb": 1188853,
     "trailer": "EJdFAHqvo0A"
+  },
+  "tmdb-1195803": {
+    "anio": 2026,
+    "caducado": "2026-12-10",
+    "cartel": "https://image.tmdb.org/t/p/w500/ewPz6uvKrbKlQrLRi1r9NTZQLzN.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ytmBqnXJIVYEn4EdpEjFmTM6Y7b.jpg",
+        "id": 1786006,
+        "nombre": "Alex Huston Fischer"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ittuuCohcMGIPsvGgL7yld0thv6.jpg",
+        "id": 566414,
+        "nombre": "Eleanor Wilson",
+        "premios": [],
+        "wikidata": "Q137609329"
+      }
+    ],
+    "duracion": 105,
+    "edad": "16",
+    "estreno": "2026-10-21",
+    "fondo": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+    "generos": [
+      "Romance",
+      "Fantasía",
+      "Comedia"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ytmBqnXJIVYEn4EdpEjFmTM6Y7b.jpg",
+        "id": 1786006,
+        "nombre": "Alex Huston Fischer"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ittuuCohcMGIPsvGgL7yld0thv6.jpg",
+        "id": 566414,
+        "nombre": "Eleanor Wilson"
+      }
+    ],
+    "id": "tmdb-1195803",
+    "idioma_original": "en",
+    "imdb": "tt29611136",
+    "lema": "El marido perfecto... es de mimbre.",
+    "musica": [
+      {
+        "id": 1998248,
+        "nombre": "Anna Meredith"
+      }
+    ],
+    "nota": 7.6,
+    "paises": [
+      "GB",
+      "US"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg",
+        "id": 39187,
+        "nombre": "Olivia Colman",
+        "papel": "The Fisherwoman",
+        "premios": [
+          {
+            "anio": 2018,
+            "premio": "Copa Volpi a la mejor interpretación femenina",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "BAFTA a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Globo de Oro a la mejor actriz - Comedia o musical",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premio del Cine Europeo a la mejor actriz europea",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Comendador de la Orden del Imperio británico",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premis Chortle",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2021,
+            "premio": "Emmy a la mejor actriz - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premio del Cine Europeo a la mejor actriz europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Globo de Oro a la mejor actriz - Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2021,
+            "premio": "Óscar a la mejor actriz de reparto",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q7088045"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6VNNddrSrIVgdzhXr4Zg89gmOzY.jpg",
+        "id": 28846,
+        "nombre": "Alexander Skarsgård",
+        "papel": "The Wicker Husband",
+        "premios": [
+          {
+            "anio": 2009,
+            "premio": "Premi Satellite al millor repartiment de sèrie de televisió",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premios Globo de Oro",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Primetime Emmy al mejor actor de reparto - Miniserie o telefilme",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2010,
+            "premio": "Premio del Sindicato de Actores al mejor reparto de televisión - Drama",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q310637"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg",
+        "id": 22970,
+        "nombre": "Peter Dinklage",
+        "papel": "The Basketmaker",
+        "premios": [
+          {
+            "anio": 2011,
+            "premio": "Primetime Emmy al mejor actor de reparto - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Globo de Oro al mejor actor de reparto de serie, miniserie o telefilme",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Primetime Emmy al mejor actor de reparto - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Primetime Emmy al mejor actor de reparto - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Primetime Emmy al mejor actor de reparto - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio de la Crítica Cinematográfica al mejor reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Empire Hero Award",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio del Sindicato de Actores al mejor reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Premio del Sindicato de Actores al mejor actor de televisión - Drama",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q310937"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg",
+        "id": 1133349,
+        "nombre": "Elizabeth Debicki",
+        "papel": "The Tailor's Wife",
+        "premios": [
+          {
+            "anio": 2018,
+            "premio": "Trophée Chopard",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Globo de Oro a la mejor actriz de reparto de serie, miniserie o telefilme",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Premio del Sindicato de Actores a la mejor actriz de televisión - Drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Premio de la Crítica Televisiva a la mejor actriz de reparto en serie de drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Primetime Emmy a la mejor actriz de reparto - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premi Max Mara Cara del futur",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Golden Globe Award for Best Supporting Actress in a Television Series/Musical-Comedy or Drama",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q5362676"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg",
+        "id": 2057222,
+        "nombre": "Marli Siu",
+        "papel": "The Bottlewasher's Wife"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg",
+        "id": 2152343,
+        "nombre": "Nabhaan Rizwan",
+        "papel": "The Tailor"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/92oaBntIXhndCxUXaGywUyILIIE.jpg",
+        "id": 20766,
+        "nombre": "Richard E. Grant",
+        "papel": "The Doctor"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg",
+        "id": 65301,
+        "nombre": "Phil Daniels",
+        "papel": "The Butcher"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6pVa2SEgMfR2u7E3xfIUGZSqinh.jpg",
+        "id": 1786304,
+        "nombre": "Kiell Smith-Bynoe",
+        "papel": "The Innkeeper"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tW4TD9PmBGutKVhvUNXSWxZjkVn.jpg",
+        "id": 1870466,
+        "nombre": "Emily Lloyd-Saini",
+        "papel": "The Innkeeper's Wife"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Una pescadora solitària (Olivia Colman), viu sola en una cabana als afores d’un poble, en què els habitants sovint se’n burlen i l’assetgen pel fet de ser soltera i per la pudor de peix de les mercaderies que ven. Quan, de resultes d'un ritual comunitari, se la determina com la següent dona del poble a casar-se (cosa que esvalota la gent de l'indret), ella va i encarrega al cisteller local (Peter Dinklage) un marit fet de vímet. La vigília del casament, aquest Marit de Vímet arriba. Un espòs ben insòlit (Alexander Skarsgård), que tanmateix resultarà tenir una sensibilitat i uns talents que superaran totes les expectatives. Al costat seu, ella anirà descobrint un desig fins aleshores desconegut i, de mica en mica, se n’enamorarà de debò. Ara... ben aviat, aquest estrany marit despertarà la cobdícia, la gelosia i les fantasies dels vilatans, i farà trontollar les certeses d’una comunitat que, fins aleshores, havia viscut en un ordre aparent",
+      "en": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+      "es": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella."
+    },
+    "titulo": "Wicker",
+    "titulo_original": "Wicker",
+    "tmdb": 1195803,
+    "trailer": "jA5zfiikcu8"
   },
   "tmdb-1228569": {
     "anio": 2026,
@@ -5418,6 +5864,182 @@
     "titulo_original": "A un lloc de la Ment",
     "tmdb": 1447088
   },
+  "tmdb-1468846": {
+    "anio": 2026,
+    "caducado": "2026-12-10",
+    "cartel": "https://image.tmdb.org/t/p/w500/dAOiih0oNEYWYGmBaXryakDtsDI.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ii2HoeLucIJlot1DM5GiT5M4qGk.jpg",
+        "id": 3287533,
+        "nombre": "Marion Le Corroller"
+      }
+    ],
+    "duracion": 103,
+    "estreno": "2026-10-28",
+    "fondo": "https://image.tmdb.org/t/p/w1280/jySTVXi8UDajVgYh01KavKtY4YJ.jpg",
+    "generos": [
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ii2HoeLucIJlot1DM5GiT5M4qGk.jpg",
+        "id": 3287533,
+        "nombre": "Marion Le Corroller"
+      },
+      {
+        "id": 1589029,
+        "nombre": "Thomas Pujol"
+      }
+    ],
+    "id": "tmdb-1468846",
+    "idioma_original": "fr",
+    "imdb": "tt37799273",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/gIofL7sekradFzovvCm2xV5LaU5.jpg",
+        "id": 1530239,
+        "nombre": "Robin Coudert"
+      }
+    ],
+    "paises": [
+      "FR",
+      "BE"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/yEhRqSa6SAxUDXeAEGwXXfyaEnd.jpg",
+        "id": 1894436,
+        "nombre": "Mara Taquin",
+        "papel": "Margot Loiseau",
+        "premios": [],
+        "wikidata": "Q114944989"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/quIomRrFBxXq32K5MBuvaTR3xBk.jpg",
+        "id": 13688,
+        "nombre": "Karin Viard",
+        "papel": "Hélène",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Caballero de la Orden Nacional del Mérito",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2000,
+            "premio": "César a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
+            "premio": "César a la mejor actriz secundaria",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Comendador de la Orden de las Artes y las Letras",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Premi del Festival d'Ar Baol a la millor interpretació",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2000,
+            "premio": "César a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2005,
+            "premio": "César a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "César a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2015,
+            "premio": "César a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "César a la mejor actriz",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q271944"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6b2jB4S9M3hbOisr4jmd2S7WfyL.jpg",
+        "id": 3070663,
+        "nombre": "Kim Higelin",
+        "papel": "Pauline Boucheron",
+        "premios": [],
+        "wikidata": "Q106881027"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/2ekj2Fc6sK039NKNaCQ8fIhjXq.jpg",
+        "id": 544687,
+        "nombre": "Sami Outalbali",
+        "papel": "Louis Serraut",
+        "premios": [
+          {
+            "anio": 2021,
+            "premio": "Valois de l'acteur",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q83189810"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/pEhRxeFhLR1iVyYBMkHijkLZ3xN.jpg",
+        "id": 2601088,
+        "nombre": "Stefan Crepon",
+        "papel": "Clément Bescond"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/jXRi07zPXpuGr5IEcZbnnuYh3YV.jpg",
+        "id": 3782346,
+        "nombre": "Sonia Faidi",
+        "papel": "Lila Deschamps"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/coMdQ0fNF2Mr1GIRNDEYpGoAQOX.jpg",
+        "id": 4884943,
+        "nombre": "Edouard Ducamp"
+      },
+      {
+        "id": 6502703,
+        "nombre": "Benjamin Mendes",
+        "papel": "Etienne"
+      },
+      {
+        "id": 3119136,
+        "nombre": "Joël Cudennec",
+        "papel": "M. Bertholet"
+      },
+      {
+        "id": 4836318,
+        "nombre": "Lancelot Courcieras",
+        "papel": "Enzo"
+      }
+    ],
+    "sinopsis": {
+      "ca": "La Margot, una estudiant de medicina brillant però insegura, lluita per sobreviure al ritme frenètic de les seves pràctiques a urgències. Tanmateix, l’esgotament no és el seu problema més gran: una onada de pacients joves són ingressats amb símptomes inexplicables que desafien tota lògica clínica.",
+      "en": "Margot, a young intern at the country's most competitive ER, struggles in the high-pressure environment. When multiple patients her age arrive with strange symptoms, her own body begins experiencing alarming transformations.",
+      "es": "Margot, una joven residente en el servicio de urgencias más competitivo del país, tiene dificultades para desenvolverse en un entorno de gran presión. Cuando llegan varios pacientes de su misma edad con síntomas extraños, su propio cuerpo empieza a experimentar transformaciones alarmantes."
+    },
+    "titulo": "Species (Sanguine)",
+    "titulo_original": "Sanguine",
+    "tmdb": 1468846,
+    "trailer": "ubo-f-N9yx0"
+  },
   "tmdb-1490133": {
     "agenda": "open_data_bcn:99400786550",
     "anio": 2025,
@@ -6606,169 +7228,6 @@
     "titulo_original": "11",
     "tmdb": 1755565,
     "trailer": "rSciGK2clh8"
-  },
-  "tmdb-1765072": {
-    "anio": 2026,
-    "caducado": "2026-11-26",
-    "cartel": "https://image.tmdb.org/t/p/w500/g2PKUCpDChvYvT7IaUOYfjO0mbG.jpg",
-    "direccion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg",
-        "id": 1212667,
-        "nombre": "Nathan Fielder",
-        "premios": [
-          {
-            "anio": null,
-            "premio": "Canadian Comedy Award for Best Performance by a Male - Television",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q16207915"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/h12zgCaZ24imkZlw0nry9T9mjGD.jpg",
-        "id": 1405665,
-        "nombre": "Lance Oppenheim",
-        "premios": [],
-        "wikidata": "Q27040203"
-      }
-    ],
-    "duracion": 175,
-    "estreno": "2026-10-16",
-    "fondo": "https://image.tmdb.org/t/p/w1280/nhIL3O4W9h5V5JbNQm7yjoDk3So.jpg",
-    "generos": [
-      "Documental"
-    ],
-    "id": "tmdb-1765072",
-    "idioma_original": "en",
-    "imdb": "tt45368240",
-    "musica": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/jtuiVE9M1D8ALzLltv1tfCKJfMt.jpg",
-        "id": 1966583,
-        "nombre": "Ari Balouzian"
-      }
-    ],
-    "nota": 8.8,
-    "paises": [
-      "US"
-    ],
-    "reparto": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/s7ej8dZ7zncd4nPBrkBUbArnTJl.jpg",
-        "id": 2269143,
-        "nombre": "Elizabeth Holmes",
-        "papel": "Self",
-        "premios": [
-          {
-            "anio": 2015,
-            "premio": "Premi Horatio Alger",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q17503525"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg",
-        "id": 1212667,
-        "nombre": "Nathan Fielder",
-        "papel": "Self",
-        "premios": [
-          {
-            "anio": null,
-            "premio": "Canadian Comedy Award for Best Performance by a Male - Television",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q16207915"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/tLOCcMkylvIES7ZKFv6Dks6XmD.jpg",
-        "id": 6462200,
-        "nombre": "Billy Evans",
-        "papel": "Self",
-        "premios": [],
-        "wikidata": "Q141857229"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg",
-        "id": 71070,
-        "nombre": "Amanda Seyfried",
-        "papel": "Self / Elizabeth Holmes",
-        "premios": [
-          {
-            "anio": 2022,
-            "premio": "Time 100",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Globo de Oro a la mejor actriz de miniserie o telefilme",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Premio de la Crítica Televisiva a la mejor actriz en película/miniserie",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Premi del públic a la millor pel·lícula europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2021,
-            "premio": "Óscar a la mejor actriz de reparto",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q189226"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/bE7zzh60RXydH3p632ZZSmsTlcn.jpg",
-        "id": 984629,
-        "nombre": "Christopher Abbott",
-        "papel": "Billy Evans"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/h12zgCaZ24imkZlw0nry9T9mjGD.jpg",
-        "id": 1405665,
-        "nombre": "Lance Oppenheim",
-        "papel": "Self"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/8uN7aAfhGkZ25A6HroG73IUMP0r.jpg",
-        "id": 6552342,
-        "nombre": "Christian Rasmus Holmes IV",
-        "papel": "Self"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/wVQJFsBamiNh569RXirYMnDScAa.jpg",
-        "id": 6552346,
-        "nombre": "Noel Anne Holmes",
-        "papel": "Self"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/6HdPMSnldhYWdJiH3yvWDUNDFGs.jpg",
-        "id": 78404,
-        "nombre": "Gary Wilmes",
-        "papel": "A24 Executive"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/wzLtwcPc8VGYwBqeHl9d7gMVixL.jpg",
-        "id": 1386927,
-        "nombre": "Phillip Andre Botello",
-        "papel": "A24 Executive"
-      }
-    ],
-    "sinopsis": {
-      "en": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "es": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años."
-    },
-    "titulo": "Puedes verlo todo",
-    "titulo_original": "You Can See Everything",
-    "tmdb": 1765072,
-    "trailer": "-B-gh1BlS4w"
   },
   "tmdb-1778515": {
     "anio": 2026,
@@ -8274,6 +8733,394 @@
     "titulo": "Historias de Lisboa",
     "titulo_original": "Lisbon Story",
     "tmdb": 390
+  },
+  "tmdb-438631": {
+    "anio": 2021,
+    "caducado": "2026-12-10",
+    "cartel": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg",
+        "id": 137427,
+        "nombre": "Denis Villeneuve",
+        "premios": [
+          {
+            "anio": 2017,
+            "premio": "Oficial de la Orden de Canadá",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Company de l'Ordre des arts et des lettres du Québec",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premi d'Arts Escèniques del Governador General",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premi Genie al millor guió",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Premios Hugo",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premi Genie al millor guió",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Academy of Canadian Cinema and Television Award for Best Achievement in Direction",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2010,
+            "premio": "Academy of Canadian Cinema and Television Award for Best Achievement in Direction",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Academy of Canadian Cinema and Television Award for Best Achievement in Direction",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Caballero de la Orden de las Artes y las Letras",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Doctor honoris causa per la Universitat del Quebec a Montreal",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Caballero de la Orden Nacional de Quebec",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio Ray Bradbury",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Óscar a la mejor película",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Óscar al mejor guion adaptado",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Óscar a la mejor película",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q548823"
+      }
+    ],
+    "duracion": 155,
+    "edad": "12",
+    "estreno": "2021-09-15",
+    "fondo": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1uE09gzcwXMjCfXZfXXwNDIHaXG.jpg",
+        "id": 12506,
+        "nombre": "Frank Herbert"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/vHWaxFjztf880pXp1PJwyI26oeB.jpg",
+        "id": 27,
+        "nombre": "Eric Roth"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg",
+        "id": 137427,
+        "nombre": "Denis Villeneuve"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/n5JF0cYCWe8AUqb4Sto042rnG4e.jpg",
+        "id": 564940,
+        "nombre": "Jon Spaihts"
+      }
+    ],
+    "id": "tmdb-438631",
+    "idioma_original": "en",
+    "imdb": "tt1160419",
+    "lema": "Más allá del miedo, el destino espera.",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tpQnDeHY15szIXvpnhlprufz4d.jpg",
+        "id": 947,
+        "nombre": "Hans Zimmer"
+      }
+    ],
+    "nota": 7.8,
+    "paises": [
+      "US"
+    ],
+    "premios": [
+      {
+        "anio": 2021,
+        "premio": "Premis de l'Associació de Crítics Cinematogràfics  de l'Àrea de Washington a la millor Banda Sonora",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2021,
+        "premio": "Premis de l'Associació de Crítics Cinematogràfics  de l'Àrea de Washington a la millor direcció artística",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2021,
+        "premio": "Hollywood Music in Media Awards a la millor banda sonora original en una pel·lícula de ciència ficció/fantasia o terror",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2022,
+        "premio": "Óscar a la mejor película",
+        "tipo": "nominado"
+      },
+      {
+        "anio": null,
+        "premio": "David de Donatello a la mejor película extranjera",
+        "tipo": "nominado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg",
+        "id": 1190668,
+        "nombre": "Timothée Chalamet",
+        "papel": "Paul Atreides",
+        "premios": [
+          {
+            "anio": 2018,
+            "premio": "Gold Derby Awards",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Premios Gotham",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Premis de Cinema de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premis de Cinema de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio Independent Spirit al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "National Board of Review Award a la millor interpretació revelació",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Lucille Lortel Award for Outstanding Lead Actor in a Play",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Premio del Sindicato de Actores al mejor actor protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Premio de la Crítica Cinematográfica al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Globo de Oro al mejor actor - Comedia o musical",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "BAFTA al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Globo de Oro al mejor actor - Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio del Sindicato de Actores al mejor actor protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": null,
+            "premio": "Óscar a la mejor película",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q19877770"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lJloTOheuQSirSLXNA3JHsrMNfH.jpg",
+        "id": 933238,
+        "nombre": "Rebecca Ferguson",
+        "papel": "Lady Jessica Atreides",
+        "premios": [],
+        "wikidata": "Q4947838"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg",
+        "id": 25072,
+        "nombre": "Oscar Isaac",
+        "papel": "Duke Leto Atreides",
+        "premios": [
+          {
+            "anio": 2009,
+            "premio": "Premi AACTA al millor actor de repartiment",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2013,
+            "premio": "National Society of Film Critics Award al millor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2014,
+            "premio": "National Board of Review al Mejor Actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Globo de Oro al mejor actor de miniserie o telefilme",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Saturn Award for Best Actor in Streaming Presentation",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2009,
+            "premio": "Premi AACTA al millor actor de repartiment",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "Premi de la Crítica Cinematogràfica a la millor cançó",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "Globo de Oro al mejor actor - Comedia o musical",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "National Society of Film Critics Award al millor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2014,
+            "premio": "Premio Independent Spirit al mejor actor",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q336788"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg",
+        "id": 117642,
+        "nombre": "Jason Momoa",
+        "papel": "Duncan Idaho",
+        "premios": [],
+        "wikidata": "Q315271"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg",
+        "id": 1640,
+        "nombre": "Stellan Skarsgård",
+        "papel": "Baron Vladimir Harkonnen"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/z2weSPo4sdMNj47tP5o0me41r2z.jpg",
+        "id": 196179,
+        "nombre": "Stephen McKinley Henderson",
+        "papel": "Thufir Hawat"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
+        "id": 16851,
+        "nombre": "Josh Brolin",
+        "papel": "Gurney Halleck"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg",
+        "id": 3810,
+        "nombre": "Javier Bardem",
+        "papel": "Stilgar"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/gp5h6rOrqBrIGgID4AMd58O6Ow6.jpg",
+        "id": 195666,
+        "nombre": "Sharon Duncan-Brewster",
+        "papel": "Dr. Liet Kynes"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tkROVkn6yoqF3AcQ4hneOursHXR.jpg",
+        "id": 1622,
+        "nombre": "張震",
+        "papel": "Dr. Wellington Yueh"
+      }
+    ],
+    "sinopsis": {
+      "ca": "En un futur llunyà, la galàxia coneguda és governada mitjançant un sistema feudal de cases nobles sota el mandat de l'Emperador. Les aliances i la política giren al voltant d'un petit planeta, Dune, del qual extreu l'espècia \"melange”, la matèria primera que permet els viatges espacials. La Casa Atreides, sota el mandat del Duc Leto Atreides rep l'encàrrec de custodiar el planeta, rellevant en la comanda als seus històrics enemics, els Harkonnen. Paul Atreides, fill del duc, es veurà atrapat a les intrigues polítiques mentre descobreix el destí que li ofereixen els deserts de Dune.",
+      "en": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "es": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune."
+    },
+    "titulo": "Dune",
+    "titulo_original": "Dune",
+    "tmdb": 438631,
+    "trailer": "kPjOcWHVNGo"
   },
   "tmdb-466272": {
     "anio": 2019,
@@ -9888,6 +10735,397 @@
     "titulo_original": "Fanny och Alexander",
     "tmdb": 5961,
     "trailer": "UCXoXFdNa1o"
+  },
+  "tmdb-620": {
+    "anio": 1984,
+    "caducado": "2026-12-10",
+    "cartel": "https://image.tmdb.org/t/p/w500/7eZUL4fvjVkmNPbD8IxQT4X9emt.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zqD7JCRwqWVAdFqspDU6kzdqkan.jpg",
+        "id": 8858,
+        "nombre": "Ivan Reitman",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Oficial de la Orden de Canadá",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Paseo de la Fama de Canadá",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2009,
+            "premio": "Premio Máquina del Tiempo",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2010,
+            "premio": "Óscar a la mejor película",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1983,
+            "premio": "Premio Tony a la mejor dirección en un musical",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q380272"
+      }
+    ],
+    "duracion": 107,
+    "edad": "A",
+    "estreno": "1984-06-08",
+    "fondo": "https://image.tmdb.org/t/p/w1280/c6yfABGVKuB5cjoOwdX4AJMlzUz.jpg",
+    "generos": [
+      "Comedia",
+      "Fantasía"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/kmTMTxthkDAsygk3Am4IUSVYYRi.jpg",
+        "id": 1524,
+        "nombre": "Harold Ramis"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/iVMmeVJx8IpCEjlGBZWzIWvX5Qo.jpg",
+        "id": 707,
+        "nombre": "Dan Aykroyd"
+      }
+    ],
+    "id": "tmdb-620",
+    "idioma_original": "en",
+    "imdb": "tt0087332",
+    "lema": "No temen a ningún fantasma.",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3617TFsk3QuDSkuXT6rle9UFcfA.jpg",
+        "id": 7182,
+        "nombre": "Elmer Bernstein"
+      }
+    ],
+    "nota": 7.5,
+    "paises": [
+      "US"
+    ],
+    "premios": [
+      {
+        "anio": 1985,
+        "premio": "Óscar a los mejores efectos visuales",
+        "tipo": "nominado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/nnCsJc9x3ZiG3AFyiyc3FPehppy.jpg",
+        "id": 1532,
+        "nombre": "Bill Murray",
+        "papel": "Dr. Peter Venkman",
+        "premios": [
+          {
+            "anio": 2003,
+            "premio": "Premios Globo de Oro",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Premio Independent Spirit al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Premio de Mark Twain al humor estadounidense",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "BAFTA al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Primetime Emmy al mejor actor de reparto - Miniserie o telefilme",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Premio de la Sociedad Internacional de Cinéfilos al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premios Independent Spirit",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q29250"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/iVMmeVJx8IpCEjlGBZWzIWvX5Qo.jpg",
+        "id": 707,
+        "nombre": "Dan Aykroyd",
+        "papel": "Dr. Raymond Stantz",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Miembro de la Orden de Canadá",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1977,
+            "premio": "Premio Primetime Emmy a la mejor guion para serie de variedades",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2002,
+            "premio": "Paseo de la Fama de Canadá",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1989,
+            "premio": "Razzie al peor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1992,
+            "premio": "Razzie al peor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Premio Grandes Inmigrantes",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1990,
+            "premio": "Oscar al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1977,
+            "premio": "Premio Primetime Emmy a la mejor guion para serie de variedades",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1978,
+            "premio": "Premio Primetime Emmy a la mejor guion para serie de variedades",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1985,
+            "premio": "Premio Hugo a la mejor presentación dramática",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Razzie a la peor pareja",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Razzie al peor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1989,
+            "premio": "Razzie al peor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1992,
+            "premio": "Razzie al peor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1992,
+            "premio": "Razzie al peor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1992,
+            "premio": "Premi Golden Raspberry al pitjor guió",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q105221"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg",
+        "id": 10205,
+        "nombre": "Sigourney Weaver",
+        "papel": "Dana Barrett",
+        "premios": [
+          {
+            "anio": 1988,
+            "premio": "Globo de Oro a la mejor actriz - Drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1998,
+            "premio": "BAFTA a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1988,
+            "premio": "Globo de Oro a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1987,
+            "premio": "Premio Saturn a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premio Rachel Carson",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1998,
+            "premio": "Hasty Pudding Woman of the Year",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Premio Goya Internacional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premios Júpiter",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Caballero de la Orden Nacional de la Legión de Honor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1989,
+            "premio": "Óscar a la mejor actriz de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1989,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1987,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1980,
+            "premio": "Premio Saturn a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1993,
+            "premio": "Premio Saturn a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1998,
+            "premio": "Premio Saturn a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2000,
+            "premio": "Premio Saturn a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1985,
+            "premio": "Premio Tony a la mejor actriz de reparto en una obra de teatro",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q102124"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/kmTMTxthkDAsygk3Am4IUSVYYRi.jpg",
+        "id": 1524,
+        "nombre": "Harold Ramis",
+        "papel": "Dr. Egon Spengler",
+        "premios": [
+          {
+            "anio": 1994,
+            "premio": "BAFTA al mejor guion original",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Premio Earle Grey",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q286890"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/e63UZRzHfQT0Nw4VO7nvDt607O.jpg",
+        "id": 8872,
+        "nombre": "Rick Moranis",
+        "papel": "Louis Tully"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/kgAdQA2ItCDVvKXufeDHc6Omiso.jpg",
+        "id": 8874,
+        "nombre": "Ernie Hudson",
+        "papel": "Winston Zeddemore"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/nugPVN28qOhOIoHawrDJ6fIfrxR.jpg",
+        "id": 8873,
+        "nombre": "Annie Potts",
+        "papel": "Janine Melnitz"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/d4ArFBoywyW3yZ3RuD1KAC0fXiA.jpg",
+        "id": 7676,
+        "nombre": "William Atherton",
+        "papel": "Walter Peck"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lKXiPu99KCdETOH9XHMgVGg6z8G.jpg",
+        "id": 8875,
+        "nombre": "David Margulies",
+        "papel": "Mayor"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/uPRDPTqXcRTNOiJ0rL7XI0zLo5v.jpg",
+        "id": 562314,
+        "nombre": "Slavitza Jovan",
+        "papel": "Gozer"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Els Drs. Venkman, Stantz i Epengler, són tres doctors en parapsicologia que es queden sense ocupació després de quedar exclosos d'una beca universitària de recerca. Llavors decideixen formar l'empresa \"Els Cazafantasmas\", dedicada a netejar Nova York d'ectoplasmes. L'augment sobtat d'aparicions espectrals en la Gran Poma serà el presagi de l'arribada d'un perillós i poderós dimoni.",
+      "en": "After losing their university jobs, three parapsychologists start a ghost-catching business in New York City and uncover a supernatural threat that could destroy the world.",
+      "es": "Los Drs. Venkman, Stantz y Epengler, son tres doctores en parapsicología que se quedan sin empleo tras quedar excluidos de una beca universitaria de investigación. Entonces deciden formar la empresa Cazafantasmas, dedicada a limpiar Nueva York de ectoplasmas. El aumento repentino de apariciones espectrales en la Gran Manzana será el presagio de la llegada de un peligroso y poderoso demonio."
+    },
+    "titulo": "Los Cazafantasmas",
+    "titulo_ca": "Els caçafantasmes",
+    "titulo_original": "Ghostbusters",
+    "tmdb": 620,
+    "trailer": "msq0hZSgZdM"
   },
   "tmdb-676679": {
     "agenda": "open_data_bcn:99400786061",

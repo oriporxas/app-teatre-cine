@@ -678,6 +678,7 @@
       }
     ],
     "wQ442512": [],
+    "wQ46917469": [],
     "wQ46925173": [
       {
         "anio": 2018,
@@ -6663,6 +6664,12 @@
     "nombre": "Ferran Peig",
     "v": 3
   },
+  "ferran-ribera": {
+    "datos": {},
+    "fecha": "2026-12-11",
+    "nombre": "Ferran Ribera",
+    "v": 3
+  },
   "ferran-terraza": {
     "datos": {},
     "fecha": "2026-11-25",
@@ -8553,6 +8560,12 @@
     "datos": {},
     "fecha": "2026-11-22",
     "nombre": "Jordi Casado",
+    "v": 3
+  },
+  "jordi-casanovas": {
+    "datos": {},
+    "fecha": "2026-12-11",
+    "nombre": "Jordi Casanovas",
     "v": 3
   },
   "jordi-clos": {
@@ -12190,6 +12203,12 @@
     "nombre": "Míriam Compte",
     "v": 2
   },
+  "miriam-iscla": {
+    "datos": {},
+    "fecha": "2026-12-11",
+    "nombre": "Miriam Iscla",
+    "v": 3
+  },
   "miriam-millet": {
     "datos": {},
     "fecha": "2026-11-28",
@@ -15334,6 +15353,12 @@
     "nombre": "Stéphane Caron",
     "v": 3
   },
+  "steven-moffat": {
+    "datos": {},
+    "fecha": "2026-12-11",
+    "nombre": "Steven Moffat",
+    "v": 3
+  },
   "street-fools": {
     "datos": {},
     "fecha": "2026-11-24",
@@ -16257,6 +16282,23 @@
     "datos": {},
     "fecha": "2026-11-29",
     "nombre": "Xavi Blanco",
+    "v": 3
+  },
+  "xavi-carreras": {
+    "datos": {
+      "descripcion": {
+        "ca": "actor català",
+        "es": "actor español"
+      },
+      "foto": null,
+      "oficios": [
+        "Q33999"
+      ],
+      "wikidata": "Q46917469",
+      "wikipedia": null
+    },
+    "fecha": "2026-12-11",
+    "nombre": "Xavi Carreras",
     "v": 3
   },
   "xavi-clapes": {

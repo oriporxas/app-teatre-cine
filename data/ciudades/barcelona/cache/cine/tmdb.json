@@ -1887,6 +1887,126 @@
     "datos": null,
     "fecha": "2026-12-06"
   },
+  "it:el dia de la bestia:iglesia": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/n67diBAoT58ODgqXNHHyPWIE1Nc.jpg",
+          "id": 57865,
+          "nombre": "Álex de la Iglesia"
+        }
+      ],
+      "duracion": 103,
+      "edad": "18",
+      "estreno": "1995-10-20",
+      "fondo": "https://image.tmdb.org/t/p/w1280/ijBx6WyNU94rKKmt1iTkD9N1ujn.jpg",
+      "generos": [
+        "Terror",
+        "Comedia",
+        "Acción"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/n67diBAoT58ODgqXNHHyPWIE1Nc.jpg",
+          "id": 57865,
+          "nombre": "Álex de la Iglesia"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qYQR7mQVKtDe4ojUxaCEK83689q.jpg",
+          "id": 3788,
+          "nombre": "Jorge Guerricaechevarría"
+        }
+      ],
+      "idioma_original": "es",
+      "imdb": "tt0112922",
+      "lema": "Una comedia de acción satánica",
+      "musica": [
+        {
+          "id": 66818,
+          "nombre": "Battista Lena"
+        }
+      ],
+      "nota_tmdb": 7.3,
+      "paises": [
+        "IT",
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iwPpYLaH7qwzyFwWYSG8Yd33M89.jpg",
+          "id": 3813,
+          "nombre": "Álex Angulo",
+          "papel": "Ángel Berriatua"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/w5gSHzLWoivAN2g4z2yaxCSFyTY.jpg",
+          "id": 10847,
+          "nombre": "Santiago Segura",
+          "papel": "José María"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cc6jUaH7fTfcqASSmARdDUb0RaL.jpg",
+          "id": 66815,
+          "nombre": "Armando De Razza",
+          "papel": "Professor Cavan"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/yqvfWtzQ0m88qZqZwy6jdnhLn8H.jpg",
+          "id": 66816,
+          "nombre": "Terele Pávez",
+          "papel": "Rosario"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zhLyL3VPiGYlF1BLbzIVP5LGWA3.jpg",
+          "id": 233766,
+          "nombre": "Nathalie Seseña",
+          "papel": "Mina"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zZ46tuQnCEnYlfGiyuZTAb7w4BL.jpg",
+          "id": 10777,
+          "nombre": "Maria Grazia Cucinotta",
+          "papel": "Susana"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/yubpcNgsdb5rKZPhKmiNRJfA0qX.jpg",
+          "id": 93831,
+          "nombre": "Saturnino García",
+          "papel": "Priest"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zAxEm2mECqnKVYmm238AAPEiJ1x.jpg",
+          "id": 128017,
+          "nombre": "Gianni Ippoliti",
+          "papel": "Producer"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/sz07zZYFBIUbtFUAvC4aUuNlrxM.jpg",
+          "id": 1175944,
+          "nombre": "Jaime Blanch",
+          "papel": "Toyota 1"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mZejFIdCiRudhCMoyjVAf7fQHPu.jpg",
+          "id": 1400180,
+          "nombre": "David Pinilla",
+          "papel": "Toyota 2"
+        }
+      ],
+      "sinopsis": {
+        "en": "When a rogue priest discovers the exact date the Antichrist will be born, he enlists a Death Metal record store clerk and a cheesy TV psychic for an urban spree of gore, sacrilege and twisted humor to prevent the Apocalypse.",
+        "es": "Un sacerdote cree haber encontrado el mensaje secreto del Apocalipsis según San Juan: El Anticristo nacerá el 25 de diciembre de 1995 en Madrid. Para detener este nacimiento satánico, el cura se une a un joven aficionado al death metal, José María, intentando por todos los medios descubrir en qué parte de Madrid tendrá lugar el apocalíptico evento. Con la ayuda del profesor Cavan, que presenta un programa de televisión sobre el mundo esotérico y sobrenatural, el cura y José Mari invocan al diablo en una extraña ceremonia."
+      },
+      "titulo": "El día de la bestia",
+      "titulo_ca": null,
+      "titulo_original": "El día de la bestia",
+      "tmdb": 10722,
+      "trailer": "hLdHqtURuzA",
+      "wikidata": "Q1312929"
+    },
+    "fecha": "2026-12-11"
+  },
   "it:el director:orden": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
@@ -2239,6 +2359,10 @@
   "it:el padre": {
     "datos": null,
     "fecha": "2026-11-17"
+  },
+  "it:el preu de somiar": {
+    "datos": null,
+    "fecha": "2026-12-11"
   },
   "it:el secret de la mallarenga": {
     "datos": null,
@@ -4198,6 +4322,10 @@
       "wikidata": "Q139784875"
     },
     "fecha": "2026-11-27"
+  },
+  "it:la vida de brian": {
+    "datos": null,
+    "fecha": "2026-12-11"
   },
   "it:la violinista:garcia": {
     "datos": {
@@ -8773,7 +8901,7 @@
       "cartel": "https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
       "direccion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/dLhFfcHJvOLzzykO3LYkinXJUA1.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/pl6VMZzmDopzlWe4ykCmPQkdQzG.jpg",
           "id": 7018,
           "nombre": "Richard Curtis"
         }
@@ -8789,7 +8917,7 @@
       ],
       "guion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/dLhFfcHJvOLzzykO3LYkinXJUA1.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/pl6VMZzmDopzlWe4ykCmPQkdQzG.jpg",
           "id": 7018,
           "nombre": "Richard Curtis"
         }
@@ -8883,7 +9011,7 @@
       "trailer": "r3mJrSA1x5s",
       "wikidata": "Q190588"
     },
-    "fecha": "2026-11-27"
+    "fecha": "2026-12-11"
   },
   "itt0347246": {
     "datos": {
@@ -8999,7 +9127,7 @@
       "trailer": "0XkATpPvqEA",
       "wikidata": "Q1058469"
     },
-    "fecha": "2026-11-27"
+    "fecha": "2026-12-11"
   },
   "itt0457939": {
     "datos": {
@@ -19175,7 +19303,7 @@
       "trailer": null,
       "wikidata": null
     },
-    "fecha": "2026-11-27"
+    "fecha": "2026-12-11"
   },
   "itt44766123": {
     "datos": {
@@ -19243,7 +19371,7 @@
   },
   "itt45368240": {
     "datos": {
-      "cartel": "https://image.tmdb.org/t/p/w500/g2PKUCpDChvYvT7IaUOYfjO0mbG.jpg",
+      "cartel": "https://image.tmdb.org/t/p/w500/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
       "direccion": [
         {
           "foto": "https://image.tmdb.org/t/p/w185/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg",
@@ -19259,7 +19387,7 @@
       "duracion": 175,
       "edad": null,
       "estreno": "2026-10-16",
-      "fondo": "https://image.tmdb.org/t/p/w1280/nhIL3O4W9h5V5JbNQm7yjoDk3So.jpg",
+      "fondo": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "generos": [
         "Documental"
       ],
@@ -19274,7 +19402,7 @@
           "nombre": "Ari Balouzian"
         }
       ],
-      "nota_tmdb": 8.8,
+      "nota_tmdb": 8.3,
       "paises": [
         "US"
       ],
@@ -19316,13 +19444,13 @@
           "papel": "Self"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/8uN7aAfhGkZ25A6HroG73IUMP0r.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/m27JLpdojcJXaRM9gGUaomSUz0a.jpg",
           "id": 6552342,
           "nombre": "Christian Rasmus Holmes IV",
           "papel": "Self"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/wVQJFsBamiNh569RXirYMnDScAa.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/ja5uFBObNtfDTCq8ETefkoxoV47.jpg",
           "id": 6552346,
           "nombre": "Noel Anne Holmes",
           "papel": "Self"
@@ -19341,6 +19469,7 @@
         }
       ],
       "sinopsis": {
+        "ca": "Trenta-quatre dies abans d'entrar a la presó, Elizabeth Holmes, la polèmica fundadora d'una empresa de Silicon Valley, convida un equip de rodatge escèptic a documentar cada pas que fa. El que comença com un retrat íntim d'una delinqüent enigmàtica es converteix en un viatge desconcertant de tres anys cap a l'abisme.",
         "en": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
         "es": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años."
       },
@@ -19351,7 +19480,7 @@
       "trailer": "-B-gh1BlS4w",
       "wikidata": "Q141336617"
     },
-    "fecha": "2026-11-17"
+    "fecha": "2026-12-11"
   },
   "itt46656123": {
     "datos": {
@@ -19756,6 +19885,7 @@
   "p1072088": "Q75015745",
   "p1074587": "Q28708638",
   "p10767": "Q229042",
+  "p10847": "Q509900",
   "p1090508": "Q2623285",
   "p1090789": "Q110954886",
   "p10943": "Q561387",
@@ -20169,6 +20299,7 @@
   "p3774884": "",
   "p380": "Q36949",
   "p3810": "Q134895",
+  "p3813": "Q3178500",
   "p3813575": "",
   "p38526": "Q2178753",
   "p38559": "Q105158",
@@ -20275,6 +20406,7 @@
   "p574241": "Q28541392",
   "p5743569": "",
   "p578014": "Q6066826",
+  "p57865": "Q250627",
   "p58285": "Q2372851",
   "p585725": "Q5750591",
   "p58804": "Q3094145",
@@ -20336,6 +20468,8 @@
   "p6645": "Q3431161",
   "p6648": "Q7546",
   "p6677": "Q207506",
+  "p66815": "Q3622913",
+  "p66816": "Q9086104",
   "p67052": "Q2757345",
   "p67174": "Q3063990",
   "p67262": "Q9048215",
@@ -22349,6 +22483,13 @@
   "wQ130483259": [],
   "wQ130582114": [],
   "wQ130894": [],
+  "wQ1312929": [
+    {
+      "anio": 1996,
+      "premio": "Premio Ignotus a la mejor producción audiovisual",
+      "tipo": "ganado"
+    }
+  ],
   "wQ131402272": [
     {
       "anio": null,
@@ -28130,6 +28271,48 @@
     }
   ],
   "wQ24951694": [],
+  "wQ250627": [
+    {
+      "anio": 2016,
+      "premio": "Medalla de Plata de la Comunidad de Madrid",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1996,
+      "premio": "Premio Goya a la mejor dirección",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2010,
+      "premio": "León de Plata a la mejor dirección",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2020,
+      "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Premio Máquina del Tiempo",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Premis del Cinema Europeu - premi del públic a la millor direcció",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Premio del Cine Europeo al mejor director",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Premis del Cinema Europeu - premi del públic a la millor direcció",
+      "tipo": "nominado"
+    }
+  ],
   "wQ25100": [
     {
       "anio": 2012,
@@ -29664,6 +29847,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ3178500": [],
   "wQ3180247": [],
   "wQ3187987": [
     {
@@ -30474,6 +30658,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ3622913": [],
   "wQ362500": [
     {
       "anio": 1998,
@@ -33440,6 +33625,43 @@
     }
   ],
   "wQ509777": [],
+  "wQ509900": [
+    {
+      "anio": 1994,
+      "premio": "Premio Goya al mejor cortometraje de ficción",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1996,
+      "premio": "Premio Goya al mejor actor revelación",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1999,
+      "premio": "Premio Goya al mejor director novel",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2017,
+      "premio": "Premio Máquina del Tiempo",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2016,
+      "premio": "Medalla de Oro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Premis del Cinema Europeu - premi del públic a la millor direcció",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Premio Jameson del público al mejor actor",
+      "tipo": "nominado"
+    }
+  ],
   "wQ51435379": [],
   "wQ51492": [
     {
@@ -36773,6 +36995,38 @@
       "anio": 2024,
       "premio": "Premio Mestre Mateo a la Mejor actriz protagonista",
       "tipo": "ganado"
+    }
+  ],
+  "wQ9086104": [
+    {
+      "anio": 2014,
+      "premio": "Premio Goya a la mejor interpretación femenina de reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1988,
+      "premio": "Premio Goya a la mejor interpretación femenina de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Premio Goya a la mejor interpretación femenina de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Premio Goya a la mejor interpretación femenina de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2011,
+      "premio": "Premio Goya a la mejor interpretación femenina de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2017,
+      "premio": "Premio Goya a la mejor interpretación femenina de reparto",
+      "tipo": "nominado"
     }
   ],
   "wQ91013477": [],
