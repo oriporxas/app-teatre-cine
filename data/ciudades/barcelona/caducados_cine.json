@@ -41,6 +41,13 @@
     "id": "p-t-baraka",
     "titulo": "Baraka"
   },
+  "p-t-cinema-menut": {
+    "agenda": "open_data_bcn:99400758330",
+    "caducado": "2026-12-11",
+    "gratis": true,
+    "id": "p-t-cinema-menut",
+    "titulo": "Cinema menut"
+  },
   "p-t-cinema-mut-sunrise-a-song-of-two-humans": {
     "agenda": "open_data_bcn:99400783941",
     "caducado": "2026-11-27",
@@ -68,6 +75,13 @@
     "gratis": true,
     "id": "p-t-deep-listening-la-historia-de-pauline-oliveros",
     "titulo": "Deep listening: La història de Pauline Oliveros"
+  },
+  "p-t-el-preu-de-somiar": {
+    "agenda": "open_data_bcn:99400778417",
+    "caducado": "2026-12-11",
+    "gratis": true,
+    "id": "p-t-el-preu-de-somiar",
+    "titulo": "El preu de somiar"
   },
   "p-t-el-secret-de-la-mallarenga": {
     "agenda": "open_data_bcn:99400786556",
@@ -120,6 +134,13 @@
     "gratis": true,
     "id": "p-t-l-oliva-i-el-terratremol-invisible",
     "titulo": "L'Oliva i el terratrèmol invisible"
+  },
+  "p-t-la-vida-de-brian": {
+    "agenda": "open_data_bcn:99400791766",
+    "caducado": "2026-12-11",
+    "gratis": true,
+    "id": "p-t-la-vida-de-brian",
+    "titulo": "La vida de Brian"
   },
   "p-t-merce-d-horta": {
     "agenda": "open_data_bcn:99400792329",
@@ -175,6 +196,13 @@
     "gratis": true,
     "id": "p-t-palestinian-vibes",
     "titulo": "Palestinian vibes"
+  },
+  "p-t-peixet-el-petit-aventurer": {
+    "agenda": "open_data_bcn:99400784180",
+    "caducado": "2026-12-11",
+    "gratis": true,
+    "id": "p-t-peixet-el-petit-aventurer",
+    "titulo": "Peixet, el petit aventurer"
   },
   "p-t-petits-moments-magics-curtmetratges": {
     "agenda": "open_data_bcn:99400749863",
@@ -3231,6 +3259,161 @@
     "titulo_original": "The Social Reckoning",
     "tmdb": 1281331,
     "trailer": "cNbAPdz04UE"
+  },
+  "tmdb-1303613": {
+    "agenda": "open_data_bcn:99400787998",
+    "anio": 2025,
+    "caducado": "2026-12-11",
+    "cartel": "https://image.tmdb.org/t/p/w500/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/hCluC07DsQdjS7jY5ANpePbrEoF.jpg",
+        "id": 2543463,
+        "nombre": "Eva Libertad",
+        "premios": [
+          {
+            "anio": 2026,
+            "premio": "Gaudí al millor guió adaptat",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Premio Gaudí a la mejor dirección",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Brussels Short Film Festival",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Premio Goya al mejor director novel",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q123612026"
+      }
+    ],
+    "duracion": 100,
+    "edad": "A",
+    "estreno": "2025-04-04",
+    "fondo": "https://image.tmdb.org/t/p/w1280/AfHILoD0FowwIhG2zlM57V0ogmy.jpg",
+    "generos": [
+      "Drama"
+    ],
+    "gratis": true,
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/hCluC07DsQdjS7jY5ANpePbrEoF.jpg",
+        "id": 2543463,
+        "nombre": "Eva Libertad"
+      }
+    ],
+    "id": "tmdb-1303613",
+    "idioma_original": "es",
+    "imdb": "tt26923797",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/c1P8Hs13ZvJlDW2wCurdiLOtYSg.jpg",
+        "id": 85554,
+        "nombre": "Aránzazu Calleja"
+      }
+    ],
+    "nota": 7.2,
+    "paises": [
+      "ES"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mlQ32ABIq6kCgWoqInsh30DZk1O.jpg",
+        "id": 3735961,
+        "nombre": "Miriam Garlo",
+        "papel": "Ángela"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6RAiI4SXIMxLRM1RejLJzMPK7wa.jpg",
+        "id": 224874,
+        "nombre": "Álvaro Cervantes",
+        "papel": "Héctor",
+        "premios": [
+          {
+            "anio": 2026,
+            "premio": "Premio Gaudí al mejor actor secundario",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Premio Goya a la mejor interpretación masculina de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Premio Feroz al mejor actor protagonista de una serie",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q3698926"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/gJWLhfOXFoYTTVjh5Q9GlxLSsEE.jpg",
+        "id": 16980,
+        "nombre": "Elena Irureta",
+        "papel": "Elvira",
+        "premios": [
+          {
+            "anio": 2021,
+            "premio": "Premios Feroz",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q11681419"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9DMQObL0kvYCxHc2ppd8iUvPyR.jpg",
+        "id": 1530910,
+        "nombre": "Joaquín Notario",
+        "papel": "Fede"
+      },
+      {
+        "id": 5732181,
+        "nombre": "Daniela Saura Pérez",
+        "papel": "Ona (1 year)"
+      },
+      {
+        "id": 5732182,
+        "nombre": "Elaia Sánchez",
+        "papel": "Ona (1 year)"
+      },
+      {
+        "id": 5732183,
+        "nombre": "Jade Molina Uroz",
+        "papel": "Ona (3 months)"
+      },
+      {
+        "id": 5732185,
+        "nombre": "Valentina Arrona Fernández",
+        "papel": "Ona (3 months)"
+      },
+      {
+        "id": 5732186,
+        "nombre": "Martina Blaya García",
+        "papel": "Ona (2 months)"
+      },
+      {
+        "id": 5732187,
+        "nombre": "María García Fernández",
+        "papel": "Ona (2 months)"
+      }
+    ],
+    "sinopsis": {
+      "en": "Angela's deafness raises concerns during her pregnancy regarding connecting with her daughter. Post-delivery, partner Héctor supports her as she learns to mother in a society lacking adequate accommodations for the hearing-impaired.",
+      "es": "Ángela, una mujer sorda, va a tener un bebé con Héctor, su pareja oyente. El embarazo hace aflorar sus miedos frente la maternidad y sobre cómo podrá comunicarse con su hija. La llegada de la niña genera una crisis en la pareja y lleva a Ángela a afrontar la crianza de su hija en un mundo que no está hecho para ella."
+    },
+    "titulo": "Sorda",
+    "titulo_original": "Sorda",
+    "tmdb": 1303613,
+    "trailer": "YhYdF1oavYk"
   },
   "tmdb-1308767": {
     "anio": 2026,

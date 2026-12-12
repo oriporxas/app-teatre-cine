@@ -1374,6 +1374,40 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400722743": {
+    "barrio": "el Clot",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Entrada a canvi d'una joguina per la campanya de Reis del Clot-Camp de l'Arpa. A càrrec de l'AT El Partiquí Espectacle de Nadal per col·laborar amb la campanya de Reis del Clot-Camp de l'Arpa organitzada per la Federació d'Entitats del Clot-Camp de l'Arpa.",
+      "es": "Entrada a cambio de un juguete para la campaña de Reyes del Clot-Camp de l'Arpa. A cargo de la AT El Partiquí Espectáculo de Navidad para colaborar con la campaña de Reyes del Clot-Camp de l'Arpa organizada por la Federació d'Entitats del Clot-Camp de l'Arpa."
+    },
+    "direccion": "Gran Via de les Corts Catalanes 837",
+    "equipo": [
+      [
+        "a càrrec de",
+        "AT El Partiquí"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-nadal_99400722743.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "20:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400722743",
+    "idioma_textos": "ca",
+    "lat": 41.40487897583886,
+    "lon": 2.18840476699031,
+    "nombre": "Espectacle de Nadal",
+    "sala": "Centre Cultural La Farinera del Clot",
+    "sala_id": "barcelona:via169409-837",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400724840": {
     "barrio": "la Trinitat Vella",
     "caducado": "2026-12-01",
@@ -1475,6 +1509,77 @@
         "paz",
         "solidaridad",
         "derechos de la infancia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400726160": {
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Cia. La Bacanal A partir de 12 anys Una obra que combina humor i crítica, cabaret i memòria històrica per tractar temes com el gènere, el paper de la dona i la censura durant una època convulsa políticament i social: la Barcelona dels anys vint del segle passat.",
+      "es": "Cia. La Bacanal. A partir de 12 años. Una obra que combina humor y crítica, cabaret y memoria histórica para tratar temas como el género, el papel de la mujer y la censura durante una época convulsa política y socialmente: la Barcelona de los años veinte del siglo pasado."
+    },
+    "direccion": "C Viladomat 2",
+    "equipo": [
+      [
+        "direcció",
+        "Elias Ashtari"
+      ],
+      [
+        "idea original",
+        "Eduard Hidalgo, Elias Ashtari, Oscar Machancoses i Laura Pont"
+      ],
+      [
+        "intèrprets",
+        "Eduard Hidalgo, Oscar Machancoses"
+      ],
+      [
+        "direcció musical",
+        "Oscar Machancoses"
+      ],
+      [
+        "música original",
+        "Oscar Machancoses"
+      ],
+      [
+        "vestuari",
+        "Laura Pont"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-fumando-espero_99400726160.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:00"
+      ]
+    ],
+    "generos": [
+      "cabaret",
+      "comedia"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400726160",
+    "idioma_textos": "ca",
+    "lat": 41.375597046640145,
+    "lon": 2.1629492741123486,
+    "nombre": "Fumando espero",
+    "sala": "Centre Cívic Cotxeres Borrell",
+    "sala_id": "barcelona:via361406-2",
+    "sala_interior": "Espai Escènic Tísner",
+    "temas": {
+      "ca": [
+        "gènere",
+        "memòria històrica",
+        "censura"
+      ],
+      "es": [
+        "género",
+        "memoria histórica",
+        "censura"
       ]
     },
     "tipo": "teatro",
@@ -2385,6 +2490,65 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400740860": {
+    "barrio": "Sant Martí de Provençals",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de Green Pea Boat.En Tim no troba la seva sabata esquerra. La busca per tot arreu fins que el Sr. Gris li diu que segurament la trobarà en un arbre molt especial. Seguint les instruccions de l'avi, en Tim, tot saltant a peu coix, fa un viatge per tal de trobar la seva sabata perduda. Guió, manipulació i construcció de titelles: Emilia Lang. Agraïments especials: Rene Baker. Edat recomanada: a partir de 3 anys.",
+      "es": "A cargo de Green Pea Boat.En Tim no encuentra su zapato izquierdo. Lo busca por todas partes hasta que el Sr. Gris le dice que seguramente lo encontrará en un árbol muy especial. Siguiendo las instrucciones del abuelo, Tim, saltando a la pata coja, hace un viaje para encontrar su zapato perdido. Guion, manipulación y construcción de títeres: Emilia Lang. Agradecimientos especiales: Rene Baker. Edad recomendada: a partir de 3 años."
+    },
+    "direccion": "Carrer de la Selva de Mar 215",
+    "edad_min": 3,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Green Pea Boat.En Tim"
+      ],
+      [
+        "escenografia i construcció de titelles",
+        "Edu Blanch"
+      ],
+      [
+        "música",
+        "Teatro Amaro"
+      ],
+      [
+        "disseny de llums",
+        "Jaume Feixas"
+      ],
+      [
+        "assessor teatral",
+        "Edu Blanch"
+      ],
+      [
+        "vestuari",
+        "Biljana Camilloni"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-l-arbre-de-les-sabates_99400740860.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400740860",
+    "idioma_textos": "ca",
+    "lat": 41.41665521642997,
+    "lon": 2.198581654422569,
+    "nombre": "L'arbre de les sabates",
+    "publico": "familiar",
+    "sala": "Centre Cívic Sant Martí",
+    "sala_id": "barcelona:via322608-215",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400741454": {
     "barrio": "Baró de Viver",
     "caducado": "2026-12-09",
@@ -2823,6 +2987,46 @@
       ]
     },
     "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400748160": {
+    "barrio": "el Guinardó",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-17",
+    "descripcion": {
+      "ca": "A càrrec del grup del Batxillerat d'Arts Escèniques de l'Institut Barri Besòs de Barcelona Durada: 45 minuts Us heu adonat, en passejar per alguna de les grans pinacoteques mundials, que les dones som les protagonistes de bona part dels quadres que pengen a les parets? Us heu adonat, també, que la majoria d'aquestes protagonistes hi surten despullades? I, si us heu acostat a mirar els rètols informatius, us heu adonat que la immensa majoria de quadres exposats són d'artistes masculins? Als anys 80, les Guerrilla Girls, amb màscares de goril·la, ja es van preguntar si les dones havien d'anar despullades per entrar al Metropolitan de Nova York. Nosaltres farem un viatge teatral per la violència que han patit les dones en el món de l'art i la manera com aquesta violència ha estat representada, des del Renaixement fins als nostres dies.",
+      "es": "A cargo del grupo del Bachillerato de Artes Escénicas del Institut Barri Besòs de Barcelona. Duración: 45 minutos. ¿Os habéis dado cuenta, al pasear por algunas de las grandes pinacotecas mundiales, de que las mujeres somos las protagonistas de buena parte de los cuadros que cuelgan de las paredes? ¿Os habéis dado cuenta, también, de que la mayoría de estas protagonistas aparecen desnudas? Y, si os habéis acercado a mirar los rótulos informativos, ¿os habéis dado cuenta de que la inmensa mayoría de cuadros expuestos son de artistas masculinos? En los años 80, las Guerrilla Girls, con máscaras de gorila, ya se preguntaron si las mujeres debían ir desnudas para entrar al Metropolitan de Nueva York. Nosotros haremos un viaje teatral por la violencia que han sufrido las mujeres en el mundo del arte y la manera en que esta violencia ha sido representada, desde el Renacimiento hasta nuestros días."
+    },
+    "direccion": "Ronda del Guinardó 113",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-endevina-qui-ve-avui-a-sopar-avantatges-de-ser-una-dona-artista_99400748160.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400748160",
+    "idioma_textos": "ca",
+    "lat": 41.41607687588995,
+    "lon": 2.1733610333293782,
+    "nombre": "Endevina qui ve avui a sopar (Avantatges de ser una dona artista)",
+    "sala": "Centre Cívic Guinardó",
+    "sala_id": "barcelona:via152905-113",
+    "temas": {
+      "ca": [
+        "violència contra les dones",
+        "art",
+        "representació de la dona"
+      ],
+      "es": [
+        "violencia contra las mujeres",
+        "arte",
+        "representación de la mujer"
+      ]
+    },
+    "tipo": "teatro",
     "traducido": "es"
   },
   "open_data_bcn:99400748324": {
@@ -3471,6 +3675,46 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400755681": {
+    "barrio": "el Congrés i els Indians",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A partir d'unes velles cintes de casset, aquest espectacle teatral reconstrueix fragments d'una vida, un cos i uns records en transformació constant i mostra com es transforma la cera de les abelles, uns insectes que mesuren la seva vida en temps de vol: cinc-centes hores comptades Fotografia de Júlia Girós Durada: 50 minuts Espectacle recomanat a partir de 12 anys Programa Escena - Barcelona Districte Cultural",
+      "es": "A partir de unas viejas cintas de casete, este espectáculo teatral reconstruye fragmentos de una vida, un cuerpo y unos recuerdos en transformación constante, y muestra cómo se transforma la cera de las abejas, unos insectos que miden su vida en tiempo de vuelo: quinientas horas contadas. Fotografía de Júlia Girós. Duración: 50 minutos. Espectáculo recomendado a partir de 12 años. Programa Escena - Barcelona Districte Cultural"
+    },
+    "direccion": "Carrer de Felip II 222",
+    "edad_min": 12,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-cera-500-hores-de-vol_99400755681.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400755681",
+    "idioma_textos": "ca",
+    "lat": 41.42755131086321,
+    "lon": 2.1784411209301746,
+    "nombre": "Cera: 500 hores de vol",
+    "publico": "juvenil y adultos",
+    "sala": "Centre Cívic Can Clariana Cultural",
+    "sala_id": "barcelona:via121402-222",
+    "temas": {
+      "ca": [
+        "memòria",
+        "transformació"
+      ],
+      "es": [
+        "memoria",
+        "transformación"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400758464": {
     "barrio": "la Trinitat Nova",
     "caducado": "2026-11-30",
@@ -3585,6 +3829,53 @@
       "es": [
         "memoria",
         "resistencia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400761686": {
+    "barrio": "Vilapicina i la Torre Llobeta",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de Magcaronni, Anna Elefantana y Freddie Salas Coorganitza: Lavidurria Associació Cultural Cicle d'humor fresc i mirades diverses sobre la vida quotidiana. Cada sessió ofereix veus diferents i un ambient proper per acabar la setmana amb un bon somriure i moltes rialles!",
+      "es": "A cargo de Magcaronni, Anna Elefantana y Freddie Salas. Coorganiza: Lavidurria Associació Cultural. Ciclo de humor fresco y miradas diversas sobre la vida cotidiana. Cada sesión ofrece voces diferentes y un ambiente cercano para acabar la semana con una buena sonrisa y muchas risas!"
+    },
+    "direccion": "Carrer de Santa Fe 2",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Magcaronni, Anna Elefantana y Freddie Salas"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-la-torre-del-riure_99400761686.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:00"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400761686",
+    "idioma_textos": "ca",
+    "lat": 41.42689424774075,
+    "lon": 2.1739515723079976,
+    "nombre": "La Torre del Riure",
+    "sala": "Centre Cívic Torre Llobeta",
+    "sala_id": "barcelona:via315704-2",
+    "temas": {
+      "ca": [
+        "humor",
+        "vida quotidiana"
+      ],
+      "es": [
+        "humor",
+        "vida cotidiana"
       ]
     },
     "tipo": "teatro",
@@ -5812,6 +6103,59 @@
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400780672": {
+    "barrio": "el Parc i la Llacuna del Poblenou",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "Espectacle dins del cicle Mostra'T, convocatòria d'exhibició d'espectacles teatrals en format concurs. SINOPSI Catxalot és la història d'una gorda que no ha aconseguit aprimar-se mai. És la Història dels cossos i dels cànons de bellesa que els regeixen. És la història del pop. La Pau somia amb convertir-se en la Britney, en tenir el seu cos, en que els altres la vegin com ella... Però el seu cos no normatiu és massa evident, i per molt que intenta canviar-lo, no se'n surt.",
+      "es": "Espectáculo dentro del ciclo Mostra'T, convocatoria de exhibición de espectáculos teatrales en formato concurso. SINOPSIS Catxalot es la historia de una gorda que nunca ha conseguido adelgazar. Es la Historia de los cuerpos y de los cánones de belleza que los rigen. Es la historia del pop. Pau sueña con convertirse en Britney, con tener su cuerpo, con que los demás la vean como a ella... Pero su cuerpo no normativo es demasiado evidente, y por mucho que intenta cambiarlo, no lo consigue."
+    },
+    "direccion": "Carrer de Buenaventura Muñoz 21",
+    "equipo": [
+      [
+        "dramatúrgia i direcció: meritxell llort",
+        "Escenògrafa, il·luminadora i vestuari: Isabel Joaniquet"
+      ],
+      [
+        "creadora de la performance i actriu",
+        "Pau Jimfer"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-catxalot_99400780672.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:00"
+      ]
+    ],
+    "generos": [
+      "monólogo"
+    ],
+    "id": "open_data_bcn:99400780672",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1783502397_webcatxalot.760x428.fb9bdc68.jpg",
+    "lat": 41.39174570900244,
+    "lon": 2.184766821590944,
+    "nombre": "Catxalot",
+    "sala": "Centre Cívic Parc Sandaru",
+    "sala_id": "barcelona:via50803-21",
+    "temas": {
+      "ca": [
+        "cos",
+        "bellesa",
+        "autoestima"
+      ],
+      "es": [
+        "cuerpo",
+        "belleza",
+        "autoestima"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400781351": {
     "barrio": "el Camp d'en Grassot i Gràcia Nova",
     "caducado": "2026-11-22",
@@ -6461,6 +6805,65 @@
       ],
       "es": [
         "reencuentro de antiguos alumnos"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400783567": {
+    "artista": "Daniel Fez",
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-11",
+    "compra": "https://www.balanaenviu.com/espectaculo/danielfez",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Daniel Fez torna amb el seu monòleg més àcid i imprevisible! \"Estamos cucú de la cabeza\" és el nou espectacle d'humor de Daniel Fez, un monòleg esmolat i molt actual sobre com és de difícil sobreviure en aquesta època en què tothom té una opinió… especialment sobre coses que no importen gens. Crispacions, debats absurds, drames digitals i memes que generen guerres mundials: viure avui dia és esgotador, i en Daniel ve a riure's de tot això. Amb el seu estil inconfusible —entre la ironia, la incomoditat i el \"terra, empassa'm\"—, Daniel converteix el caos quotidià en riallades. El públic no és només espectador: les seves confessions i anècdotes poden acabar a les mans d'en Daniel, que les rep sota el lema \"escoltem però no jutgem\"… o almenys ho intenta. I a partir d'aquí, qualsevol cosa pot passar. Després de \"La vida regulinchi\", torna més àcid, més imprevisible i més cucú que mai.",
+      "es": "¡Daniel Fez vuelve con su monólogo más ácido e imprevisible! «Estamos cucú de la cabeza» es el nuevo espectáculo de humor de Daniel Fez, un monólogo afilado y muy actual sobre lo difícil que es sobrevivir en esta época en la que todo el mundo tiene una opinión… especialmente sobre cosas que no importan nada. Crispaciones, debates absurdos, dramas digitales y memes que generan guerras mundiales: vivir hoy en día es agotador, y Daniel viene a reírse de todo esto. Con su estilo inconfundible —entre la ironía, la incomodidad y el «trágame tierra»—, Daniel convierte el caos cotidiano en carcajadas. El público no es solo espectador: sus confesiones y anécdotas pueden acabar en manos de Daniel, que las recibe bajo el lema «escuchamos pero no juzgamos»… o al menos lo intenta. Y a partir de ahí, cualquier cosa puede pasar. Después de «La vida regulinchi», vuelve más ácido, más imprevisible y más cucú que nunca."
+    },
+    "direccion": "Pl Urquinaona 9",
+    "duracion": 90,
+    "edad_min": 12,
+    "equipo": [
+      [
+        "amb",
+        "Daniel Fez"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/monoleg-estamos-cucu-de-la-cabeza-amb-daniel-fez_99400783567.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "22:30"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400783567",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/cucu.760x428.0eef075c.jpg",
+    "lat": 41.38888805495527,
+    "lon": 2.1736169049485072,
+    "nombre": "Estamos cucú de la cabeza",
+    "pagina_obra": "https://www.balanaenviu.com/espectaculo/danielfez",
+    "precio_max": 20.0,
+    "precio_min": 20.0,
+    "publico": "juvenil y adultos",
+    "sala": "Teatre Borràs",
+    "sala_id": "barcelona:via232902-9",
+    "temas": {
+      "ca": [
+        "humor",
+        "crispació social",
+        "xarxes socials"
+      ],
+      "es": [
+        "humor",
+        "crispación social",
+        "redes sociales"
       ]
     },
     "tipo": "teatro",
@@ -7633,6 +8036,53 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400785281": {
+    "barrio": "Porta",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de Companyia Brotà Fins a l'última fulla és un espectacle de petit format que combina la narració oral amb titelles, objectes, llums i ombres. Inspirat en L'Arbre generós de Shel Silverstein, s'explica la història d'un nen i un arbre units per una amistat que es transforma amb el pas del temps. Amb una posada en escena sensible i poètica, la companyia Brotà reflexiona sobre la relació entre la societat i la natura a través dels dos protagonistes: un nen que demana i un arbre que espera.",
+      "es": "A cargo de Companyia Brotà. Fins a l'última fulla es un espectáculo de pequeño formato que combina la narración oral con títeres, objetos, luces y sombras. Inspirado en El árbol generoso de Shel Silverstein, narra la historia de un niño y un árbol unidos por una amistad que se transforma con el paso del tiempo. Con una puesta en escena sensible y poética, la compañía Brotà reflexiona sobre la relación entre la sociedad y la naturaleza a través de los dos protagonistas: un niño que pide y un árbol que espera."
+    },
+    "direccion": "Carrer de Piferrer 94",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Companyia Brotà"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-fins-a-l-ultima-fulla_99400785281.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "17:30"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400785281",
+    "idioma_textos": "ca",
+    "lat": 41.43410459884157,
+    "lon": 2.1792048887112854,
+    "nombre": "Fins a l'última fulla",
+    "sala": "Centre Cívic Can Verdaguer",
+    "sala_id": "barcelona:via255500-94",
+    "temas": {
+      "ca": [
+        "amistat",
+        "natura"
+      ],
+      "es": [
+        "amistad",
+        "naturaleza"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400785437": {
     "barrio": "Hostafrancs",
     "caducado": "2026-11-26",
@@ -8787,6 +9237,48 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400786334": {
+    "barrio": "el Bon Pastor",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Un venedor de plantes i remeis ens obrirà el seu lloc de plantes, la seva biografia, per entendre que, com les males herbes, hem de trobar les es querdes, brollar i expandir-nos des d'aquells racons relegats pel sistema. A càrrec de La Simbiòtica i Escena – Barcelona Districte Cultural",
+      "es": "Un vendedor de plantas y remedios nos abrirá su puesto de plantas, su biografía, para entender que, como las malas hierbas, debemos encontrar las grietas, brotar y expandirnos desde aquellos rincones relegados por el sistema. A cargo de La Simbiòtica y Escena – Barcelona Districte Cultural"
+    },
+    "direccion": "Plaça de Robert Gerhard 3",
+    "equipo": [
+      [
+        "a càrrec de",
+        "La Simbiòtica i Escena"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-teatre-malas-hierbas_99400786334.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786334",
+    "idioma_textos": "ca",
+    "lat": 41.434812438103414,
+    "lon": 2.2049292862975705,
+    "nombre": "Malas hierbas",
+    "sala": "Centre Cívic del Bon Pastor",
+    "sala_id": "barcelona:via700805-3",
+    "temas": {
+      "ca": [
+        "exclusió social"
+      ],
+      "es": [
+        "exclusión social"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786345": {
     "artista": "Cia. Les Pinyes",
     "barrio": "el Barri Gòtic",
@@ -9036,6 +9528,32 @@
     "sala_interior": "Poblenou",
     "tipo": "teatro",
     "traducido": "es"
+  },
+  "open_data_bcn:99400786632": {
+    "barrio": "Verdun",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-12-02",
+    "descripcion": {
+      "ca": "Torna una de les cites més esperades del trimestre, l'espai on l'humor pren el protagonisme, amb la Pepi Labrador.Vine, seu i deixa't sorprendre."
+    },
+    "direccion": "Carrer de Luz Casanova 4",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-club-de-monologuistes-pepi-labrador_99400786632.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "18:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786632",
+    "idioma_textos": "ca",
+    "lat": 41.44384506469325,
+    "lon": 2.174979662227258,
+    "nombre": "Club de monologuistes: Pepi Labrador",
+    "sala": "Casal de Barri Comunitari Verdun",
+    "sala_id": "barcelona:via701157-4",
+    "tipo": "teatro"
   },
   "open_data_bcn:99400786640": {
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
@@ -10326,6 +10844,42 @@
     },
     "tipo": "teatro",
     "traducido": "es"
+  },
+  "open_data_bcn:99400788479": {
+    "artista": "María García Vera",
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-11",
+    "compra": "https://fundaciojoanbrossa.cat/arxiu-arts-en-viu/la-via-lactia/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-10",
+    "descripcion": {
+      "ca": "La via làctia és una conferència performativa que gira entorn del concepte d'inici: l'inici d'un procés, d'una acció, d'un camí. En un context on imaginar alternatives a les nostres formes de vida i de producció sembla cada vegada més difícil, em pregunto com fer un primer pas que activi una altra direcció, per petita que sigui. La peça es construeix com una acumulació de començaments, un inici d'inicis o un inici infinit que posa el focus en com habitar el moment en què alguna cosa nova apareix. Però què passa quan anem tan accelerats que no podem aturar-nos? La peça va d'iniciar un nou camí que d'alguna manera mogui alguna cosa, va de reunir coses dispars que m'ajudin a començar. Va de no veure el conjunt. Va de sentir-se un poll en una perruca. De què viu el poll? De la sang: imagina-te'l en una perruca. Va de buscar una sortida al lloc equivocat fins a quedar exhausta."
+    },
+    "direccion": "Carrer de Flassaders 40",
+    "disciplina": "magia",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/conferencia-performativa-via-lactia-amb-maria-garcia-vera_99400788479.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400788479",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/vialactia.760x428.e39cd5c6.jpg",
+    "lat": 41.385220679624325,
+    "lon": 2.1823673277242173,
+    "nombre": "Via Làctia",
+    "pagina_obra": "https://fundaciojoanbrossa.cat/arxiu-arts-en-viu/la-via-lactia/",
+    "precio_max": 11.0,
+    "precio_min": 11.0,
+    "sala": "Fundació Joan Brossa",
+    "sala_id": "barcelona:via126701-40",
+    "sala_interior": "Centre de les Arts Lliures",
+    "subtipo": "conferencia o coloquio",
+    "tema_magia": true,
+    "tipo": "eventos"
   },
   "open_data_bcn:99400788633": {
     "barrio": "la Sagrada Família",
@@ -11725,6 +12279,119 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400789513": {
+    "artista": "Fran Pati",
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-12-11",
+    "compra": "https://teatrebalmes.com/ca/humor/barcelona/y-tu-tienes-pueblo",
+    "compra_sala": "https://teatrebalmes.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "I tu, ¿Tens poble? és el nou espectacle de Fran Pati per a tots aquells que porten un poble al cor. · Vas créixer en una zona rural? - Aquest és el teu xou · Vas néixer a la ciutat però estiuejaves sempre al poble? - No et pots perdre aquest xou. · Sempre vas voler tenir un poble? - També aquest xou és per a tu. · Mai vas tenir poble però has viscut l'experiència de les revetlles per pobles d'amics? - Sí, Has de venir al xou! Fran Pati va deixar La Roda per anar a viure a Madrid. I ara celebra els seus 10 anys de trajectòria en la comèdia en un espectacle en què ens explicarà com ha estat per a ell créixer en un poble i arribar a la gran ciutat. Al contrari de la típica imatge de provincià perdut a la gran urbs, Fran vol demostrar-nos que ha sabut adaptar-se a la ciutat malgrat les dificultats.",
+      "es": "¿Y tú, tienes pueblo? es el nuevo espectáculo de Fran Pati para todos los que llevan un pueblo en el corazón. · ¿Creciste en una zona rural? - Este es tu show · ¿Naciste en la ciudad pero veraneabas siempre en el pueblo? - No te puedes perder este show · ¿Siempre quisiste tener un pueblo? - Este show también es para ti · ¿Nunca tuviste pueblo pero has vivido la experiencia de las verbenas de los pueblos de tus amigos? - ¡Sí, tienes que venir al show! Fran Pati dejó La Roda para irse a vivir a Madrid. Y ahora celebra sus 10 años de trayectoria en la comedia con un espectáculo en el que nos explicará cómo ha sido para él crecer en un pueblo y llegar a la gran ciudad. Al contrario de la típica imagen del provinciano perdido en la gran urbe, Fran quiere demostrarnos que ha sabido adaptarse a la ciudad a pesar de las dificultades."
+    },
+    "direccion": "Carrer de Balmes 137",
+    "duracion": 95,
+    "equipo": [
+      [
+        "amb",
+        "Fran Pati"
+      ]
+    ],
+    "ficha_fuente": "https://teatrebalmes.com/ca/humor/barcelona/y-tu-tienes-pueblo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/monoleg-y-tu-tienes-pueblo-amb-fran-pati_99400789513.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:30"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400789513",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/tienespueblo.760x428.63e274e6.jpg",
+    "lat": 41.39362271652966,
+    "lon": 2.15675429900674,
+    "nombre": "Y tú, ¿Tienes pueblo?",
+    "pagina_obra": "https://teatrebalmes.com/ca/humor/barcelona/y-tu-tienes-pueblo",
+    "precio_max": 18.0,
+    "precio_min": 16.0,
+    "sala": "Balmes Teatre",
+    "sala_id": "barcelona:via32700-137",
+    "temas": {
+      "ca": [
+        "identitat rural",
+        "migració a la ciutat"
+      ],
+      "es": [
+        "identidad rural",
+        "migración a la ciudad"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400789515": {
+    "artista": "Cia TrastornArts",
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-12-11",
+    "compra": "https://teatrebalmes.com/ca/artes-escenicas/barcelona/pantomima",
+    "compra_sala": "https://teatrebalmes.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-17",
+    "descripcion": {
+      "ca": "Hi ha qui diu que els diners treuen el pitjor de nosaltres. D'altres creuen que fa que ens mostrem tal com som. Hi ha qui diu que dona la felicitat o que, simplement, et fa més lliure. I tu, pots viure bé sense diners? Antonio guanya un sorteig sense haver-hi participat i ho veu com l'oportunitat perfecta per fugir amb la seva estimada. Però el guanyador real truca a la porta… i no pensa marxar sense lluitar pel seu premi.",
+      "es": "Hay quien dice que el dinero saca lo peor de nosotros. Otros creen que hace que nos mostremos tal como somos. Hay quien dice que da la felicidad o que, simplemente, te hace más libre. Y tú, ¿puedes vivir bien sin dinero? Antonio gana un sorteo sin haber participado y lo ve como la oportunidad perfecta para huir con su amada. Pero el ganador real llama a la puerta… y no piensa marcharse sin luchar por su premio."
+    },
+    "direccion": "Carrer de Balmes 137",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cia TrastornArts"
+      ],
+      [
+        "Artistes",
+        "Cia TrastornArts"
+      ]
+    ],
+    "ficha_fuente": "https://teatrebalmes.com/ca/artes-escenicas/barcelona/pantomima",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-pantomima-a-carrec-de-la-cia-trastornarts_99400789515.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "22:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400789515",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/pantomima.760x428.67322649.jpg",
+    "lat": 41.39362271652966,
+    "lon": 2.15675429900674,
+    "nombre": "Pantomima",
+    "pagina_obra": "https://teatrebalmes.com/ca/artes-escenicas/barcelona/pantomima",
+    "precio_max": 18.0,
+    "precio_min": 18.0,
+    "sala": "Balmes Teatre",
+    "sala_id": "barcelona:via32700-137",
+    "temas": {
+      "ca": [
+        "diners",
+        "sort"
+      ],
+      "es": [
+        "dinero",
+        "suerte"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400789719": {
     "barrio": "Sant Antoni",
     "caducado": "2026-11-20",
@@ -11901,6 +12568,48 @@
         "trashumancia",
         "memoria histórica",
         "territorio"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400789809": {
+    "barrio": "Vallcarca i els Penitents",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-19",
+    "descripcion": {
+      "ca": "Documental que explica la història de quatre dones que viuen juntes en comunitat des de fa 40 anys al barri del Carmel de Barcelona. Unides per la convivència i la lluita contra les injustícies socials, comparteixen vida, afecte, propietat, projectes i solidaritat. La seva història ens porta a qüestionar idees fixades sobre la família i les cures. Realitzat per Caroline Mignot i Martí Sala Castells i produït per l'Associació Cultural Helios Gómez. Organitza: Comissió Arts i Cultura",
+      "es": "Documental que explica la historia de cuatro mujeres que viven juntas en comunidad desde hace 40 años en el barrio del Carmel de Barcelona. Unidas por la convivencia y la lucha contra las injusticias sociales, comparten vida, afecto, propiedad, proyectos y solidaridad. Su historia nos lleva a cuestionar ideas fijadas sobre la familia y los cuidados. Realizado por Caroline Mignot y Martí Sala Castells y producido por la Asociación Cultural Helios Gómez. Organiza: Comissió Arts i Cultura"
+    },
+    "direccion": "Carrer de Cambrils 28",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/documental-i-colloqui-les-noies-del-carmel_99400789809.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400789809",
+    "idioma_textos": "ca",
+    "lat": 41.41236403095899,
+    "lon": 2.1457730218797497,
+    "nombre": "Les noies del Carmel",
+    "sala": "Casal de Barri Comunitari Can Carol",
+    "sala_id": "barcelona:via56402-28",
+    "subtipo": "conferencia o coloquio",
+    "temas": {
+      "ca": [
+        "comunitat",
+        "família",
+        "cures"
+      ],
+      "es": [
+        "comunidad",
+        "familia",
+        "cuidados"
       ]
     },
     "tipo": "eventos",
@@ -13193,6 +13902,43 @@
     "sala_id": "barcelona:via296202-484",
     "tipo": "circo"
   },
+  "open_data_bcn:99400791435": {
+    "barrio": "Vilapicina i la Torre Llobeta",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-11-27",
+    "descripcion": {
+      "ca": "Els Barcelona Gospel Messengers són un cor de veus professional, actiu a Catalunya des de 2008 sota la direcció de Ramon Escalé, músic i director de cor de gòspel especialitzat a portar aquest gènere carregat d'espiritualitat a tots els públics. El grup es presenta en un format reduït i íntim de 3 cantants i pianista, mantenint la mateixa força vocal i emotivitat del gòspel en un format molt més compacte i adaptable a espais petits."
+    },
+    "direccion": "Jardins de Can Xiringoi 0",
+    "equipo": [
+      [
+        "direcció",
+        "Ramon Escalé"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-musical-messengers_99400791435.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "musical"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791435",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.2_CV_MESSENGERS.760x428.b6492c53.jpg",
+    "lat": 41.42768463530383,
+    "lon": 2.175701162281386,
+    "nombre": "Messengers",
+    "publico": "todos los públicos",
+    "sala": "Jardins de Can Xiringoi",
+    "sala_id": "barcelona:via701838-0",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400791455": {
     "barrio": "Sant Andreu",
     "caducado": "2026-12-05",
@@ -13372,6 +14118,42 @@
     "precio_min": 19.0,
     "sala": "Dau al Sec. Espai d'Arts Escèniques",
     "sala_id": "barcelona:via294207-86",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400792603": {
+    "barrio": "Hostafrancs",
+    "caducado": "2026-12-11",
+    "comprobado": "2026-12-05",
+    "descripcion": {
+      "ca": "Un muntatge teatral musical íntim i immersiu Un pare s'ha separat de la mare del seu fill. En aquests moment mira d'analitzar les seves relacions afectives per tal d'intentar oferir al seu fill més eines per a estimar d'una manera saludable. Cada vivència donarà pas a una cançó del repertori de Pol Fuentes, tant en solitari com amb Rosa-Luxemburg. A càrrec de Pol Fuentes"
+    },
+    "direccion": "Carrer del Rector Triadó 53",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Pol Fuentes"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-musical-arcadia_99400792603.html",
+    "funciones": [
+      [
+        "2026-12-11",
+        "19:30"
+      ]
+    ],
+    "generos": [
+      "musical"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400792603",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/ARCADIA-A-L_HARMONIA-4-scaled.760x428.c28fc3be.jpg",
+    "lat": 41.37785807405671,
+    "lon": 2.1432215181756806,
+    "nombre": "Arcadia",
+    "sala": "Centre Cívic Casinet d'Hostafrancs",
+    "sala_id": "barcelona:via246703-53",
     "tipo": "teatro"
   },
   "webs_salas:06cf230b024b496e": {
