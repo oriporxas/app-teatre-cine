@@ -11181,53 +11181,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400788813": {
-    "barrio": "Sant Antoni",
-    "caducado": "2026-11-27",
-    "compra": "https://cat.teatremuntaner.com/",
-    "compra_tipo": "sala",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "En l'escenari transmet proximitat i espontaneïtat, generant una connexió immediata amb el públic. Cada funció pot ser diferent, perquè les respostes, reaccions i situacions que sorgeixen a la sala es converteixen en part de l'espectacle. Ismael utilitza la improvisació com una eina fonamental, deixant espai perquè el xou avanci de manera natural i sorprenent. El que ocorre a la sala pot convertir en el següent acudit. La seva manera d'entendre la comèdia parteix d'una idea molt senzilla: \"Si ets aquí, ja formes part de l'espectacle.\" UNA COMÈDIA QUE SUCCEEIX EN DIRECTE Ismael barreja energia, observació i improvisació. Pot passar d'una història personal a interactuar amb algú del públic, desviar per una idea absurda i acabar trobant un punt de connexió inesperat.",
-      "es": "En el escenario transmite cercanía y espontaneidad, generando una conexión inmediata con el público. Cada función puede ser diferente, porque las respuestas, reacciones y situaciones que surgen en la sala se convierten en parte del espectáculo. Ismael utiliza la improvisación como una herramienta fundamental, dejando espacio para que el show avance de manera natural y sorprendente. Lo que ocurre en la sala puede convertirse en el siguiente chiste. Su manera de entender la comedia parte de una idea muy sencilla: \"Si estás aquí, ya formas parte del espectáculo.\" UNA COMEDIA QUE SUCEDE EN DIRECTO Ismael mezcla energía, observación e improvisación. Puede pasar de una historia personal a interactuar con alguien del público, desviarse por una idea absurda y acabar encontrando un punto de conexión inesperado."
-    },
-    "direccion": "Carrer de Muntaner 4",
-    "duracion": 75,
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-el-show-a-galletazos_99400788813.html",
-    "funciones": [
-      [
-        "2026-11-27",
-        "22:30"
-      ]
-    ],
-    "generos": [
-      "improvisación",
-      "comedia"
-    ],
-    "id": "open_data_bcn:99400788813",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/galletazos.760x428.1a6b2af4.jpg",
-    "lat": 41.38403042999847,
-    "lon": 2.1630343315494867,
-    "nombre": "El show a galletazos",
-    "precio_max": 18.0,
-    "precio_min": 18.0,
-    "sala": "Teatre Muntaner",
-    "sala_id": "barcelona:via223606-4",
-    "temas": {
-      "ca": [
-        "improvisació",
-        "humor"
-      ],
-      "es": [
-        "improvisación",
-        "humor"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
   "open_data_bcn:99400788815": {
     "artista": "Claudia Valdés",
     "barrio": "Sant Antoni",
@@ -13425,43 +13378,6 @@
         "maltrato a mayores"
       ]
     },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400790319": {
-    "artista": "Cia. La Theatreria",
-    "barrio": "Verdun",
-    "caducado": "2026-11-21",
-    "comprobado": "2026-11-17",
-    "descripcion": {
-      "ca": "Espectacle familiar amb la companyia La Theatrería - Viento a pavor, gaudeix d'una obra de teatre per a tots els públics amb una companyia del barri.",
-      "es": "Espectáculo familiar con la compañía La Theatrería - Viento a pavor, disfruta de una obra de teatro para todos los públicos con una compañía del barrio."
-    },
-    "direccion": "Plaça de Francesc Layret 1",
-    "equipo": [
-      [
-        "a càrrec de",
-        "Cia. La Theatreria"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-viento-a-pavor-a-carrec-de-la-cia-la-theatreria_99400790319.html",
-    "funciones": [
-      [
-        "2026-11-21",
-        "12:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400790319",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/theatreria.760x428.eb71ac4b.jpg",
-    "lat": 41.441939621859476,
-    "lon": 2.1772655422920852,
-    "nombre": "Viento a Pavor",
-    "publico": "familiar",
-    "sala": "Plaça Francesc Layret",
-    "sala_id": "barcelona:via132624-1",
     "tipo": "teatro",
     "traducido": "es"
   },
