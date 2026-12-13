@@ -3,17 +3,10 @@
     "anomalias": [],
     "corregidas_por_regla": {},
     "fecha": "2026-12-13",
-    "publicadas": 79
+    "publicadas": 69
   },
   "escena": {
     "anomalias": [
-      {
-        "accion": "nombre de sala oculto",
-        "detalle": "la sala se llama como la ciudad (Barcelona)",
-        "id": "open_data_bcn:99400613329",
-        "regla": "sala",
-        "titulo": "Mickey i Minnie Mouse al Mirall de Pedralbes"
-      },
       {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400675145",
@@ -48,13 +41,6 @@
         "id": "open_data_bcn:99400769783",
         "regla": "repetida",
         "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
-      },
-      {
-        "accion": "nombre de sala oculto",
-        "detalle": "la sala se llama como la ciudad (Barcelona)",
-        "id": "open_data_bcn:99400770019",
-        "regla": "sala",
-        "titulo": "de Nadal a Nou Barris"
       },
       {
         "accion": "aviso",
@@ -164,10 +150,9 @@
     ],
     "corregidas_por_regla": {
       "fecha": 1,
-      "repetida": 19,
-      "sala": 2
+      "repetida": 19
     },
     "fecha": "2026-12-13",
-    "publicadas": 695
+    "publicadas": 697
   }
 }
