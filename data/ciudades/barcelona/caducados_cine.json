@@ -62,6 +62,13 @@
     "id": "p-t-cinema-participatiu",
     "titulo": "Cinema participatiu"
   },
+  "p-t-cinema-per-a-tota-la-familia-tot-allo-que-balla": {
+    "agenda": "open_data_bcn:99400789846",
+    "caducado": "2026-12-12",
+    "gratis": true,
+    "id": "p-t-cinema-per-a-tota-la-familia-tot-allo-que-balla",
+    "titulo": "Cinema per a tota la família 'Tot allò que balla"
+  },
   "p-t-curtmetratges-contra-l-edatisme": {
     "agenda": "open_data_bcn:99400773565",
     "caducado": "2026-12-10",
@@ -134,6 +141,12 @@
     "gratis": true,
     "id": "p-t-l-oliva-i-el-terratremol-invisible",
     "titulo": "L'Oliva i el terratrèmol invisible"
+  },
+  "p-t-la-meva-mare-es-un-goril-la": {
+    "agenda": "open_data_bcn:99400749720",
+    "caducado": "2026-12-12",
+    "id": "p-t-la-meva-mare-es-un-goril-la",
+    "titulo": "La meva mare és un goril·la"
   },
   "p-t-la-vida-de-brian": {
     "agenda": "open_data_bcn:99400791766",
@@ -7013,6 +7026,255 @@
     "titulo": "Andre Rieu's 2026 Christmas Concert Let It Snow",
     "titulo_original": "Andre Rieu's 2026 Christmas Concert Let It Snow",
     "tmdb": 1707785
+  },
+  "tmdb-1729677": {
+    "anio": 2026,
+    "caducado": "2026-12-12",
+    "cartel": "https://image.tmdb.org/t/p/w500/lFiawC2A157N6qfmCmvaIc5rOXX.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9JXhKgbeIPOEijFconr8O4re8Bs.jpg",
+        "id": 1700001,
+        "nombre": "Dario Albertini"
+      }
+    ],
+    "duracion": 104,
+    "estreno": "2026-08-06",
+    "fondo": "https://image.tmdb.org/t/p/w1280/kg867eHBGrvrPmGtrBJs6JWtEZD.jpg",
+    "generos": [
+      "Drama"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9JXhKgbeIPOEijFconr8O4re8Bs.jpg",
+        "id": 1700001,
+        "nombre": "Dario Albertini"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9JXhKgbeIPOEijFconr8O4re8Bs.jpg",
+        "id": 1700001,
+        "nombre": "Dario Albertini"
+      },
+      {
+        "id": 3230301,
+        "nombre": "Simone Ranucci"
+      }
+    ],
+    "id": "tmdb-1729677",
+    "idioma_original": "it",
+    "imdb": "tt38947841",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9JXhKgbeIPOEijFconr8O4re8Bs.jpg",
+        "id": 1700001,
+        "nombre": "Dario Albertini"
+      },
+      {
+        "id": 4973182,
+        "nombre": "Ivo Parlati"
+      }
+    ],
+    "paises": [
+      "IT"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tE7JkSuyv2N8vtEN0YypsCAxW9B.jpg",
+        "id": 56843,
+        "nombre": "Valerio Mastandrea",
+        "premios": [
+          {
+            "anio": 2010,
+            "premio": "David de Donatello al mejor actor protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2013,
+            "premio": "David de Donatello al mejor actor protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2013,
+            "premio": "David de Donatello al mejor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "David de Donatello al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2009,
+            "premio": "David de Donatello al mejor actor protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2010,
+            "premio": "David de Donatello al mejor actor protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "David de Donatello al mejor actor protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "David de Donatello al mejor actor protagonista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2013,
+            "premio": "David de Donatello al mejor actor de reparto",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q1052746"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dYbYNxMnqhNyAJyrPU7e2C9jcRz.jpg",
+        "id": 18514,
+        "nombre": "Asia Argento",
+        "premios": [
+          {
+            "anio": 1994,
+            "premio": "David de Donatello a la mejor actriz protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1997,
+            "premio": "David de Donatello a la mejor actriz protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Nastro d'Argento europeu",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Ciak d'oro - Best Lead Actress",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1996,
+            "premio": "Grolla d'oro for Best Leading Actress",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2014,
+            "premio": "Premi Un certain regard",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2006,
+            "premio": "Premi Scream a la millor actriu revelació",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q232052"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/w8y0bYJ9QWvRbfNP70yDjigonAx.jpg",
+        "id": 3202657,
+        "nombre": "Clara Tramontano"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mfqcHHrBH6NdhjiMozCwhaR9oqo.jpg",
+        "id": 27163,
+        "nombre": "Ornella Muti",
+        "premios": [
+          {
+            "anio": 1976,
+            "premio": "Targa d'Oro",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Comendador de la Orden al Mérito de la República Italiana",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Nastro d'Argento a la millor actriu",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Ciak d'oro - Best Lead Actress",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Globo d'oro a la carrera",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1970,
+            "premio": "Grolla d'oro for Best New Actress",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1979,
+            "premio": "Grolla d'oro for Best Leading Actress",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1998,
+            "premio": "Grolla d'oro for Lifetime Achievement",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Taormina Arte Award",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio Pasinetti",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Orden al Mérito de la República Italiana",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1988,
+            "premio": "Premio del Cine Europeo a la mejor actriz europea",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q166562"
+      },
+      {
+        "id": 6322181,
+        "nombre": "Aurora Cherchi",
+        "papel": "Carlotta"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/bkf83iCwg7YL3uMGbFRT4QHxYNq.jpg",
+        "id": 1570257,
+        "nombre": "Elena Lietti"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lUjUffdd1U96r3fGwRHnELoCe8c.jpg",
+        "id": 545137,
+        "nombre": "Nando Paone"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/wMKUVfasAhfUGMHcvahSJry54DB.jpg",
+        "id": 4820,
+        "nombre": "Pamela Schettino",
+        "papel": "Pamela"
+      }
+    ],
+    "sinopsis": {
+      "en": "Armony, a 55-year-old solitary truck driver, finds himself taking responsibility for his six-year-old niece Carlotta after the disappearance of his sister. By his side are Pamela, an elderly transgender woman, and Jenny, a neighbor who is expecting a baby. When social services threaten to take the child away, Armony is forced to fight with all his strength to obtain legal guardianship."
+    },
+    "titulo": "Armony",
+    "titulo_original": "Armony",
+    "tmdb": 1729677
   },
   "tmdb-1732872": {
     "anio": 2026,

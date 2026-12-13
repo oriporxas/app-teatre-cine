@@ -1018,6 +1018,71 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400703946": {
+    "artista": "Cia. La Petita Brownie",
+    "barrio": "el Parc i la Llacuna del Poblenou",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Sinopsi Qui voldria viure en un poble on tot és silenci i normes? A Périgord des de feia un temps les coses estaven així, mooolt avorrides! Fins que la caravana viatgera del senyor Loupé va fer parada. Amb la seva manera d'entendre la vida, ho va revolucionar tot, omplint d'alegria, de llibertat i pastissos la vida del poble. Amb la Lia, en Blai i en Pipiu, el seu inseparable ocellet, els somnis adormits dels habitants de Périgord van despertar de nou."
+    },
+    "direccion": "Carrer de Buenaventura Muñoz 21",
+    "equipo": [
+      [
+        "direcció",
+        "Benjamín Conesa"
+      ],
+      [
+        "idea original",
+        "Susanna Rubio"
+      ],
+      [
+        "companyia",
+        "Cia. La Petita Brownie"
+      ],
+      [
+        "escenografia",
+        "Guille Arenós"
+      ],
+      [
+        "il·luminació",
+        "Matías Torres"
+      ],
+      [
+        "vestuari",
+        "Montse Musté i Neus Padilla"
+      ],
+      [
+        "manipulació",
+        "Susanna Rubio"
+      ],
+      [
+        "decorats",
+        "Ekaterina Petukova"
+      ],
+      [
+        "espai sonor",
+        "Matías Torres"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-el-senyor-loupe-de-la-cia-la-petita-brownie_99400703946.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400703946",
+    "idioma_textos": "ca",
+    "lat": 41.39174570900244,
+    "lon": 2.184766821590944,
+    "nombre": "El senyor Loupé",
+    "sala": "Centre Cívic Parc Sandaru",
+    "sala_id": "barcelona:via50803-21",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400704612": {
     "barrio": "el Camp d'en Grassot i Gràcia Nova",
     "caducado": "2026-12-03",
@@ -1374,6 +1439,39 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400721220": {
+    "barrio": "la Marina de Port",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Espectacle de teatre d'objectes i circ contemporani a càrrec de la Cia. Artesorio147. Un paisatge en transformació constant que transita de cubs a triangles i a esferes. Aquest univers mutable ens convida a imaginar una ciutat, unes cases, uns robots, una aranya… . Edat recomanada a partir de 3 anys.",
+      "es": "Espectáculo de teatro de objetos y circo contemporáneo a cargo de la Cia. Artesorio147. Un paisaje en transformación constante que transita de cubos a triángulos y a esferas. Este universo mutable nos invita a imaginar una ciudad, unas casas, unos robots, una araña… . Edad recomendada a partir de 3 años."
+    },
+    "direccion": "Plaça de l'Orgull 1",
+    "edad_min": 3,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-al-cubo_99400721220.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "12:00"
+      ]
+    ],
+    "generos": [
+      "teatro de objetos"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400721220",
+    "idioma_textos": "ca",
+    "lat": 41.36081551879032,
+    "lon": 2.137936590838529,
+    "nombre": "Al cubo",
+    "publico": "familiar",
+    "sala": "Centre Cívic la Marina – Pepita Casanellas",
+    "sala_id": "barcelona:via701960-1",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400722743": {
     "barrio": "el Clot",
     "caducado": "2026-12-11",
@@ -1668,6 +1766,58 @@
       ]
     },
     "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400728220": {
+    "barrio": "Ciutat Meridiana",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A la Lua li costen coses aparentment senzilles, com ara mirar les persones amb qui parla als ulls, entendre els dobles sentits del llenguatge i no irritar-se quan hi ha molt de soroll. Quan va entendre que el que li passa és que és una persona amb TEA (trastorn de l'espectre autista) i, sobretot, quan ho va explicar als seus companys i companyes de classe, es va treure un pes de sobre. Però ara, gairebé a punt d'acabar la primària i de passar a l'institut, s'enfronta a una nova revelació: vol que tothom li digui Elio. El nom volgut ens submergeix en un univers on un nen, que explora la seva identitat de gènere en el context de l'espectre autista, desafia les normes i obre un diàleg necessari sobre l'acceptació i el respecte cap a la diversitat humana.",
+      "es": "A Lua le cuestan cosas aparentemente sencillas, como mirar a los ojos a las personas con las que habla, entender los dobles sentidos del lenguaje y no irritarse cuando hay mucho ruido. Cuando entendió que lo que le pasa es que es una persona con TEA (trastorno del espectro autista) y, sobre todo, cuando lo explicó a sus compañeros y compañeras de clase, se quitó un peso de encima. Pero ahora, casi a punto de acabar primaria y de pasar al instituto, se enfrenta a una nueva revelación: quiere que todo el mundo la llame Elio. El nombre querido nos sumerge en un universo donde un niño, que explora su identidad de género en el contexto del espectro autista, desafía las normas y abre un diálogo necesario sobre la aceptación y el respeto hacia la diversidad humana."
+    },
+    "direccion": "C Vallcivera 14",
+    "edad_min": 16,
+    "equipo": [
+      [
+        "dramatúrgia de pau coya. producció",
+        "La Badabadoc i El Maldà"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-el-nom-volgut_99400728220.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "19:00"
+      ]
+    ],
+    "generos": [
+      "drama"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400728220",
+    "idioma_textos": "ca",
+    "lat": 41.46070056717623,
+    "lon": 2.1783656547350856,
+    "nombre": "El nom volgut",
+    "publico": "juvenil y adultos",
+    "sala": "Centre Cívic Zona Nord",
+    "sala_id": "barcelona:via351606-14",
+    "sala_interior": "Teatre Zona Nord",
+    "temas": {
+      "ca": [
+        "identitat de gènere",
+        "autisme",
+        "acceptació de la diversitat"
+      ],
+      "es": [
+        "identidad de género",
+        "autismo",
+        "aceptación de la diversidad"
+      ]
+    },
+    "tipo": "teatro",
     "traducido": "es"
   },
   "open_data_bcn:99400728391": {
@@ -3201,6 +3351,60 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400749581": {
+    "barrio": "el Congrés i els Indians",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Aquest espectacle és un viatge poètic on el clown, la música i el moviment transformen el 'desconcert' en trobada. Una creació col·lectiva protagonitzada per artistes amb i sense discapacitat que convida el públic a mirar la diferència com un espai de bellesa, humor i humanitat. A càrrec de Traster de les Arts.",
+      "es": "Este espectáculo es un viaje poético donde el clown, la música y el movimiento transforman el \"desconcierto\" en encuentro. Una creación colectiva protagonizada por artistas con y sin discapacidad que invita al público a mirar la diferencia como un espacio de belleza, humor y humanidad. A cargo de Traster de les Arts."
+    },
+    "direccion": "C Manigua 25",
+    "equipo": [
+      [
+        "creació i direcció",
+        "Claudio Frost amb la participació d'artistes convidats i artistes del programa Temps per a Tu (IMPD – Ajuntament de Barcelona)"
+      ],
+      [
+        "a càrrec de",
+        "Traster"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-des-concert_99400749581.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "clown"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400749581",
+    "idioma_textos": "ca",
+    "lat": 41.42401480894652,
+    "lon": 2.179437759725011,
+    "nombre": "Des-concert",
+    "sala": "Casal de Barri Comunitari Congrés-Indians",
+    "sala_id": "barcelona:via191907-25",
+    "subtipo": "clown",
+    "temas": {
+      "ca": [
+        "diferència",
+        "discapacitat",
+        "humanitat"
+      ],
+      "es": [
+        "diferencia",
+        "discapacidad",
+        "humanidad"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400749683": {
     "barrio": "Sarrià",
     "caducado": "2026-11-30",
@@ -3786,6 +3990,41 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400760833": {
+    "barrio": "les Corts",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-12-12",
+    "descripcion": {
+      "ca": "A càrrec de: Alejandro Lento Les alumnes dels tallers d'aeris del centre presenten, un any més, la mostra d'aeris de Nadal en un espectacular cabaret nadalenc, una ocasió per compartir amb el públic el treball i l'evolució que han desenvolupat al llarg del trimestre. A través de diferents números de teles, trapezi i altres disciplines, l'espectacle girarà al voltant de l'imaginari d'aquestes festes, combinant tècnica, creativitat i posada en escena.",
+      "es": "A cargo de: Alejandro Lento. Las alumnas de los talleres de aéreos del centro presentan, un año más, la muestra de aéreos de Navidad en un espectacular cabaret navideño, una ocasión para compartir con el público el trabajo y la evolución que han desarrollado a lo largo del trimestre. A través de diferentes números de telas, trapecio y otras disciplinas, el espectáculo girará alrededor del imaginario de estas fiestas, combinando técnica, creatividad y puesta en escena."
+    },
+    "direccion": "Carrer de Dolors Masferrer i Bosch 33",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Alejandro Lento"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-cabaret-nadalenc_99400760833.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "19:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400760833",
+    "idioma_textos": "ca",
+    "lat": 41.38495205031265,
+    "lon": 2.1281680265887797,
+    "nombre": "Cabaret Nadalenc",
+    "sala": "Centre Cívic Tomasa Cuevas",
+    "sala_id": "barcelona:via202708-33",
+    "sala_interior": "Les Corts",
+    "tipo": "circo",
+    "traducido": "es"
+  },
   "open_data_bcn:99400761327": {
     "barrio": "el Putxet i el Farró",
     "caducado": "2026-11-27",
@@ -4096,6 +4335,54 @@
     "sala_id": "barcelona:via57100-3",
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400763101": {
+    "barrio": "Sants",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professora: Victoria Bega Malabars, acrobàcies, equilibri i molta diversió! Aquest taller convida la canalla a desenvolupar habilitats motrius, confiança i treball en equip, tot dins d'un ambient ple de màgia circense. Una aventura creativa per despertar l'artista que portes dins!",
+      "es": "Profesora: Victoria Bega Malabars, acrobacias, equilibrio y ¡mucha diversión! Este taller invita a los pequeños a desarrollar habilidades motrices, confianza y trabajo en equipo, todo dentro de un ambiente lleno de magia circense. ¡Una aventura creativa para despertar el artista que llevas dentro!"
+    },
+    "direccion": "Carrer de Sants 79",
+    "disciplina": "circo",
+    "edad_max": 10,
+    "edad_min": 6,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-circ-per-a-infants-de-6-a-10-anys_99400763101.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "11:30"
+      ],
+      [
+        "2026-12-12",
+        "12:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400763101",
+    "idioma_textos": "ca",
+    "lat": 41.375272523368885,
+    "lon": 2.1368778656415803,
+    "nombre": "Circ per a infants (de 6 a 10 anys)",
+    "precio_max": 65.5,
+    "precio_min": 65.5,
+    "publico": "infantil",
+    "sala": "Centre Cívic Cotxeres de Sants",
+    "sala_id": "barcelona:via312400-79",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "creativitat",
+        "treball en equip"
+      ],
+      "es": [
+        "creatividad",
+        "trabajo en equipo"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
   },
   "open_data_bcn:99400763355": {
     "barrio": "la Maternitat i Sant Ramon",
@@ -5172,6 +5459,48 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400771639": {
+    "barrio": "Sant Martí de Provençals",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-17",
+    "descripcion": {
+      "ca": "La Casa del Trueno explica la història de la família Quintero Sierra – Adelaida, Antonio, Olga, Juan Carlos, Guillermo i Gustavo–, que després de patir set desplaçaments forçats es va organitzar i va crear el 2005 l'Associació Camperola del Catatumbo ASCAMCAT. En llengua barí, Catatumbo significa \"casa del tro\", un fenomen natural únic que simbolitza la força. De la mà d'aquesta família, el documental recorre més de quaranta anys de lluita camperola a una de les regions més afectades pel conflicte armat a Colòmbia, mostrant la valentia de líders socials que segueixen defensant la vida i la terra malgrat les amenaces. El documental ret homenatge a les més de 1.700 persones defensores de drets humans assassinades des dels Acords de Pau del 2016 i es proposa com una eina de memòria per recordar que la pau no hauria de costar la vida.",
+      "es": "La Casa del Trueno cuenta la historia de la familia Quintero Sierra – Adelaida, Antonio, Olga, Juan Carlos, Guillermo y Gustavo–, que tras sufrir siete desplazamientos forzados se organizó y creó en 2005 la Asociación Campesina del Catatumbo ASCAMCAT. En lengua barí, Catatumbo significa \"casa del trueno\", un fenómeno natural único que simboliza la fuerza. De la mano de esta familia, el documental recorre más de cuarenta años de lucha campesina en una de las regiones más afectadas por el conflicto armado en Colombia, mostrando el valor de líderes sociales que siguen defendiendo la vida y la tierra pese a las amenazas. El documental rinde homenaje a las más de 1.700 personas defensoras de derechos humanos asesinadas desde los Acuerdos de Paz de 2016 y se propone como una herramienta de memoria para recordar que la paz no debería costar la vida."
+    },
+    "direccion": "Plaça de Carmen Balcells Segalà 1",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/cinquena-edicio-de-la-mostra-de-cinema-colombia-de-barcelona-projeccio-del-docum_99400771639.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400771639",
+    "idioma_textos": "ca",
+    "lat": 41.41707455085268,
+    "lon": 2.200138583889526,
+    "nombre": "Cinquena edició de la Mostra de cinema colombià de Barcelona. Projecció del documental \"La casa del trueno",
+    "sala": "Biblioteca Gabriel García Márquez",
+    "sala_id": "barcelona:via701941-1",
+    "subtipo": "festival",
+    "temas": {
+      "ca": [
+        "conflicte armat",
+        "lluita camperola",
+        "memòria"
+      ],
+      "es": [
+        "conflicto armado",
+        "lucha campesina",
+        "memoria"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400771784": {
     "barrio": "Vilapicina i la Torre Llobeta",
     "caducado": "2026-11-27",
@@ -5753,6 +6082,43 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400775392": {
+    "barrio": "la Trinitat Vella",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Lloc: Sala d'actes (C/Alt, 1) A càrrec: Nando Caneca Uco ens ve a mostrar una part del seu món i la seva essència, a compartir-ho amb els veïns, les famílies, els nens i les àvies que habiten la terra sencera. Dedicat a la gent gran, que algun dia van ser nens i nenes que van viure al camp i de la terra.",
+      "es": "Lugar: Sala de actos (C/Alt, 1). A cargo de: Nando Caneca. Uco nos viene a mostrar una parte de su mundo y su esencia, a compartirlo con los vecinos, las familias, los niños y las abuelas que habitan la tierra entera. Dedicado a la gente mayor, que algún día fueron niños y niñas que vivieron en el campo y de la tierra."
+    },
+    "direccion": "Carrer de la Foradada 36",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-uco-un-paisano-diferente_99400775392.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "12:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400775392",
+    "idioma_textos": "ca",
+    "lat": 41.45161792860212,
+    "lon": 2.191188136259515,
+    "nombre": "Uco, un paisano diferente",
+    "publico": "familiar",
+    "sala": "Centre Cívic Trinitat Vella",
+    "sala_id": "barcelona:via131100-36",
+    "temas": {
+      "ca": [
+        "món rural"
+      ],
+      "es": [
+        "mundo rural"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400775551": {
     "barrio": "Sant Antoni",
     "caducado": "2026-11-27",
@@ -5973,6 +6339,50 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400777004": {
+    "barrio": "Sants",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professora: Victoria Bega Descobreix el món màgic del Circ! Taller dissenyat per als més petits, on explorarem el moviment, el joc i l'expressió corporal a través d'activitats lúdiques i segures. Un espai per riure, crear i moure's amb alegria.",
+      "es": "Profesora: Victoria Bega ¡Descubre el mundo mágico del circo! Taller diseñado para los más pequeños, donde exploraremos el movimiento, el juego y la expresión corporal a través de actividades lúdicas y seguras. Un espacio para reír, crear y moverse con alegría."
+    },
+    "direccion": "Carrer de Sants 79",
+    "disciplina": "circo",
+    "edad_max": 5,
+    "edad_min": 4,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-circ-per-a-infants-per-4-i-5-anys_99400777004.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "10:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400777004",
+    "idioma_textos": "ca",
+    "lat": 41.375272523368885,
+    "lon": 2.1368778656415803,
+    "nombre": "Circ per a infants (per 4 i 5 anys)",
+    "precio_max": 65.5,
+    "precio_min": 65.5,
+    "publico": "infantil",
+    "sala": "Centre Cívic Cotxeres de Sants",
+    "sala_id": "barcelona:via312400-79",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "circ",
+        "moviment"
+      ],
+      "es": [
+        "circo",
+        "movimiento"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400778179": {
     "artista": "Òscar Andreu",
     "barrio": "el Poblenou",
@@ -6151,6 +6561,102 @@
         "cuerpo",
         "belleza",
         "autoestima"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400781007": {
+    "barrio": "Sants",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Les companyies de teatre amateur que assagen regularment a la Lleialtat uneixen forces per presentar nos la quarta Mostra de teatre amateur de la Lleialtat. Dissabte 21.11 a les 18 h 'Homes i criatures'. Quadre Escènic Sant Medir L'obra ens presenta petites històries, curtes en durada, però grans en humor! Per riure desdibuixant les relacions home dona, pares fills, o les particularitats del món masculí, tot sota una mirada femenina, delirant i irònica! Dissabte 12.12 a les 18 h 'Diner (molt) negre'. Els Picarol Un vespre qualsevol, en Carles torna a casa amb el maletí equivocat: no hi ha els seus papers de feina, sinó una fortuna en diners negres. La seva vida es converteix en un caos de mentides i embolics, amb inspectors, un mafiós rus i identitats falses",
+      "es": "Las compañías de teatro amateur que ensayan regularmente en la Lleialtat unen fuerzas para presentaros la cuarta Muestra de teatro amateur de la Lleialtat. Sábado 21.11 a las 18 h 'Hombres y criaturas'. Quadre Escènic Sant Medir. La obra nos presenta pequeñas historias, cortas en duración, pero grandes en humor. Para reír desdibujando las relaciones hombre mujer, padres hijos, o las particularidades del mundo masculino, todo bajo una mirada femenina, delirante e irónica. Sábado 12.12 a las 18 h 'Dinero (muy) negro'. Els Picarol. Una noche cualquiera, en Carles vuelve a casa con el maletín equivocado: no hay sus papeles de trabajo, sino una fortuna en dinero negro. Su vida se convierte en un caos de mentiras y enredos, con inspectores, un mafioso ruso e identidades falsas"
+    },
+    "direccion": "Carrer d'Olzinelles 31",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/v-mostra-de-teatre-amateur_99400781007.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400781007",
+    "idioma_textos": "ca",
+    "lat": 41.37291765088582,
+    "lon": 2.1366981790746196,
+    "nombre": "V Mostra de Teatre Amateur",
+    "sala": "La Lleialtat Santsenca",
+    "sala_id": "barcelona:via235208-31",
+    "subtipo": "festival",
+    "temas": {
+      "ca": [
+        "humor",
+        "relacions de parella",
+        "família"
+      ],
+      "es": [
+        "humor",
+        "relaciones de pareja",
+        "familia"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400781192": {
+    "artista": "Eva Soriano",
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-12",
+    "compra": "https://tickets.balanaenviu.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Humor. Un monòleg d'Eva Soriano. Sinopsi Si estàs llegint això, és perquè estàs pensant en comprar entrades per l'espectacle i se suposa que aquí ha d'haver un resum coqueto i pizpireta sobre la temàtica d'aquest. Bé, és un monòleg. Efectivament, una persona parlant sola. De què va l'espectacle…, saps quan surts de la dutxa i comences a parlar despullat davant del mirall sobre temes absurds i sense sentit? Doncs això és Disfrutona. Un exercici introspectiu d'una persona ridícula parlant de temes que no té ni idea. Però anima't, que la chavala es maja. Espectacle en castellà Durada: 80 minuts",
+      "es": "Humor. Un monólogo de Eva Soriano. Sinopsis Si estás leyendo esto, es porque estás pensando en comprar entradas para el espectáculo y se supone que aquí tiene que haber un resumen mono y pizpireta sobre su temática. Bueno, es un monólogo. Efectivamente, una persona hablando sola. ¿De qué va el espectáculo…?, ¿sabes cuando sales de la ducha y empiezas a hablar desnudo frente al espejo sobre temas absurdos y sin sentido? Pues eso es Disfrutona. Un ejercicio introspectivo de una persona ridícula hablando de temas de los que no tiene ni idea. Pero anímate, que la chavala se lo curra. Espectáculo en castellano. Duración: 80 minutos"
+    },
+    "direccion": "G.V. Corts Catalanes 595",
+    "duracion": 80,
+    "equipo": [
+      [
+        "amb",
+        "Eva Soriano"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-disfrutona-amb-eva-soriano_99400781192.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "21:00"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400781192",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "castellano"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/soriano.760x428.b4e0b0bf.jpg",
+    "lat": 41.38819696920227,
+    "lon": 2.1661793796788946,
+    "nombre": "Disfrutona",
+    "precio_max": 25.0,
+    "precio_min": 20.0,
+    "sala": "Teatre Coliseum",
+    "sala_id": "barcelona:via169409-595",
+    "temas": {
+      "ca": [
+        "humor"
+      ],
+      "es": [
+        "humor"
       ]
     },
     "tipo": "teatro",
@@ -7328,6 +7834,44 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400784888": {
+    "barrio": "Vilapicina i la Torre Llobeta",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-25",
+    "descripcion": {
+      "ca": "Un espectacle de 4 obres de microteatre en el qual viatjaràs per 4 mons diferents, tant de drama com de comèdia i cada peça té el seu propi pols: d'un personatge en solitud a l'energia de quatre en escena. Aquest viatge teatral és una cita imprescindible per a de les emocions intenses, els canvis de registre i les històries que es viuen a flor de pell. A càrrec de la Cia. Microvermut",
+      "es": "Un espectáculo de 4 obras de microteatro en el que viajarás por 4 mundos diferentes, tanto de drama como de comedia, y cada pieza tiene su propio pulso: de un personaje en soledad a la energía de cuatro en escena. Este viaje teatral es una cita imprescindible para las emociones intensas, los cambios de registro y las historias que se viven a flor de piel. A cargo de la Cia. Microvermut"
+    },
+    "direccion": "Carrer de Santa Fe 2",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cia. Microvermut"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-teatre-microvermut_99400784888.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "18:30"
+      ]
+    ],
+    "generos": [
+      "comedia",
+      "drama"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400784888",
+    "idioma_textos": "ca",
+    "lat": 41.42689424774075,
+    "lon": 2.1739515723079976,
+    "nombre": "Microvermut",
+    "sala": "Centre Cívic Torre Llobeta",
+    "sala_id": "barcelona:via315704-2",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400784980": {
     "artista": "Miki Esparbé",
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
@@ -8236,6 +8780,32 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400785520": {
+    "barrio": "Diagonal Mar i el Front Marítim del Poblenou",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-12-12",
+    "direccion": "C Selva de Mar 22",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-12",
+        "09:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400785520",
+    "idioma_textos": "ca",
+    "lat": 41.407997839171884,
+    "lon": 2.210484721162894,
+    "nombre": "Teatre",
+    "precio_max": 90.0,
+    "precio_min": 90.0,
+    "sala": "Casal de Barri Comunitari Diagonal Mar",
+    "sala_id": "barcelona:via322608-22",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400785606": {
     "barrio": "la Nova Esquerra de l'Eixample",
     "caducado": "2026-11-26",
@@ -9018,6 +9588,56 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400786218": {
+    "barrio": "el Raval",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de Cia. Les Heyvan Teatre. 60 minuts. Recomanat per a més de 14 anys Cada 11 minuts mor per suïcidi una persona menor de 20 anys al món. Set intèrprets construiran un iceberg al·legòric que deixa constància d'aquesta problemàtica.",
+      "es": "A cargo de Cia. Les Heyvan Teatre. 60 minutos. Recomendado para mayores de 14 años Cada 11 minutos muere por suicidio una persona menor de 20 años en el mundo. Siete intérpretes construirán un iceberg alegórico que deja constancia de esta problemática."
+    },
+    "direccion": "Pl Josep M Folch i Torres 1",
+    "edad_min": 14,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cia. Les Heyvan"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-iceberg_99400786218.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "18:00"
+      ]
+    ],
+    "generos": [
+      "drama"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786218",
+    "idioma_textos": "ca",
+    "lat": 41.37645821131016,
+    "lon": 2.1671088482836027,
+    "nombre": "Iceberg",
+    "publico": "juvenil y adultos",
+    "sala": "Institut Milà i Fontanals",
+    "sala_id": "barcelona:via170500-1",
+    "sala_interior": "Sala Milaway Raval",
+    "temas": {
+      "ca": [
+        "suïcidi juvenil",
+        "salut mental"
+      ],
+      "es": [
+        "suicidio juvenil",
+        "salud mental"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786222": {
     "barrio": "el Raval",
     "caducado": "2026-11-20",
@@ -9279,6 +9899,42 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400786335": {
+    "barrio": "el Bon Pastor",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "\"Pinocchio\" és una adaptació escènica i activitat interactiva reivindicativa, re flexiva, lúdica i emotiva que revisita el clàssic des d'una mirada contemporà nia i necessària. A través del personat ge de Pinocchio, explorem què significa ser assenyalat, jutjat o exclòs per no encaixar dins els models normatius. A càrrec d'Alquimistes Teatre",
+      "es": "\"Pinocchio\" es una adaptación escénica y actividad interactiva reivindicativa, reflexiva, lúdica y emotiva que revisita el clásico desde una mirada contemporánea y necesaria. A través del personaje de Pinocchio, exploramos qué significa ser señalado, juzgado o excluido por no encajar dentro de los modelos normativos. A cargo de Alquimistes Teatre"
+    },
+    "direccion": "Plaça de Robert Gerhard 3",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-teatre-pinocchio_99400786335.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786335",
+    "idioma_textos": "ca",
+    "lat": 41.434812438103414,
+    "lon": 2.2049292862975705,
+    "nombre": "Pinocchio",
+    "sala": "Centre Cívic del Bon Pastor",
+    "sala_id": "barcelona:via700805-3",
+    "temas": {
+      "ca": [
+        "exclusió social"
+      ],
+      "es": [
+        "exclusión social"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786345": {
     "artista": "Cia. Les Pinyes",
     "barrio": "el Barri Gòtic",
@@ -9526,6 +10182,74 @@
     "sala": "Casal de Barri Comunitari Bac de Roda",
     "sala_id": "barcelona:via17579-106",
     "sala_interior": "Poblenou",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400786562": {
+    "barrio": "la Teixonera",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Submergeix-te en l'univers de la Cie. PrÄK a través d'un taller obert a tots els nivells, on el teatre físic esdevé una porta d'entrada a noves maneres de moure's, jugar i crear. El programa inclou jocs, improvisacions i exploració del moviment caricaturesc en un espai dinàmic i participatiu. Un laboratori lúdic on l'humor es posa al servei de la creació per experimentar, inventar i compartir una experiència artística plena de sorpresa, imaginació i plaer pel joc. A càrrec de la Cia. Cie PrÄK"
+    },
+    "direccion": "Carrer d'Arenys 75",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-la-magistral-de-dansa-workshop-de-dansa-entre-dansa-humor-i-teatre-fisic_99400786562.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "11:30"
+      ],
+      [
+        "2026-12-12",
+        "13:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786562",
+    "idioma_textos": "ca",
+    "lat": 41.422665250088244,
+    "lon": 2.1445697223611813,
+    "nombre": "La magistral de dansa. Workshop de dansa : Entre dansa, humor i teatre físic",
+    "sala": "Centre Cívic Teixonera",
+    "sala_id": "barcelona:via22400-75",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
+  "open_data_bcn:99400786563": {
+    "artista": "Companyia La Dona del Sac",
+    "barrio": "la Teixonera",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Espectacle familiar de música, teatre i jocs a càrrec de la Cia. La Dona del Sac Inscripcions a partir del 28 de novembre",
+      "es": "Espectáculo familiar de música, teatro y juegos a cargo de la Cia. La Dona del Sac\nInscripciones a partir del 28 de noviembre"
+    },
+    "direccion": "Carrer d'Arenys 75",
+    "equipo": [
+      [
+        "companyia",
+        "Companyia La Dona del Sac"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-vols-jugar-de-la-companyia-la-dona-del-sac_99400786563.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786563",
+    "idioma_textos": "ca",
+    "lat": 41.422665250088244,
+    "lon": 2.1445697223611813,
+    "nombre": "Vols Jugar?",
+    "publico": "familiar",
+    "sala": "Centre Cívic Teixonera",
+    "sala_id": "barcelona:via22400-75",
     "tipo": "teatro",
     "traducido": "es"
   },
@@ -10780,6 +11504,72 @@
       "es": [
         "maternidad",
         "familia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400788133": {
+    "artista": "Dario Fo i Franca Rame",
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-12",
+    "compra": "https://teatremuntaner.com/ca/espectaculos/pareja-abierta/",
+    "compra_sala": "https://teatremuntaner.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "Parella Oberta arriba de la mà de Rafa Alarcón i Marta Chiner com una revisió lliure i actualitzada de la icònica obra de Dario Fo i Franca Rame. Un text que en el seu moment va desafiar les normes establertes i que, avui, continua connectant amb el públic des d'una perspectiva renovada. Sota la direcció i adaptació d'Isabel Martí, aquesta proposta manté la seva essència original mentre incorpora una mirada moderna, àgil i sense filtres sobre l'amor i les relacions actuals. A través de l'humor, l'obra desmunta idees preconcebudes i posa sobre la taula com han canviat les dinàmiques de parella en temps de xarxes socials, relacions obertes i noves maneres d'entendre el compromís. Fidelitat en l'era del poliamor Confusions, situacions absurdes i moments en els quals qualsevol pot veure reflectit: en un mateix, en els seus amics o fins i tot en aquests ex que és millor deixar en el passat.",
+      "es": "Pareja Abierta llega de la mano de Rafa Alarcón y Marta Chiner como una revisión libre y actualizada de la icónica obra de Dario Fo y Franca Rame. Un texto que en su momento desafió las normas establecidas y que, hoy, sigue conectando con el público desde una perspectiva renovada. Bajo la dirección y adaptación de Isabel Martí, esta propuesta mantiene su esencia original mientras incorpora una mirada moderna, ágil y sin filtros sobre el amor y las relaciones actuales. A través del humor, la obra desmonta ideas preconcebidas y pone sobre la mesa cómo han cambiado las dinámicas de pareja en tiempos de redes sociales, relaciones abiertas y nuevas formas de entender el compromiso. Fidelidad en la era del poliamor Confusiones, situaciones absurdas y momentos en los que cualquiera puede verse reflejado: en uno mismo, en sus amigos o incluso en esos ex que es mejor dejar en el pasado."
+    },
+    "direccion": "Carrer de Muntaner 4",
+    "duracion": 75,
+    "equipo": [
+      [
+        "autoria",
+        "Dario Fo i Franca Rame"
+      ],
+      [
+        "amb rafa alarcón i marta chiner",
+        "Una reinterpretació contemporània del clàssic de Dario Fo i Franca Rame"
+      ],
+      [
+        "amb",
+        "Rafa Alarcón i Marta Chiner"
+      ]
+    ],
+    "ficha_fuente": "https://teatremuntaner.com/ca/espectaculos/pareja-abierta/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-pareja-abierta-de-dario-fo-i-franca-rame_99400788133.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "23:00"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400788133",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/parejaabierta.760x428.2c137aa5.jpg",
+    "lat": 41.38403042999847,
+    "lon": 2.1630343315494867,
+    "nombre": "Pareja abierta",
+    "pagina_obra": "https://teatremuntaner.com/ca/espectaculos/pareja-abierta/",
+    "precio_max": 24.0,
+    "precio_min": 24.0,
+    "sala": "Teatre Muntaner",
+    "sala_id": "barcelona:via223606-4",
+    "temas": {
+      "ca": [
+        "amor",
+        "relacions de parella",
+        "poliamor"
+      ],
+      "es": [
+        "amor",
+        "relaciones de pareja",
+        "poliamor"
       ]
     },
     "tipo": "teatro",
@@ -13429,6 +14219,63 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400790441": {
+    "artista": "Tremenda Companyia",
+    "barrio": "Sarrià",
+    "caducado": "2026-12-12",
+    "compra": "https://teatredesarria.cat/programacio/larquitecte-prohibit",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-17",
+    "descripcion": {
+      "ca": "Un musical sobre la memòria, la llibertat i el poder de l'art, inspirat en el llegat d'Antoni Gaudí. Barcelona, 2084. Un nou ordre aparentment igualitari i just celebra el seu cinquantè aniversari amb la inauguració d'un edifici colossal sobre les ruïnes de la Sagrada Família. Enmig dels preparatius, quatre joves dissidents es proposen actuar contra el règim que ha destruït el llegat arquitectònic de la ciutat. La descoberta de l'obra d'Antoni Gaudí els obre les portes a una altra manera d'entendre el món. El seu llegat es converteix en la inspiració per imaginar un futur on la creativitat i la bellesa tornin a tenir lloc. Però el govern de la Comunal està disposat a eliminar qualsevol rastre d'insurgència.",
+      "es": "Un musical sobre la memoria, la libertad y el poder del arte, inspirado en el legado de Antoni Gaudí. Barcelona, 2084. Un nuevo orden aparentemente igualitario y justo celebra su quincuagésimo aniversario con la inauguración de un edificio colosal sobre las ruinas de la Sagrada Família. En medio de los preparativos, cuatro jóvenes disidentes se proponen actuar contra el régimen que ha destruido el legado arquitectónico de la ciudad. El descubrimiento de la obra de Antoni Gaudí les abre las puertas a otra manera de entender el mundo. Su legado se convierte en la inspiración para imaginar un futuro donde la creatividad y la belleza vuelvan a tener lugar. Pero el gobierno de la Comunal está dispuesto a eliminar cualquier rastro de insurgencia."
+    },
+    "direccion": "Carrer Major de Sarrià 117",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Tremenda Companyia"
+      ]
+    ],
+    "ficha_fuente": "https://teatredesarria.cat/programacio/larquitecte-prohibit",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/copia-de-espectacle-musical-l-arquitecte-prohibit-a-carrec-de-la-tremenda-compan_99400790441.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "19:00"
+      ]
+    ],
+    "generos": [
+      "musical"
+    ],
+    "id": "open_data_bcn:99400790441",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/thumb_1936_821_906_0_0_crop.760x428.5270d337.jpg",
+    "lat": 41.400590243891,
+    "lon": 2.1206971360202953,
+    "nombre": "L’arquitecte prohibit",
+    "pagina_obra": "https://teatredesarria.cat/programacio/larquitecte-prohibit",
+    "precio_max": 16.0,
+    "precio_min": 5.0,
+    "sala": "Centre Parroquial Sant Vicenç de Sarrià",
+    "sala_id": "barcelona:via206505-117",
+    "sala_interior": "Teatre de Sarrià",
+    "temas": {
+      "ca": [
+        "memòria",
+        "llibertat",
+        "poder de l'art"
+      ],
+      "es": [
+        "memoria",
+        "libertad",
+        "poder del arte"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400790484": {
     "barrio": "el Guinardó",
     "caducado": "2026-11-28",
@@ -13502,6 +14349,60 @@
     "sala_id": "barcelona:via54509-66",
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400790510": {
+    "barrio": "la Vila Olímpica del Poblenou",
+    "caducado": "2026-12-12",
+    "compra": "https://rossishowtime.com/circodelmiedo/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-19",
+    "descripcion": {
+      "ca": "Després de la gran acollida de la seva visita anterior a Barcelona, ​​\"El Circ del Miedo\" torna a la ciutat del 20 de novembre al 12 de desembre de 2026, amb una experiència que combina circ, teatre i terror immersiu. Durant 90 minuts, els espectadors s'endinsaran en un inquietant univers guiats pel misteriós mestre de cerimònies Radu Bratianu, un personatge que condueix el públic per un món fosc habitat per pallassos assassins, vampirs aeris, dimonis i criatures sorgides dels malsons. L'espectacle reuneix artistes internacionals que protagonitzen impactants números acrobàtics en una atmosfera carregada de suspens, efectes especials, humor negre i adrenalina. La producció ha estat nominada als Horror Awards 2025 de Barcelona, ​​reforçant la seva trajectòria dins el gènere del terror escènic.",
+      "es": "Tras la gran acogida de su visita anterior a Barcelona, \"El Circo del Miedo\" vuelve a la ciudad del 20 de noviembre al 12 de diciembre de 2026, con una experiencia que combina circo, teatro y terror inmersivo. Durante 90 minutos, los espectadores se adentrarán en un inquietante universo guiados por el misterioso maestro de ceremonias Radu Bratianu, un personaje que conduce al público por un mundo oscuro habitado por payasos asesinos, vampiros aéreos, demonios y criaturas surgidas de las pesadillas. El espectáculo reúne artistas internacionales que protagonizan impactantes números acrobáticos en una atmósfera cargada de suspense, efectos especiales, humor negro y adrenalina. La producción ha sido nominada a los Horror Awards 2025 de Barcelona, reforzando su trayectoria dentro del género del terror escénico."
+    },
+    "direccion": "Avinguda del Litoral 9995",
+    "edad_min": 14,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-el-circo-del-miedo_99400790510.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "20:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400790510",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/_DOA6815.760x428.9f15fcf2.jpg",
+    "lat": 41.39142776002001,
+    "lon": 2.2020041749430765,
+    "nombre": "El Circo del miedo",
+    "pagina_obra": "https://rossishowtime.com/circodelmiedo/",
+    "precio_max": 40.0,
+    "precio_min": 15.0,
+    "premios": [
+      {
+        "ca": "Horror Awards 2025 de Barcelona (nominació)",
+        "cita": "La producció ha estat nominada als Horror Awards 2025 de Barcelona",
+        "es": "Horror Awards 2025 de Barcelona (nominación)"
+      }
+    ],
+    "publico": "juvenil y adultos",
+    "sala": "Port del Fòrum",
+    "sala_id": "barcelona:via700654-9995",
+    "temas": {
+      "ca": [
+        "circ",
+        "terror",
+        "humor negre"
+      ],
+      "es": [
+        "circo",
+        "terror",
+        "humor negro"
+      ]
+    },
+    "tipo": "circo",
+    "traducido": "es"
   },
   "open_data_bcn:99400790536": {
     "barrio": "el Raval",
@@ -13644,6 +14545,46 @@
     "sala_id": "barcelona:via306306-64",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400790954": {
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-24",
+    "descripcion": {
+      "ca": "Casa Asia impulsa una programació setmanal de cinema asiàtic d'autor als Cinemes Girona, que presenta una programació setmanal estable dedicada a algunes de les cinematografies més rellevants d'Àsia-Pacífic. Cada dissabte, el públic podrà descobrir una cuidada selecció de pel·lícules que reflecteixen la diversitat, la vitalitat i la creixent presència del cinema asiàtic contemporani, cada vegada més consolidat tant a festivals internacionals com a les sales comercials. Reunim tres títols de la Retrospectiva About India (1942-2023) que projectarem a partir del 28 de novembre. Tres dels divuit títols programats per a aquest projecte es podran veure properament als Cinemes Girona.",
+      "es": "Casa Asia impulsa una programación semanal de cine asiático de autor en los Cines Girona, que presenta una programación semanal estable dedicada a algunas de las cinematografías más relevantes de Asia-Pacífico. Cada sábado, el público podrá descubrir una cuidada selección de películas que reflejan la diversidad, la vitalidad y la creciente presencia del cine asiático contemporáneo, cada vez más consolidado tanto en festivales internacionales como en las salas comerciales. Reunimos tres títulos de la Retrospectiva About India (1942-2023) que proyectaremos a partir del 28 de noviembre. Tres de los dieciocho títulos programados para este proyecto se podrán ver próximamente en los Cines Girona."
+    },
+    "direccion": "Carrer de Girona 175",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/cicle-de-cinema-el-nou-cinema-asiatic_99400790954.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400790954",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/36383639-14e4-f111-84e8-e4fade36d1d3.760x428.8684d8b0.jpg",
+    "lat": 41.39962729390151,
+    "lon": 2.1646297912750754,
+    "nombre": "El nou cinema asiàtic",
+    "precio_max": 5.5,
+    "precio_min": 4.0,
+    "sala": "Cinemes Girona",
+    "sala_id": "barcelona:via145003-175",
+    "subtipo": "festival",
+    "temas": {
+      "ca": [
+        "cinema asiàtic"
+      ],
+      "es": [
+        "cine asiático"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400790980": {
     "artista": "Ever Blanchet",
     "barrio": "la Vila de Gràcia",
@@ -13718,6 +14659,69 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400790982": {
+    "artista": "Òscar Sánchez",
+    "artista_ficha": {
+      "fuentes": [
+        "https://www.oscarmagia.com/"
+      ],
+      "nombre": "Òscar Sánchez",
+      "premios": [],
+      "trayectoria": {
+        "ca": "Òscar Sánchez és un mag que ha realitzat nombrosos espectacles de tota mena i proposa una màgia en què el públic hi participa activament. Actualment presenta «El Misteri de la capsa dels esperits», un espectacle inspirat en una història real.",
+        "es": "Òscar Sánchez es un mago que ha realizado numerosos espectáculos de todo tipo y propone una magia en la que el público participa activamente. Actualmente presenta «El Misteri de la capsa dels esperits», un espectáculo inspirado en una historia real."
+      }
+    },
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-12",
+    "compra": "https://www.espairandom.cat/el-misteri-de-la-capsa-dels-esperits-oscar-sanchez/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "A El Misteri de la Capsa dels Esperits, la màgia i el teatre s'entrellacen en una experiència immersiva en què el públic haurà d'observar, intuir i prendre decisions. Però hi ha preguntes que potser és millor no respondre? Què amaga realment la capsa? I què passarà si, finalment, algú s'atreveix a obrir-la? • Intèrpret: Òscar Sánchez Durada: 60 minuts Organitza: Associació Espai Random",
+      "es": "En El Misterio de la Caja de los Espíritus, la magia y el teatro se entrelazan en una experiencia inmersiva en la que el público deberá observar, intuir y tomar decisiones. ¿Pero hay preguntas que quizás es mejor no responder? ¿Qué esconde realmente la caja? ¿Y qué pasará si, finalmente, alguien se atreve a abrirla? • Intérprete: Òscar Sánchez Durada: 60 minutos Organiza: Associació Espai Random"
+    },
+    "direccion": "Carrer de Sant Gabriel 15",
+    "equipo": [
+      [
+        "autoria",
+        "Òscar Sánchez"
+      ]
+    ],
+    "ficha_fuente": "https://www.espairandom.cat/el-misteri-de-la-capsa-dels-esperits-oscar-sanchez/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-mentalisme-el-misteri-de-la-capsa-dels-esperits-d-oscar-sanchez_99400790982.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400790982",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MisteriCapsaEsperits_OscarSanchez_espaiRandom_1020.760x428.15fff8f8.jpg",
+    "lat": 41.399294155109594,
+    "lon": 2.1536795219962728,
+    "nombre": "El Misteri de la Capsa dels Esperits",
+    "pagina_obra": "https://www.espairandom.cat/el-misteri-de-la-capsa-dels-esperits-oscar-sanchez/",
+    "precio_max": 15.0,
+    "precio_min": 15.0,
+    "sala": "Associació Espai Random",
+    "sala_id": "barcelona:via301700-15",
+    "subtipo": "mentalismo",
+    "temas": {
+      "ca": [
+        "màgia",
+        "misteri"
+      ],
+      "es": [
+        "magia",
+        "misterio"
+      ]
+    },
+    "tipo": "magia",
     "traducido": "es"
   },
   "open_data_bcn:99400791031": {
@@ -13853,6 +14857,34 @@
     "publico": "todos los públicos",
     "sala": "Jardins de Can Xiringoi",
     "sala_id": "barcelona:via701838-0",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400791437": {
+    "barrio": "el Turó de la Peira",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-11-27",
+    "descripcion": {
+      "ca": "\"A taula!\" és un espectacle còmic per a tots els públics protagonitzat per l'\"Stefi\", un personatge solitari i desconfiat que es troba sol el dia del dinar de Nadal. La casa se li fa gran —la taula, les cadires...— perquè no hi ha ningú amb qui compartir-la. Sota el to còmic i tendre, la proposta amaga una capa de lectura més profunda: la realitat de la gent gran que passa les festes en solitud."
+    },
+    "direccion": "Carrer del Cadí 44",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-a-taula_99400791437.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791437",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/8.3_NUB_A_TAULA.760x428.fe020691.jpg",
+    "lat": 41.43231706561801,
+    "lon": 2.169662706831893,
+    "nombre": "A taula!",
+    "publico": "todos los públicos",
+    "sala": "C. del Cadí, 44",
+    "sala_id": "barcelona:via54000-44",
     "tipo": "teatro"
   },
   "open_data_bcn:99400791455": {
@@ -14034,6 +15066,70 @@
     "precio_min": 19.0,
     "sala": "Dau al Sec. Espai d'Arts Escèniques",
     "sala_id": "barcelona:via294207-86",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400792199": {
+    "barrio": "Sant Gervasi - Galvany",
+    "caducado": "2026-12-12",
+    "comprobado": "2026-12-04",
+    "direccion": "Plaça de Cardona 1",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-familiar-fum-fum-fum_99400792199.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "12:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400792199",
+    "idioma_textos": "ca",
+    "lat": 41.39819323510946,
+    "lon": 2.1484669191084684,
+    "nombre": "Fum, fum, fum",
+    "publico": "familiar",
+    "sala": "Plaça Cardona",
+    "sala_id": "barcelona:via66009-1",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400792491": {
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-12",
+    "compra": "https://lacasadelsentremesos.cat/hist%C3%B2ries-del-seguici-amb-mans-i-dits",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-05",
+    "descripcion": {
+      "ca": "Espectacle de titelles que apropa als infants a la cultura popular de la mà dels protagonistes del Seguici de Barcelona. Una immersió en el meravellós món dels gegants i les bèsties amb música en directe. A càrrec de la Cia. Micro Troupe, amb Pol Ducable com a músic."
+    },
+    "direccion": "Pl Beates 2",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cia. Micro Troupe"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-titelles-historia-del-seguici-amb-mans-i-dits_99400792491.html",
+    "funciones": [
+      [
+        "2026-12-12",
+        "11:00"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "id": "open_data_bcn:99400792491",
+    "idioma_textos": "ca",
+    "lat": 41.38618258446462,
+    "lon": 2.1768765066106854,
+    "nombre": "Història del Seguici amb mans i dits",
+    "pagina_obra": "https://lacasadelsentremesos.cat/hist%C3%B2ries-del-seguici-amb-mans-i-dits",
+    "precio_max": 5.0,
+    "precio_min": 5.0,
+    "publico": "infantil",
+    "sala": "La Casa dels Entremesos-Centre de Producció i Difusió de Cultura Popular Tradicional de Barcelona",
+    "sala_id": "barcelona:via36904-2",
     "tipo": "teatro"
   },
   "open_data_bcn:99400792603": {
