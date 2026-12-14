@@ -28,8 +28,8 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 91,
-  "fecha": "2026-12-13",
+  "con_actividades": 88,
+  "fecha": "2026-12-14",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
@@ -41,11 +41,11 @@
     },
     "teatro": {
       "oficiales": 121,
-      "sin_actividades": 48
+      "sin_actividades": 51
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 70,
+  "sin_actividades": 73,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -868,6 +868,22 @@
     },
     {
       "actividades": 0,
+      "barrio": "la Bordeta",
+      "calle": "Rbla Badal",
+      "clave": "via30602-113",
+      "codigo_postal": "08014",
+      "distrito": "Sants-Montjuïc",
+      "id": "99400108472",
+      "lat": 41.37105397510644,
+      "lon": 2.1319459303712893,
+      "nombre": "Escola Cavall Bernat",
+      "numero": "113",
+      "tipo": [
+        "teatro"
+      ]
+    },
+    {
+      "actividades": 0,
       "barrio": "Sant Pere, Santa Caterina i la Ribera",
       "calle": "Mercaders",
       "clave": "via208602-32",
@@ -942,6 +958,38 @@
       "lon": 2.1571399134598694,
       "nombre": "Espai Escènic Ruqueria Querubí",
       "numero": "11",
+      "tipo": [
+        "teatro"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Vila de Gràcia",
+      "calle": "C Astúries",
+      "clave": "via27302-83",
+      "codigo_postal": "08024",
+      "distrito": "Gràcia",
+      "id": "92086003206",
+      "lat": 41.40473418484713,
+      "lon": 2.1564231919641506,
+      "nombre": "Fundació Orfeó Gracienc",
+      "numero": "83",
+      "tipo": [
+        "teatro"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Sagrera",
+      "calle": "C Hondures",
+      "clave": "via156509-28",
+      "codigo_postal": "08027",
+      "distrito": "Sant Andreu",
+      "id": "75990531988",
+      "lat": 41.4199791609378,
+      "lon": 2.1899651964541302,
+      "nombre": "Fàbrica de Creació Nau Ivanow",
+      "numero": "28",
       "tipo": [
         "teatro"
       ]

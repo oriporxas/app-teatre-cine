@@ -1343,6 +1343,43 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400720062": {
+    "artista": "espectacle \"El porqué de los perdidos\", a càrrec de Akira Yoshida",
+    "barrio": "Sant Martí de Provençals",
+    "caducado": "2026-12-13",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Un personatge, perdut i sense rumb, passeja amb escassos records del seu passat. Sense un propòsit clar, arriba a una llum enmig del no-res, cercant respostes a una existència que sembla haver perdut tot sentit. En aquest lloc desolat i aparentment senzill, comencen a succeir esdeveniments surrealistes: el propi espai, com si tingués vida i voluntat pròpia, es transforma i juga amb ell, embolicant-lo en paranys i enganys, com si fos part d'una partida d'escacs. Tanmateix, el personatge encara no s'adona que, en el fons, la veritable lluita és contra si mateix",
+      "es": "Un personaje, perdido y sin rumbo, pasea con escasos recuerdos de su pasado. Sin un propósito claro, llega a una luz en medio de la nada, buscando respuestas a una existencia que parece haber perdido todo sentido. En este lugar desolado y aparentemente sencillo, comienzan a suceder acontecimientos surrealistas: el propio espacio, como si tuviera vida y voluntad propia, se transforma y juega con él, envolviéndolo en trampas y engaños, como si fuera parte de una partida de ajedrez. Sin embargo, el personaje todavía no se da cuenta de que, en el fondo, la verdadera lucha es contra sí mismo"
+    },
+    "direccion": "Pl Angeleta Ferrer 2",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/hop-sant-marti-a-escena-amb-l-espectacle-el-porque-de-los-perdidos-a-carrec-de-a_99400720062.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400720062",
+    "idioma_textos": "ca",
+    "lat": 41.41623528911216,
+    "lon": 2.199134846582819,
+    "nombre": "Hop Sant Martí a Escena",
+    "sala": "Auditori Sant Martí",
+    "sala_id": "barcelona:via279509-2",
+    "temas": {
+      "ca": [
+        "lluita interior"
+      ],
+      "es": [
+        "lucha interior"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400720613": {
     "barrio": "el Barri Gòtic",
     "caducado": "2026-11-23",
@@ -2337,6 +2374,67 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400738682": {
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-13",
+    "compra": "https://www.teatrelliure.com/ca/entrades",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-19",
+    "descripcion": {
+      "ca": "Teatre. Israel Solà, director de la companyia La Calòrica, agafa les regnes de l’IT Teatre Lliure 2026: un projecte especial per a un moment especial. Els graduats de l'Institut del Teatre, capitanejats per Israel Solà, s'acostaran a la figura de la gran actriu, productora i pedagoga teatral Margarida Xirgu per retrobar el seu llegat artístic en els intèrprets d'avui. Una artista avançada al seu temps i un personatge cabdal de la història del teatre del nostre país, que dona nom, entre altres, a la plaça de davant del Teatre Lliure de Montjuïc. Espectacle en català. Durada: 1 hora 30 minuts.",
+      "es": "Teatro. Israel Solà, director de la compañía La Calòrica, toma las riendas del IT Teatre Lliure 2026: un proyecto especial para un momento especial. Los graduados del Institut del Teatre, capitaneados por Israel Solà, se acercarán a la figura de la gran actriz, productora y pedagoga teatral Margarida Xirgu para recuperar su legado artístico en los intérpretes de hoy. Una artista adelantada a su tiempo y un personaje capital de la historia del teatro de nuestro país, que da nombre, entre otros, a la plaza delante del Teatre Lliure de Montjuïc. Espectáculo en catalán. Duración: 1 hora 30 minutos."
+    },
+    "direccion": "Pl Margarida Xirgu 1",
+    "equipo": [
+      [
+        "direcció",
+        "Israel Solà"
+      ],
+      [
+        "dramatúrgia",
+        "Cristina Clemente"
+      ],
+      [
+        "intèrprets",
+        "Muntsa Alcañiz, Queralt Borja, Pilar Grimalt, Valeria Pisati, Gemma Polo, Beatriz Ribas, Roger Sahuquillo, Guillem Valverde, Sara Vinyals"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-xirgu-dramaturgia-cristina-clemente_99400738682.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400738682",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/xirgu.760x428.99121b8c.jpg",
+    "lat": 41.37067944906853,
+    "lon": 2.1574493260272294,
+    "nombre": "Xirgu",
+    "pagina_obra": "https://www.teatrelliure.com/ca/entrades",
+    "precio_max": 32.0,
+    "precio_min": 8.0,
+    "sala": "Teatre Lliure",
+    "sala_id": "barcelona:via700685-1",
+    "sala_interior": "Sala Espai Lliure",
+    "temas": {
+      "ca": [
+        "teatre",
+        "llegat de Margarida Xirgu"
+      ],
+      "es": [
+        "teatro",
+        "legado de Margarida Xirgu"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400739044": {
     "barrio": "les Corts",
     "caducado": "2026-12-10",
@@ -3320,6 +3418,75 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400749008": {
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-13",
+    "compra": "https://www.salaarsteatre.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-12-12",
+    "descripcion": {
+      "ca": "A \"Terra baixa\", en Manelic és un pastor que viu a la muntanya, lluny del món que hi ha més avall. El convencen perquè baixi i es casi amb una noia, la Marta, de qui s'enamora sense veure-la; però un cop casats s'adona que ella no l'estima i que els pagesos que treballen per l'amo es riuen d'ell. Tots saben que l'amo, en Sebastià, ha ordit aquest matrimoni per posar fi a les enraonies sobre la seva relació amb la Marta i així casar-se amb una pubilla de bona família que liquidi els seus deutes. Repartiment Marta: Adriana Capri / Anna Puigdueta Manelic: Daniel Bayona Sebastià: Ruben Medina Nuri: Anna Torras Pepa: Roser Mateo / Esther Pané Antònia: Pilar Alcoba Tomàs: Jordi Vicente Josep: Joan Mateo / Albert Pueyo",
+      "es": "En \"Terra baixa\", Manelic es un pastor que vive en la montaña, lejos del mundo que hay más abajo. Lo convencen para que baje y se case con una chica, Marta, de la que se enamora sin verla; pero una vez casados se da cuenta de que ella no le ama y de que los campesinos que trabajan para el amo se ríen de él. Todos saben que el amo, Sebastià, ha urdido este matrimonio para poner fin a los rumores sobre su relación con Marta y así casarse con una heredera de buena familia que liquide sus deudas. Reparto Marta: Adriana Capri / Anna Puigdueta Manelic: Daniel Bayona Sebastià: Ruben Medina Nuri: Anna Torras Pepa: Roser Mateo / Esther Pané Antònia: Pilar Alcoba Tomàs: Jordi Vicente Josep: Joan Mateo / Albert Pueyo"
+    },
+    "direccion": "C Jonqueres 15",
+    "duracion": 70,
+    "equipo": [
+      [
+        "direcció",
+        "Albert Pueyo"
+      ],
+      [
+        "autor",
+        "Àngel Guimerà"
+      ],
+      [
+        "adaptació",
+        "Albert Pueyo"
+      ],
+      [
+        "vestuari",
+        "Emma Pla"
+      ],
+      [
+        "escenografia",
+        "Rosa Vila i Irene Segura"
+      ],
+      [
+        "producció",
+        "Magatzem d'Ars"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-terra-baixa_99400749008.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400749008",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/terrabaixa.760x428.3f43f352.jpg",
+    "lat": 41.388513663974706,
+    "lon": 2.1739032470683863,
+    "nombre": "Terra baixa",
+    "precio_max": 24.0,
+    "precio_min": 18.0,
+    "sala": "Sala Ars Teatre BCN",
+    "sala_id": "barcelona:via175106-15",
+    "temas": {
+      "ca": [
+        "amor no correspost",
+        "matrimoni concertat"
+      ],
+      "es": [
+        "amor no correspondido",
+        "matrimonio concertado"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400749410": {
     "barrio": "el Guinardó",
     "caducado": "2026-12-03",
@@ -3919,6 +4086,60 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400756786": {
+    "barrio": "el Raval",
+    "caducado": "2026-12-13",
+    "compra": "https://www.teatregoya.cat/ca/ex/poncia/",
+    "compra_sala": "https://www.teatregoya.cat/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-12",
+    "descripcion": {
+      "ca": "Teatre. Un espectacle protagonitzat per Lolita Flores, a partir de 'La Casa de Bernarda Alba' de Federico García Lorca. Sinopsi Dins una tempesta de boira, Poncia, la criada de Bernarda Alba, resa per la mort d'Adela. La casa s'ha sumit en un mar de silenci. Poncia parla sola i també amb elles, amb Bernarda Alba i les seves filles, en un lloc prohibit per a les paraules. Ponica és un text escrit a partir de les intervencions del personatge de Poncia a l'obra de Federico García Lorca. Luis Luque ha rescatat les intervencions de Poncia i les ha convertit en reflexió, soliloquis, diàlegs amb fantasmes i ombres. La Casa de Bernarda Alba de Federico García Lorca); Espectacle en castellà. Durada: 75 minuts."
+    },
+    "direccion": "C Joaquín Costa 68",
+    "duracion": 70,
+    "equipo": [
+      [
+        "direcció",
+        "Luis Luque"
+      ],
+      [
+        "text",
+        "Luis Luque (a partir de"
+      ],
+      [
+        "intèrpret",
+        "Lolita Flores"
+      ],
+      [
+        "composició de música original",
+        "Luis Miguel Cobo"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-poncia_99400756786.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400756786",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "castellano"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Poncia.760x428.5850931e.jpg",
+    "lat": 41.384215798163275,
+    "lon": 2.1646893988676155,
+    "nombre": "Poncia",
+    "pagina_obra": "https://www.teatregoya.cat/ca/ex/poncia/",
+    "precio_max": 31.0,
+    "precio_min": 31.0,
+    "sala": "Teatre Goya",
+    "sala_id": "barcelona:via167709-68",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400758464": {
     "barrio": "la Trinitat Nova",
     "caducado": "2026-11-30",
@@ -3946,6 +4167,92 @@
     "sala_id": "barcelona:via139907-3",
     "subtipo": "convocatoria",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400759637": {
+    "artista": "Mattew Lòpez - Inspirat en al novel.la Howards en d'E.M. Forster",
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-13",
+    "compra": "https://www.teatrelliure.com/ca/entrades",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "Torna, carregada de premis, l'obra monumental de Matthew López que ens va deixar sense alè fa dues temporades. El retrat commovedor d'una generació de joves gais a la Nova York del primer mandat de Donald Trump. Esfereïdorament eloqüent només dos anys després d'estrenar l'espectacle. I extraordinàriament oportuna, cinquanta anys després que un grup de joves artistes emprengués una aventura, emocionant i incerta, anomenada Teatre Lliure. Torna L'herència per celebrar que formem part d'una cadena. Torna L'herència perquè volem dir ahir amb agraïment i demà amb esperança MÚSICA ORIGINAL Iñaki Salvador SO Joan Camprodon PRODUCCIÓ Teatre Lliure",
+      "es": "Vuelve, cargada de premios, la obra monumental de Matthew López que nos dejó sin aliento hace dos temporadas. El retrato conmovedor de una generación de jóvenes gais en la Nueva York del primer mandato de Donald Trump. Espantosamente elocuente solo dos años después de estrenar el espectáculo. Y extraordinariamente oportuna, cincuenta años después de que un grupo de jóvenes artistas emprendiera una aventura, emocionante e incierta, llamada Teatre Lliure. Vuelve L'herència para celebrar que formamos parte de una cadena. Vuelve L'herència porque queremos decir ayer con agradecimiento y mañana con esperanza. MÚSICA ORIGINAL Iñaki Salvador SO Joan Camprodon PRODUCCIÓN Teatre Lliure"
+    },
+    "direccion": "Pg Santa Madrona 40",
+    "equipo": [
+      [
+        "direcció",
+        "JOSEP MARIA MESTRES"
+      ],
+      [
+        "autoria",
+        "Mattew Lòpez - Inspirat en al novel.la Howards en d'E.M. Forster"
+      ],
+      [
+        "intèrprets",
+        "Dafnis Balduz, Ricard Boyle, Carlos Cuevas, Abel Folk, Eudald Font, Víctor G. Casademunt, Teresa Lozano, Lluís Marquès, Carles Martínez, Alfons Nieto, Albert Salazar, Marc Soler i Ferran Vilajosana"
+      ],
+      [
+        "traducció de l'anglès",
+        "Joan Sellent"
+      ],
+      [
+        "escenografia",
+        "Lluc Castells"
+      ],
+      [
+        "vestuari",
+        "Nídia Tusal"
+      ],
+      [
+        "caracterització",
+        "Toni Santos"
+      ],
+      [
+        "il·luminació",
+        "Ignasi Camprodon"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-l-herencia-de-mattew-lopez-inspirat-en-al-novella-howards-en-d-e-m-forste_99400759637.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "16:00"
+      ],
+      [
+        "2026-12-13",
+        "20:00"
+      ]
+    ],
+    "generos": [
+      "drama"
+    ],
+    "id": "open_data_bcn:99400759637",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/7f3d82c2abf02fa9590606c1d4bbba98_1195475.760x428.919bdafd.jpg",
+    "lat": 41.370538264069474,
+    "lon": 2.157271883570921,
+    "nombre": "L'Herencia",
+    "pagina_obra": "https://www.teatrelliure.com/ca/entrades",
+    "precio_max": 40.0,
+    "precio_min": 14.0,
+    "sala": "Teatre Lliure",
+    "sala_id": "barcelona:via316809-40",
+    "sala_interior": "Sala Fabià Puigserver",
+    "temas": {
+      "ca": [
+        "joves gais",
+        "generacions"
+      ],
+      "es": [
+        "jóvenes gais",
+        "generaciones"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
   },
   "open_data_bcn:99400760805": {
     "barrio": "les Corts",
@@ -4897,6 +5204,64 @@
     "subtipo": "formación",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400767664": {
+    "barrio": "les Corts",
+    "caducado": "2026-12-13",
+    "comprobado": "2026-11-19",
+    "descripcion": {
+      "ca": "A càrrec de: La petita Brownie Edat recomanada: A partir de 3 anys Durada: 40 minuts Idioma: Català En un poble gris on tot està prohibit i la llibertat sembla haver desaparegut, l'arribada de la caravana del senyor Loupé ho canviarà tot. Amb els seus pastissos, la seva alegria i una mirada plena de curiositat, despertarà la imaginació i l'esperança dels habitants de Périgord. Acompanyat de la Lia, en Blai i el petit Pipiu, viuran una aventura tendra i divertida que demostrarà que els somnis poden renéixer fins i tot als llocs més apagats. Una aventura tendra, divertida i plena de màgia, que ens recorda que ser diferents és la nostra veritable força. Aquesta programació forma part del circuit Escena. L'espectacle disposarà de les mesures d'accessibilitat següents: Espai tranquil per a infants amb autisme Cascs antisoroll",
+      "es": "A cargo de: La petita Brownie Edad recomendada: A partir de 3 años Duración: 40 minutos Idioma: Catalán En un pueblo gris donde todo está prohibido y la libertad parece haber desaparecido, la llegada de la caravana del señor Loupé lo cambiará todo. Con sus pasteles, su alegría y una mirada llena de curiosidad, despertará la imaginación y la esperanza de los habitantes de Périgord. Acompañado de Lia, Blai y el pequeño Pipiu, vivirán una aventura tierna y divertida que demostrará que los sueños pueden renacer incluso en los lugares más apagados. Una aventura tierna, divertida y llena de magia, que nos recuerda que ser diferentes es nuestra verdadera fuerza. Esta programación forma parte del circuito Escena. El espectáculo dispondrá de las siguientes medidas de accesibilidad: Espacio tranquilo para niños con autismo Cascos antirruido"
+    },
+    "direccion": "Carrer de Dolors Masferrer i Bosch 33",
+    "edad_min": 3,
+    "equipo": [
+      [
+        "autoria",
+        "Susanna Rubio"
+      ],
+      [
+        "interpretació en llengua de signes",
+        "Subtitulació en pantalla Servei d'audiodescripció en directe"
+      ],
+      [
+        "a càrrec de",
+        "La"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-el-senyor-loupe_99400767664.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "12:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400767664",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "lat": 41.38495205031265,
+    "lon": 2.1281680265887797,
+    "nombre": "El senyor Loupe",
+    "publico": "familiar",
+    "sala": "Centre Cívic Tomasa Cuevas",
+    "sala_id": "barcelona:via202708-33",
+    "sala_interior": "Les Corts",
+    "temas": {
+      "ca": [
+        "llibertat",
+        "diferència"
+      ],
+      "es": [
+        "libertad",
+        "diferencia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400767665": {
     "barrio": "les Corts",
     "caducado": "2026-11-22",
@@ -5459,6 +5824,89 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400771138": {
+    "artista": "Marcel Tomàs",
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-13",
+    "compra": "https://cat.teatremuntaner.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-25",
+    "descripcion": {
+      "ca": "Teatre. Les icones de Shakespeare passades pel sedàs boig d’un clown contemporani en un espectacle hilarant i corrosiu. Sinopsi A partir de grans temes de l'obra shakespeariana i mitjançant l'humor, l'espectacle ens trasllada a situacions quotidianes que ens apropen a l'univers del gran dramaturg d'una manera distesa i divertida. A Un Tal Shakespeare es barregen fragments de les obres originals i es transformen en situacions contemporànies. Disseny gràfic i fotografia: Marcel Asso; Comunicació: Andrea Ballesta; Espectacle en català i castellà. Durada: 70 minuts.",
+      "es": "Teatro. Los iconos de Shakespeare pasados por el tamiz loco de un payaso contemporáneo en un espectáculo hilarante y corrosivo. Sinopsis A partir de grandes temas de la obra shakespeariana y mediante el humor, el espectáculo nos traslada a situaciones cotidianas que nos acercan al universo del gran dramaturgo de una manera distendida y divertida. En Un Tal Shakespeare se mezclan fragmentos de las obras originales y se transforman en situaciones contemporáneas. Diseño gráfico y fotografía: Marcel Asso; Comunicación: Andrea Ballesta; Espectáculo en catalán y castellano. Duración: 70 minutos."
+    },
+    "direccion": "Carrer de Muntaner 4",
+    "equipo": [
+      [
+        "direcció",
+        "Marcel Tomàs"
+      ],
+      [
+        "autoria",
+        "Marcel Tomàs"
+      ],
+      [
+        "intèrprets",
+        "Toni Escribano i Marcel Tomàs"
+      ],
+      [
+        "companyia",
+        "Cascai Teatre"
+      ],
+      [
+        "ajudantia de direcció",
+        "Susana Lloret"
+      ],
+      [
+        "veus en off",
+        "Txe Arana"
+      ],
+      [
+        "il·luminació",
+        "Gerard Canadell"
+      ],
+      [
+        "vestuari",
+        "Belmondo"
+      ],
+      [
+        "música",
+        "Carles Serras"
+      ],
+      [
+        "producció",
+        "Temporada Alta i Cascai Teatre"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-un-tal-shakespeare-de-marcel-tomas_99400771138.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "12:30"
+      ]
+    ],
+    "generos": [
+      "clown",
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400771138",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/shakespeare.760x428.2ad1c428.jpg",
+    "lat": 41.38403042999847,
+    "lon": 2.1630343315494867,
+    "nombre": "Un tal Shakespeare",
+    "precio_max": 18.0,
+    "precio_min": 18.0,
+    "sala": "Teatre Muntaner",
+    "sala_id": "barcelona:via223606-4",
+    "subtipo": "clown",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400771639": {
     "barrio": "Sant Martí de Provençals",
     "caducado": "2026-12-12",
@@ -5963,6 +6411,52 @@
       "es": [
         "lectura",
         "familia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400774932": {
+    "barrio": "el Clot",
+    "caducado": "2026-12-13",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de la cia. Teatre al detall La Tip, ordenada i calmada, i la Top, impulsiva i sociable, són dos personatges oposats que busquen el seu lloc. Descobriran un batec comú que les uneix, en un espectacle familiar que celebra la música i el ritme.",
+      "es": "A cargo de la cia. Teatre al detall. La Tip, ordenada y calmada, y la Top, impulsiva y sociable, son dos personajes opuestos que buscan su lugar. Descubrirán un latido común que las une, en un espectáculo familiar que celebra la música y el ritmo."
+    },
+    "direccion": "Gran Via de les Corts Catalanes 837",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Teatre"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-tip-tap-top_99400774932.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "12:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400774932",
+    "idioma_textos": "ca",
+    "lat": 41.40487897583886,
+    "lon": 2.18840476699031,
+    "nombre": "Tip Tap Top",
+    "precio_max": 5.5,
+    "precio_min": 5.5,
+    "publico": "familiar",
+    "sala": "Centre Cultural La Farinera del Clot",
+    "sala_id": "barcelona:via169409-837",
+    "temas": {
+      "ca": [
+        "família",
+        "música"
+      ],
+      "es": [
+        "familia",
+        "música"
       ]
     },
     "tipo": "teatro",
@@ -9678,6 +10172,118 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400786248": {
+    "artista": "Josep Maria Flotats",
+    "barrio": "el Raval",
+    "caducado": "2026-12-13",
+    "compra": "https://www.teatreromea.cat/ca/ex/la-promesa-del-alba/",
+    "compra_sala": "https://www.teatreromea.cat/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Una adaptació escènica de l'obra mestra autobiogràfica de Romain Gary de la mà de Josep Maria Flotats Aquesta és la història d'un home i de la relació amb la seva mare, una dona visionària i indestructible, que des del primer moment decideix que el seu fill està destinat a una vida extraordinària.Ella li promet un futur de glòria; ell li promet estar a l'altura d'aquest somni.Aquest es un relat sobre la vida de Romain Gary, des de la seva infància a Rússia fins a la joventut marcada per la guerra, l'exili i la construcció d'una identitat pròpia. Un relat cru però, alhora, ple d'ironia i humor, una història de contrastos, de fidelitat, de tendresa i de compromís social. La promesa de l'alba és el relat d'un home que intenta complir una promesa impossible: ser l'home que la seva mare va imaginar.",
+      "es": "Una adaptación escénica de la obra maestra autobiográfica de Romain Gary de la mano de Josep Maria Flotats\nEsta es la historia de un hombre y de la relación con su madre, una mujer visionaria e indestructible, que desde el primer momento decide que su hijo está destinado a una vida extraordinaria.Ella le promete un futuro de gloria; él le promete estar a la altura de ese sueño.Este es un relato sobre la vida de Romain Gary, desde su infancia en Rusia hasta la juventud marcada por la guerra, el exilio y la construcción de una identidad propia. Un relato crudo pero, al mismo tiempo, lleno de ironía y humor, una historia de contrastes, de fidelidad, de ternura y de compromiso social. La promesa del alba es el relato de un hombre que intenta cumplir una promesa imposible: ser el hombre que su madre imaginó."
+    },
+    "direccion": "C Hospital 51",
+    "duracion": 80,
+    "edad_min": 14,
+    "equipo": [
+      [
+        "adaptació i direcció",
+        "Josep Maria Flotats"
+      ],
+      [
+        "amb",
+        "Josep Maria Flotats"
+      ],
+      [
+        "intèrpret",
+        "Josep Maria Flotats"
+      ],
+      [
+        "traducció",
+        "Salvador Oliva"
+      ],
+      [
+        "il·luminació",
+        "Kiko Planas"
+      ],
+      [
+        "espai sonor",
+        "Jordi Bonet"
+      ],
+      [
+        "caracterització",
+        "Toni Santos"
+      ],
+      [
+        "direcció de producció",
+        "Maite Pijuan"
+      ],
+      [
+        "producció executiva",
+        "Sira Castells"
+      ],
+      [
+        "direcció tècnica",
+        "Moi Cuenca"
+      ],
+      [
+        "coordinació tècnica",
+        "Jordi Farràs"
+      ],
+      [
+        "ajudantia de direcció i regidoria",
+        "Iban Beltran"
+      ],
+      [
+        "ajudantia de producció",
+        "Sara López"
+      ],
+      [
+        "col·laboradors",
+        "Montibello i Colors up"
+      ],
+      [
+        "és una producció de teatre romea",
+        "Recomanat a partir de 14 anys"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-la-promesa-de-l-alba-amb-josep-maria-flotats_99400786248.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400786248",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/promesa.760x428.ae174cc4.jpg",
+    "lat": 41.38058501914723,
+    "lon": 2.1710825823110196,
+    "nombre": "La promesa de l'Alba",
+    "pagina_obra": "https://www.teatreromea.cat/ca/ex/la-promesa-del-alba/",
+    "precio_max": 25.0,
+    "precio_min": 21.0,
+    "publico": "juvenil y adultos",
+    "sala": "Teatre Romea",
+    "sala_id": "barcelona:via157909-51",
+    "temas": {
+      "ca": [
+        "relació mare i fill",
+        "exili",
+        "guerra"
+      ],
+      "es": [
+        "relación madre e hijo",
+        "exilio",
+        "guerra"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786279": {
     "barrio": "la Vila de Gràcia",
     "caducado": "2026-12-08",
@@ -10942,6 +11548,91 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400787057": {
+    "artista": "Marta Buchaca",
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-13",
+    "compra": "https://espaitexas.cat/espectacle/rita/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-13",
+    "descripcion": {
+      "ca": "Teatre. Una obra sobre la família, sobre els germans, sobre l’amor mare-fills, i, també, és una obra sobre la incapacitat d’acceptar la mort. Sinopsi En Toni i la Júlia són germans. Ell és de tirar pel dret i ella és incapaç de prendre decisions. Quan, al Toni, el veterinari li aconsella eutanasiar la seva gossa Rita, la seva seguretat personal s'esvaeix. La Júlia, en canvi, té molt clar quina és la decisió que s'ha de prendre. Però quan en Toni planteja el mateix en relació a la seva mare, les decisions dels germans esclaten a la família. Espectacle en català Durada: 80 minuts",
+      "es": "Teatro. Una obra sobre la familia, sobre los hermanos, sobre el amor entre madre e hijos y, también, es una obra sobre la incapacidad de aceptar la muerte. Sinopsis: Toni y Júlia son hermanos. Él es de tirar por el camino recto y ella es incapaz de tomar decisiones. Cuando el veterinario le aconseja a Toni eutanasiar a su perra Rita, su seguridad personal se desvanece. Júlia, en cambio, tiene muy claro cuál es la decisión que hay que tomar. Pero cuando Toni plantea lo mismo en relación con su madre, las decisiones de los hermanos estallan en la familia. Espectáculo en catalán. Duración: 80 minutos"
+    },
+    "direccion": "Carrer de Bailèn 205",
+    "duracion": 80,
+    "equipo": [
+      [
+        "direcció",
+        "Marta Buchaca i Jose Pérez-Ocaña"
+      ],
+      [
+        "autoria",
+        "Marta Buchaca"
+      ],
+      [
+        "amb",
+        "Marta Buchaca"
+      ],
+      [
+        "intèrprets",
+        "Andrés Herrera i Meritxell Huertas"
+      ],
+      [
+        "companyia",
+        "La Pocket"
+      ],
+      [
+        "il·luminació",
+        "Anna Espunya"
+      ],
+      [
+        "producció executiva",
+        "Natàlia Boronat i Clara Roche"
+      ],
+      [
+        "en col·laboració amb",
+        "ICEC"
+      ]
+    ],
+    "ficha_fuente": "https://espaitexas.cat/espectacle/rita/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-rita-amb-marta-buchaca_99400787057.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "17:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400787057",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "catalan"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Rita.760x428.154cc2ee.jpg",
+    "lat": 41.40204173467415,
+    "lon": 2.163663388757884,
+    "nombre": "Rita",
+    "pagina_obra": "https://espaitexas.cat/espectacle/rita/",
+    "precio_max": 26.5,
+    "precio_min": 13.5,
+    "sala": "Espai Texas",
+    "sala_id": "barcelona:via31300-205",
+    "temas": {
+      "ca": [
+        "família",
+        "acceptar la mort",
+        "amor maternofilial"
+      ],
+      "es": [
+        "familia",
+        "aceptar la muerte",
+        "amor maternofilial"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400787059": {
     "artista": "Oye Sherman",
     "barrio": "la Vila de Gràcia",
@@ -11169,6 +11860,87 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400788013": {
+    "artista": "Les Biaix",
+    "barrio": "la Sagrada Família",
+    "caducado": "2026-12-13",
+    "compra": "https://teatregaudibarcelona.koobin.com/ca/el-tio-que-odiava-els-musicals",
+    "compra_sala": "https://teatregaudibarcelona.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-12",
+    "descripcion": {
+      "ca": "Sinopsi: Tot semblava normal en el nostre poblet de mala mort fins que la gent va començar a cantar… Després van començar a ballar… I ara, una pandèmia musical està arrasant amb el poble sencer. Dependrà del Pol (un tio normal a qui no li agraden els musicals) i dels seus amics impedir aquesta apocalipsi musical i lluitar pel futur de la humanitat. Llibret: Nick Lang i Matt Lang Cartell i disseny de personatges: Rocio Rainvart Una producció de Les Biaix (Originalment produït per StarKid Productions)",
+      "es": "Sinopsis: Todo parecía normal en nuestro pueblo de mala muerte hasta que la gente empezó a cantar… Después empezaron a bailar… Y ahora, una pandemia musical está arrasando el pueblo entero. Dependerá de Pol (un tío normal al que no le gustan los musicales) y de sus amigos impedir esta apocalipsis musical y luchar por el futuro de la humanidad. Libreto: Nick Lang y Matt Lang. Cartel y diseño de personajes: Rocio Rainvart. Una producción de Les Biaix (originalmente producida por StarKid Productions)"
+    },
+    "direccion": "C Sant Antoni Maria Claret 120",
+    "duracion": 90,
+    "equipo": [
+      [
+        "direcció escènica",
+        "Marina Schiaﬃno"
+      ],
+      [
+        "adaptació al català",
+        "Alba Grau, Marina Schiaﬃno i Sebastià Vilà"
+      ],
+      [
+        "repartiment",
+        "Bernat Cot, Alba Grau, Joana Roselló, Xavi Clapés, Jaume Casals, Anna Herebia, Gerard Portolés, Laura Daza, Sebastià Vilà (swing masculí)"
+      ],
+      [
+        "a càrrec de",
+        "Les Biaix"
+      ],
+      [
+        "direcció musical",
+        "Sara López"
+      ],
+      [
+        "coreografia",
+        "Clara Casals"
+      ],
+      [
+        "música i lletres originals",
+        "Jeff Blim"
+      ],
+      [
+        "escenografia",
+        "Zeb Díaz (Ángeles)"
+      ]
+    ],
+    "ficha_fuente": "https://teatregaudibarcelona.com/calendari/el_tio/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-el-tio-que-odiava-els-musicals-a-carrec-de-les-biaix_99400788013.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400788013",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/musicals.760x428.f1e84628.jpg",
+    "lat": 41.40746054572432,
+    "lon": 2.169520254468011,
+    "nombre": "El tio que odiava els musicals",
+    "pagina_obra": "https://teatregaudibarcelona.com/calendari/el_tio/",
+    "precio_max": 32.0,
+    "precio_min": 20.0,
+    "sala": "Teatre Gaudí de Barcelona",
+    "sala_id": "barcelona:via297001-120",
+    "temas": {
+      "ca": [
+        "musicals",
+        "apocalipsi musical"
+      ],
+      "es": [
+        "musicales",
+        "apocalipsis musical"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400788098": {
     "barrio": "el Raval",
     "caducado": "2026-12-06",
@@ -11245,6 +12017,106 @@
       "es": [
         "refugiados",
         "exilio"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400788099": {
+    "artista": "Maria Villarejo Barberà",
+    "barrio": "el Raval",
+    "caducado": "2026-12-13",
+    "compra": "https://salafenix.com/programacio/trampantojo/",
+    "compra_sala": "https://www.salafenix.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Trampantojo, o el relat de la història d'Espanya és una obra de teatre documental multidisciplinària que parla de memòria històrica i identitat vers el passat andalusí de la península Ibèrica, on la música andalusina d'arrel sefardita té un pes essencial. L'espectacle vol difondre l'herència islàmica i jueva que forma part del nostre present i que tant s'esforcen a esborrar. Assistirem, doncs, a un relat històric diferent de com ens l'han explicat fins ara on la dansa, el cant i la música en viu, el text i el teatre físic i visual es combinen en aquesta proposta propera i envolvent amb el públic. Trampantojo és un pont, un diàleg, una mà estesa entre la diversitat de comunitats amb les quals convivim en l'actualitat, ja que ens ofereix un precedent de diversitat cultural que és propi, autòcton, del territori on vivim i que ens pot servir de referent: Al Àndalus.",
+      "es": "Trampantojo, o el relato de la historia de España es una obra de teatro documental multidisciplinar que habla de memoria histórica e identidad respecto al pasado andalusí de la península Ibérica, donde la música andalusí de raíz sefardí tiene un peso esencial. El espectáculo quiere difundir la herencia islámica y judía que forma parte de nuestro presente y que tanto se esfuerzan en borrar. Asistiremos, pues, a un relato histórico diferente del que nos han contado hasta ahora, donde la danza, el canto y la música en vivo, el texto y el teatro físico y visual se combinan en esta propuesta cercana y envolvente con el público. Trampantojo es un puente, un diálogo, una mano tendida entre la diversidad de comunidades con las que convivimos en la actualidad, ya que nos ofrece un precedente de diversidad cultural propio, autóctono, del territorio donde vivimos y que nos puede servir de referente: Al Ándalus."
+    },
+    "direccion": "C Riereta 31",
+    "duracion": 70,
+    "edad_min": 14,
+    "equipo": [
+      [
+        "autoria",
+        "Maria Villarejo Barberà"
+      ],
+      [
+        "intèrprets",
+        "Cristina Sales Sarriera, Ana Nicolas de Cabo, Adrià Pagès Moliner, Maria Villarejo Barberà"
+      ],
+      [
+        "veus en off",
+        "Lia Sampai"
+      ],
+      [
+        "disseny d'il·luminació",
+        "Selene Sánchez de Carvalho"
+      ],
+      [
+        "fotografies",
+        "Josep Tobella"
+      ],
+      [
+        "foto cartel",
+        "Marc Sirisi"
+      ],
+      [
+        "vestuari",
+        "Julia Ledesma"
+      ],
+      [
+        "escenografia",
+        "Julia Ledesma i"
+      ],
+      [
+        "coreografia",
+        "Esther Samâeh"
+      ],
+      [
+        "edició d'àudios",
+        "Carlo Fidel"
+      ],
+      [
+        "assessorament",
+        "Antonio Manuel, Beatriz Contreras, Julieta Mora. Pepelú Guardiola"
+      ]
+    ],
+    "ficha_fuente": "https://salafenix.com/programacio/trampantojo/",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-trampantojo-o-el-relat-de-la-historia-d-espanya-de-maria-villarejo-ba_99400788099.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "20:00"
+      ]
+    ],
+    "generos": [
+      "teatro documental"
+    ],
+    "id": "open_data_bcn:99400788099",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/trampantojo.760x428.09e3e22c.jpg",
+    "lat": 41.37774197880728,
+    "lon": 2.1690774017656755,
+    "nombre": "Trampantojo, o el relat de la història d'Espanya",
+    "pagina_obra": "https://salafenix.com/programacio/trampantojo/",
+    "precio_max": 20.8,
+    "precio_min": 18.8,
+    "publico": "juvenil y adultos",
+    "sala": "Sala Fènix",
+    "sala_id": "barcelona:via282605-31",
+    "temas": {
+      "ca": [
+        "memòria històrica",
+        "identitat",
+        "diversitat cultural"
+      ],
+      "es": [
+        "memoria histórica",
+        "identidad",
+        "diversidad cultural"
       ]
     },
     "tipo": "teatro",
@@ -12919,6 +13791,43 @@
     "sala_interior": "Parc del Poeta Eduard Marquina",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400789507": {
+    "artista": "Toni Climent",
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-12-13",
+    "compra": "https://teatrebalmes.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-08",
+    "direccion": "Carrer de Balmes 137",
+    "equipo": [
+      [
+        "amb",
+        "Toni Climent"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-meugenio-25-anos-de-humor-eterno-amb-toni-climent_99400789507.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "12:30"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400789507",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/meugenio.760x428.ed05f5a1.jpg",
+    "lat": 41.39362271652966,
+    "lon": 2.15675429900674,
+    "nombre": "Meugenio. 25 años de humor eterno",
+    "precio_max": 20.0,
+    "precio_min": 18.0,
+    "sala": "Balmes Teatre",
+    "sala_id": "barcelona:via32700-137",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400789510": {
     "artista": "Patricia Espejo",
     "barrio": "l'Antiga Esquerra de l'Eixample",
@@ -13130,6 +14039,100 @@
       "es": [
         "dinero",
         "suerte"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400789561": {
+    "artista": "Àlex Rigola",
+    "barrio": "Sants - Badal",
+    "caducado": "2026-12-13",
+    "compra": "https://heartbreakhotel.cat/retorn-a-haifa",
+    "compra_sala": "https://heartbreakhotel.cat/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "La història d'una mare i un pare palestins que, després de fugir de la seva ciutat natal durant la Nakba (Ocupació israeliana de 1948 que va portar a la despossessió dels palestins de les seves cases i terrenys), torna a Haifa vint anys després per veure la seva antiga llar. Ghassan Kanafani escriptor i periodista, també va ser un activista que va denunciar les injustícies que patien els palestins i a promoure la seva causa a través de la seva literatura i el seu treball. La seva obra sovint combina elements de la vida quotidiana, la resistència i l'esperança. Malauradament, va ser assassinat el 1972 pel Mosad (Israel). Una proposta-crit que neix de la necessitat davant l'abandó europeu dels ciutadans palestins i que va formar part del cicle BATEGANT PER PALESTINA.",
+      "es": "La historia de una madre y un padre palestinos que, tras huir de su ciudad natal durante la Nakba (Ocupación israelí de 1948 que llevó a la desposesión de los palestinos de sus casas y terrenos), regresa a Haifa veinte años después para ver su antiguo hogar. Ghassan Kanafani, escritor y periodista, también fue un activista que denunció las injusticias que sufrían los palestinos y promovió su causa a través de su literatura y su trabajo. Su obra combina a menudo elementos de la vida cotidiana, la resistencia y la esperanza. Desgraciadamente, fue asesinado en 1972 por el Mosad (Israel). Una propuesta-grito que nace de la necesidad ante el abandono europeo de los ciudadanos palestinos y que formó parte del ciclo BATEGANT PER PALESTINA."
+    },
+    "direccion": "Carrer de Bacardí 35",
+    "duracion": 55,
+    "equipo": [
+      [
+        "autoria",
+        "Àlex Rigola"
+      ],
+      [
+        "repartiment",
+        "Chantal Aimeé, Jordi Figueras, Ariadna Gil I Carles Roig"
+      ],
+      [
+        "traducció: anna gil bardají",
+        "Adaptació, disseny de llums i direcció: Àlex Rigola"
+      ],
+      [
+        "espai escènic",
+        "Patricia Albizu"
+      ],
+      [
+        "ajudant de direcció",
+        "Paula Blanco"
+      ],
+      [
+        "Adaptació, disseny de llums i direcció",
+        "Àlex Rigola"
+      ],
+      [
+        "Traducció",
+        "Anna Gil Bardají"
+      ],
+      [
+        "Produccció executiva",
+        "Mireia Pol"
+      ]
+    ],
+    "ficha_fuente": "https://heartbreakhotel.cat/retorn-a-haifa",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-retorn-a-haifa-d-alex-rigola_99400789561.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "12:00"
+      ]
+    ],
+    "generos": [
+      "drama"
+    ],
+    "id": "open_data_bcn:99400789561",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/3380cf1f-0aca-48a7-9f65-9defda305778.760x428.9b533f5a.jpg",
+    "lat": 41.37304426481812,
+    "lon": 2.12893156512019,
+    "nombre": "Retorn a Haifa",
+    "pagina_obra": "https://heartbreakhotel.cat/retorn-a-haifa",
+    "precio_max": 29.0,
+    "precio_min": 12.0,
+    "premios": [
+      {
+        "ca": "Nominada als Premis Butaca a Millor espectacle petit format",
+        "cita": "NOMINADA ALS PREMIS BUTACA MILLOR ESPECTACLE PETIT FORMAT",
+        "es": "Nominada a los Premios Butaca a Mejor espectáculo de pequeño formato",
+        "origen": "web"
+      }
+    ],
+    "sala": "Sala Heartbreak Hotel",
+    "sala_id": "barcelona:via30103-35",
+    "temas": {
+      "ca": [
+        "memòria històrica",
+        "exili",
+        "resistència"
+      ],
+      "es": [
+        "memoria histórica",
+        "exilio",
+        "resistencia"
       ]
     },
     "tipo": "teatro",
@@ -14219,6 +15222,55 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400790343": {
+    "artista": "Paco Zarzoso",
+    "barrio": "el Putxet i el Farró",
+    "caducado": "2026-12-13",
+    "comprobado": "2026-12-13",
+    "descripcion": {
+      "ca": "L'autor saguntí Paco Zarzoso torna al Farró amb el seu nou èxit internacional. David és una trobada entre un pare i un fill, entre un botxí i una víctima. Un relat sobre els abusos d'humans sobre altres humans, sobre la solitud i la família.",
+      "es": "El autor saguntino Paco Zarzoso vuelve al Farró con su nuevo éxito internacional. David es un encuentro entre un padre y un hijo, entre un verdugo y una víctima. Un relato sobre los abusos de humanos sobre otros humanos, sobre la soledad y la familia."
+    },
+    "direccion": "C Gleva 19",
+    "equipo": [
+      [
+        "autoria",
+        "Paco Zarzoso"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-david-de-paco-zarzoso_99400790343.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "19:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400790343",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/david.760x428.22fad138.jpg",
+    "lat": 41.40327153606098,
+    "lon": 2.1459172219406413,
+    "nombre": "David",
+    "precio_max": 16.0,
+    "precio_min": 16.0,
+    "sala": "Teatre La Gleva",
+    "sala_id": "barcelona:via146709-19",
+    "temas": {
+      "ca": [
+        "abusos",
+        "solitud",
+        "família"
+      ],
+      "es": [
+        "abusos",
+        "soledad",
+        "familia"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400790441": {
     "artista": "Tremenda Companyia",
     "barrio": "Sarrià",
@@ -15166,6 +16218,35 @@
     "nombre": "Arcadia",
     "sala": "Centre Cívic Casinet d'Hostafrancs",
     "sala_id": "barcelona:via246703-53",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400792929": {
+    "barrio": "la Bordeta",
+    "caducado": "2026-12-13",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Vada Retro Teatre ens porta 'Emergència', de Marta Buchaca, una comèdia juvenil ben divertida que parla dels drames de quatre noies amb un to àcid molt humorístic. Dirigida per Albert Capel."
+    },
+    "direccion": "Rbla Badal 113",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-emergencia_99400792929.html",
+    "funciones": [
+      [
+        "2026-12-13",
+        "18:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400792929",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Sense_titol.760x428.4ba29597.jpg",
+    "lat": 41.37105397510644,
+    "lon": 2.1319459303712893,
+    "nombre": "Emergència",
+    "precio_max": 8.0,
+    "precio_min": 4.0,
+    "sala": "Escola Cavall Bernat",
+    "sala_id": "barcelona:via30602-113",
+    "sala_interior": "Teatre",
     "tipo": "teatro"
   },
   "webs_salas:06cf230b024b496e": {
