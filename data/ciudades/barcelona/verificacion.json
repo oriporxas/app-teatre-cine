@@ -2,18 +2,11 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-14",
-    "publicadas": 64
+    "fecha": "2026-12-15",
+    "publicadas": 65
   },
   "escena": {
     "anomalias": [
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400675145",
-        "id": "open_data_bcn:99400702140",
-        "regla": "repetida",
-        "titulo": "Impro i comèdia"
-      },
       {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400658401",
@@ -27,13 +20,6 @@
         "id": "open_data_bcn:99400755246",
         "regla": "repetida",
         "titulo": "Teatre menuts/des"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400753780",
-        "id": "open_data_bcn:99400769734",
-        "regla": "repetida",
-        "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
       },
       {
         "accion": "aviso",
@@ -64,11 +50,32 @@
         "titulo": "Teatre adults"
       },
       {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400673396",
-        "id": "open_data_bcn:99400786635",
-        "regla": "repetida",
-        "titulo": "Màgia"
+        "accion": "función quitada",
+        "detalle": "2027-05-20 fuera del periodo 2026-12-22–2027-05-17",
+        "id": "open_data_bcn:99400788144",
+        "regla": "fecha",
+        "titulo": "Digamelón"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-05-27 fuera del periodo 2026-12-22–2027-05-17",
+        "id": "open_data_bcn:99400788144",
+        "regla": "fecha",
+        "titulo": "Digamelón"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-02-27 fuera del periodo 2026-12-19–2027-01-16",
+        "id": "open_data_bcn:99400788848",
+        "regla": "fecha",
+        "titulo": "La magia del hielo - Tributo a Frozen"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-03-28 fuera del periodo 2026-12-19–2027-01-16",
+        "id": "open_data_bcn:99400788848",
+        "regla": "fecha",
+        "titulo": "La magia del hielo - Tributo a Frozen"
       },
       {
         "accion": "función quitada",
@@ -76,27 +83,6 @@
         "id": "open_data_bcn:99400790058",
         "regla": "fecha",
         "titulo": "Misión impro-sible"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400774488",
-        "id": "open_data_bcn:99400790850",
-        "regla": "repetida",
-        "titulo": "Improvisació teatral"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400770456",
-        "id": "open_data_bcn:99400791172",
-        "regla": "repetida",
-        "titulo": "Circ menuts/des"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400683059",
-        "id": "open_data_bcn:99400791174",
-        "regla": "repetida",
-        "titulo": "Circ júnior"
       },
       {
         "accion": "aviso",
@@ -141,18 +127,82 @@
         "titulo": "Teatre adults"
       },
       {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400673396",
-        "id": "open_data_bcn:99400793179",
-        "regla": "repetida",
-        "titulo": "Màgia"
+        "accion": "función quitada",
+        "detalle": "2027-01-17 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-01-24 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-03-07 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-03-21 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-04-11 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-04-18 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-05-09 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-05-23 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-06-13 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-06-27 fuera del periodo 2027-01-29–2027-01-29",
+        "id": "open_data_bcn:99400793503",
+        "regla": "fecha",
+        "titulo": "La Ronda"
       }
     ],
     "corregidas_por_regla": {
-      "fecha": 1,
-      "repetida": 19
+      "fecha": 15,
+      "repetida": 12,
+      "sin_funciones": 1
     },
-    "fecha": "2026-12-14",
-    "publicadas": 682
+    "fecha": "2026-12-15",
+    "publicadas": 684
   }
 }

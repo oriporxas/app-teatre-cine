@@ -415,6 +415,50 @@
     "subtipo": "formación",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400673396": {
+    "barrio": "Hostafrancs",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professor: Mag Brando Endinsa't en el món de la màgia amb un taller d'iniciació impartit pel Mag Brando. Aprendràs tècniques bàsiques d'il·lusionisme amb objectes quotidians com cartes, monedes, mocadors i cordes, desenvolupant la destresa manual, la creativitat i la posada en escena. No cal experiència prèvia, només ganes de sorprendre i deixar-se sorprendre.",
+      "es": "Profesor: Mag Brando. Sumérgete en el mundo de la magia con un taller de iniciación impartido por el Mag Brando. Aprenderás técnicas básicas de ilusionismo con objetos cotidianos como cartas, monedas, pañuelos y cuerdas, desarrollando la destreza manual, la creatividad y la puesta en escena. No hace falta experiencia previa, solo ganas de sorprender y dejarse sorprender."
+    },
+    "direccion": "Carrer del Rector Triadó 53",
+    "disciplina": "magia",
+    "edad_max": 12,
+    "edad_min": 6,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-magia-de-6-a-12-anys-nou_99400673396.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "17:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400673396",
+    "idioma_textos": "ca",
+    "lat": 41.37785807405671,
+    "lon": 2.1432215181756806,
+    "nivel": "iniciación",
+    "nombre": "Màgia",
+    "precio_max": 55.7,
+    "precio_min": 25.0,
+    "publico": "infantil",
+    "sala": "Centre Cívic Casinet d'Hostafrancs",
+    "sala_id": "barcelona:via246703-53",
+    "subtipo": "formación",
+    "tema_magia": true,
+    "temas": {
+      "ca": [
+        "màgia"
+      ],
+      "es": [
+        "magia"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400675253": {
     "barrio": "la Barceloneta",
     "caducado": "2026-12-04",
@@ -611,6 +655,46 @@
     "sala_id": "barcelona:via169409-491",
     "subtipo": "formación",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400683059": {
+    "barrio": "Baró de Viver",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Vols viure l'emoció del circ? Vine a descobrir el món del circ a peu de terra i des de les alçades. Comença a familiaritzar-te amb les teles, trapezis, equilibris, clown i molt més. Nascuts/des entre el 2014 i el 2018",
+      "es": "¿Quieres vivir la emoción del circo? Ven a descubrir el mundo del circo a pie de tierra y desde las alturas. Empieza a familiarizarte con las telas, los trapecios, los equilibrios, el clown y mucho más. Nacidos/as entre 2014 y 2018"
+    },
+    "direccion": "Carrer de Quito 8",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-circ-junior_99400683059.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "18:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400683059",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.760x428.4af220bb.jpg",
+    "lat": 41.4462918208594,
+    "lon": 2.200290194498161,
+    "nombre": "Circ júnior",
+    "precio_max": 15.1,
+    "precio_min": 15.1,
+    "sala": "Centre Cívic Baró de Viver",
+    "sala_id": "barcelona:via273003-8",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "circ"
+      ],
+      "es": [
+        "circo"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
   },
   "open_data_bcn:99400684122": {
     "barrio": "el Camp d'en Grassot i Gràcia Nova",
@@ -907,6 +991,51 @@
         "arte contemporáneo",
         "cine",
         "pensamiento visual"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400702140": {
+    "barrio": "Porta",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Observacions: per apuntar-te al grup B has de tenir nocions bàsiques de teatre i improvisació. Impro i comèdia és un taller per als que volen descobrir el seu còmic interior. A través d'exercicis teatrals d'espontaneïtat i enginy descobrirem els ingredients personals de la nostra comèdia. No cal fer-se el graciós per ser-ho! Si vols fer riure, fas riure o vols riure, aquest és el teu espai setmanal.",
+      "es": "Observaciones: para apuntarte al grupo B debes tener nociones básicas de teatro e improvisación. Impro i comèdia es un taller para los que quieren descubrir su cómico interior. A través de ejercicios teatrales de espontaneidad e ingenio descubriremos los ingredientes personales de nuestra comedia. ¡No hace falta hacerse el gracioso para serlo! Si quieres hacer reír, haces reír o quieres reír, este es tu espacio semanal."
+    },
+    "direccion": "Carrer de Piferrer 94",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-impro-i-comedia_99400702140.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "19:00"
+      ],
+      [
+        "2026-12-14",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400702140",
+    "idioma_textos": "ca",
+    "lat": 41.43410459884157,
+    "lon": 2.1792048887112854,
+    "nombre": "Impro i comèdia",
+    "precio_max": 39.33,
+    "precio_min": 39.33,
+    "sala": "Centre Cívic Can Verdaguer",
+    "sala_id": "barcelona:via255500-94",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "improvisació",
+        "comèdia"
+      ],
+      "es": [
+        "improvisación",
+        "comedia"
       ]
     },
     "tipo": "eventos",
@@ -1543,6 +1672,37 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400724644": {
+    "barrio": "el Congrés i els Indians",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Desafiem la gravetat investigant, jugant i gaudint de l'expressió i el moviment del mateix cos amb els elements del circ aeri. A càrrec de: Antonia Ruiz Aquesta activitat requereix un mínim de condició física i força",
+      "es": "Desafiamos la gravedad investigando, jugando y disfrutando de la expresión y el movimiento del propio cuerpo con los elementos del circo aéreo. A cargo de: Antonia Ruiz. Esta actividad requiere un mínimo de condición física y fuerza."
+    },
+    "direccion": "Carrer de Felip II 222",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teles-i-corda-circ-aeris_99400724644.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "19:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400724644",
+    "idioma_textos": "ca",
+    "lat": 41.42755131086321,
+    "lon": 2.1784411209301746,
+    "nombre": "Teles i corda (circ-aeris)",
+    "precio_max": 88.05,
+    "precio_min": 88.05,
+    "sala": "Centre Cívic Can Clariana Cultural",
+    "sala_id": "barcelona:via121402-222",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400724840": {
     "barrio": "la Trinitat Vella",
     "caducado": "2026-12-01",
@@ -1646,6 +1806,45 @@
         "derechos de la infancia"
       ]
     },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400725683": {
+    "barrio": "la Sagrada Família",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de Cacauet Teatre Per a infants de 18 mesos a 3 anys acompanyats d'una persona adulta En una clariana enmig del bosc, un conillet es desperta i surt del cau amb moltes ganes de cuinar. Amb l'ajuda dels animals del bosc reunirà els ingredients per preparar un deliciós pa de pessic en un espectacle de titelles i música inspirat en un conte i en les poesies de Ramon Besora.",
+      "es": "A cargo de Cacauet Teatre. Para niños de 18 meses a 3 años acompañados de una persona adulta. En un claro en medio del bosque, un conejito se despierta y sale de la madriguera con muchas ganas de cocinar. Con la ayuda de los animales del bosque reunirá los ingredientes para preparar un delicioso pan de pessic en un espectáculo de títeres y música inspirado en un cuento y en las poesías de Ramon Besora."
+    },
+    "direccion": "Carrer de Provença 480",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cacauet Teatre"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-el-conillet-que-volia-pa-de-pessic_99400725683.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "17:30"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "id": "open_data_bcn:99400725683",
+    "idioma_textos": "ca",
+    "lat": 41.40541560676076,
+    "lon": 2.1767746457391186,
+    "nombre": "El conillet que volia pa de pessic",
+    "precio_max": 3.3,
+    "precio_min": 3.3,
+    "publico": "infantil",
+    "sala": "Centre Cívic Sagrada Família",
+    "sala_id": "barcelona:via268003-480",
     "tipo": "teatro",
     "traducido": "es"
   },
@@ -1764,44 +1963,37 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400727450": {
-    "barrio": "el Raval",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
+  "open_data_bcn:99400726524": {
+    "barrio": "Sants",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-12-10",
     "descripcion": {
-      "ca": "Un cicle dedicat a l'audiovisual artístic, experimental i d'assaig de petit format. Programació 29 de setembre de 2026 - FLUX SUMMA: Ferran Fages . Projecció i col·loqui amb Ferran Fages. 6 d'octubre de 2026 - Mesurem la mida . Projecció. 13 d'octubre de 2026 - estómago que digiere. Projecció de Watch My Shrink, de Florencia Aliberti, i conversa amb Lucrecia Masson Córdoba i blanca arias. 20 d'octubre de 2026 - Codi Font Audiovisual: Cinema Indígena. Projecció fragmentada de Cinema Indígena amb Maria Ignacia Ibarra. 3 de novembre de 2026 - Luz ígnea. Projecció i col·loqui amb Catalina Giordano. 10 de novembre de 2026 - Biodiversitat i cinema al Líban: Projecció de Mānthöûr Bayrūt. Amb Farah F. Naboulsi. 17 de novembre de 2026 - piel que toca. Projecció de Fils d'oblit (Francesca Llopis, 2011) i col·loqui amb la participació de blanca arias 24 de novembre de 2026 - Estampa.",
-      "es": "Un ciclo dedicado al audiovisual artístico, experimental y de ensayo de pequeño formato. Programación 29 de septiembre de 2026 - FLUX SUMMA: Ferran Fages . Proyección y coloquio con Ferran Fages. 6 de octubre de 2026 - Mesurem la mida . Proyección. 13 de octubre de 2026 - estómago que digiere. Proyección de Watch My Shrink, de Florencia Aliberti, y conversación con Lucrecia Masson Córdoba y blanca arias. 20 de octubre de 2026 - Codi Font Audiovisual: Cinema Indígena. Proyección fragmentada de Cinema Indígena con Maria Ignacia Ibarra. 3 de noviembre de 2026 - Luz ígnea. Proyección y coloquio con Catalina Giordano. 10 de noviembre de 2026 - Biodiversidad y cine en el Líbano: Proyección de Mānthöûr Bayrūt. Con Farah F. Naboulsi. 17 de noviembre de 2026 - piel que toca. Proyección de Fils d'oblit (Francesca Llopis, 2011) y coloquio con la participación de blanca arias 24 de noviembre de 2026 - Estampa."
+      "ca": "Professor: Mag Brando Taller de màgia especialment dedicat a aquells que ja tenen coneixements previs en l'art de l'il·lusionisme. A més, explorarem la creació de noves rutines de màgia, desenvolupant idees originals i recursos escènics que ampliïn el teu repertori. Cada participant tindrà també l'oportunitat d'aprofundir i perfeccionar una rutina o número de màgia específic, portant-lo a un nivell més sòlid, fluid i professional.",
+      "es": "Profesor: Mag Brando. Taller de magia especialmente dedicado a quienes ya tienen conocimientos previos en el arte de la ilusión. Además, exploraremos la creación de nuevas rutinas de magia, desarrollando ideas originales y recursos escénicos que amplíen tu repertorio. Cada participante tendrá también la oportunidad de profundizar y perfeccionar una rutina o número de magia específico, llevándolo a un nivel más sólido, fluido y profesional."
     },
-    "direccion": "Carrer la Rambla 7",
-    "disciplina": "cine",
+    "direccion": "Carrer de Sants 79",
+    "disciplina": "magia",
     "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/cicle-dimarts-de-video_99400727450.html",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-magia-adults-avancat-nou_99400726524.html",
     "funciones": [
       [
-        "2026-12-01",
-        "19:00"
+        "2026-12-14",
+        "19:15"
       ]
     ],
-    "gratis": true,
-    "id": "open_data_bcn:99400727450",
+    "id": "open_data_bcn:99400726524",
     "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/DimartsVideo_web.760x428.59ec373c.jpg",
-    "lat": 41.37725882473504,
-    "lon": 2.175614994736913,
-    "nombre": "Dimarts de vídeo",
-    "sala": "Centre d'Arts Santa Mònica",
-    "sala_id": "barcelona:via34308-7",
-    "subtipo": "festival",
-    "temas": {
-      "ca": [
-        "audiovisual experimental",
-        "cinema indígena"
-      ],
-      "es": [
-        "audiovisual experimental",
-        "cine indígena"
-      ]
-    },
+    "lat": 41.375272523368885,
+    "lon": 2.1368778656415803,
+    "nivel": "avanzado",
+    "nombre": "Màgia adults avançat",
+    "precio_max": 58.95,
+    "precio_min": 25.0,
+    "publico": "adultos",
+    "sala": "Centre Cívic Cotxeres de Sants",
+    "sala_id": "barcelona:via312400-79",
+    "subtipo": "formación",
+    "tema_magia": true,
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -1855,58 +2047,6 @@
       ]
     },
     "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400728391": {
-    "barrio": "l'Antiga Esquerra de l'Eixample",
-    "caducado": "2026-11-28",
-    "compra": "https://teatrebalmes.com/ca/humor/barcelona/piensa-en-wilbur",
-    "compra_sala": "https://teatrebalmes.com/",
-    "compra_tipo": "obra",
-    "comprobado": "2026-11-26",
-    "descripcion": {
-      "ca": "És un espectacle plagat d'acrobàcies, humor, i risc, molt de risc: l'única manera en la qual Wilbur sap viure. Amb una tècnica i un físic fora del comú, crearà situacions impossibles que deixaran al públic aclaparat. Acompanyat dels seus amics inseparables: Contractura, Estirada i Esquinçament ens demostrarà que l'acrobàcia no és només un esport. Un espectacle que impactarà en el públic (literalment).",
-      "es": "Es un espectáculo lleno de acrobacias, humor y riesgo, mucho riesgo: la única manera en la que Wilbur sabe vivir. Con una técnica y un físico fuera de lo común, creará situaciones imposibles que dejarán al público abrumado. Acompañado de sus amigos inseparables: Contractura, Estirada y Desgarro, nos demostrará que la acrobacia no es solo un deporte. Un espectáculo que impactará al público (literalmente)."
-    },
-    "direccion": "Carrer de Balmes 137",
-    "duracion": 90,
-    "equipo": [
-      [
-        "Producción y distribución",
-        "MPC Management"
-      ]
-    ],
-    "ficha_fuente": "https://teatrebalmes.com/ca/humor/barcelona/piensa-en-wilbur",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-piensa-en-wilbur_99400728391.html",
-    "funciones": [
-      [
-        "2026-11-28",
-        "12:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400728391",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura3.760x428.89e77306.jpg",
-    "lat": 41.39362271652966,
-    "lon": 2.15675429900674,
-    "nombre": "Piensa en Wilbur",
-    "pagina_obra": "https://teatrebalmes.com/ca/humor/barcelona/piensa-en-wilbur",
-    "precio_max": 18.0,
-    "precio_min": 15.3,
-    "sala": "Balmes Teatre",
-    "sala_id": "barcelona:via32700-137",
-    "temas": {
-      "ca": [
-        "acrobàcia",
-        "humor"
-      ],
-      "es": [
-        "acrobacia",
-        "humor"
-      ]
-    },
-    "tipo": "circo",
     "traducido": "es"
   },
   "open_data_bcn:99400729803": {
@@ -4618,6 +4758,31 @@
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400762982": {
+    "barrio": "Vilapicina i la Torre Llobeta",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-11-08",
+    "direccion": "Plaça de Carmen Laforet 11",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/tarda-de-cineforum_99400762982.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400762982",
+    "idioma_textos": "ca",
+    "lat": 41.42691611188821,
+    "lon": 2.1764696039707148,
+    "nombre": "Tarda de cinefòrum",
+    "sala": "Casal de Gent Gran Vilapicina i Torre Llobeta",
+    "sala_id": "barcelona:via701719-11",
+    "subtipo": "conferencia o coloquio",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400762988": {
     "barrio": "Can Peguera",
     "caducado": "2026-12-02",
@@ -4810,6 +4975,71 @@
     "sala_id": "barcelona:via123408-20",
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400765684": {
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-14",
+    "compra": "https://www.teatrecondal.cat/ca/ex/ella-era-anita/",
+    "compra_sala": "https://www.teatrecondal.cat/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "L'obra presenta la història d'una dona singular, inspirada en la figura de Chita Rivera, llegenda del teatre musical, però narrada a través de múltiples miralls i veus. Passarem per la infantesa dins d'una família porto-riquenya, l'accident que la va portar a la dansa, l'esclat a Broadway amb títols com West Side Story, Chicago o Kiss of the Spider Woman. Però també els obstacles, la invisibilització, la maternitat, la lluita, la soledat. Els personatges que Chita va interpretar esdevenen veus interiors: Anita, Velma, Aurora... àngels i dimonis d'una identitat construïda a l'escenari. La història porta l'espectador a endinsar-se en una experiència on els límits entre realitat i ficció, entre biografia i ficció teatral, es dilueixen. El que es construeix, en el fons, és la història de qualsevol dona. Un equip format íntegrament per dones, ple d'energia i passió per l'escenari.",
+      "es": "La obra presenta la historia de una mujer singular, inspirada en la figura de Chita Rivera, leyenda del teatro musical, pero narrada a través de múltiples espejos y voces. Pasaremos por la infancia dentro de una familia puertorriqueña, el accidente que la llevó a la danza, el estallido en Broadway con títulos como West Side Story, Chicago o Kiss of the Spider Woman. Pero también los obstáculos, la invisibilización, la maternidad, la lucha, la soledad. Los personajes que Chita interpretó se convierten en voces interiores: Anita, Velma, Aurora... ángeles y demonios de una identidad construida en el escenario. La historia lleva al espectador a adentrarse en una experiencia donde los límites entre realidad y ficción, entre biografía y ficción teatral, se diluyen. Lo que se construye, en el fondo, es la historia de cualquier mujer. Un equipo formado íntegramente por mujeres, lleno de energía y pasión por el escenario."
+    },
+    "direccion": "Av Paral.lel 91",
+    "duracion": 75,
+    "equipo": [
+      [
+        "autoria",
+        "Ester Bartomeu Floreta Dramatúrgia: Alícia Serrat, Gara Roda, Ester Bartomeu Text: Alícia Serrat Coreografia: Tatiana Monells Direcció i arranjaments musicals: Andrea Puig Doria Direcció artística: Gara Roda"
+      ],
+      [
+        "intèrprets",
+        "Ester Bartomeu, Queralt Albinyana, Xaro Campo, Clara Casals"
+      ],
+      [
+        "banda",
+        "Anna Cruz Magín (contrabaix), Jana Gallifa Vàsquez (piano), Cecília Collaço (bateria), Lola Peñaranda (saxofon)"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-ella-era-anita_99400765684.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "20:00"
+      ]
+    ],
+    "generos": [
+      "musical",
+      "drama"
+    ],
+    "id": "open_data_bcn:99400765684",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/anita.760x428.9b6b7fa2.jpg",
+    "lat": 41.374807336003386,
+    "lon": 2.1647278359171005,
+    "nombre": "Ella era Anita",
+    "pagina_obra": "https://www.teatrecondal.cat/ca/ex/ella-era-anita/",
+    "precio_max": 21.0,
+    "precio_min": 21.0,
+    "sala": "Teatre Condal",
+    "sala_id": "barcelona:via198804-91",
+    "temas": {
+      "ca": [
+        "dona",
+        "identitat",
+        "teatre musical"
+      ],
+      "es": [
+        "mujer",
+        "identidad",
+        "teatro musical"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
   },
   "open_data_bcn:99400765786": {
     "barrio": "Vilapicina i la Torre Llobeta",
@@ -5561,6 +5791,32 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400769734": {
+    "barrio": "el Parc i la Llacuna del Poblenou",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "La cartellera en viu! Un punt de trobada per als amants de les arts escèniques, on explorar les pròximes estrenes i conversar amb els seus protagonistes. Conduït per la periodista cultural Carme Canet"
+    },
+    "direccion": "Carrer de Buenaventura Muñoz 21",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-la-capcallera-la-cartellera-de-capcalera-per-a-public-teatrero_99400769734.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400769734",
+    "idioma_textos": "ca",
+    "lat": 41.39174570900244,
+    "lon": 2.184766821590944,
+    "nombre": "La Capçallera (La cartellera de capçalera per a públic teatrero)",
+    "sala": "Centre Cívic Parc Sandaru",
+    "sala_id": "barcelona:via50803-21",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400769746": {
     "barrio": "el Parc i la Llacuna del Poblenou",
     "caducado": "2026-11-25",
@@ -5709,6 +5965,47 @@
     "sala": "Centre Cívic La Sagrera La Barraca",
     "sala_id": "barcelona:via201308-29",
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400770456": {
+    "barrio": "Baró de Viver",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Tombarelles, malabars, equilibris i acrobàcies… T'atreveixes a descobrir el fantàstic món del circ? Vine al nostre taller i aprèn a dominar les tècniques més emocionants mentre et diverteixes com mai.",
+      "es": "Volteretas, malabares, equilibrios y acrobacias… ¿Te atreves a descubrir el fantástico mundo del circo? Ven a nuestro taller y aprende a dominar las técnicas más emocionantes mientras te diviertes como nunca."
+    },
+    "direccion": "Carrer de Quito 8",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-infantil-circ-menuts-des_99400770456.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "17:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400770456",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.760x428.1242558e.jpg",
+    "lat": 41.4462918208594,
+    "lon": 2.200290194498161,
+    "nombre": "Circ menuts/des",
+    "precio_max": 15.1,
+    "precio_min": 15.1,
+    "publico": "infantil",
+    "sala": "Centre Cívic Baró de Viver",
+    "sala_id": "barcelona:via273003-8",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "circ"
+      ],
+      "es": [
+        "circo"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400770668": {
@@ -6050,55 +6347,6 @@
     "tipo": "circo",
     "traducido": "es"
   },
-  "open_data_bcn:99400772035": {
-    "barrio": "l'Antiga Esquerra de l'Eixample",
-    "caducado": "2026-11-29",
-    "compra": "https://teatrebalmes.com/",
-    "compra_tipo": "sala",
-    "comprobado": "2026-11-26",
-    "descripcion": {
-      "ca": "Vaiana, filla d'un important cap que prové d'un llarg llinatge de navegants, s'endinsa en una aventura èpica al costat del semidéu Maui, amb la finalitat de trobar una illa llegendària i així poder salvar el seu poble. Acompanyada d'una música vibrant i de números de ball plens de color, \"Aventures amb Maui\" convida tota la família a gaudir d'un viatge ple de màgia, rialles i lliçons sobre l'amor i la identitat. Embarca't en una aventura èpica, on la màgia, les rialles i les cançons vibrants fan navegar tota la família cap a un viatge inoblidable. Amb números de ball plens de color i grans lliçons sobre l'amor i la identitat, aquest espectacle és el pla perfecte per omplir la teva localitat d'energia i emoció. No deixis escapar aquesta onada de diversió!",
-      "es": "Vaiana, hija de un importante jefe que proviene de un largo linaje de navegantes, se adentra en una aventura épica junto al semidiós Maui, con la finalidad de encontrar una isla legendaria y así poder salvar a su pueblo. Acompañada de una música vibrante y de números de baile llenos de color, \"Aventures amb Maui\" invita a toda la familia a disfrutar de un viaje lleno de magia, risas y lecciones sobre el amor y la identidad. Embárcate en una aventura épica, donde la magia, las risas y las canciones vibrantes hacen navegar a toda la familia hacia un viaje inolvidable. Con números de baile llenos de color y grandes lecciones sobre el amor y la identidad, este espectáculo es el plan perfecto para llenar tu localidad de energía y emoción. ¡No dejes escapar esta ola de diversión!"
-    },
-    "direccion": "Carrer de Balmes 137",
-    "duracion": 90,
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/musical-familiar-aventures-amb-maui-tribut-a-vaiana_99400772035.html",
-    "funciones": [
-      [
-        "2026-11-29",
-        "12:00"
-      ]
-    ],
-    "generos": [
-      "musical"
-    ],
-    "id": "open_data_bcn:99400772035",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/maui.760x428.874a97c9.jpg",
-    "lat": 41.39362271652966,
-    "lon": 2.15675429900674,
-    "nombre": "Aventures amb Maui – Tribut a Vaiana",
-    "precio_max": 18.0,
-    "precio_min": 16.0,
-    "publico": "familiar",
-    "sala": "Balmes Teatre",
-    "sala_id": "barcelona:via32700-137",
-    "temas": {
-      "ca": [
-        "amor",
-        "identitat",
-        "família"
-      ],
-      "es": [
-        "amor",
-        "identidad",
-        "familia"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
   "open_data_bcn:99400772114": {
     "barrio": "Sarrià",
     "caducado": "2026-11-19",
@@ -6363,6 +6611,37 @@
         "mujeres artistas"
       ]
     },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400774488": {
+    "barrio": "el Fort Pienc",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A través del cos, el joc i la relació amb els altres, descobrirem les bases de la improvisació teatral. Aprendrem a confiar en l'impuls, a escoltar i a construir escenes en el mateix moment que succeeixen. L'objectiu és desenvolupar presència, creativitat i capacitat de resposta, convertint l'intèrpret en motor actiu de la creació. Professora: Natalia Barraza",
+      "es": "A través del cuerpo, el juego y la relación con los demás, descubriremos las bases de la improvisación teatral. Aprenderemos a confiar en el impulso, a escuchar y a construir escenas en el mismo momento en que suceden. El objetivo es desarrollar presencia, creatividad y capacidad de respuesta, convirtiendo al intérprete en motor activo de la creación. Profesora: Natalia Barraza"
+    },
+    "direccion": "Plaça de Fort Pienc 4",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-improvisacio-teatral-nou_99400774488.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400774488",
+    "idioma_textos": "ca",
+    "lat": 41.395586587207276,
+    "lon": 2.182465058010549,
+    "nombre": "Improvisació teatral",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cívic Ateneu Fort Pienc",
+    "sala_id": "barcelona:via701420-4",
+    "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -8366,6 +8645,47 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400784891": {
+    "barrio": "Vilapicina i la Torre Llobeta",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Caminem plegats fins l'humor de la teva història Aprendrem a reconèixer el camí personal per saber què escriure, com i per què. I veurem diferents recursos de comèdia, i algunes eines d'improvisació per escriure i deixar fluir la creativitat. A càrrec de Gely (Angelita Balcázar)",
+      "es": "Caminamos juntos hasta el humor de tu historia. Aprenderemos a reconocer el camino personal para saber qué escribir, cómo y por qué. Y veremos diferentes recursos de comedia, y algunas herramientas de improvisación para escribir y dejar fluir la creatividad. A cargo de Gely (Angelita Balcázar)"
+    },
+    "direccion": "Carrer de Santa Fe 2",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-cami-al-monoleg-comic-nou_99400784891.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400784891",
+    "idioma_textos": "ca",
+    "lat": 41.42689424774075,
+    "lon": 2.1739515723079976,
+    "nombre": "Camí al monòleg còmic",
+    "precio_max": 75.67,
+    "precio_min": 75.67,
+    "sala": "Centre Cívic Torre Llobeta",
+    "sala_id": "barcelona:via315704-2",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "escriptura còmica",
+        "creativitat"
+      ],
+      "es": [
+        "escritura cómica",
+        "creatividad"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400784980": {
     "artista": "Miki Esparbé",
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
@@ -9297,6 +9617,31 @@
     "precio_min": 90.0,
     "sala": "Casal de Barri Comunitari Diagonal Mar",
     "sala_id": "barcelona:via322608-22",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
+  "open_data_bcn:99400785587": {
+    "barrio": "Montbau",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-12-14",
+    "direccion": "Carrer de Domènech i Montaner 3",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-14",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400785587",
+    "idioma_textos": "ca",
+    "lat": 41.42959732707338,
+    "lon": 2.142512680988442,
+    "nombre": "Teatre Social",
+    "sala": "Sala Polivalent de Montbau",
+    "sala_id": "barcelona:via104458-3",
     "subtipo": "formación",
     "tipo": "eventos"
   },
@@ -10884,6 +11229,40 @@
     "sala": "Casal de Barri Comunitari Verdun",
     "sala_id": "barcelona:via701157-4",
     "tipo": "teatro"
+  },
+  "open_data_bcn:99400786635": {
+    "barrio": "Hostafrancs",
+    "caducado": "2026-12-14",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Professor: Mag Brando",
+      "es": "Profesor: Mag Brando"
+    },
+    "direccion": "Carrer del Rector Triadó 53",
+    "disciplina": "magia",
+    "edad_min": 12,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-magia-a-partir-de-12-anys-nou_99400786635.html",
+    "funciones": [
+      [
+        "2026-12-14",
+        "18:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400786635",
+    "idioma_textos": "ca",
+    "lat": 41.37785807405671,
+    "lon": 2.1432215181756806,
+    "nombre": "Màgia",
+    "precio_max": 55.7,
+    "precio_min": 25.0,
+    "publico": "juvenil y adultos",
+    "sala": "Centre Cívic Casinet d'Hostafrancs",
+    "sala_id": "barcelona:via246703-53",
+    "subtipo": "formación",
+    "tema_magia": true,
+    "tipo": "eventos",
+    "traducido": "es"
   },
   "open_data_bcn:99400786640": {
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
