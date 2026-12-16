@@ -3,6 +3,20 @@
   "atribucion": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "caducadas": [
     {
+      "agenda": "open_data_bcn:99400785670",
+      "caducado": "2026-12-15",
+      "gratis": true,
+      "id": "p-t-cinema-polivalent-especial-festes-malson-abans-de-nadal",
+      "titulo": "Cinema Polivalent especial festes \"Malson abans de Nadal"
+    },
+    {
+      "agenda": "open_data_bcn:99400728778",
+      "caducado": "2026-12-15",
+      "gratis": true,
+      "id": "p-t-el-tresor-de-barracuda",
+      "titulo": "El tresor de Barracuda"
+    },
+    {
       "anio": 2026,
       "caducado": "2026-12-15",
       "cartel": "https://image.tmdb.org/t/p/w500/iBsQMPcxq2gLZ8CB4A2YSR66mdh.jpg",
@@ -77,136 +91,6 @@
       "titulo": "Alberi erranti",
       "titulo_original": "Alberi erranti",
       "tmdb": 1123892
-    },
-    {
-      "agenda": "open_data_bcn:99400785670",
-      "caducado": "2026-12-15",
-      "gratis": true,
-      "id": "p-t-cinema-polivalent-especial-festes-malson-abans-de-nadal",
-      "titulo": "Cinema Polivalent especial festes \"Malson abans de Nadal"
-    },
-    {
-      "agenda": "open_data_bcn:99400728778",
-      "caducado": "2026-12-15",
-      "gratis": true,
-      "id": "p-t-el-tresor-de-barracuda",
-      "titulo": "El tresor de Barracuda"
-    },
-    {
-      "anio": 2026,
-      "caducado": "2026-12-15",
-      "cartel": "https://image.tmdb.org/t/p/w500/6xPJFirqwhJgTyZhuN5Cv68pphr.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dyGgZxPv0LwOooYRZIjvXjTWnzg.jpg",
-          "id": 1425014,
-          "nombre": "Sergio Castro San Martín"
-        }
-      ],
-      "duracion": 99,
-      "estreno": "2026-08-27",
-      "fondo": "https://image.tmdb.org/t/p/w1280/quXjiEmkuMLaYi007vQN5j71B2O.jpg",
-      "generos": [
-        "Drama",
-        "Historia"
-      ],
-      "guion": [
-        {
-          "id": 2284775,
-          "nombre": "Simona Nobile"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dyGgZxPv0LwOooYRZIjvXjTWnzg.jpg",
-          "id": 1425014,
-          "nombre": "Sergio Castro San Martín"
-        }
-      ],
-      "id": "tmdb-1715722",
-      "idioma_original": "it",
-      "imdb": "tt13885990",
-      "musica": [
-        {
-          "id": 2175091,
-          "nombre": "Zeno Gabaglio"
-        }
-      ],
-      "paises": [
-        "IT",
-        "CL",
-        "CH"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/s9AjB8qUXeZsGL3gMerOD0oHCMw.jpg",
-          "id": 3353845,
-          "nombre": "Camilo Arancibia",
-          "papel": "Aldo"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/p2p9INcMpvs8IeDNJpnPPR5ssft.jpg",
-          "id": 1171457,
-          "nombre": "Sara Serraiocco",
-          "papel": "Luciana",
-          "premios": [],
-          "wikidata": "Q17417280"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/2mZJtu1TXqnUozLERvgdcE8AAcq.jpg",
-          "id": 35103,
-          "nombre": "Gaetano Bruno",
-          "papel": "Russo",
-          "premios": [],
-          "wikidata": "Q3756916"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qepa32ifK3fMTAjrjms5zxaDgoj.jpg",
-          "id": 1579717,
-          "nombre": "Andrew Bargsted",
-          "papel": "Chapa",
-          "premios": [],
-          "wikidata": "Q112437119"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/mwyi149Lwnt7KxubmPFohLqYXZf.jpg",
-          "id": 1051058,
-          "nombre": "Lorenzo Richelmy",
-          "papel": "Enrico"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ftg5TO6txxQbbaxgefMncLIDDhD.jpg",
-          "id": 2689361,
-          "nombre": "Sara Becker",
-          "papel": "Meche"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hns4itBBSDVvQl0YZ86RIPUBQoK.jpg",
-          "id": 1601877,
-          "nombre": "Riccardo Lombardo",
-          "papel": "Giuseppe"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/bYM8i65GD01n7PG9lwleDhk39DB.jpg",
-          "id": 2852407,
-          "nombre": "Carlo Alberto Cravino",
-          "papel": "Marco"
-        },
-        {
-          "id": 1136018,
-          "nombre": "Jasmin Mattei",
-          "papel": "Claire"
-        },
-        {
-          "id": 3499213,
-          "nombre": "Jacopo Demetrio Massara",
-          "papel": "Attilio"
-        }
-      ],
-      "sinopsis": {
-        "en": "1976, Aldo, an explosives expert, is exiled to Italy after mining protests. There he meets Luciana, an anarchist doctor who offers to reunite him with his family, but only if he takes up his old trade: making bombs for revolutionaries."
-      },
-      "titulo": "Il Cileno",
-      "titulo_original": "Il Cileno",
-      "tmdb": 1715722
     },
     {
       "agenda": "open_data_bcn:99400748735",
@@ -1188,6 +1072,122 @@
       "titulo_original": "It's a Wonderful Life",
       "tmdb": 1585,
       "trailer": "iLR3gZrU2Xo"
+    },
+    {
+      "anio": 2026,
+      "caducado": "2026-12-15",
+      "cartel": "https://image.tmdb.org/t/p/w500/6xPJFirqwhJgTyZhuN5Cv68pphr.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dyGgZxPv0LwOooYRZIjvXjTWnzg.jpg",
+          "id": 1425014,
+          "nombre": "Sergio Castro San Martín"
+        }
+      ],
+      "duracion": 99,
+      "estreno": "2026-08-27",
+      "fondo": "https://image.tmdb.org/t/p/w1280/quXjiEmkuMLaYi007vQN5j71B2O.jpg",
+      "generos": [
+        "Drama",
+        "Historia"
+      ],
+      "guion": [
+        {
+          "id": 2284775,
+          "nombre": "Simona Nobile"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dyGgZxPv0LwOooYRZIjvXjTWnzg.jpg",
+          "id": 1425014,
+          "nombre": "Sergio Castro San Martín"
+        }
+      ],
+      "id": "tmdb-1715722",
+      "idioma_original": "it",
+      "imdb": "tt13885990",
+      "musica": [
+        {
+          "id": 2175091,
+          "nombre": "Zeno Gabaglio"
+        }
+      ],
+      "paises": [
+        "IT",
+        "CL",
+        "CH"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/s9AjB8qUXeZsGL3gMerOD0oHCMw.jpg",
+          "id": 3353845,
+          "nombre": "Camilo Arancibia",
+          "papel": "Aldo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/p2p9INcMpvs8IeDNJpnPPR5ssft.jpg",
+          "id": 1171457,
+          "nombre": "Sara Serraiocco",
+          "papel": "Luciana",
+          "premios": [],
+          "wikidata": "Q17417280"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2mZJtu1TXqnUozLERvgdcE8AAcq.jpg",
+          "id": 35103,
+          "nombre": "Gaetano Bruno",
+          "papel": "Russo",
+          "premios": [],
+          "wikidata": "Q3756916"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qepa32ifK3fMTAjrjms5zxaDgoj.jpg",
+          "id": 1579717,
+          "nombre": "Andrew Bargsted",
+          "papel": "Chapa",
+          "premios": [],
+          "wikidata": "Q112437119"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mwyi149Lwnt7KxubmPFohLqYXZf.jpg",
+          "id": 1051058,
+          "nombre": "Lorenzo Richelmy",
+          "papel": "Enrico"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ftg5TO6txxQbbaxgefMncLIDDhD.jpg",
+          "id": 2689361,
+          "nombre": "Sara Becker",
+          "papel": "Meche"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hns4itBBSDVvQl0YZ86RIPUBQoK.jpg",
+          "id": 1601877,
+          "nombre": "Riccardo Lombardo",
+          "papel": "Giuseppe"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bYM8i65GD01n7PG9lwleDhk39DB.jpg",
+          "id": 2852407,
+          "nombre": "Carlo Alberto Cravino",
+          "papel": "Marco"
+        },
+        {
+          "id": 1136018,
+          "nombre": "Jasmin Mattei",
+          "papel": "Claire"
+        },
+        {
+          "id": 3499213,
+          "nombre": "Jacopo Demetrio Massara",
+          "papel": "Attilio"
+        }
+      ],
+      "sinopsis": {
+        "en": "1976, Aldo, an explosives expert, is exiled to Italy after mining protests. There he meets Luciana, an anarchist doctor who offers to reunite him with his family, but only if he takes up his old trade: making bombs for revolutionaries."
+      },
+      "titulo": "Il Cileno",
+      "titulo_original": "Il Cileno",
+      "tmdb": 1715722
     },
     {
       "agenda": "open_data_bcn:99400777824",
@@ -16663,16 +16663,6 @@
       "nombre": "Centre Cívic Vil·la Florida"
     },
     {
-      "barrio": "el Besòs i el Maresme",
-      "centro": true,
-      "direccion": "Rambla de Prim 87",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via266405-87",
-      "lat": 41.416486356252896,
-      "lon": 2.211812118761215,
-      "nombre": "Centre Cívic del Besòs i el Maresme"
-    },
-    {
       "barrio": "la Sagrada Família",
       "centro": true,
       "direccion": "Carrer de Provença 450",
@@ -16721,16 +16711,6 @@
       "lat": 41.37557224589931,
       "lon": 2.1629307624189775,
       "nombre": "Centre Cívic Cotxeres Borrell"
-    },
-    {
-      "barrio": "el Congrés i els Indians",
-      "centro": true,
-      "direccion": "Carrer de Felip II 222",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via121402-222",
-      "lat": 41.42755131086321,
-      "lon": 2.1784411209301746,
-      "nombre": "Centre Cívic Can Clariana Cultural"
     },
     {
       "barrio": "Sant Genís dels Agudells",
@@ -16853,16 +16833,6 @@
       "nombre": "Centre Cívic l'Elèctric"
     },
     {
-      "barrio": "la Dreta de l'Eixample",
-      "centro": true,
-      "direccion": "Carrer de València 302",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via350308-302",
-      "lat": 41.394518975814755,
-      "lon": 2.165900883899018,
-      "nombre": "Centre Cultural La Casa Elizalde"
-    },
-    {
       "barrio": "el Putxet i el Farró",
       "centro": true,
       "direccion": "Carrer de Saragossa 29",
@@ -16893,16 +16863,6 @@
       "nombre": "Institut Poeta Maragall"
     },
     {
-      "barrio": "Montbau",
-      "centro": true,
-      "direccion": "Carrer de Domènech i Montaner 3",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via104458-3",
-      "lat": 41.42959732707338,
-      "lon": 2.142512680988442,
-      "nombre": "Sala Polivalent de Montbau"
-    },
-    {
       "barrio": "el Poble-sec",
       "centro": true,
       "direccion": "Carrer d'Albareda 22",
@@ -16911,6 +16871,16 @@
       "lat": 41.374005626997096,
       "lon": 2.1732617379790393,
       "nombre": "Centre Cultural Albareda"
+    },
+    {
+      "barrio": "el Congrés i els Indians",
+      "centro": true,
+      "direccion": "Carrer de Felip II 222",
+      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
+      "id": "agenda:barcelona:via121402-222",
+      "lat": 41.42755131086321,
+      "lon": 2.1784411209301746,
+      "nombre": "Centre Cívic Can Clariana Cultural"
     },
     {
       "barrio": "Sant Gervasi - Galvany",
@@ -16943,16 +16913,6 @@
       "nombre": "Centre Cívic Baró de Viver"
     },
     {
-      "barrio": "Vilapicina i la Torre Llobeta",
-      "centro": true,
-      "direccion": "Plaça de Carmen Laforet 11",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via701719-11",
-      "lat": 41.42691611188821,
-      "lon": 2.1764696039707148,
-      "nombre": "Casal de Gent Gran Vilapicina i Torre Llobeta"
-    },
-    {
       "barrio": "Porta",
       "centro": true,
       "direccion": "Carrer de l'Estudiant 1",
@@ -16961,6 +16921,16 @@
       "lat": 41.43262562947904,
       "lon": 2.176396020265252,
       "nombre": "Ateneu La Bòbila de Porta"
+    },
+    {
+      "barrio": "el Besòs i el Maresme",
+      "centro": true,
+      "direccion": "Rambla de Prim 87",
+      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
+      "id": "agenda:barcelona:via266405-87",
+      "lat": 41.416486356252896,
+      "lon": 2.211812118761215,
+      "nombre": "Centre Cívic del Besòs i el Maresme"
     },
     {
       "barrio": "la Barceloneta",
