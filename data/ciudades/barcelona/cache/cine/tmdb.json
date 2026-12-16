@@ -9767,7 +9767,7 @@
   },
   "itt113421": {
     "datos": null,
-    "fecha": "2026-12-01"
+    "fecha": "2026-12-16"
   },
   "itt114841": {
     "datos": null,
@@ -11366,6 +11366,75 @@
     },
     "fecha": "2026-12-15"
   },
+  "itt22803450": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/lux1VT1Y4AFUx8zwFC7Zg4qCQHC.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vCHuenz9BmE8H3j08yYr7VL07rF.jpg",
+          "id": 106093,
+          "nombre": "Phil Grabsky"
+        }
+      ],
+      "duracion": 94,
+      "edad": null,
+      "estreno": "2022-10-11",
+      "fondo": "https://image.tmdb.org/t/p/w1280/fwD3xBM4rmvZUF3IYyasU7wlXs4.jpg",
+      "generos": [
+        "Documental"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vCHuenz9BmE8H3j08yYr7VL07rF.jpg",
+          "id": 106093,
+          "nombre": "Phil Grabsky"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt22803450",
+      "lema": null,
+      "musica": [
+        {
+          "id": 1849450,
+          "nombre": "Simon Farmer"
+        }
+      ],
+      "nota_tmdb": null,
+      "paises": [
+        "GB"
+      ],
+      "reparto": [
+        {
+          "id": 2870439,
+          "nombre": "Josephine Hopper",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg",
+          "id": 18999,
+          "nombre": "J.K. Simmons",
+          "papel": "Edward Hopper (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/q6Zi3BYlmoim1JXXMGgRVS5C87x.jpg",
+          "id": 11870,
+          "nombre": "Christine Baranski",
+          "papel": "Josephine Hopper (voice)"
+        }
+      ],
+      "sinopsis": {
+        "en": "Countless painters, photographers, filmmakers and musicians have been influenced by Hopper's art – but who was he, and how did a struggling illustrator create such a bounty of notable work? This documentary takes a deep look into his art, his life, and his relationships from his early career as an illustrator; his wife giving up her own promising art career to be his manager; his critical and commercial acclaim; and in his own words—the enigmatic personality behind the brush…",
+        "es": "Innumerables pintores, fotógrafos, cineastas y músicos se han visto influidos por el arte de Hopper, pero ¿quién era y cómo un ilustrador en apuros creó una obra tan notable? Este documental se adentra en su arte, su vida y sus relaciones, desde sus inicios como ilustrador, pasando por su esposa, que abandonó su prometedora carrera artística para convertirse en su representante, su éxito crítico y comercial y, en sus propias palabras, la enigmática personalidad que se escondía tras el pincel..."
+      },
+      "titulo": "Hopper: Una historia de amor americana",
+      "titulo_ca": null,
+      "titulo_original": "Hopper: An American Love Story",
+      "tmdb": 1031038,
+      "trailer": "BpDE2Ka1JuY",
+      "wikidata": "Q114566642"
+    },
+    "fecha": "2026-12-16"
+  },
   "itt2321555": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
@@ -11499,6 +11568,129 @@
       "wikidata": "Q122932991"
     },
     "fecha": "2026-12-03"
+  },
+  "itt2467700": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/2pZw1vBF3zN4fadfCYbINyXiGop.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg",
+          "id": 1333,
+          "nombre": "Andy Serkis"
+        }
+      ],
+      "duracion": 136,
+      "edad": null,
+      "estreno": "2026-04-30",
+      "fondo": "https://image.tmdb.org/t/p/w1280/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
+      "generos": [
+        "Animación",
+        "Comedia",
+        "Drama",
+        "Familia",
+        "Ciencia ficción"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/247iI9VZHnKB9QteCIUheKAAZtI.jpg",
+          "id": 52934,
+          "nombre": "Nicholas Stoller"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ga93NdMTy6MAIxz35NtVWCN2NBM.jpg",
+          "id": 15870,
+          "nombre": "George Orwell"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt2467700",
+      "lema": null,
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6ar1oObMu4Ge1aTXybzPLTBTEZ8.jpg",
+          "id": 59706,
+          "nombre": "Heitor Pereira"
+        }
+      ],
+      "nota_tmdb": 6.2,
+      "paises": [
+        "GB",
+        "CA"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg",
+          "id": 19274,
+          "nombre": "Seth Rogen",
+          "papel": "Napoleon (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/alVT7oDp8N5G9WLIApI9jqeuqHq.jpg",
+          "id": 1653291,
+          "nombre": "Gaten Matarazzo",
+          "papel": "Lucky (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/n0pZumkrcZrAPMoPq684RhYnjPV.jpg",
+          "id": 884,
+          "nombre": "Steve Buscemi",
+          "papel": "Mr. Whymper (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg",
+          "id": 515,
+          "nombre": "Glenn Close",
+          "papel": "Frieda Pilkington (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5Fdim9m1g5tLM2S5rzkXEvMTkqV.jpg",
+          "id": 1298360,
+          "nombre": "Laverne Cox",
+          "papel": "Snowball (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4TiNEWVb5R0E62H9ljkY9RU4PoK.jpg",
+          "id": 18793,
+          "nombre": "Kieran Culkin",
+          "papel": "Squealer (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg",
+          "id": 57755,
+          "nombre": "Woody Harrelson",
+          "papel": "Boxer (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4D5oAUeM2wlejSwJJ6TmKoM9Abn.jpg",
+          "id": 5374,
+          "nombre": "Jim Parsons",
+          "papel": "Carl / Sheep (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg",
+          "id": 1333,
+          "nombre": "Andy Serkis",
+          "papel": "Randolf the Rooster (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hvmMGjWKy1CGmaJzPtOtbb3fD57.jpg",
+          "id": 3391,
+          "nombre": "Kathleen Turner",
+          "papel": "Benjamin (voice)"
+        }
+      ],
+      "sinopsis": {
+        "en": "A group of farm animals rise up against their neglectful owner, dreaming of equality and freedom. But as the pigs take control, the revolution turns into tyranny, with truth rewritten and dissent crushed.",
+        "es": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell."
+      },
+      "titulo": "Rebelión en la Granja",
+      "titulo_ca": null,
+      "titulo_original": "Animal Farm",
+      "tmdb": 539745,
+      "trailer": "X1b6_699HqY",
+      "wikidata": "Q111946852"
+    },
+    "fecha": "2026-12-16"
   },
   "itt25399154": {
     "datos": {
@@ -14371,6 +14563,10 @@
       "wikidata": "Q131547207"
     },
     "fecha": "2026-12-15"
+  },
+  "itt33888334-1": {
+    "datos": null,
+    "fecha": "2026-12-16"
   },
   "itt34890576": {
     "datos": {
@@ -20258,6 +20454,7 @@
   "p1177946": "Q16264929",
   "p118545": "Q2315802",
   "p1186042": "Q268154",
+  "p11870": "Q229134",
   "p1190668": "Q19877770",
   "p119499": "Q207578",
   "p1200444": "Q23663310",
@@ -20309,6 +20506,7 @@
   "p1327945": "Q36697214",
   "p1330099": "Q19984744",
   "p1330982": "",
+  "p1333": "Q206922",
   "p1348474": "Q16535251",
   "p13520": "Q299194",
   "p1352031": "Q27037976",
@@ -20400,6 +20598,7 @@
   "p1640439": "Q26923245",
   "p1643163": "Q111419908",
   "p1648346": "Q21155102",
+  "p1653291": "Q26704332",
   "p1657676": "Q29516684",
   "p1658652": "Q33645100",
   "p1660839": "Q50091728",
@@ -20583,6 +20782,7 @@
   "p2865221": "",
   "p2869815": "",
   "p287": "Q35332",
+  "p2870439": "",
   "p2876635": "",
   "p2879089": "Q111383021",
   "p28846": "Q310637",
@@ -20707,6 +20907,7 @@
   "p5068639": "",
   "p5068640": "",
   "p512079": "Q509777",
+  "p515": "Q372311",
   "p5171095": "",
   "p51894": "Q932019",
   "p524": "Q37876",
@@ -22179,6 +22380,7 @@
     }
   ],
   "wQ111672778": [],
+  "wQ111946852": [],
   "wQ112054604": [],
   "wQ11234476": [],
   "wQ112437119": [],
@@ -22234,6 +22436,7 @@
     }
   ],
   "wQ1142547": [],
+  "wQ114566642": [],
   "wQ114819": [
     {
       "anio": 1984,
@@ -26453,6 +26656,7 @@
   "wQ2057920": [],
   "wQ20675767": [],
   "wQ2067859": [],
+  "wQ206922": [],
   "wQ2071": [
     {
       "anio": 2007,
@@ -27348,6 +27552,63 @@
     {
       "anio": 1997,
       "premio": "Óscar a la mejor actriz de reparto",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ229134": [
+    {
+      "anio": 1984,
+      "premio": "Premio Tony a la mejor actriz de reparto en una obra de teatro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Premio Tony a la mejor actriz de reparto en una obra de teatro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1995,
+      "premio": "Primetime Emmy a la mejor actriz de reparto - Serie de comedia",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1996,
+      "premio": "Premio del Sindicato de Actores a la mejor actriz de televisión - Comedia",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1996,
+      "premio": "Premio del Sindicato de Actores al mejor reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Premio del Sindicato de Actores al mejor reparto",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1984,
+      "premio": "Drama Desk Award for Outstanding Featured Actress in a Play",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1992,
+      "premio": "Drama Desk Award for Outstanding Featured Actress in a Play",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Broadcast Film Critics Association Award for Best Acting Ensemble",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1996,
+      "premio": "American Comedy Awards",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2019,
+      "premio": "Premi del públic a la millor pel·lícula europea",
       "tipo": "nominado"
     }
   ],
@@ -29059,6 +29320,13 @@
   ],
   "wQ2665604": [],
   "wQ2669356": [],
+  "wQ26704332": [
+    {
+      "anio": null,
+      "premio": "Premio del Sindicato de Actores al mejor reparto de televisión - Drama",
+      "tipo": "ganado"
+    }
+  ],
   "wQ268154": [
     {
       "anio": null,
@@ -31592,6 +31860,133 @@
     {
       "anio": 2008,
       "premio": "Óscar al mejor actor",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ372311": [
+    {
+      "anio": 2011,
+      "premio": "Premio Donostia del Festival de San Sebastián",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1984,
+      "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1992,
+      "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1995,
+      "premio": "Premio Tony a la mejor actriz principal en un musical",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Premios Globo de Oro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2001,
+      "premio": "Premio Cristal",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2008,
+      "premio": "Emmy a la mejor actriz - Serie dramática",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2009,
+      "premio": "Emmy a la mejor actriz - Serie dramática",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1995,
+      "premio": "Primetime Emmy a la mejor actriz - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Estrella del Paseo de la Fama de Hollywood",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premi Drama Desk a la millor actriu en un musical",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2018,
+      "premio": "Independent Spirit Award",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2022,
+      "premio": "Miembro de la Academia Estadounidense de las Artes y las Ciencias",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1990,
+      "premio": "Hasty Pudding Woman of the Year",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Medalla Delmira Agustini",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premio del Sindicato de Actores a la mejor actriz de televisión - Miniserie o telefilme",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premio del Sindicato de Actores a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1983,
+      "premio": "Óscar a la mejor actriz de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1984,
+      "premio": "Óscar a la mejor actriz de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1985,
+      "premio": "Óscar a la mejor actriz de reparto",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1988,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2019,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2021,
+      "premio": "Óscar a la mejor actriz de reparto",
       "tipo": "nominado"
     }
   ],
