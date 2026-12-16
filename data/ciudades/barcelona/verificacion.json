@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-15",
-    "publicadas": 65
+    "fecha": "2026-12-16",
+    "publicadas": 62
   },
   "escena": {
     "anomalias": [
@@ -27,13 +27,6 @@
         "id": "open_data_bcn:99400769783",
         "regla": "repetida",
         "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400718672",
-        "id": "open_data_bcn:99400770493",
-        "regla": "repetida",
-        "titulo": "Teles i trapezis"
       },
       {
         "accion": "aviso",
@@ -199,10 +192,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 15,
-      "repetida": 12,
+      "repetida": 11,
       "sin_funciones": 1
     },
-    "fecha": "2026-12-15",
-    "publicadas": 684
+    "fecha": "2026-12-16",
+    "publicadas": 681
   }
 }

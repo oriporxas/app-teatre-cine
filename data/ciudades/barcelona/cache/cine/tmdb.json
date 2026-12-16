@@ -1017,7 +1017,7 @@
       "duracion": 122,
       "edad": "16",
       "estreno": "2026-11-04",
-      "fondo": "https://image.tmdb.org/t/p/w1280/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
+      "fondo": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "generos": [
         "Comedia",
         "Drama"
@@ -1039,7 +1039,7 @@
           "nombre": "Cristóbal Tapia de Veer"
         }
       ],
-      "nota_tmdb": 8.0,
+      "nota_tmdb": 7.9,
       "paises": [
         "US"
       ],
@@ -1051,13 +1051,13 @@
           "papel": "Peter Green"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/w6sVPpoxQ6veVEzWCPV96nFRHm4.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/xm5tTBhdtljTh4hugT4ap0HX3Rd.jpg",
           "id": 5171095,
           "nombre": "Reggie Absolom",
           "papel": "Arlo Baker"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/aFXKZfBv6E0BeEFgkDDpsZIFpIv.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/c4tJZGeygZf0tX2VCyOqzxICijb.jpg",
           "id": 1289968,
           "nombre": "Cara Delevingne",
           "papel": "Sophie"
@@ -1075,7 +1075,7 @@
           "papel": "Edison"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/t1IbM9x1vJOzg02tQr68x9F4gI3.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg",
           "id": 13023,
           "nombre": "Colleen Camp",
           "papel": "Evelyn"
@@ -1095,7 +1095,7 @@
         {
           "foto": "https://image.tmdb.org/t/p/w185/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg",
           "id": 5857295,
-          "nombre": "Eldar Isgandarov",
+          "nombre": "Eldar İsgəndərov",
           "papel": "Nicky"
         },
         {
@@ -1106,6 +1106,7 @@
         }
       ],
       "sinopsis": {
+        "ca": "La vida decadent d’un novaiorquès promotor de festes underground fa un gir inesperat quan es veu obligat a tenir cura de l'Arlo: un fill que no sabia que tenia",
         "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
         "es": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
       },
@@ -1116,7 +1117,7 @@
       "trailer": "guKEdb_iRXw",
       "wikidata": "Q139042812"
     },
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-16"
   },
   "it:curtmetratges contra l edatisme": {
     "datos": null,
@@ -5649,11 +5650,132 @@
   },
   "it:petits moments magics": {
     "datos": null,
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-16"
   },
   "it:petits moments magics curtmetratges": {
     "datos": null,
     "fecha": "2026-11-17"
+  },
+  "it:placido:berlanga": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/9xzbq4B8z9i53KGvIhBIKSDyoCa.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1LSPcSK6S1UxVYlMir7V1R7jeCr.jpg",
+          "id": 37493,
+          "nombre": "Luis García Berlanga"
+        }
+      ],
+      "duracion": 84,
+      "edad": null,
+      "estreno": "1962-06-27",
+      "fondo": "https://image.tmdb.org/t/p/w1280/txL0KJhlfEd9n43yOxCFG0uxfxT.jpg",
+      "generos": [
+        "Comedia"
+      ],
+      "guion": [
+        {
+          "id": 143846,
+          "nombre": "José Luis Colina"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lmNHJhGZAClCrw7YH3l6LMkAA0e.jpg",
+          "id": 37590,
+          "nombre": "Rafael Azcona"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1LSPcSK6S1UxVYlMir7V1R7jeCr.jpg",
+          "id": 37493,
+          "nombre": "Luis García Berlanga"
+        },
+        {
+          "id": 143847,
+          "nombre": "José Luis Font"
+        }
+      ],
+      "idioma_original": "es",
+      "imdb": "tt0055310",
+      "lema": "Berlanga vuelve con un motocarro, una estrella de oriente y un pobre diablo…",
+      "musica": [
+        {
+          "id": 37581,
+          "nombre": "Miguel Asins Arbó"
+        }
+      ],
+      "nota_tmdb": 7.7,
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tWDpcvH0ylgY3OibVfPGDD9v7hT.jpg",
+          "id": 548743,
+          "nombre": "Cassen",
+          "papel": "Plácido"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3Gkpq4ZxUdsnz0XiqVXUVME6IGE.jpg",
+          "id": 231170,
+          "nombre": "José Luis López Vázquez",
+          "papel": "Gabino Quintanilla"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3UxG7SuS6em9Tkn7GGTW9nbezHP.jpg",
+          "id": 143849,
+          "nombre": "Elvira Quintillá",
+          "papel": "Emilia"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bPPMH8tRq4isCbXvxiuOxerBq6L.jpg",
+          "id": 89574,
+          "nombre": "Manuel Alexandre",
+          "papel": "Julián"
+        },
+        {
+          "id": 1033016,
+          "nombre": "Mario Bustos",
+          "papel": "Rodolfo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/h2S4yrKPjnJmL7pCrxxnVkYl2R1.jpg",
+          "id": 1175453,
+          "nombre": "María Francés",
+          "papel": "Nun"
+        },
+        {
+          "id": 1628951,
+          "nombre": "Carmen Yepes",
+          "papel": "Martita"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4zvNOIRaHjRAVVIjrFKEEJr1i2L.jpg",
+          "id": 1174834,
+          "nombre": "Jesús Puche"
+        },
+        {
+          "id": 1314020,
+          "nombre": "Roberto Llamas",
+          "papel": "Olmedo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8E7bOY2uA7o7MLTIE5V51N4yJo0.jpg",
+          "id": 1172891,
+          "nombre": "Amelia de la Torre",
+          "papel": "Mrs. Galán"
+        }
+      ],
+      "sinopsis": {
+        "en": "In a small Spanish town, during the Christmas holidays, a group of rich old ladies organize a peculiar event that consists of inviting a homeless person to sit down to dinner at their wealthy table. Plácido, a humble worker, is hired by the organizers to participate in a parade with his three-wheeled vehicle, a seemingly simple mission that will not be easy for him to accomplish.",
+        "es": "En una pequeña ciudad española, durante las fiestas de Navidad, un grupo de ricas ancianas organizan un evento peculiar que consiste en invitar a una persona sin hogar a sentarse a cenar en su abundante mesa. Plácido, un humilde trabajador, es contratado por las organizadoras para participar en una cabalgata con su motocarro, un encargo aparentemente simple que, sin embargo, no le será fácil cumplir."
+      },
+      "titulo": "Plácido",
+      "titulo_ca": null,
+      "titulo_original": "Plácido",
+      "tmdb": 51317,
+      "trailer": null,
+      "wikidata": "Q929101"
+    },
+    "fecha": "2026-12-16"
   },
   "it:planeta polaris": {
     "datos": null,
@@ -7174,7 +7296,7 @@
   },
   "it:transmissions memories de lluis sala": {
     "datos": null,
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-16"
   },
   "it:vainilla": {
     "datos": {
@@ -11595,7 +11717,7 @@
           "nombre": "Michael Abels"
         }
       ],
-      "nota_tmdb": 6.9,
+      "nota_tmdb": 7.1,
       "paises": [
         "KR"
       ],
@@ -11631,7 +11753,7 @@
           "papel": "Ma'veyyo"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/3kW1SvpzyOPPZHxbz7cgR7ilmtQ.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/wxY9vztrc69MolSJ1LDNg7sEADU.jpg",
           "id": 1353827,
           "nombre": "Taylor Russell",
           "papel": "Ai'dovor"
@@ -11673,7 +11795,7 @@
       "trailer": "l9egJLscA0U",
       "wikidata": "Q117429496"
     },
-    "fecha": "2026-12-01"
+    "fecha": "2026-12-16"
   },
   "itt27988879": {
     "datos": {
@@ -16171,7 +16293,7 @@
           "nombre": "Hendrik Handloegten"
         }
       ],
-      "idioma_original": "pl",
+      "idioma_original": "en",
       "imdb": "tt37304295",
       "lema": null,
       "musica": [
@@ -16181,7 +16303,7 @@
           "nombre": "Marcin Masecki"
         }
       ],
-      "nota_tmdb": 7.2,
+      "nota_tmdb": 7.0,
       "paises": [
         "PL",
         "DE",
@@ -16191,7 +16313,7 @@
       ],
       "reparto": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/eytKTAVD9fP8kklbW4dMilbceig.jpg",
           "id": 7152,
           "nombre": "Sandra Hüller",
           "papel": "Erika Mann"
@@ -16252,7 +16374,7 @@
         }
       ],
       "sinopsis": {
-        "ca": "Fatherland se centra en la relació entre l’escriptor i guanyador del Premi Nobel Thomas Mann (Hanns Zischler) i la seva filla Erika Mann (Sandra Huller), actriu, escriptora i pilot de ral·lis. L’estiu del 1949, en plena Guerra Freda, pare i filla emprenen un viatge emocional i ple de reptes en un Buick negre a través d’una Alemanya en ruïnes, des de Frankfurt, sota el domini dels Estats Units, fins a Weimar, controlada per la Unió Soviètica. Després de setze anys d’exili als Estats Units, Thomas Mann haurà d’enfrontar-se no només a una pàtria dividida, sinó també a una profunda fractura dins la seva pròpia família. En començar la pel·lícula, gairebé a tall de pròleg essencial, hi ha una seqüència centrada en Klaus Mann (August Diehl), fill de Thomas i germà de Sandra: ell és a, Canes, mig nu, al costat d'un llit que ha compartit amb un amant i parla per telèfon amb la Sandra...",
+        "ca": "Fatherland se centra en la relació entre l’escriptor i guanyador del Premi Nobel Thomas Mann (Hanns Zischler) i la seva filla Erika Mann (Sandra Huller), actriu, escriptora i pilot de ral·lis. L’estiu del 1949, en plena Guerra Freda, pare i filla emprenen un viatge emocional i ple de reptes en un Buick negre a través d’una Alemanya en ruïnes, des de Frankfurt, sota el domini dels Estats Units, fins a Weimar, controlada per la Unió Soviètica. Després de setze anys d’exili als Estats Units, Thomas Mann haurà d’enfrontar-se no només a una pàtria dividida, sinó també a una profunda fractura dins la seva pròpia família. En començar la pel·lícula, gairebé a tall de pròleg essencial, hi ha una seqüència centrada en Klaus Mann (August Diehl), fill de Thomas i germà de Sandra: ell és a, Canes, mig nu, al costat d'un llit que ha compartit amb un amant i parla per telèfon amb l'Erika...",
         "en": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
         "es": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría."
       },
@@ -16263,7 +16385,7 @@
       "trailer": "52zHLYf25M0",
       "wikidata": "Q135825188"
     },
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-16"
   },
   "itt37304295-2": {
     "datos": null,
@@ -16938,12 +17060,12 @@
       },
       "titulo": "Ink. El escándalo es noticia",
       "titulo_ca": null,
-      "titulo_original": "Ink",
+      "titulo_original": "INK",
       "tmdb": 1532610,
       "trailer": "XrOn_qbKCMs",
       "wikidata": "Q136391219"
     },
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-16"
   },
   "itt38058097": {
     "datos": {
@@ -17985,7 +18107,7 @@
       "trailer": "vx0XJ6eDiL4",
       "wikidata": null
     },
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-16"
   },
   "itt39119561": {
     "datos": {
@@ -19624,7 +19746,7 @@
   },
   "itt46656123": {
     "datos": {
-      "cartel": "https://image.tmdb.org/t/p/w500/pT9RIHf4K9OyOB3eqYj97E5h0YA.jpg",
+      "cartel": "https://image.tmdb.org/t/p/w500/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg",
       "direccion": [
         {
           "foto": "https://image.tmdb.org/t/p/w185/yo3DA4cmoDDe9hvE2PTjTYYUszq.jpg",
@@ -19635,7 +19757,7 @@
       "duracion": 93,
       "edad": null,
       "estreno": "2026-10-22",
-      "fondo": "https://image.tmdb.org/t/p/w1280/v0T74v8LPZBSL247oGeTOp06tnm.jpg",
+      "fondo": "https://image.tmdb.org/t/p/w1280/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
       "generos": [
         "Animación",
         "Acción",
@@ -19713,7 +19835,7 @@
       "trailer": "j7avfamNcXE",
       "wikidata": "Q141328096"
     },
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-16"
   },
   "itt46666063": {
     "datos": {
@@ -20218,6 +20340,7 @@
   "p1427948": "Q18097962",
   "p1431632": "Q56243874",
   "p1437681": "Q19945198",
+  "p143849": "Q8775193",
   "p1442194": "Q113164284",
   "p1443612": "Q24951694",
   "p1443615": "Q2665604",
@@ -20390,6 +20513,7 @@
   "p2299": "Q303957",
   "p2303": "Q55411",
   "p2307481": "Q61685429",
+  "p231170": "Q727726",
   "p2327575": "Q16298631",
   "p233517": "",
   "p234352": "Q1924847",
@@ -20522,6 +20646,7 @@
   "p3736475": "",
   "p3736476": "",
   "p3736477": "",
+  "p37493": "Q381234",
   "p3774850": "",
   "p3774884": "",
   "p380": "Q36949",
@@ -20611,6 +20736,7 @@
   "p5473030": "",
   "p5473031": "",
   "p5473032": "",
+  "p548743": "Q8342076",
   "p55251": "Q2318712",
   "p555785": "Q17148001",
   "p55584": "Q496913",
@@ -20761,6 +20887,7 @@
   "p8858": "Q380272",
   "p88592": "Q3302455",
   "p887": "Q161916",
+  "p89574": "Q983626",
   "p89760": "Q307835",
   "p90": "Q232273",
   "p90133": "Q264348",
@@ -32224,6 +32351,43 @@
       "tipo": "nominado"
     }
   ],
+  "wQ381234": [
+    {
+      "anio": 1986,
+      "premio": "Premio Princesa de Asturias de las Artes",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1994,
+      "premio": "Premio Goya a la mejor dirección",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1989,
+      "premio": "Doctor honoris causa por la Universidad Complutense de Madrid",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1982,
+      "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1994,
+      "premio": "Premio Goya a la mejor dirección",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1988,
+      "premio": "Premio Goya al mejor guion original",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1994,
+      "premio": "Premio Goya al mejor guion original",
+      "tipo": "nominado"
+    }
+  ],
   "wQ3818317": [
     {
       "anio": 2011,
@@ -35898,6 +36062,68 @@
       "tipo": "nominado"
     }
   ],
+  "wQ727726": [
+    {
+      "anio": null,
+      "premio": "Premios Emmy",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1985,
+      "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1997,
+      "premio": "Medalla de Oro al Mérito en el Trabajo",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Premio Goya de honor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premio Nacional de Teatro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premio TP de Oro al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premios ACE",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premio Sant Jordi de Cine",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Silver Hugo for Best Actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Espiga de Oro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Premios Fotogramas de Plata",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Medallas del Círculo de Escritores Cinematográficos",
+      "tipo": "ganado"
+    }
+  ],
   "wQ728985": [
     {
       "anio": 1986,
@@ -36946,6 +37172,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ8342076": [],
   "wQ8346586": [
     {
       "anio": 2010,
@@ -37037,6 +37264,7 @@
     }
   ],
   "wQ873484": [],
+  "wQ8775193": [],
   "wQ882": [
     {
       "anio": null,
@@ -37321,6 +37549,18 @@
       "tipo": "ganado"
     }
   ],
+  "wQ929101": [
+    {
+      "anio": 1962,
+      "premio": "Óscar a la mejor película de habla no inglesa",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 1962,
+      "premio": "Candidata internacional als Premis Oscar",
+      "tipo": "nominado"
+    }
+  ],
   "wQ932019": [
     {
       "anio": 2008,
@@ -37512,6 +37752,28 @@
       "anio": 2021,
       "premio": "Premio del Cine Europeo al mejor actor",
       "tipo": "nominado"
+    }
+  ],
+  "wQ983626": [
+    {
+      "anio": 2003,
+      "premio": "Premio Goya de honor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2008,
+      "premio": "Gran Cruz de la Orden Civil de Alfonso X el Sabio",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2004,
+      "premio": "Medalla al Mérito en el Trabajo",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2002,
+      "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+      "tipo": "ganado"
     }
   ],
   "wQ98803942": [

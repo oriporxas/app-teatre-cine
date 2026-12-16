@@ -69,6 +69,13 @@
     "id": "p-t-cinema-per-a-tota-la-familia-tot-allo-que-balla",
     "titulo": "Cinema per a tota la família 'Tot allò que balla"
   },
+  "p-t-cinema-polivalent-especial-festes-malson-abans-de-nadal": {
+    "agenda": "open_data_bcn:99400785670",
+    "caducado": "2026-12-15",
+    "gratis": true,
+    "id": "p-t-cinema-polivalent-especial-festes-malson-abans-de-nadal",
+    "titulo": "Cinema Polivalent especial festes \"Malson abans de Nadal"
+  },
   "p-t-curtmetratges-contra-l-edatisme": {
     "agenda": "open_data_bcn:99400773565",
     "caducado": "2026-12-10",
@@ -96,6 +103,13 @@
     "gratis": true,
     "id": "p-t-el-secret-de-la-mallarenga",
     "titulo": "El secret de la mallarenga"
+  },
+  "p-t-el-tresor-de-barracuda": {
+    "agenda": "open_data_bcn:99400728778",
+    "caducado": "2026-12-15",
+    "gratis": true,
+    "id": "p-t-el-tresor-de-barracuda",
+    "titulo": "El tresor de Barracuda"
   },
   "p-t-en-busca-del-meu-propi-nom": {
     "agenda": "open_data_bcn:99400786042",
@@ -1017,6 +1031,82 @@
     "titulo_original": "Любен",
     "tmdb": 1120607,
     "trailer": "K_o2hYTU7gU"
+  },
+  "tmdb-1123892": {
+    "anio": 2026,
+    "caducado": "2026-12-15",
+    "cartel": "https://image.tmdb.org/t/p/w500/iBsQMPcxq2gLZ8CB4A2YSR66mdh.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/bfxF0B3uDdVCrPFld1b7uRUa7sR.jpg",
+        "id": 31008,
+        "nombre": "Salvatore Mereu",
+        "premios": [],
+        "wikidata": "Q3946134"
+      }
+    ],
+    "duracion": 180,
+    "estreno": "2026-10-29",
+    "fondo": "https://image.tmdb.org/t/p/w1280/rpu9jgHa1M4fvXsz3OdmSgD9rLy.jpg",
+    "generos": [
+      "Drama"
+    ],
+    "guion": [
+      {
+        "id": 4051324,
+        "nombre": "Alberto Capitta"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/bfxF0B3uDdVCrPFld1b7uRUa7sR.jpg",
+        "id": 31008,
+        "nombre": "Salvatore Mereu"
+      },
+      {
+        "id": 4051324,
+        "nombre": "Alberto Capitta"
+      }
+    ],
+    "id": "tmdb-1123892",
+    "idioma_original": "it",
+    "imdb": "tt43663444",
+    "paises": [
+      "IT"
+    ],
+    "reparto": [
+      {
+        "id": 3390898,
+        "nombre": "Romeo Alexander Perrone"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/aGrdWwaqEStwAqOlcS0h9iT5rEf.jpg",
+        "id": 3410868,
+        "nombre": "Giulia Maenza",
+        "premios": [],
+        "wikidata": "Q47009872"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mwyi149Lwnt7KxubmPFohLqYXZf.jpg",
+        "id": 1051058,
+        "nombre": "Lorenzo Richelmy",
+        "premios": [],
+        "wikidata": "Q3837061"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/sjGd1G9qZR8I2799QKvU60VX1ez.jpg",
+        "id": 3527074,
+        "nombre": "Lupo Barbiero"
+      },
+      {
+        "id": 6337865,
+        "nombre": "Edoardo Raiola"
+      }
+    ],
+    "sinopsis": {
+      "en": "Piero and his son Giuliano live alone, on the edge of town, in a farmhouse filled with injured animals they collect and care for. The Nonne, local notables, want to drive them out because they live like vagrants. During a snowfall, Piero disappears and the animals are killed. Giuliano has no choice but to search for his father."
+    },
+    "titulo": "Alberi erranti",
+    "titulo_original": "Alberi erranti",
+    "tmdb": 1123892
   },
   "tmdb-11621": {
     "anio": 1992,
@@ -5987,6 +6077,171 @@
     "tmdb": 1437511,
     "trailer": "tKtg0S1rm2M"
   },
+  "tmdb-1443576": {
+    "agenda": "open_data_bcn:99400748735",
+    "anio": 2025,
+    "caducado": "2026-12-15",
+    "cartel": "https://image.tmdb.org/t/p/w500/kwpDm6qtON8pLCSY0C8MltMofEE.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/oRfaZ5YAAZHP507ER1s7NXS3c9.jpg",
+        "id": 2229398,
+        "nombre": "Alauda Ruiz de Azúa",
+        "premios": [
+          {
+            "anio": 2022,
+            "premio": "Biznaga de Plata al mejor guión",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Concha de Oro a la mejor película",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q111370320"
+      }
+    ],
+    "duracion": 112,
+    "edad": "12",
+    "estreno": "2025-10-17",
+    "fondo": "https://image.tmdb.org/t/p/w1280/jVwvhKpw6a7c7JmHhMykKAn7buQ.jpg",
+    "generos": [
+      "Drama"
+    ],
+    "gratis": true,
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/oRfaZ5YAAZHP507ER1s7NXS3c9.jpg",
+        "id": 2229398,
+        "nombre": "Alauda Ruiz de Azúa"
+      }
+    ],
+    "id": "tmdb-1443576",
+    "idioma_original": "es",
+    "imdb": "tt35513027",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/khTyTScdJtVQXVs6cx46qQiXQYa.jpg",
+        "id": 5727135,
+        "nombre": "David Cerrejón"
+      }
+    ],
+    "nota": 6.9,
+    "paises": [
+      "ES",
+      "FR"
+    ],
+    "premios": [
+      {
+        "anio": 2025,
+        "premio": "Concha de Oro a la mejor película",
+        "tipo": "ganado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/A0bupgpVbS0MRTA9fkgcLnHf8zV.jpg",
+        "id": 5284715,
+        "nombre": "Blanca Soroa",
+        "papel": "Ainara",
+        "premios": [],
+        "wikidata": "Q137170965"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7fWsjnIi3xfxPzXExkwQMVUUusz.jpg",
+        "id": 1603600,
+        "nombre": "Patricia López Arnaiz",
+        "papel": "Maite",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Premio Goya a la mejor interpretación femenina protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Concha de Plata a la mejor interpretación protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Premios Feroz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Premios Feroz",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q47460321"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ki6tfBiG85CVKjNS0Er3SNcz5JU.jpg",
+        "id": 2424427,
+        "nombre": "Miguel Garcés",
+        "papel": "Iñaki",
+        "premios": [],
+        "wikidata": "Q137822415"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mOtugfw1ahXJPCDg3kSLifCDyHd.jpg",
+        "id": 140538,
+        "nombre": "Juan Minujín",
+        "papel": "Pablo",
+        "premios": [],
+        "wikidata": "Q6300538"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/qxz8C0UHfuGNTAQgMTuf40LbwWL.jpg",
+        "id": 33409,
+        "nombre": "Mabel Rivera",
+        "papel": "María Dolores"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/o4LsdYek1XDfVRFxWKEaPuZhgAZ.jpg",
+        "id": 1303016,
+        "nombre": "Nagore Aranburu",
+        "papel": "Madre Priora"
+      },
+      {
+        "id": 6043189,
+        "nombre": "Irina Robledo Espinosa",
+        "papel": "Nerea"
+      },
+      {
+        "id": 6043190,
+        "nombre": "Nora Careaga Iglesias",
+        "papel": "Eider"
+      },
+      {
+        "id": 6043191,
+        "nombre": "Neizan Alonso Hernández",
+        "papel": "Eneko"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/8M2tCWJVgswmGzwsYdvBfWBqocT.jpg",
+        "id": 5627185,
+        "nombre": "Leire Zuazua",
+        "papel": "Estíbaliz"
+      }
+    ],
+    "sinopsis": {
+      "ca": "L'Ainara és una jove idealista i brillant de 17 anys que, a priori, ha de decidir quina carrera universitària estudiarà. Tot i això, la jove manifesta que se sent cada vegada més a prop de Déu i que està disposada a abraçar la vida de monja de clausura. La notícia agafa per sorpresa tota la família provocant un abisme i una prova de foc per a tothom.",
+      "en": "When Ainara announces that she wants to become a nun, chaos arises in her family. Is this a genuine desire or has she been influenced by the religious staff at her school? Or is this life-changing decision due to her father’s inattention and her mother’s absence?",
+      "es": "Ainara es una joven idealista y brillante de 17 años que, a priori, ha de decidir qué carrera universitaria estudiará. Sin embargo, la joven manifiesta que se siente cada vez más cerca de Dios y que está dispuesta a abrazar la vida de monja de clausura. La noticia pilla por sorpresa a toda la familia provocando un abismo y una prueba de fuego para todos."
+    },
+    "titulo": "Los domingos",
+    "titulo_original": "Los domingos",
+    "tmdb": 1443576,
+    "trailer": "yyLrtKGQ5KA"
+  },
   "tmdb-1447088": {
     "agenda": "open_data_bcn:99400766270",
     "anio": 2025,
@@ -6384,6 +6639,320 @@
     "tmdb": 1496903,
     "trailer": "P4bzA9uNXEU"
   },
+  "tmdb-1499546": {
+    "anio": 2026,
+    "caducado": "2026-12-15",
+    "cartel": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zbZr2fbJp1xCX0xG77yUOPpWtHJ.jpg",
+        "id": 69488,
+        "nombre": "Nanni Moretti",
+        "premios": [
+          {
+            "anio": 2012,
+            "premio": "Comendador de la Orden de las Artes y las Letras",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1996,
+            "premio": "Gran Oficial de la Orden al Mérito de la República italiana",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Nastro d'Argento al millor productor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Nastro d'Argento a la millor direcció",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "David de Donatello a la mejor película",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1986,
+            "premio": "Oso de Plata - Gran Premio del Jurado",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1981,
+            "premio": "León de Plata - Gran Premio del Jurado",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Palma de Oro",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Carrossa d'Or",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Premio de la Crítica de la Academia del Cine Europeo",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Premio del Festival de Cannes al mejor director",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "David de Donatello al mejor actor protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "David de Donatello al mejor director",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "David de Donatello al mejor productor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "David di Donatello al millor documental",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premio del Cine Europeo a la mejor película",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premis del Cinema Europeu - premi del públic a la millor direcció",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premio Jameson del público al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Premio del Cine Europeo al mejor director",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q25100"
+      }
+    ],
+    "duracion": 103,
+    "estreno": "2026-12-03",
+    "fondo": "https://image.tmdb.org/t/p/w1280/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+    "generos": [
+      "Drama",
+      "Romance",
+      "Comedia"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zbZr2fbJp1xCX0xG77yUOPpWtHJ.jpg",
+        "id": 69488,
+        "nombre": "Nanni Moretti"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/cs6JmVObxXvpvLGHDhb3x3LnQEj.jpg",
+        "id": 235042,
+        "nombre": "Valia Santella"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/z9n9dNlRsDqvQxpRe0KreOEIKiH.jpg",
+        "id": 73856,
+        "nombre": "Federica Pontremoli"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ynOP0EQpGJMdlqEgJPQ4rgNtofi.jpg",
+        "id": 2467995,
+        "nombre": "Eshkol Nevo"
+      }
+    ],
+    "id": "tmdb-1499546",
+    "idioma_original": "it",
+    "imdb": "tt37341481",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/rCmxMuBdpvQttspXRlSHZbDNDn0.jpg",
+        "id": 405,
+        "nombre": "Alberto Iglesias"
+      }
+    ],
+    "paises": [
+      "IT",
+      "ES",
+      "FR"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/iKJ1SL0im6tJVnE777HNLX2kUeG.jpg",
+        "id": 16269,
+        "nombre": "Louis Garrel",
+        "papel": "Matteo",
+        "premios": [
+          {
+            "anio": 2023,
+            "premio": "César al mejor guion original",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2020,
+            "premio": "César al mejor actor secundario",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2023,
+            "premio": "César a la mejor dirección",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2023,
+            "premio": "César al mejor actor",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q382393"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zpwHVGrExns5NA83m72lawDu3n4.jpg",
+        "id": 69489,
+        "nombre": "Jasmine Trinca",
+        "papel": "Greta",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Premio Marcello Mastroianni",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Trophée Chopard",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "David de Donatello a la mejor actriz protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio Guglielmo Biraghi",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Nastro d'Argento a la millor actriu",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Ciak d'oro - best supporting actress",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Premio a la mejor actriz del Festival de Cine de Sitges",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q451125"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/4ZgMeXRcZOBDwDLmucIB9gUkslP.jpg",
+        "id": 59640,
+        "nombre": "Angela Finocchiaro",
+        "papel": "Agnese",
+        "premios": [
+          {
+            "anio": 2007,
+            "premio": "David de Donatello a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2006,
+            "premio": "Ciak d'oro - best supporting actress",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2006,
+            "premio": "Nastro d'Argento a la millor actriu secundària",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1991,
+            "premio": "Ciak d'oro - Best Lead Actress",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q1237584"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/bkf83iCwg7YL3uMGbFRT4QHxYNq.jpg",
+        "id": 1570257,
+        "nombre": "Elena Lietti",
+        "papel": "Cristina",
+        "premios": [],
+        "wikidata": "Q54397035"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/eu2tqbYcnJBFj3G3TALetKns2f1.jpg",
+        "id": 1328364,
+        "nombre": "Antonio De Matteo",
+        "papel": "Federico"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ePZXTemSLsokmAI75JM87NhtYv0.jpg",
+        "id": 1888112,
+        "nombre": "Andrea Lattanzi",
+        "papel": "Antonio"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/2n4CBW1GEUTkUnNv2HxPpFMnRNm.jpg",
+        "id": 23388,
+        "nombre": "Hippolyte Girardot",
+        "papel": "Olivier"
+      },
+      {
+        "id": 6146361,
+        "nombre": "Elisabetta Traversa",
+        "papel": "Anna ragazza"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zbZr2fbJp1xCX0xG77yUOPpWtHJ.jpg",
+        "id": 69488,
+        "nombre": "Nanni Moretti",
+        "papel": "Padre di Greta"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xwcpA0BpMRxFqDM3BUQCpIztib3.jpg",
+        "id": 3222096,
+        "nombre": "Melina Åkerman Kvie",
+        "papel": "Thea"
+      }
+    ],
+    "sinopsis": {
+      "en": "In Oslo, Thea and Matteo are awaiting the birth of their child. Meanwhile, in Mumbai, Charles asks Greta to marry him in public. Seven years later, in Rome, Matteo is playing tennis when Greta shows up for a match, dressed as a bride. For him it's love at first sight, but she's just married. Life goes on, yet Matteo cannot forget Greta. Seven years later, they meet again by chance; both are married and have children with other people. Love always brings them together at the wrong time. Loosely based on the short story collection \"Legami\" by Eshkol Nevo.",
+      "es": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo."
+    },
+    "titulo": "Sucederá esta noche",
+    "titulo_original": "Succederà questa notte",
+    "tmdb": 1499546
+  },
   "tmdb-1518395": {
     "anio": 2026,
     "caducado": "2026-12-03",
@@ -6654,6 +7223,508 @@
     "titulo_original": "Esta soledad",
     "tmdb": 1547311,
     "trailer": "Z73fH3guhYQ"
+  },
+  "tmdb-1585": {
+    "anio": 1946,
+    "caducado": "2026-12-15",
+    "cartel": "https://image.tmdb.org/t/p/w500/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1OTZ7CEdEawDgA4qiBidpWTKE2x.jpg",
+        "id": 2662,
+        "nombre": "Frank Capra",
+        "premios": [
+          {
+            "anio": 1986,
+            "premio": "Medalla Nacional de las Artes",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1935,
+            "premio": "Óscar al mejor director",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1937,
+            "premio": "Óscar al mejor director",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1939,
+            "premio": "Óscar al mejor director",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1982,
+            "premio": "Brunelleschi Lifetime Achievement Award",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1970,
+            "premio": "Premi Golden Plate",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla por Servicio Distinguido del Ejército",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Legión al Mérito",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla de la Victoria",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla de la Campaña Americana",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla de Victoria Segunda Guerra Mundial",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "National Board of Review por Mejor Película",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Oficial honorífic de l'Orde de l'Imperi Britànic",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1974,
+            "premio": "Premio Inkpot",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1934,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1935,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1937,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1939,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1940,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1947,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q51492"
+      }
+    ],
+    "duracion": 129,
+    "edad": "APTA",
+    "estreno": "1946-12-20",
+    "fondo": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "generos": [
+      "Drama",
+      "Familia",
+      "Fantasía"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/4PPMyzYew3IEx7EERbOIKSobeFw.jpg",
+        "id": 26159,
+        "nombre": "Frances Goodrich"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1W4D2IfDxZuvqL11BuMujBAn73v.jpg",
+        "id": 26160,
+        "nombre": "Albert Hackett"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1OTZ7CEdEawDgA4qiBidpWTKE2x.jpg",
+        "id": 2662,
+        "nombre": "Frank Capra"
+      }
+    ],
+    "id": "tmdb-1585",
+    "idioma_original": "en",
+    "imdb": "tt0038650",
+    "lema": "Cada vida cuenta",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/oYL6Tiuf7MuFEd5F7vf7Dt5vHmF.jpg",
+        "id": 4082,
+        "nombre": "Dimitri Tiomkin"
+      }
+    ],
+    "nota": 8.3,
+    "paises": [
+      "US"
+    ],
+    "premios": [
+      {
+        "anio": null,
+        "premio": "National Board of Review a las 10 Películas más Destacadas",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 1947,
+        "premio": "Óscar al mejor actor",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1947,
+        "premio": "Óscar al mejor director",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1947,
+        "premio": "Óscar al mejor montaje",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1947,
+        "premio": "Óscar a la mejor película",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1947,
+        "premio": "Óscar al mejor sonido",
+        "tipo": "nominado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3CU3yG3rCTlG3SwxI9iUOzfHtfX.jpg",
+        "id": 854,
+        "nombre": "James Stewart",
+        "papel": "George Bailey",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Cruz de guerra 1939-1945",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Cruz de Vuelo Distinguido",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1985,
+            "premio": "Medalla Presidencial de la Libertad",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla del Aire",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla a la Distinció",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla de la Reserva de les Forces Armades",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Cruz de Guerra",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1941,
+            "premio": "Óscar al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1964,
+            "premio": "Premio Cecil B. DeMille",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1968,
+            "premio": "Premio de Honor del Sindicato de Actores",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1980,
+            "premio": "Brunelleschi Lifetime Achievement Award",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1983,
+            "premio": "Premio Kennedy Center Honors",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1984,
+            "premio": "Óscar honorífico",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2009,
+            "premio": "Salón de la Fama de la Aviación Nacional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla de Victoria Segunda Guerra Mundial",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Oso de Plata",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla por Servicio Distinguido del Ejército",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla de la Campaña Europea-Africana-Medio Oriente",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1984,
+            "premio": "Golden Boot Awards",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1982,
+            "premio": "Oso de Oro Honorífico",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Copa Volpi al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1940,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1941,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1947,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1951,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1950,
+            "premio": "Globo de Oro al mejor actor - Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1960,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1962,
+            "premio": "Globo de Oro al mejor actor - Comedia o musical",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1964,
+            "premio": "Premio Cecil B. DeMille",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q102462"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/gO2sb3qfGWn9beecguFErp0tlv9.jpg",
+        "id": 17752,
+        "nombre": "Donna Reed",
+        "papel": "Mary Hatch",
+        "premios": [
+          {
+            "anio": 1954,
+            "premio": "Óscar a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1962,
+            "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2021,
+            "premio": "Salón de la Fama de las mujeres de Iowa",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1954,
+            "premio": "Óscar a la mejor actriz de reparto",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q224021"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1Tp5aKxF8n6iwTpviwLrxe1krm3.jpg",
+        "id": 17753,
+        "nombre": "Lionel Barrymore",
+        "papel": "Mr. Potter",
+        "premios": [
+          {
+            "anio": 1931,
+            "premio": "Óscar al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Óscar al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1929,
+            "premio": "Óscar al mejor director",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q295593"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/uOhcftGVj7tPrCKBYHYtYPlQKUP.jpg",
+        "id": 3383,
+        "nombre": "Thomas Mitchell",
+        "papel": "Uncle Billy",
+        "premios": [
+          {
+            "anio": 1940,
+            "premio": "Oscar al mejor actor de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1953,
+            "premio": "Premio Tony al mejor actor principal en un musical",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Primetime Emmy al mejor actor - Miniserie o telefilme",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1938,
+            "premio": "Oscar al mejor actor de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1940,
+            "premio": "Oscar al mejor actor de reparto",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q317026"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/cfIfjkovcHOUyLW25eVAr8NvuvG.jpg",
+        "id": 7666,
+        "nombre": "Henry Travers",
+        "papel": "Clarence"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/eMBdRplrMZfv7xC5FjzfOiOOb3E.jpg",
+        "id": 17755,
+        "nombre": "Beulah Bondi",
+        "papel": "Mrs. Bailey"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zmPkR8mUFDNGYNl3iTLh9uehNTn.jpg",
+        "id": 17759,
+        "nombre": "Frank Faylen",
+        "papel": "Ernie"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6F8pPEwBHWDpX04R8LkARFejwtC.jpg",
+        "id": 4303,
+        "nombre": "Ward Bond",
+        "papel": "Bert"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xmFkXMemsrKZkveOXXU4mxgBxD7.jpg",
+        "id": 77081,
+        "nombre": "Gloria Grahame",
+        "papel": "Violet"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/be4wXVyhbvdbViK0gOZSrdbfie8.jpg",
+        "id": 33278,
+        "nombre": "H.B. Warner",
+        "papel": "Mr. Gower"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Bons sentiments i inoblidables interpretacions per a la història d'un home que contempla com hagués estat la vida dels que l'envolten si ell no hagués existit, i d'un entranyable àngel que vol aconseguir les seves ales.",
+      "en": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
+      "es": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario."
+    },
+    "titulo": "¡Qué bello es vivir!",
+    "titulo_ca": "Que bonic que és viure",
+    "titulo_original": "It's a Wonderful Life",
+    "tmdb": 1585,
+    "trailer": "iLR3gZrU2Xo"
   },
   "tmdb-1606776": {
     "anio": 2027,
@@ -7329,6 +8400,122 @@
     "titulo": "Andre Rieu's 2026 Christmas Concert Let It Snow",
     "titulo_original": "Andre Rieu's 2026 Christmas Concert Let It Snow",
     "tmdb": 1707785
+  },
+  "tmdb-1715722": {
+    "anio": 2026,
+    "caducado": "2026-12-15",
+    "cartel": "https://image.tmdb.org/t/p/w500/6xPJFirqwhJgTyZhuN5Cv68pphr.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dyGgZxPv0LwOooYRZIjvXjTWnzg.jpg",
+        "id": 1425014,
+        "nombre": "Sergio Castro San Martín"
+      }
+    ],
+    "duracion": 99,
+    "estreno": "2026-08-27",
+    "fondo": "https://image.tmdb.org/t/p/w1280/quXjiEmkuMLaYi007vQN5j71B2O.jpg",
+    "generos": [
+      "Drama",
+      "Historia"
+    ],
+    "guion": [
+      {
+        "id": 2284775,
+        "nombre": "Simona Nobile"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dyGgZxPv0LwOooYRZIjvXjTWnzg.jpg",
+        "id": 1425014,
+        "nombre": "Sergio Castro San Martín"
+      }
+    ],
+    "id": "tmdb-1715722",
+    "idioma_original": "it",
+    "imdb": "tt13885990",
+    "musica": [
+      {
+        "id": 2175091,
+        "nombre": "Zeno Gabaglio"
+      }
+    ],
+    "paises": [
+      "IT",
+      "CL",
+      "CH"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/s9AjB8qUXeZsGL3gMerOD0oHCMw.jpg",
+        "id": 3353845,
+        "nombre": "Camilo Arancibia",
+        "papel": "Aldo"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/p2p9INcMpvs8IeDNJpnPPR5ssft.jpg",
+        "id": 1171457,
+        "nombre": "Sara Serraiocco",
+        "papel": "Luciana",
+        "premios": [],
+        "wikidata": "Q17417280"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/2mZJtu1TXqnUozLERvgdcE8AAcq.jpg",
+        "id": 35103,
+        "nombre": "Gaetano Bruno",
+        "papel": "Russo",
+        "premios": [],
+        "wikidata": "Q3756916"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/qepa32ifK3fMTAjrjms5zxaDgoj.jpg",
+        "id": 1579717,
+        "nombre": "Andrew Bargsted",
+        "papel": "Chapa",
+        "premios": [],
+        "wikidata": "Q112437119"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mwyi149Lwnt7KxubmPFohLqYXZf.jpg",
+        "id": 1051058,
+        "nombre": "Lorenzo Richelmy",
+        "papel": "Enrico"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/ftg5TO6txxQbbaxgefMncLIDDhD.jpg",
+        "id": 2689361,
+        "nombre": "Sara Becker",
+        "papel": "Meche"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/hns4itBBSDVvQl0YZ86RIPUBQoK.jpg",
+        "id": 1601877,
+        "nombre": "Riccardo Lombardo",
+        "papel": "Giuseppe"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/bYM8i65GD01n7PG9lwleDhk39DB.jpg",
+        "id": 2852407,
+        "nombre": "Carlo Alberto Cravino",
+        "papel": "Marco"
+      },
+      {
+        "id": 1136018,
+        "nombre": "Jasmin Mattei",
+        "papel": "Claire"
+      },
+      {
+        "id": 3499213,
+        "nombre": "Jacopo Demetrio Massara",
+        "papel": "Attilio"
+      }
+    ],
+    "sinopsis": {
+      "en": "1976, Aldo, an explosives expert, is exiled to Italy after mining protests. There he meets Luciana, an anarchist doctor who offers to reunite him with his family, but only if he takes up his old trade: making bombs for revolutionaries."
+    },
+    "titulo": "Il Cileno",
+    "titulo_original": "Il Cileno",
+    "tmdb": 1715722
   },
   "tmdb-1729677": {
     "anio": 2026,

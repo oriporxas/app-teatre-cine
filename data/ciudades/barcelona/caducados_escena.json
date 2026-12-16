@@ -6008,6 +6008,47 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400770493": {
+    "barrio": "Baró de Viver",
+    "caducado": "2026-12-15",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Vine a descobrir el món de les teles i el trapezi en el nostre taller per a adults! Millora la teva força, flexibilitat i coordinació mentre gaudeixes d'una experiència única. T'esperem per explorar el circ i desafiar els teus límits en un ambient divertit i segur!",
+      "es": "¡Ven a descubrir el mundo de las telas y el trapecio en nuestro taller para adultos! Mejora tu fuerza, flexibilidad y coordinación mientras disfrutas de una experiencia única. ¡Te esperamos para explorar el circo y desafiar tus límites en un ambiente divertido y seguro!"
+    },
+    "direccion": "Carrer de Quito 8",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teles-i-trapezis_99400770493.html",
+    "funciones": [
+      [
+        "2026-12-15",
+        "10:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400770493",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.760x428.d8e7d007.jpg",
+    "lat": 41.4462918208594,
+    "lon": 2.200290194498161,
+    "nombre": "Teles i trapezis",
+    "precio_max": 26.55,
+    "precio_min": 26.55,
+    "publico": "adultos",
+    "sala": "Centre Cívic Baró de Viver",
+    "sala_id": "barcelona:via273003-8",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "circ"
+      ],
+      "es": [
+        "circo"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400770668": {
     "barrio": "el Carmel",
     "caducado": "2026-11-20",
@@ -8384,6 +8425,32 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400784063": {
+    "barrio": "Sant Genís dels Agudells",
+    "caducado": "2026-12-15",
+    "comprobado": "2026-12-15",
+    "direccion": "Carrer de Naïm 10",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-15",
+        "17:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400784063",
+    "idioma_textos": "ca",
+    "lat": 41.42596467160077,
+    "lon": 2.138071440353443,
+    "nombre": "El gran teatre",
+    "precio_max": 26.89,
+    "precio_min": 8.08,
+    "sala": "Espai de Persones Grans de Sant Genís dels Agudells",
+    "sala_id": "barcelona:via225204-10",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400784064": {
     "barrio": "Sant Genís dels Agudells",
     "caducado": "2026-12-10",
@@ -9620,6 +9687,31 @@
     "subtipo": "formación",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400785549": {
+    "barrio": "el Carmel",
+    "caducado": "2026-12-15",
+    "comprobado": "2026-12-15",
+    "direccion": "Carrer del Llobregós 107",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-15",
+        "19:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400785549",
+    "idioma_textos": "ca",
+    "lat": 41.424852657837064,
+    "lon": 2.157362406279243,
+    "nombre": "Teatre",
+    "sala": "Inici i fi: C. del Llobregós, 107",
+    "sala_id": "barcelona:via185700-107",
+    "subtipo": "formación",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400785587": {
     "barrio": "Montbau",
     "caducado": "2026-12-14",
@@ -10359,6 +10451,37 @@
     "nombre": "Clown·ning",
     "sala": "Centre Cívic Drassanes",
     "sala_id": "barcelona:via86902-43",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400786172": {
+    "barrio": "el Camp d'en Grassot i Gràcia Nova",
+    "caducado": "2026-12-15",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Responsable: Xano Porti",
+      "es": "Responsable: Xano Porti"
+    },
+    "direccion": "Carrer de Sicília 321",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-per-la-gent-gran-teatre-expressivitat-oral_99400786172.html",
+    "funciones": [
+      [
+        "2026-12-15",
+        "13:35"
+      ]
+    ],
+    "id": "open_data_bcn:99400786172",
+    "idioma_textos": "ca",
+    "lat": 41.405576512012246,
+    "lon": 2.167687591797475,
+    "nombre": "per la gent gran 'Teatre: expressivitat oral",
+    "precio_max": 28.0,
+    "precio_min": 28.0,
+    "sala": "Centre Cívic La Sedeta",
+    "sala_id": "barcelona:via325005-321",
     "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
