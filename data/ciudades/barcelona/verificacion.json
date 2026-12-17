@@ -2,8 +2,8 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-16",
-    "publicadas": 63
+    "fecha": "2026-12-17",
+    "publicadas": 59
   },
   "escena": {
     "anomalias": [
@@ -27,13 +27,6 @@
         "id": "open_data_bcn:99400769783",
         "regla": "repetida",
         "titulo": "La Capçallera (La cartellera de capçalera per a públic teatrero)"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400754564",
-        "id": "open_data_bcn:99400774907",
-        "regla": "repetida",
-        "titulo": "Anem al teatre"
       },
       {
         "accion": "aviso",
@@ -97,13 +90,6 @@
         "id": "open_data_bcn:99400791494",
         "regla": "repetida",
         "titulo": "Catxalot"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400748778",
-        "id": "open_data_bcn:99400792482",
-        "regla": "repetida",
-        "titulo": "Teatre"
       },
       {
         "accion": "aviso",
@@ -192,10 +178,10 @@
     ],
     "corregidas_por_regla": {
       "fecha": 15,
-      "repetida": 11,
+      "repetida": 9,
       "sin_funciones": 1
     },
-    "fecha": "2026-12-16",
-    "publicadas": 692
+    "fecha": "2026-12-17",
+    "publicadas": 684
   }
 }

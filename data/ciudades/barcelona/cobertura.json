@@ -11,7 +11,7 @@
   ],
   "cines_sin_horarios": {
     "Ateneu Barcelonès": "sin web",
-    "Cinema Dididado": "su web no permite programas (robots.txt)",
+    "Cinema Dididado": "sin horarios legibles en su web",
     "Cinemes Girona": "elqueque",
     "Cinesa Diagonal": "su web no permite programas (robots.txt)",
     "Cinesa Diagonal Mar": "su web no permite programas (robots.txt)",
@@ -28,12 +28,12 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 88,
-  "fecha": "2026-12-16",
+  "con_actividades": 87,
+  "fecha": "2026-12-17",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
-      "sin_actividades": 7
+      "sin_actividades": 8
     },
     "cine": {
       "oficiales": 25,
@@ -45,7 +45,7 @@
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 73,
+  "sin_actividades": 74,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -59,6 +59,22 @@
       "lon": 2.1909833351708046,
       "nombre": "Auditori Universitat Pompeu Fabra *R T Fargas",
       "numero": "23",
+      "tipo": [
+        "auditorio"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "el Raval",
+      "calle": "C Montalegre",
+      "clave": "via216906-7",
+      "codigo_postal": "08001",
+      "distrito": "Ciutat Vella",
+      "id": "99400061518",
+      "lat": 41.38391450226559,
+      "lon": 2.1668129104163323,
+      "nombre": "Centre d'Estudis i Recursos Culturals - Pati Manning",
+      "numero": "7",
       "tipo": [
         "auditorio"
       ]

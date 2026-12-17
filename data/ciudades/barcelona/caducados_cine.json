@@ -244,6 +244,16 @@
     "id": "p-t-peixet-el-petit-aventurer",
     "titulo": "Peixet, el petit aventurer"
   },
+  "p-t-petits-moments-magics": {
+    "agenda": "open_data_bcn:99400765343",
+    "caducado": "2026-12-16",
+    "gratis": true,
+    "id": "p-t-petits-moments-magics",
+    "sinopsis": {
+      "ca": "Un llac amaga un món sota el gel, un peix globus intenta semblar més valent del que és, un esquirol només pensa en els núvols i un transbordador espacial perd el rumb. Set curtmetratges d'animació que encadenen petites aventures plenes d'humor, imaginació i descobertes inesperades.\nPeülles sobre patins (Ignas Meilūnas, Lituània, 2024): dos amics patinen sobre un llac gelat fins que un món desconegut apareix sota el gel.\nPeix globus (Julia Ocker, Alemanya, 2022): en un oceà ple de depredadors, un petit peix globus intenta semblar més ferotge del que realment és.\nEl cap als núvols (Rémi Durin, França i Bèlgica, 2023): l'Alphonse, un jove esquirol fascinat pels núvols, haurà de defensar una manera de veure el món que els altres no acaben d'entendre.\nEl petit ventilador (Sveta Yuferova, Alemanya, 2023): un ventilador emprèn un viatge inesperat que el portarà a trobar algú amb qui compartir e"
+    },
+    "titulo": "Petits moments màgics"
+  },
   "p-t-petits-moments-magics-curtmetratges": {
     "agenda": "open_data_bcn:99400749863",
     "caducado": "2026-11-24",
@@ -356,6 +366,13 @@
     "caducado": "2026-11-18",
     "id": "p-t-temps-de-cinema-migracions",
     "titulo": "Temps de cinema. Migracions"
+  },
+  "p-t-transmissions-memories-de-lluis-sala": {
+    "agenda": "open_data_bcn:99400786553",
+    "caducado": "2026-12-16",
+    "gratis": true,
+    "id": "p-t-transmissions-memories-de-lluis-sala",
+    "titulo": "Transmissions. Memòries de Lluís Sala"
   },
   "p-t-vivir-rodando": {
     "agenda": "open_data_bcn:99400740713",
@@ -807,6 +824,92 @@
     "tmdb": 1018,
     "trailer": "iDSsG6bephI"
   },
+  "tmdb-1025391": {
+    "anio": 2026,
+    "caducado": "2026-12-16",
+    "cartel": "https://image.tmdb.org/t/p/w500/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg",
+    "direccion": [
+      {
+        "id": 1962957,
+        "nombre": "Meritxell Colell Aparicio"
+      }
+    ],
+    "duracion": 117,
+    "estreno": "2026-12-11",
+    "fondo": "https://image.tmdb.org/t/p/w1280/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg",
+    "generos": [
+      "Aventura",
+      "Drama"
+    ],
+    "guion": [
+      {
+        "id": 1962957,
+        "nombre": "Meritxell Colell Aparicio"
+      }
+    ],
+    "id": "tmdb-1025391",
+    "idioma_original": "es",
+    "imdb": "tt39384835",
+    "paises": [
+      "ES",
+      "PE",
+      "IT"
+    ],
+    "reparto": [
+      {
+        "id": 6404919,
+        "nombre": "Angélica Castelló",
+        "papel": "Adela"
+      },
+      {
+        "id": 6336889,
+        "nombre": "Jose Luis López Cama",
+        "papel": "Lucho"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/iLzgyVP822PHZCOtNFROi9YSHTJ.jpg",
+        "id": 1043788,
+        "nombre": "Teresa Sánchez",
+        "papel": "Paula",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Sundance World Cinema Special Jury Prize for Acting",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q137437386"
+      },
+      {
+        "id": 6336893,
+        "nombre": "Caterina Ramirez Guallar",
+        "papel": "Adelita"
+      },
+      {
+        "id": 6404922,
+        "nombre": "Ángel Santos"
+      },
+      {
+        "id": 2781680,
+        "nombre": "Anna Muxart Agell"
+      },
+      {
+        "id": 4530747,
+        "nombre": "Walter Yuri"
+      },
+      {
+        "id": 5143910,
+        "nombre": "Nuria Serra"
+      }
+    ],
+    "sinopsis": {
+      "en": "Adela, a Mexican sound artist, travels from the jungle to the Peruvian Andes alongside Lucho, a guide and translator. Following the legacy of her grandfather, a Republican exiled in Mexico, she weaves a sound map of endangered languages. When the fear of death breaks in, reality fractures. The journey turns into an intimate passage that confronts her with memory, grief, uprooting and identity.",
+      "es": "Adela, artista sonora mexicana, nieta de exiliados catalanes, viaja de la selva a los Andes peruanos junto a Lucho, su guía y traductor para continuar el legado de su abuelo: crear un mapa sonoro de lenguas en peligro de desaparición. Cuando el miedo a la muerte irrumpe, la realidad se fractura y el viaje se convierte en un paisaje íntimo que la confronta con la memoria, el dolor y la identidad."
+    },
+    "titulo": "Lejos de los árboles",
+    "titulo_original": "Lejos de los árboles",
+    "tmdb": 1025391
+  },
   "tmdb-1034387": {
     "agenda": "open_data_bcn:99400765344",
     "anio": 2023,
@@ -923,6 +1026,249 @@
     "titulo_original": "Chinas",
     "tmdb": 1034387,
     "trailer": "5hAZTaPypPY"
+  },
+  "tmdb-1078446": {
+    "anio": 2026,
+    "caducado": "2026-12-16",
+    "cartel": "https://image.tmdb.org/t/p/w500/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lhvD0FltdzJqrI5xr5IN90nyh6f.jpg",
+        "id": 76927,
+        "nombre": "Tommy Wirkola",
+        "premios": [],
+        "wikidata": "Q2669356"
+      }
+    ],
+    "duracion": 110,
+    "edad": "16",
+    "estreno": "2026-12-02",
+    "fondo": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+    "generos": [
+      "Acción",
+      "Comedia"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tAhWI0rojGBVf9ikPcCRCMRLzBu.jpg",
+        "id": 63453,
+        "nombre": "Pat Casey"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/k8nVhTH4AFQvN1uZrXMdNIv48bM.jpg",
+        "id": 63449,
+        "nombre": "Josh Miller"
+      }
+    ],
+    "id": "tmdb-1078446",
+    "idioma_original": "en",
+    "imdb": "tt32432428",
+    "lema": "…Y a todos, una buena pelea.",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/8r3uR9LxtCG72l9JS4fjfVc3wdZ.jpg",
+        "id": 1404094,
+        "nombre": "Dominic Lewis"
+      }
+    ],
+    "paises": [
+      "US"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg",
+        "id": 35029,
+        "nombre": "David Harbour",
+        "papel": "Santa Claus",
+        "premios": [
+          {
+            "anio": 2026,
+            "premio": "Primetime Emmy al mejor actor de reparto - Miniserie o telefilme",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Premio Tony al mejor actor de reparto en una obra de teatro",
+            "tipo": "nominado"
+          },
+          {
+            "anio": null,
+            "premio": "Globo de Oro al mejor actor de reparto de serie, miniserie o telefilme",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q391359"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg",
+        "id": 40462,
+        "nombre": "Kristen Bell",
+        "papel": "Mrs. Claus",
+        "premios": [
+          {
+            "anio": 2019,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Premi People's Choice per a l'actriu preferida en una nova sèrie de televisió",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Leyendas Disney",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Premi Satellite a la millor actriu de sèrie de televisió dramàtica",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2006,
+            "premio": "Premio Saturn a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Time 100",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Premi TCA a l'assoliment individual en drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2006,
+            "premio": "Teen Choice Award for Choice TV Actress Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Teen Choice Award for Choice Movie Actress – Comedy",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Teen Choice Award for Choice Movie Breakout: Female",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2009,
+            "premio": "Saturn Award for Best Guest Starring Role on Television",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2009,
+            "premio": "MTV Movie Award for Best Jaw Dropping Moment",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2009,
+            "premio": "Teen Choice Award for Choice TV Actress Action",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2009,
+            "premio": "Teen Choice Award for Choice Movie Actress – Comedy",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Scream Award al mejor cameo",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2014,
+            "premio": "Teen Choice Award for Choice Movie Actress – Drama",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2017,
+            "premio": "TCA Award al logro individual en comedia",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio de la Crítica Televisiva a la mejor actriz en serie de comedia",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Globo de Oro a la mejor actriz de serie de televisión - Comedia o musical",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q178882"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/wsKvisvBIGEgFvdxNHu9vRo6NKF.jpg",
+        "id": 1784612,
+        "nombre": "Daniela Melchior",
+        "papel": "Erica",
+        "premios": [],
+        "wikidata": "Q51883189"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/r9nIq0jPz1oBm4WwtlZhqlsX8p0.jpg",
+        "id": 15440,
+        "nombre": "Jared Harris",
+        "papel": "Mason",
+        "premios": [
+          {
+            "anio": 1998,
+            "premio": "Premio al mejor actor del Festival de Cine de Sitges",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q362500"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg",
+        "id": 532,
+        "nombre": "Joe Pantoliano"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/aeSCM8zH8ga8Wu7lPNTxur6FEZw.jpg",
+        "id": 2026155,
+        "nombre": "Maxwell Jacob Friedman",
+        "papel": "Denny"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/dReXjimiVOydELw2ASQwRcStkbo.jpg",
+        "id": 1350469,
+        "nombre": "Andrew Bachelor",
+        "papel": "Greg"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/q4ZLrqW0pEoCJw8cC9zwdaiOHUN.jpg",
+        "id": 4327121,
+        "nombre": "Maggie Robertson",
+        "papel": "Duff"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/aQEVuW5IWam68nWajc7ij6xTyoN.jpg",
+        "id": 55616,
+        "nombre": "David Lawrence Brown",
+        "papel": "Chief Burrowes"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/AtrHWSVfZsgkugqsqgUZ34Skzsb.jpg",
+        "id": 2862934,
+        "nombre": "Sarah Luby",
+        "papel": "Lexi"
+      }
+    ],
+    "sinopsis": {
+      "en": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "es": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus."
+    },
+    "titulo": "Noche de paz 2",
+    "titulo_original": "Violent Night 2",
+    "tmdb": 1078446,
+    "trailer": "kAExvESKk1c"
   },
   "tmdb-1120607": {
     "agenda": "open_data_bcn:99400772031",
@@ -2968,6 +3314,171 @@
     "titulo_original": "Teenage Sex and Death at Camp Miasma",
     "tmdb": 1240889,
     "trailer": "UsIpCaOBCIQ"
+  },
+  "tmdb-1259983": {
+    "anio": 2026,
+    "caducado": "2026-12-16",
+    "cartel": "https://image.tmdb.org/t/p/w500/jyApsgqoJrvV9O3xpNyCYjl9qc6.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xGkoplZM5YXNPl6s6DpGN1CXZ9X.jpg",
+        "id": 225407,
+        "nombre": "Yann Gozlan",
+        "premios": [],
+        "wikidata": "Q19721342"
+      }
+    ],
+    "duracion": 126,
+    "estreno": "2026-01-28",
+    "fondo": "https://image.tmdb.org/t/p/w1280/t77v17Y74eIQDSITsBHtiySOGPr.jpg",
+    "generos": [
+      "Drama",
+      "Suspense"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/8mlzICx2rBMMouU2zHMWgFbcwj.jpg",
+        "id": 1277830,
+        "nombre": "Jean-Baptiste Delafon"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/xGkoplZM5YXNPl6s6DpGN1CXZ9X.jpg",
+        "id": 225407,
+        "nombre": "Yann Gozlan"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/z1GlY8YJcBbrnPKJyr7499qDqvQ.jpg",
+        "id": 145121,
+        "nombre": "Pierre Niney"
+      }
+    ],
+    "id": "tmdb-1259983",
+    "idioma_original": "fr",
+    "imdb": "tt31777964",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/hQMlRMxTknp1NqNUM6K5HnvITJC.jpg",
+        "id": 1743476,
+        "nombre": "Chloé Thévenin"
+      }
+    ],
+    "nota": 6.0,
+    "paises": [
+      "FR"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/z1GlY8YJcBbrnPKJyr7499qDqvQ.jpg",
+        "id": 145121,
+        "nombre": "Pierre Niney",
+        "papel": "Matthieu Vasseur",
+        "premios": [
+          {
+            "anio": 2015,
+            "premio": "Caballero de la Orden de las Artes y las Letras",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "César al mejor actor",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q3386444"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9KJZhRxzMMDlwR8A9GpSPXLZ25W.jpg",
+        "id": 2879089,
+        "nombre": "Marion Barbeau",
+        "papel": "Adèle",
+        "premios": [
+          {
+            "anio": 2023,
+            "premio": "César a la mejor actriz revelación",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Premio Lumière a la revelación femenina",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q111383021"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/eHpGmQtj4oRHQ3jn9tngWdb6Z9T.jpg",
+        "id": 1660839,
+        "nombre": "Anthony Bajon",
+        "papel": "Julien",
+        "premios": [
+          {
+            "anio": 2018,
+            "premio": "Oso de Plata a la mejor interpretación masculina",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Valois de l'acteur",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q50091728"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zmeyQ1BBgzOOJNPaEnmtmQh9a98.jpg",
+        "id": 1622993,
+        "nombre": "Christophe Montenez",
+        "papel": "Christophe Vasseur",
+        "premios": [],
+        "wikidata": "Q26036599"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lNLyHj57hkUESv50pqJpvkK9F7t.jpg",
+        "id": 2239987,
+        "nombre": "Jonathan Turnbull",
+        "papel": "Rudy"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lFlIJXUcbzwk6U13r7y50TdR1LR.jpg",
+        "id": 5932098,
+        "nombre": "Raphaëlle Simon",
+        "papel": "Sam"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/sj3SKfnvMTklXRXvClHUwfs4orh.jpg",
+        "id": 2822971,
+        "nombre": "Tracy Gotoas",
+        "papel": "Hélène"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/b1FEXFQ8ZnvXhVrMqCv5mTJ8aW3.jpg",
+        "id": 7497,
+        "nombre": "Holt McCallany",
+        "papel": "Peter Conrad"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7p06MHCfHaqwu0Dtq9zYc3OhHXs.jpg",
+        "id": 144258,
+        "nombre": "Léonie Simaga",
+        "papel": "Karla Demaison"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/36xWhwtrGgQu85FZ4q3fMV5TvuJ.jpg",
+        "id": 1143786,
+        "nombre": "Cyril Hanouna",
+        "papel": "Self"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Després d'abandonar els estudis, Matt Vasseur ha fundat l’empresa de coaching Expand i s’ha convertit en un guru capaç d’atraure grans multituds de seguidors incondicionals. Però el seu imperi trontolla quan una senadora amenaça el seu negoci i l’obsessió creixent d’alguns dels seus adeptes posa al descobert el costat més fosc d’una vida aparentment perfecta.",
+      "en": "Matt, a charismatic coach, captivates crowds until he spirals into a disturbing downward spiral.",
+      "es": "El ascenso de un gurú de la autoayuda que resulta ser una personalidad tóxica. Matt Vasseur es el hombre del momento. Tras abandonar la escuela secundaria, Matt es ahora el exitoso fundador de su empresa de coaching personal, \"Expand\". Atrae a grandes multitudes que esperan cada palabra suya, deseosas de recuperar el control de sus vidas. Con su impresionante trabajo, su novia comprensiva y sus innumerables fans fieles, Matt es la persona que todos aspiran a ser. Sin embargo, cuando un senador empieza a amenazar su negocio y algunos de sus seguidores empiezan a mostrar una obsesión intensa, incluso peligrosa, el mundo de Matt empieza a desmoronarse, revelando la oscuridad que se esconde tras su vida aparentemente perfecta."
+    },
+    "titulo": "Gurú",
+    "titulo_ca": "Guru",
+    "titulo_original": "Gourou",
+    "tmdb": 1259983,
+    "trailer": "VMKkM0w_RHQ"
   },
   "tmdb-1280400": {
     "agenda": "open_data_bcn:99400788851",
@@ -6631,6 +7142,90 @@
     "titulo_original": "Caravaggio",
     "tmdb": 1496903,
     "trailer": "P4bzA9uNXEU"
+  },
+  "tmdb-1498050": {
+    "anio": 2026,
+    "caducado": "2026-12-16",
+    "cartel": "https://image.tmdb.org/t/p/w500/dooIbNThUhVNzhZoIw1INzttev.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/egQOd80IDmyYifNOMdAp2sW4Ap9.jpg",
+        "id": 132450,
+        "nombre": "José Corbacho",
+        "premios": [],
+        "wikidata": "Q580414"
+      }
+    ],
+    "estreno": "2026-12-04",
+    "generos": [
+      "Comedia",
+      "Romance"
+    ],
+    "guion": [
+      {
+        "id": 69102,
+        "nombre": "Jordi Galceran"
+      }
+    ],
+    "id": "tmdb-1498050",
+    "idioma_original": "ca",
+    "imdb": "tt38999949",
+    "paises": [
+      "ES"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/68ke6bCR7sVz9YpVLdnqQMBhiNC.jpg",
+        "id": 1446798,
+        "nombre": "Adriana Torrebejano",
+        "premios": [],
+        "wikidata": "Q5658393"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/r8FlWSpQomuT6gmcbUNrIGvZN31.jpg",
+        "id": 2534211,
+        "nombre": "Carol Rovira",
+        "premios": [],
+        "wikidata": "Q64373644"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9c5ykk8bgM2cSieTuHOASbeW2XK.jpg",
+        "id": 574223,
+        "nombre": "Marcel Borràs",
+        "premios": [],
+        "wikidata": "Q11935251"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/hfsVZcUTljEl1tux69cqXmThqXt.jpg",
+        "id": 1162723,
+        "nombre": "Francesc Ferrer",
+        "premios": [],
+        "wikidata": "Q109103688"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/hq5OFL49FKuQeIYaFlad0FEyMed.jpg",
+        "id": 560254,
+        "nombre": "Jordi Sánchez"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/8Pd4oN6jagHpLjbNnYSy8wlV2i7.jpg",
+        "id": 231486,
+        "nombre": "Silvia Abril"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/nDXrr4YOHoqV05Lo8ElpCs1aqHM.jpg",
+        "id": 43322,
+        "nombre": "Santi Millán"
+      }
+    ],
+    "sinopsis": {
+      "ca": "La Berta descobreix que està embarassada i no sap què fer, perquè dubta de l’amor de la seva parella, el Manel. Aconsellada per la seva amiga Sílvia, decideix administrar-li burundanga, la droga de la veritat. Però quan li fa efecte, el Manel confessa una altra cosa molt més inesperada: que forma part d’un comando etarra.",
+      "es": "Berta descubre que está embarazada y no sabe qué hacer, porque duda del amor de su pareja, Manel. Aconsejada por su amiga Sílvia, decide administrarle burundanga, la “droga de la verdad”. Cuando le hace efecto, Manel confirma que está enamorado de ella, pero también confiesa algo mucho más inesperado: forma parte de un comando etarra."
+    },
+    "titulo": "Burundanga",
+    "titulo_original": "Burundanga",
+    "tmdb": 1498050,
+    "trailer": "vx0XJ6eDiL4"
   },
   "tmdb-1499546": {
     "anio": 2026,

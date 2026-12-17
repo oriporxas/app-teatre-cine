@@ -3247,6 +3247,34 @@
     "sala_id": "barcelona:via295709-20",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400747444": {
+    "barrio": "el Besòs i el Maresme",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-12-12",
+    "descripcion": {
+      "ca": "Exhibició amb el Grup de Teatre L'Arc de Sant Martí, del Casal."
+    },
+    "direccion": "Carrer de Bermejo 1",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/festival-de-teatre-nadalenc_99400747444.html",
+    "funciones": [
+      [
+        "2026-12-16",
+        "16:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400747444",
+    "idioma_textos": "ca",
+    "lat": 41.41341154715092,
+    "lon": 2.2175197284798105,
+    "nombre": "Festival de teatre nadalenc",
+    "sala": "Casal de Gent Gran Joan Maragall",
+    "sala_id": "barcelona:via40504-1",
+    "subtipo": "festival",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400747517": {
     "barrio": "Sant Andreu",
     "caducado": "2026-11-29",
@@ -3558,6 +3586,83 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400748778": {
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Aquest curs va dirigit a tota la gent a la que li agrada el teatre. Gent que ha pogut fer teatre o bé que no ha tingut oportunitat de fer-ne i creu que ara és el moment. Es treballarà la dicció, el moviment escènic, la memòria i tot el que comporta el teatre. També es donarà l'oportunitat de sortir en els Pastorets que organitza el Centre. A final del curs es farà un tast de les activitats fetes durant el curs. (Mínim, 5 alumnes)",
+      "es": "Este curso va dirigido a toda la gente a la que le gusta el teatro. Gente que ha podido hacer teatro o que no ha tenido oportunidad de hacerlo y cree que ahora es el momento. Se trabajará la dicción, el movimiento escénico, la memoria y todo lo que conlleva el teatro. También se dará la oportunidad de salir en los Pastorets que organiza el Centro. Al final del curso se hará una degustación de las actividades realizadas durante el curso. (Mínimo, 5 alumnos)"
+    },
+    "direccion": "Carrer de Ros de Olano 9",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-de-teatre_99400748778.html",
+    "funciones": [
+      [
+        "2026-12-16",
+        "11:00"
+      ],
+      [
+        "2026-12-16",
+        "12:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400748778",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Tallers-Matins-2026-2027_WEB.760x428.de5c45fc.jpg",
+    "lat": 41.4011467607569,
+    "lon": 2.1547866320723554,
+    "nombre": "Teatre",
+    "precio_max": 72.0,
+    "precio_min": 58.0,
+    "sala": "Centre Moral i Instructiu de Gràcia",
+    "sala_id": "barcelona:via288102-9",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400748947": {
+    "barrio": "la Nova Esquerra de l'Eixample",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-11-22",
+    "descripcion": {
+      "ca": "Aquest curs proposa fer un passeig per la història de la música del cinema a través dels seus gèneres, des del cinema de terror fins als musicals. Un passeig centrat en el cinema nord-americà, el principal referent cinematogràfic de la majoria de nosaltres, amb exemples comuns coneguts i recordats per tothom. Professor: Xavier Cazeneuve",
+      "es": "Este curso propone un paseo por la historia de la música del cine a través de sus géneros, desde el cine de terror hasta los musicales. Un paseo centrado en el cine norteamericano, el principal referente cinematográfico de la mayoría de nosotros, con ejemplos comunes conocidos y recordados por todo el mundo. Profesor: Xavier Cazeneuve"
+    },
+    "direccion": "Gran Via de les Corts Catalanes 491",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-escoltant-la-gran-pantalla_99400748947.html",
+    "funciones": [
+      [
+        "2026-12-16",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400748947",
+    "idioma_textos": "ca",
+    "lat": 41.3808491471351,
+    "lon": 2.1564074948215346,
+    "nombre": "Escoltant la gran pantalla",
+    "precio_max": 87.48,
+    "precio_min": 87.48,
+    "sala": "Centre Cívic Casa Golferichs",
+    "sala_id": "barcelona:via169409-491",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "música de cinema",
+        "història del cinema"
+      ],
+      "es": [
+        "música de cine",
+        "historia del cine"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400749008": {
     "barrio": "Sant Pere, Santa Caterina i la Ribera",
     "caducado": "2026-12-13",
@@ -3736,6 +3841,40 @@
     "sala_id": "barcelona:via165805-23",
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400749767": {
+    "barrio": "Vallvidrera, el Tibidabo i les Planes",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-12-04",
+    "descripcion": {
+      "ca": "A càrrec de Núria Flo i el grup \"Vivim la Biblioteca\", de la Residència Mas Sauró i la participació de \"El Negro\"."
+    },
+    "direccion": "Carrer d'Elisa Moragas i Badia 16",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Núria Flo"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-el-tradicional-caga-tio_99400749767.html",
+    "funciones": [
+      [
+        "2026-12-16",
+        "17:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400749767",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/CAGA_TIO_llarga.760x428.116d1e42.jpg",
+    "lat": 41.41538974314011,
+    "lon": 2.102546833751382,
+    "nombre": "El tradicional Caga Tió",
+    "sala": "Centre Cívic Vallvidrera Vázquez Montalbán",
+    "sala_id": "barcelona:via280803-16",
+    "sala_interior": "Josep Miracle",
+    "tipo": "teatro"
   },
   "open_data_bcn:99400749858": {
     "barrio": "el Besòs i el Maresme",
@@ -4055,6 +4194,37 @@
     "sala": "Centre Cívic Tomasa Cuevas",
     "sala_id": "barcelona:via202708-33",
     "sala_interior": "Les Corts",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400754564": {
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Professor: Nan Vidal T'agrada el teatre i vols estar al dia de la programació? Compartirem l'afició i gaudirem en profunditat de la cartellera teatral de Barcelona. Llegirem, analitzarem i comentarem algunes de les obres que es programin al llarg del trimestre i les anirem a veure en grup fora de l'horari del curs. Les entrades aniran a càrrec de les persones participants.",
+      "es": "Profesor: Nan Vidal. ¿Te gusta el teatro y quieres estar al día de la programación? Compartiremos la afición y disfrutaremos en profundidad de la cartelera teatral de Barcelona. Leeremos, analizaremos y comentaremos algunas de las obras que se programen a lo largo del trimestre y las iremos a ver en grupo fuera del horario del curso. Las entradas correrán a cargo de las personas participantes."
+    },
+    "direccion": "Carrer de València 302",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-cultural-anem-al-teatre_99400754564.html",
+    "funciones": [
+      [
+        "2026-12-16",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400754564",
+    "idioma_textos": "ca",
+    "lat": 41.394518975814755,
+    "lon": 2.165900883899018,
+    "nombre": "Anem al teatre",
+    "precio_max": 52.49,
+    "precio_min": 52.49,
+    "sala": "Centre Cultural La Casa Elizalde",
+    "sala_id": "barcelona:via350308-302",
     "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
@@ -7560,6 +7730,51 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400782157": {
+    "barrio": "el Putxet i el Farró",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Aquesta és una història emotiva i plena d'humor, narrada per un personatge entranyable: un pastoret anomenat Caganer. Amb ell, descobrim les peripècies de cuidar un tió de Nadal, des de donar-li menjar i beguda, fins a proporcionar-li l'escalfor necessària d'una llar i cantar-li cançons cada nit. Aquest espectacle familiar està replet de somriures i ofereix una experiència divertida tant per a petits com per a grans. A càrrec de Cia. Corderroure",
+      "es": "Esta es una historia emotiva y llena de humor, narrada por un personaje entrañable: un pastorcillo llamado Caganer. Con él, descubrimos las peripecias de cuidar un tió de Nadal, desde darle comida y bebida, hasta proporcionarle el calor necesario de un hogar y cantarle canciones cada noche. Este espectáculo familiar está lleno de sonrisas y ofrece una experiencia divertida tanto para pequeños como para mayores. A cargo de Cia. Corderroure"
+    },
+    "direccion": "Carrer de Marmellà 13",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Cia. Corderroure"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-tio-de-nadal_99400782157.html",
+    "funciones": [
+      [
+        "2026-12-16",
+        "17:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400782157",
+    "idioma_textos": "ca",
+    "lat": 41.41007572161855,
+    "lon": 2.1416860955272683,
+    "nombre": "Tió de Nadal",
+    "publico": "familiar",
+    "sala": "Casal de Barri Comunitari Espai Putxet",
+    "sala_id": "barcelona:via198101-13",
+    "temas": {
+      "ca": [
+        "cura",
+        "tradició nadalenca"
+      ],
+      "es": [
+        "cuidado",
+        "tradición navideña"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400782204": {
     "artista": "Cia. Circ Cric",
     "barrio": "la Verneda i la Pau",
@@ -8631,6 +8846,45 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400784576": {
+    "barrio": "el Raval",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de l'Associació Filmmakers Club Visionat d'un curtmetratge i xerrada posterior on s'analitzaran aspectes del contingut i elements tècnics de la projecció.",
+      "es": "A cargo de la Associació Filmmakers Club. Visionado de un cortometraje y charla posterior en la que se analizarán aspectos del contenido y elementos técnicos de la proyección."
+    },
+    "direccion": "Carrer de la Reina Amàlia 31",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/mostra-de-cinema-emergent_99400784576.html",
+    "funciones": [
+      [
+        "2026-12-16",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400784576",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/FOTO_4.760x428.e70cc389.jpg",
+    "lat": 41.376945775675786,
+    "lon": 2.1672160173342663,
+    "nombre": "Mostra de cinema emergent",
+    "sala": "Casal de Barri Comunitari del Raval",
+    "sala_id": "barcelona:via277809-31",
+    "subtipo": "conferencia o coloquio",
+    "temas": {
+      "ca": [
+        "cinema emergent"
+      ],
+      "es": [
+        "cine emergente"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400784888": {
     "barrio": "Vilapicina i la Torre Llobeta",
     "caducado": "2026-12-12",
@@ -8799,6 +9053,31 @@
     },
     "tipo": "teatro",
     "traducido": "es"
+  },
+  "open_data_bcn:99400784983": {
+    "barrio": "Verdun",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-12-16",
+    "direccion": "Carrer de Luz Casanova 4",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda cultural",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
+    "funciones": [
+      [
+        "2026-12-16",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400784983",
+    "idioma_textos": "ca",
+    "lat": 41.44384506469325,
+    "lon": 2.174979662227258,
+    "nombre": "comunitari de teatre",
+    "sala": "Casal de Barri Comunitari Verdun",
+    "sala_id": "barcelona:via701157-4",
+    "subtipo": "formación",
+    "tipo": "eventos"
   },
   "open_data_bcn:99400784986": {
     "barrio": "la Vila de Gràcia",
@@ -16298,6 +16577,48 @@
       ]
     },
     "tipo": "magia",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400791392": {
+    "barrio": "Vallcarca i els Penitents",
+    "caducado": "2026-12-16",
+    "comprobado": "2026-12-16",
+    "descripcion": {
+      "ca": "\"A taula!\" és un espectacle còmic per a tots els públics protagonitzat per l'\"Stefi\", un personatge solitari i desconfiat que es troba sol el dia del dinar de Nadal. La casa se li fa gran —la taula, les cadires...— perquè no hi ha ningú amb qui compartir-la. Sota el to còmic i tendre, la proposta amaga una capa de lectura més profunda: la realitat de la gent gran que passa les festes en solitud.",
+      "es": "\"¡A la mesa!\" es un espectáculo cómico para todos los públicos protagonizado por la \"Stefi\", un personaje solitario y desconfiado que se encuentra sola el día de la comida de Navidad. La casa se le hace grande —la mesa, las sillas...— porque no hay nadie con quien compartirla. Bajo el tono cómico y tierno, la propuesta esconde una capa de lectura más profunda: la realidad de las personas mayores que pasan las fiestas en soledad."
+    },
+    "direccion": "Avinguda de Vallcarca 35",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-a-taula-ajornat_99400791392.html",
+    "funciones": [
+      [
+        "2026-12-16",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791392",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/6.3_GRA_A_TAULA.760x428.1411e4ca.jpg",
+    "lat": 41.40842221831753,
+    "lon": 2.1484388405234074,
+    "nombre": "A taula!",
+    "publico": "todos los públicos",
+    "sala": "Pl. de les Obreres",
+    "sala_id": "barcelona:via158107-35",
+    "temas": {
+      "ca": [
+        "solitud",
+        "gent gran",
+        "nadal"
+      ],
+      "es": [
+        "soledad",
+        "personas mayores",
+        "navidad"
+      ]
+    },
+    "tipo": "teatro",
     "traducido": "es"
   },
   "open_data_bcn:99400791427": {
