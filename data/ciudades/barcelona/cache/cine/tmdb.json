@@ -11815,6 +11815,129 @@
     },
     "fecha": "2026-12-01"
   },
+  "itt26735127": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/r4C2q6ejnjGmi55WEZtHSFqwFE.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6nRHjTSi2ZP0P1xZr5HA3GlzXmn.jpg",
+          "id": 51851,
+          "nombre": "Jake Kasdan"
+        }
+      ],
+      "duracion": 121,
+      "edad": null,
+      "estreno": "2026-12-23",
+      "fondo": "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+      "generos": [
+        "Aventura",
+        "Comedia",
+        "Fantasía"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kNGnNjc4r5pPLuReF4BFQ4TpxJ3.jpg",
+          "id": 168309,
+          "nombre": "Jeff Pinkner"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ihudUGp6RV0KAjCCFwsal2xq8GV.jpg",
+          "id": 3228,
+          "nombre": "Scott Rosenberg"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6nRHjTSi2ZP0P1xZr5HA3GlzXmn.jpg",
+          "id": 51851,
+          "nombre": "Jake Kasdan"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt26735127",
+      "lema": "Dos mundos chocan. Una partida final.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wJYFGHG5Vsh8cbiyiS8zpO2SMHb.jpg",
+          "id": 227440,
+          "nombre": "Henry Jackman"
+        }
+      ],
+      "nota_tmdb": null,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg",
+          "id": 18918,
+          "nombre": "Dwayne Johnson",
+          "papel": "Dr. Smolder Bravestone"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/byiNydUlM6oP8diA7WMvYbNM7a1.jpg",
+          "id": 55638,
+          "nombre": "Kevin Hart",
+          "papel": "Franklin 'Mouse' Finbar"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg",
+          "id": 70851,
+          "nombre": "Jack Black",
+          "papel": "Professor Sheldon 'Shelly' Oberon"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg",
+          "id": 543261,
+          "nombre": "Karen Gillan",
+          "papel": "Ruby Roundhouse"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg",
+          "id": 934281,
+          "nombre": "Alex Wolff",
+          "papel": "Spencer Gilpin"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg",
+          "id": 1188567,
+          "nombre": "Morgan Turner",
+          "papel": "Martha Kaply"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg",
+          "id": 1597855,
+          "nombre": "Madison Iseman",
+          "papel": "Bethany"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4INvD4RYdjGCznboNgdyfWA6dpG.jpg",
+          "id": 1160181,
+          "nombre": "Ser'Darius Blain",
+          "papel": "Anthony 'Fridge' Johnson"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bNuz4XvSbvYw229j9gkO24qzsQm.jpg",
+          "id": 1695070,
+          "nombre": "Brittany O'Grady"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hGmVCoFhe6FfOEvOQdQFuvEQibg.jpg",
+          "id": 39659,
+          "nombre": "Burn Gorman"
+        }
+      ],
+      "sinopsis": {
+        "en": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "es": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
+      },
+      "titulo": "Jumanji: Mundo abierto",
+      "titulo_ca": null,
+      "titulo_original": "Jumanji: Open World",
+      "tmdb": 1260649,
+      "trailer": "5cbwuO5ZM_w",
+      "wikidata": "Q136766457"
+    },
+    "fecha": "2026-12-17"
+  },
   "itt26740915": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/cuBkEdMQwmgXY5O2tvNPf6GkpYV.jpg",
@@ -20767,6 +20890,7 @@
   "p1846370": "Q57584369",
   "p18514": "Q232052",
   "p1878444": "Q95745952",
+  "p18918": "Q10738",
   "p1892": "Q175535",
   "p1894436": "Q114944989",
   "p18973": "Q37628",
@@ -21038,6 +21162,7 @@
   "p512079": "Q509777",
   "p515": "Q372311",
   "p5171095": "",
+  "p51851": "Q1678831",
   "p51894": "Q932019",
   "p524": "Q37876",
   "p525": "Q25191",
@@ -21057,6 +21182,7 @@
   "p5364687": "",
   "p5372393": "",
   "p54291": "Q552639",
+  "p543261": "Q231237",
   "p5443": "Q557272",
   "p544687": "Q83189810",
   "p54472": "Q372394",
@@ -21070,6 +21196,7 @@
   "p55251": "Q2318712",
   "p555785": "Q17148001",
   "p55584": "Q496913",
+  "p55638": "Q618352",
   "p5584048": "",
   "p558820": "Q15897",
   "p5594317": "",
@@ -22444,6 +22571,43 @@
     }
   ],
   "wQ106881027": [],
+  "wQ10738": [
+    {
+      "anio": null,
+      "premio": "Teen Choice Awards",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Salón de la fama de Wrestling Observer Newsletter",
+      "tipo": "ganado"
+    },
+    {
+      "anio": null,
+      "premio": "Estrella del Paseo de la Fama de Hollywood",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2004,
+      "premio": "MTV Movie Award al millor combat",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2009,
+      "premio": "MTV Movie Awards al mejor villano",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2005,
+      "premio": "Razzie al peor actor",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Premi NAACP Image a l'animador de l'any",
+      "tipo": "nominado"
+    }
+  ],
   "wQ107795320": [],
   "wQ1078163": [],
   "wQ108487887": [],
@@ -23893,6 +24057,7 @@
   ],
   "wQ136650058": [],
   "wQ136673081": [],
+  "wQ136766457": [],
   "wQ136813984": [],
   "wQ136935788": [],
   "wQ137170965": [],
@@ -24978,6 +25143,7 @@
     }
   ],
   "wQ167683": [],
+  "wQ1678831": [],
   "wQ168724": [
     {
       "anio": 1993,
@@ -28198,6 +28364,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ231237": [],
   "wQ2315802": [
     {
       "anio": 2019,
@@ -36111,6 +36278,23 @@
     }
   ],
   "wQ61685429": [],
+  "wQ618352": [
+    {
+      "anio": null,
+      "premio": "Estrella del Paseo de la Fama de Hollywood",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2015,
+      "premio": "MTV Comedic Genius Award",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Premio de Mark Twain al humor estadounidense",
+      "tipo": "ganado"
+    }
+  ],
   "wQ61875074": [
     {
       "anio": 2019,
