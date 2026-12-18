@@ -28,8 +28,8 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 87,
-  "fecha": "2026-12-17",
+  "con_actividades": 89,
+  "fecha": "2026-12-18",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
@@ -37,15 +37,15 @@
     },
     "cine": {
       "oficiales": 25,
-      "sin_actividades": 19
+      "sin_actividades": 18
     },
     "teatro": {
       "oficiales": 121,
-      "sin_actividades": 50
+      "sin_actividades": 49
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 74,
+  "sin_actividades": 72,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -220,22 +220,6 @@
       "lon": 2.200238929630626,
       "nombre": "Cinema Yelmo *La Maquinista",
       "numero": "2",
-      "tipo": [
-        "cine"
-      ]
-    },
-    {
-      "actividades": 0,
-      "barrio": "la Dreta de l'Eixample",
-      "calle": "Carrer de Girona",
-      "clave": "via145003-175",
-      "codigo_postal": "08037",
-      "distrito": "Eixample",
-      "id": "75990332131",
-      "lat": 41.39962729390151,
-      "lon": 2.1646297912750754,
-      "nombre": "Cinemes Girona",
-      "numero": "175",
       "tipo": [
         "cine"
       ]
@@ -1054,22 +1038,6 @@
       "lon": 2.1595773944945718,
       "nombre": "La Perla 29",
       "numero": "21",
-      "tipo": [
-        "teatro"
-      ]
-    },
-    {
-      "actividades": 0,
-      "barrio": "la Bordeta",
-      "calle": "C Constitució",
-      "clave": "via89707-17",
-      "codigo_postal": "08014",
-      "distrito": "Sants-Montjuïc",
-      "id": "1179141110",
-      "lat": 41.36980570082707,
-      "lon": 2.1377953451607983,
-      "nombre": "Parròquia de Sant Medir",
-      "numero": "17",
       "tipo": [
         "teatro"
       ]

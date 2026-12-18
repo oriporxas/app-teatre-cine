@@ -1,4 +1,37 @@
 {
+  "open_data_bcn:99400260832": {
+    "barrio": "el Besòs i el Maresme",
+    "caducado": "2026-12-17",
+    "compra": "https://rossishowtime.com/producto/nit-de-circ-premis-zirkolika/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Els Premis Zirkòlika de Circ de Catalunya són uns guardons que reconeixen els millors treballs dels artistes i companyies de circ del país. Es lliuren cada any a la Nit de Circ, una gala-espectacle amb les actuacions de molts dels artistes que han estat reconeguts en les darreres edicions dels premis. Tot plegat, amb l'objectiu de visibilitzar aquesta disciplina artística i contribuir a la seva professionalització. La Carpa dels Germans Rossi acull aquest 2026 la XVII Nit de Circ dels Premis Zirkólika, una gran gala-espectacle per celebrar els 50 anys del nou circ català. Una nit plena d'humor, emoció i sorpreses que combinarà set números de circ amb el lliurament d'onze premis als millors espectacles, artistes i projectes del sector."
+    },
+    "direccion": "Carrer de Neus Bouza Gil 1",
+    "disciplina": "circo",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/gala-nit-del-circ-xvii-edicio-premis-zirkolika-2026_99400260832.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400260832",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/NitdeCirc2026_Premis-Zirkolika-scaled.760x428.b26a2247.jpg",
+    "lat": 41.40695120102378,
+    "lon": 2.22149330905594,
+    "nombre": "Nit del Circ - XVII Edició Premis Zirkòlika 2026",
+    "pagina_obra": "https://rossishowtime.com/producto/nit-de-circ-premis-zirkolika/",
+    "precio_max": 25.0,
+    "precio_min": 12.0,
+    "sala": "Plataforma Marina del Fòrum",
+    "sala_id": "barcelona:via701845-1",
+    "subtipo": "premios",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400280534": {
     "barrio": "la Vila de Gràcia",
     "caducado": "2026-11-29",
@@ -456,6 +489,38 @@
         "magia"
       ]
     },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400675213": {
+    "barrio": "Baró de Viver",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Vine a viure una expe riència única al taller de teatre. Un espai per desenvo lupar la teva creativitat, imaginació i confiança mentre et diverteixes. Desperta l'artista que portes dins!",
+      "es": "Vive una experiencia única en el taller de teatro. Un espacio para desarrollar tu creatividad, imaginación y confianza mientras te diviertes. ¡Despierta el artista que llevas dentro!"
+    },
+    "direccion": "Carrer de Quito 8",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-junior_99400675213.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "18:20"
+      ]
+    ],
+    "id": "open_data_bcn:99400675213",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.760x428.3f904e93.jpg",
+    "lat": 41.4462918208594,
+    "lon": 2.200290194498161,
+    "nombre": "Teatre júnior",
+    "precio_max": 16.61,
+    "precio_min": 16.61,
+    "sala": "Centre Cívic Baró de Viver",
+    "sala_id": "barcelona:via273003-8",
+    "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -1036,6 +1101,47 @@
       "es": [
         "improvisación",
         "comedia"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400702277": {
+    "barrio": "la Nova Esquerra de l'Eixample",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-12-11",
+    "descripcion": {
+      "ca": "Ens trobarem cada quinze dies per parlar del bo i millor de la cartellera barcelonina. Comentarem les obres, explorant com cada proposta escènica articula el text representat amb els diferents elements del muntatge: interpretació, gest i moviment, escenografia, disseny de llums, espai sonor i projeccions de vídeo. Les entrades del teatre van a càrrec de les persones inscrites. Els participants van al teatre pel seu compte. Professor: Nan Vidal",
+      "es": "Nos reuniremos cada quince días para hablar de lo mejor de la cartelera barcelonesa. Comentaremos las obras, explorando cómo cada propuesta escénica articula el texto representado con los diferentes elementos del montaje: interpretación, gesto y movimiento, escenografía, diseño de luces, espacio sonoro y proyecciones de vídeo. Las entradas del teatro corren a cargo de las personas inscritas. Los participantes van al teatro por su cuenta. Profesor: Nan Vidal"
+    },
+    "direccion": "Gran Via de les Corts Catalanes 491",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-anem-al-teatre_99400702277.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400702277",
+    "idioma_textos": "ca",
+    "lat": 41.3808491471351,
+    "lon": 2.1564074948215346,
+    "nombre": "Anem al Teatre",
+    "precio_max": 52.49,
+    "precio_min": 52.49,
+    "sala": "Centre Cívic Casa Golferichs",
+    "sala_id": "barcelona:via169409-491",
+    "subtipo": "formación",
+    "temas": {
+      "ca": [
+        "crítica teatral",
+        "cartellera"
+      ],
+      "es": [
+        "crítica teatral",
+        "cartelera"
       ]
     },
     "tipo": "eventos",
@@ -1845,77 +1951,6 @@
     "publico": "infantil",
     "sala": "Centre Cívic Sagrada Família",
     "sala_id": "barcelona:via268003-480",
-    "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400726160": {
-    "barrio": "Sant Antoni",
-    "caducado": "2026-12-11",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Cia. La Bacanal A partir de 12 anys Una obra que combina humor i crítica, cabaret i memòria històrica per tractar temes com el gènere, el paper de la dona i la censura durant una època convulsa políticament i social: la Barcelona dels anys vint del segle passat.",
-      "es": "Cia. La Bacanal. A partir de 12 años. Una obra que combina humor y crítica, cabaret y memoria histórica para tratar temas como el género, el papel de la mujer y la censura durante una época convulsa política y socialmente: la Barcelona de los años veinte del siglo pasado."
-    },
-    "direccion": "C Viladomat 2",
-    "equipo": [
-      [
-        "direcció",
-        "Elias Ashtari"
-      ],
-      [
-        "idea original",
-        "Eduard Hidalgo, Elias Ashtari, Oscar Machancoses i Laura Pont"
-      ],
-      [
-        "intèrprets",
-        "Eduard Hidalgo, Oscar Machancoses"
-      ],
-      [
-        "direcció musical",
-        "Oscar Machancoses"
-      ],
-      [
-        "música original",
-        "Oscar Machancoses"
-      ],
-      [
-        "vestuari",
-        "Laura Pont"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-fumando-espero_99400726160.html",
-    "funciones": [
-      [
-        "2026-12-11",
-        "19:00"
-      ]
-    ],
-    "generos": [
-      "cabaret",
-      "comedia"
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400726160",
-    "idioma_textos": "ca",
-    "lat": 41.375597046640145,
-    "lon": 2.1629492741123486,
-    "nombre": "Fumando espero",
-    "sala": "Centre Cívic Cotxeres Borrell",
-    "sala_id": "barcelona:via361406-2",
-    "sala_interior": "Espai Escènic Tísner",
-    "temas": {
-      "ca": [
-        "gènere",
-        "memòria històrica",
-        "censura"
-      ],
-      "es": [
-        "género",
-        "memoria histórica",
-        "censura"
-      ]
-    },
     "tipo": "teatro",
     "traducido": "es"
   },
@@ -3001,6 +3036,68 @@
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
   },
+  "open_data_bcn:99400741646": {
+    "artista": "Ada Vilaró",
+    "barrio": "Sant Martí de Provençals",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "«Tinc només un pit i no per això el meu cos deixa de ser bell.» Ada Vilaró sap que quan la vida et parteix en dos es desplega l'oportunitat de travessar el dolor i redescobrir el misteri de la bellesa. Una bellesa política que combat la superficialitat i desafia els estereotips. Perquè 360 grams és un projecte que neix d'una experiència personal d'Ada Vilaró, molt íntima i fràgil i que s'atreveix a compartir. Estrenada el 27 de setembre del 2019 al Festival TNT de Terrassa, la peça va ser premiada com a millor obra al Festival Territorio Violeta de Madrid i com a millor interpretació al Festival FITT de Tarragona.",
+      "es": "«Tengo solo un pecho y no por eso mi cuerpo deja de ser bello.» Ada Vilaró sabe que cuando la vida te parte en dos se despliega la oportunidad de atravesar el dolor y redescubrir el misterio de la belleza. Una belleza política que combate la superficialidad y desafía los estereotipos. Porque 360 gramos es un proyecto que nace de una experiencia personal de Ada Vilaró, muy íntima y frágil, y que se atreve a compartir. Estrenada el 27 de septiembre de 2019 en el Festival TNT de Terrassa, la pieza fue premiada como mejor obra en el Festival Territorio Violeta de Madrid y como mejor interpretación en el Festival FITT de Tarragona."
+    },
+    "direccion": "Pl Angeleta Ferrer 2",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Ada Vilaró"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-360-grams-a-carrec-de-la-ada-vilaro_99400741646.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "19:00"
+      ]
+    ],
+    "generos": [
+      "monólogo"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400741646",
+    "idioma_textos": "ca",
+    "lat": 41.41623528911216,
+    "lon": 2.199134846582819,
+    "nombre": "360 Grams",
+    "premios": [
+      {
+        "ca": "Millor obra al Festival Territorio Violeta de Madrid",
+        "cita": "va ser premiada com a millor obra al Festival Territorio Violeta de Madrid",
+        "es": "Mejor obra en el Festival Territorio Violeta de Madrid"
+      },
+      {
+        "ca": "Millor interpretació al Festival FITT de Tarragona",
+        "cita": "com a millor interpretació al Festival FITT de Tarragona",
+        "es": "Mejor interpretación en el Festival FITT de Tarragona"
+      }
+    ],
+    "sala": "Auditori Sant Martí",
+    "sala_id": "barcelona:via279509-2",
+    "temas": {
+      "ca": [
+        "bellesa",
+        "superació del dolor",
+        "estereotips"
+      ],
+      "es": [
+        "belleza",
+        "superación del dolor",
+        "estereotipos"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400745169": {
     "artista": "companyia Creart Guinardó",
     "barrio": "el Guinardó",
@@ -3732,6 +3829,35 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400749256": {
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-12-13",
+    "descripcion": {
+      "ca": "Us animem a gaudir d'un espectacle ple de poesia i música, compartint amb il·lusió l'alegria i la màgia del Nadal. Organitza: Espai de Persones Grans Casc Antic."
+    },
+    "direccion": "Carrer dels Mestres Casals i Martorell 2",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-musical-ja-arriba-el-nadal_99400749256.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "17:00"
+      ]
+    ],
+    "generos": [
+      "musical"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400749256",
+    "idioma_textos": "ca",
+    "lat": 41.38724491943708,
+    "lon": 2.1785390509848854,
+    "nombre": "Ja arriba el Nadal",
+    "sala": "Casal de Persones Grans del Casc Antic",
+    "sala_id": "barcelona:via189100-2",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400749410": {
     "barrio": "el Guinardó",
     "caducado": "2026-12-03",
@@ -4269,6 +4395,71 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400755244": {
+    "barrio": "Baró de Viver",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Un espai de creació teatral per a persones amb experiència. Assaig, interpretació i treball col·lectiu per construir i representar un especta cle. Activitat adreçada a per sones amb experiència prèvia en teatre amateur",
+      "es": "Un espacio de creación teatral para personas con experiencia. Ensayo, interpretación y trabajo colectivo para construir y representar un espectáculo. Actividad dirigida a personas con experiencia previa en teatro amateur"
+    },
+    "direccion": "Carrer de Quito 8",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-amateur_99400755244.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "19:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400755244",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.760x428.f4ad8a94.jpg",
+    "lat": 41.4462918208594,
+    "lon": 2.200290194498161,
+    "nombre": "Teatre amateur",
+    "precio_max": 34.07,
+    "precio_min": 34.07,
+    "sala": "Centre Cívic Baró de Viver",
+    "sala_id": "barcelona:via273003-8",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400755246": {
+    "barrio": "Baró de Viver",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Vine a viure una experiència única al taller de teatre! A través del joc, faràs les teves primeres passes en el món teatral, explorant personatges, emocions i històries Per a infants nascuts entre el 2020 i el 2022.",
+      "es": "¡Ven a vivir una experiencia única en el taller de teatro! A través del juego, darás tus primeros pasos en el mundo teatral, explorando personajes, emociones e historias. Para niños y niñas nacidos entre 2020 y 2022."
+    },
+    "direccion": "Carrer de Quito 8",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-infantil-teatre-menuts-des_99400755246.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "17:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400755246",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.760x428.61c73833.jpg",
+    "lat": 41.4462918208594,
+    "lon": 2.200290194498161,
+    "nombre": "Teatre menuts/des",
+    "precio_max": 16.61,
+    "precio_min": 16.61,
+    "publico": "infantil",
+    "sala": "Centre Cívic Baró de Viver",
+    "sala_id": "barcelona:via273003-8",
+    "subtipo": "formación",
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400755628": {
     "barrio": "el Clot",
     "caducado": "2026-11-28",
@@ -4314,46 +4505,6 @@
       ]
     },
     "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400755648": {
-    "barrio": "el Congrés i els Indians",
-    "caducado": "2026-11-17",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Vine a explorar com neix una peca escènica, quines decisions artístiques hi ha darrere i com podem esdevenir espectadores més actives ¡ crítiques. Alternarem diàlegs, anàlisi, tria de propostes ¡ debats per apropar-nos a les arts escèniques des d'una perspectiva més entenedora ¡ enriquidora. Vine a veure l'escena amb uns altres ulls! En aquesta ocasió, comptarem amb la participació de l'artista resident Pamela Demócrito, que mostrarà un fragment de la seva peça en creació Caos in Motion. A càrrec de: Maria Voronkova Durada: 90 minuts",
-      "es": "Ven a explorar cómo nace una pieza escénica, qué decisiones artísticas hay detrás y cómo podemos convertirnos en espectadores más activos y críticos. Alternaremos diálogos, análisis, selección de propuestas y debates para acercarnos a las artes escénicas desde una perspectiva más comprensible y enriquecedora. ¡Ven a ver la escena con otros ojos! En esta ocasión, contaremos con la participación de la artista residente Pamela Demócrito, que mostrará un fragmento de su pieza en creación Caos in Motion. A cargo de: Maria Voronkova. Duración: 90 minutos"
-    },
-    "direccion": "Carrer de Felip II 222",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/escoleta-de-cultura-conferencia-escenica-amb-l-artista-pamela-democrito_99400755648.html",
-    "funciones": [
-      [
-        "2026-11-17",
-        "19:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400755648",
-    "idioma_textos": "ca",
-    "lat": 41.42755131086321,
-    "lon": 2.1784411209301746,
-    "nombre": "Conferència escènica amb l'artista pamela demócrito",
-    "sala": "Centre Cívic Can Clariana Cultural",
-    "sala_id": "barcelona:via121402-222",
-    "subtipo": "conferencia o coloquio",
-    "temas": {
-      "ca": [
-        "arts escèniques",
-        "espectadors crítics"
-      ],
-      "es": [
-        "artes escénicas",
-        "espectadores críticos"
-      ]
-    },
-    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400755681": {
@@ -5077,6 +5228,31 @@
     },
     "tipo": "teatro",
     "traducido": "es"
+  },
+  "open_data_bcn:99400764219": {
+    "barrio": "el Turó de la Peira",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-12-17",
+    "direccion": "C Doctor Pi i Molist 39",
+    "disciplina": "cine",
+    "fuente": "Open Data BCN · Agenda d'actes i activitats",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
+    "funciones": [
+      [
+        "2026-12-17",
+        "16:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400764219",
+    "idioma_textos": "ca",
+    "lat": 41.43284101268699,
+    "lon": 2.1733368209384825,
+    "nombre": "Cinefòrum",
+    "sala": "Casal de Gent Gran Turó de la Peira",
+    "sala_id": "barcelona:via103003-39",
+    "subtipo": "conferencia o coloquio",
+    "tipo": "eventos"
   },
   "open_data_bcn:99400764417": {
     "barrio": "Vallcarca i els Penitents",
@@ -6092,6 +6268,47 @@
     "sala": "Centre Cívic La Sagrera La Barraca",
     "sala_id": "barcelona:via201308-29",
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400770402": {
+    "barrio": "Sarrià",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Un cicle que combina debat i teatre sobre temàtiques actuals i rellevants. Cada tema es tractarà en dues parts independents: una taula rodona a la Casa Orlandai sobre el tema seleccionat, i la setmana següent anirem al teatre a veure la representació d'una obra que explori el tema en profun ditat. Els assistents poden triar participar només en una de les activitats o en ambdues, segons la seva preferència. Organitza: Anna Roldós i Mò Bertran Aquest trimestre ens unim a la celebració dels 50 anys del Teatre Lliure i als 10 de la Sala Beckett. Com en un forat blanc, la mare d'aquesta família, una artista reputada, reconverteix la seva mort en llum, per combatre les disputes i tensions dels fills, en un espec tacle musical. .Dijous 10 de desembre, a les 19 h En parlarem amb Sergi Belbel, autor i direc tor de l'obra. Dijous 17 de desembre Anirem a veure EL FORAT BLANC, a la Sala Beckett.",
+      "es": "Un ciclo que combina debate y teatro sobre temáticas actuales y relevantes. Cada tema se tratará en dos partes independientes: una mesa redonda en la Casa Orlandai sobre el tema seleccionado, y la semana siguiente iremos al teatro a ver la representación de una obra que explore el tema en profundidad. Los asistentes pueden elegir participar solo en una de las actividades o en ambas, según su preferencia. Organiza: Anna Roldós y Mò Bertran. Este trimestre nos unimos a la celebración de los 50 años del Teatre Lliure y a los 10 de la Sala Beckett. Como en un agujero blanco, la madre de esta familia, una artista reputada, convierte su muerte en luz, para combatir las disputas y tensiones de los hijos, en un espectáculo musical. Jueves 10 de diciembre, a las 19 h: hablaremos con Sergi Belbel, autor y director de la obra. Jueves 17 de diciembre: iremos a ver EL FORAT BLANC, a la Sala Beckett."
+    },
+    "direccion": "Carrer de Jaume Piquet 23",
+    "disciplina": "teatro",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/xerrada-i-sortida-al-teatre-familia-herenci-llum_99400770402.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "19:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400770402",
+    "idioma_textos": "ca",
+    "lat": 41.3983599977031,
+    "lon": 2.1246720318706647,
+    "nombre": "Família, herènci, llum",
+    "precio_max": 3.28,
+    "precio_min": 3.28,
+    "sala": "Centre Cívic Casa Orlandai",
+    "sala_id": "barcelona:via165805-23",
+    "subtipo": "conferencia o coloquio",
+    "temas": {
+      "ca": [
+        "família",
+        "dol"
+      ],
+      "es": [
+        "familia",
+        "duelo"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400770456": {
@@ -7661,70 +7878,6 @@
       "es": [
         "comedia",
         "relación jefe y empleado"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400781890": {
-    "artista": "Brujo",
-    "barrio": "el Poble-sec",
-    "caducado": "2026-11-17",
-    "compra": "https://teatreapolo.com/cartelera/el-brujo-la-segunda-venida-de-cristo/",
-    "compra_sala": "https://teatreapolo.com",
-    "compra_tipo": "obra",
-    "comprobado": "2026-11-07",
-    "descripcion": {
-      "ca": "El Brujo torna al Teatre Apolo de Barcelona amb l'estrena del seu nou espectacle: La segunda venida de Cristo o el yoga de Jesús. Medalla d'Or al Mèrit de les Belles Arts 2002 entre altres distincions, Rafael Álvarez, El Brujo té una trajectòria de més de 50 anys d'experiència sobre les taules i afirma que aquest espectacle és el títol més arriscat de tota la carrera en teatre, un monòleg enginyós amb grans tocs d'humor. Una obra complexa sobre l'exposició dels Evangelis, sobretot l'evangeli de Sant Joan, els fragments més cridaners, especials i simbòlics des de la perspectiva de la filosofia oriental i la ciència del ioga de l'Índia. És un moment en què el món necessita aquest coneixement.",
-      "es": "El Brujo vuelve al Teatro Apolo de Barcelona con el estreno de su nuevo espectáculo: La segunda venida de Cristo o el yoga de Jesús. Medalla de Oro al Mérito de las Bellas Artes 2002 entre otras distinciones, Rafael Álvarez, El Brujo, tiene una trayectoria de más de 50 años de experiencia sobre las tablas y afirma que este espectáculo es el título más arriesgado de toda su carrera en teatro, un monólogo ingenioso con grandes toques de humor. Una obra compleja sobre la exposición de los Evangelios, sobre todo el evangelio de San Juan, los fragmentos más llamativos, especiales y simbólicos desde la perspectiva de la filosofía oriental y la ciencia del yoga de la India. Es un momento en que el mundo necesita este conocimiento."
-    },
-    "direccion": "Avinguda del Paral·lel 57",
-    "duracion": 100,
-    "equipo": [
-      [
-        "amb",
-        "Brujo"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-la-segunda-venida-de-cristo-o-el-yoga-de-jesus-amb-el-brujo_99400781890.html",
-    "funciones": [
-      [
-        "2026-11-17",
-        "20:00"
-      ]
-    ],
-    "generos": [
-      "monólogo",
-      "comedia"
-    ],
-    "id": "open_data_bcn:99400781890",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/cristo.760x428.3b9ab449.jpg",
-    "lat": 41.37478866980459,
-    "lon": 2.17033375490776,
-    "nombre": "La segunda venida de Cristo o el yoga de Jesús",
-    "precio_max": 30.0,
-    "precio_min": 22.0,
-    "premios": [
-      {
-        "ca": "Medalla d'Or al Mèrit de les Belles Arts 2002",
-        "cita": "Medalla d'Or al Mèrit de les Belles Arts 2002",
-        "es": "Medalla de Oro al Mérito de las Bellas Artes 2002"
-      }
-    ],
-    "sala": "Teatre Apolo",
-    "sala_id": "barcelona:via198804-57",
-    "temas": {
-      "ca": [
-        "evangelis",
-        "filosofia oriental",
-        "ioga"
-      ],
-      "es": [
-        "evangelios",
-        "filosofía oriental",
-        "yoga"
       ]
     },
     "tipo": "teatro",
@@ -11952,6 +12105,35 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400786949": {
+    "barrio": "la Font de la Guatlla",
+    "caducado": "2026-12-17",
+    "compra": "https://caixaforum.org/ca/barcelona/p/temps-de-cinema.-el-cineclub-de-caixaforum-barcelona",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-08",
+    "direccion": "Avinguda de Francesc Ferrer i Guàrdia 6",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/cicle-temps-de-cinema-migracions_99400786949.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "10:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400786949",
+    "idioma_textos": "ca",
+    "lat": 41.37129346461749,
+    "lon": 2.1495740199541986,
+    "nombre": "Temps de cinema. Migracions",
+    "pagina_obra": "https://caixaforum.org/ca/barcelona/p/temps-de-cinema.-el-cineclub-de-caixaforum-barcelona",
+    "precio_max": 4.0,
+    "precio_min": 4.0,
+    "sala": "CaixaForum Barcelona",
+    "sala_id": "barcelona:via198702-6",
+    "subtipo": "festival",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400787032": {
     "artista": "Mariona Esplugues",
     "barrio": "el Barri Gòtic",
@@ -12233,59 +12415,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400787052": {
-    "artista": "Oye Sherman i Andrés Fajngold",
-    "barrio": "la Vila de Gràcia",
-    "caducado": "2026-11-17",
-    "compra": "https://espaitexas.cat/espectacle/oversharing/",
-    "compra_tipo": "obra",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Oye Sherman i Andrés Fajngold s'uneixen per fer allò que millor saben: explicar massa coses. A Oversharing, els dos còmics comparteixen escenari en un espectacle d'humor directe, imprevisible i sense filtres, on les anècdotes personals, les idees a mig coure i la improvisació es barregen amb l'absurd i la complicitat amb el públic. Un work in progress permanent en què qualsevol cosa pot passar. I, sobretot, qualsevol cosa es pot explicar. Encara que potser no calgués.",
-      "es": "Oye Sherman y Andrés Fajngold se unen para hacer lo que mejor saben: contar demasiadas cosas. En Oversharing, los dos cómicos comparten escenario en un espectáculo de humor directo, impredecible y sin filtros, donde las anécdotas personales, las ideas a medio cocer y la improvisación se mezclan con el absurdo y la complicidad con el público. Un work in progress permanente en el que cualquier cosa puede pasar. Y, sobre todo, cualquier cosa se puede contar. Aunque quizá no hiciera falta."
-    },
-    "direccion": "Carrer de Bailèn 205",
-    "duracion": 70,
-    "equipo": [
-      [
-        "autoria",
-        "Oye Sherman i Andrés Fajngold"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-oversharing-de-oye-sherman-i-andres-fajngold_99400787052.html",
-    "funciones": [
-      [
-        "2026-11-17",
-        "20:00"
-      ]
-    ],
-    "generos": [
-      "comedia"
-    ],
-    "id": "open_data_bcn:99400787052",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/oversharing.760x428.0620c3eb.jpg",
-    "lat": 41.40204173467415,
-    "lon": 2.163663388757884,
-    "nombre": "Oversharing",
-    "precio_max": 22.5,
-    "precio_min": 13.5,
-    "sala": "Espai Texas",
-    "sala_id": "barcelona:via31300-205",
-    "temas": {
-      "ca": [
-        "humor",
-        "improvisació"
-      ],
-      "es": [
-        "humor",
-        "improvisación"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
   "open_data_bcn:99400787057": {
     "artista": "Marta Buchaca",
     "barrio": "la Vila de Gràcia",
@@ -12483,6 +12612,46 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400787520": {
+    "barrio": "Sants",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Cinema Violeta és un espai periòdic de la Lleialtat dedicat a descobrir realitzadores, cineastes i documentalistes conegudes o invisibilitzades que, a través dels seus films, han tractat temàtiques amb mirada de dona i perspectiva feminista. Després de les projeccions, hi ha un espai de col·loqui obert amb el públic. Programació 17 setembre «La llum que imaginem» de Payal Kapadia Índia | 2024 | 118 min VOS català | drama social Una història sobre l'amistat femenina en un Mumbai en constant activitat a través de la mirada de tres dones que es troben en cruïlles vitals: Prabha es debat entre un nou amor i la memòria del seu marit, emigrat a Alemanya; Anu manté una relació secreta amb un noi musulmà; i Parvaty s'enfronta a un constructor que vol demolir l'edifici de barraques on viu.",
+      "es": "Cinema Violeta es un espacio periódico de la Lleialtat dedicado a descubrir realizadoras, cineastas y documentalistas conocidas o invisibilizadas que, a través de sus films, han tratado temáticas con mirada de mujer y perspectiva feminista. Después de las proyecciones, hay un espacio de coloquio abierto con el público. Programación 17 septiembre «La llum que imaginem» de Payal Kapadia India | 2024 | 118 min VOS catalán | drama social Una historia sobre la amistad femenina en un Mumbai en constante actividad a través de la mirada de tres mujeres que se encuentran en encrucijadas vitales: Prabha se debate entre un nuevo amor y la memoria de su marido, emigrado a Alemania; Anu mantiene una relación secreta con un chico musulmán; y Parvaty se enfrenta a un constructor que quiere derribar el edificio de barracas donde vive."
+    },
+    "direccion": "Carrer d'Olzinelles 31",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/cicle-cinema-violeta_99400787520.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400787520",
+    "idioma_textos": "ca",
+    "lat": 41.37291765088582,
+    "lon": 2.1366981790746196,
+    "nombre": "Cinema Violeta",
+    "sala": "La Lleialtat Santsenca",
+    "sala_id": "barcelona:via235208-31",
+    "subtipo": "festival",
+    "temas": {
+      "ca": [
+        "feminisme",
+        "amistat femenina"
+      ],
+      "es": [
+        "feminismo",
+        "amistad femenina"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400787639": {
@@ -13726,59 +13895,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400789160": {
-    "artista": "Teatro niño proletario (Xile)",
-    "barrio": "el Raval",
-    "caducado": "2026-11-17",
-    "compra": "https://tantarantana.com/production/exhumar-teatre-26-27/",
-    "compra_sala": "http://www.tantarantana.com",
-    "compra_tipo": "obra",
-    "comprobado": "2026-11-07",
-    "descripcion": {
-      "ca": "<< Una investigació artística – arqueològica >> Una conferència performàtica que exposa la investigació artística – arqueològica de la recerca dels fragments de l'edifici de La Moneda, bombardejada l'11 de setembre de 1973. Els detalls del projecte, situats en el present polític de Xile, obren portes al límit de la legalitat, amb el desig de recuperar i ofrenar a la comunitat un fragment fundacional de la nostra desmembrada memòria recent.",
-      "es": "<< Una investigación artística – arqueológica >> Una conferencia performática que expone la investigación artística – arqueológica de la búsqueda de los fragmentos del edificio de La Moneda, bombardeado el 11 de septiembre de 1973. Los detalles del proyecto, situados en el presente político de Chile, abren puertas al límite de la legalidad, con el deseo de recuperar y ofrecer a la comunidad un fragmento fundacional de nuestra desmembrada memoria reciente."
-    },
-    "direccion": "Carrer de les Flors 22",
-    "duracion": 60,
-    "equipo": [
-      [
-        "a càrrec de",
-        "Teatro niño proletario (Xile)"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-exhumar-a-carrec-de-teatro-nino-proletario-xile_99400789160.html",
-    "funciones": [
-      [
-        "2026-11-17",
-        "20:30"
-      ]
-    ],
-    "generos": [
-      "teatro documental"
-    ],
-    "id": "open_data_bcn:99400789160",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/exhumar.760x428.15fd4c50.jpg",
-    "lat": 41.37596959387577,
-    "lon": 2.1673789423748864,
-    "nombre": "Exhumar",
-    "precio_max": 23.0,
-    "precio_min": 14.0,
-    "sala": "Tantarantana Teatre",
-    "sala_id": "barcelona:via127409-22",
-    "sala_interior": "Baixos 22",
-    "temas": {
-      "ca": [
-        "memòria històrica"
-      ],
-      "es": [
-        "memoria histórica"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
   "open_data_bcn:99400789168": {
     "artista": "Teatro apátrida (Espanya - Xile)",
     "barrio": "el Raval",
@@ -14320,33 +14436,6 @@
     },
     "tipo": "teatro",
     "traducido": "es"
-  },
-  "open_data_bcn:99400789410": {
-    "barrio": "la Vila de Gràcia",
-    "caducado": "2026-11-17",
-    "compra": "https://shop.paylogic.com/95553053262946499d12d8ff3257b963/tatty-macleod-at-golems-barcelona-17-november-2026",
-    "compra_tipo": "obra",
-    "comprobado": "2026-11-08",
-    "direccion": "Carrer de Sant Lluís 64",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-tatty-macleod_99400789410.html",
-    "funciones": [
-      [
-        "2026-11-17",
-        "19:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400789410",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/tatty.760x428.2bcbd059.jpg",
-    "lat": 41.40612256064371,
-    "lon": 2.161422452441883,
-    "nombre": "Tatty MacLeod",
-    "precio_max": 37.8,
-    "precio_min": 37.8,
-    "sala": "Teatre Golem's",
-    "sala_id": "barcelona:via306306-64",
-    "tipo": "teatro"
   },
   "open_data_bcn:99400789477": {
     "artista": "cia. )e( espai en construcció",
@@ -16579,6 +16668,60 @@
     "tipo": "magia",
     "traducido": "es"
   },
+  "open_data_bcn:99400791229": {
+    "barrio": "el Camp de l'Arpa del Clot",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-12-17",
+    "descripcion": {
+      "ca": "Fail Again Ensemble és un projecte musical i performatiu d'improvisació contemporània, creat a finals de 2025, que treballa amb instruments acústics de vent, metall i percussió per intervenir en espais diversos i en col·laboració interdisciplinària. La proposta articula composicions escrites i obertes amb el llenguatge del Soundpainting, permetent la creació musical en temps real i l'adaptació a cada context específic."
+    },
+    "direccion": "Placeta de l'Oca 0",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-fail-again-ensemble-ajornat_99400791229.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791229",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.6_CV_FAIL_AGAIN_ENSEMBLE.760x428.aea1fd3f.jpg",
+    "lat": 41.408769247898974,
+    "lon": 2.1850069974259485,
+    "nombre": "Fail Again Ensemble",
+    "sala": "Placeta de l'Oca",
+    "sala_id": "barcelona:via701926-0",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400791339": {
+    "barrio": "la Maternitat i Sant Ramon",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-12-17",
+    "descripcion": {
+      "ca": "Barna Sabor Trubača és un col·lectiu musical amb base a Barcelona que reinterpreta la tradició balcànica des d'una mirada mediterrània, connectant l'energia de les Brass Bands romanís amb la cultura festiva de carrer."
+    },
+    "direccion": "Carrer del Cardenal Reig 35",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-barna-sabor-trubaca-ajornat_99400791339.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791339",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.3_CV_BARNA_SABOR_TRUBACA.760x428.da744f93.jpg",
+    "lat": 41.37892467163674,
+    "lon": 2.116919660567984,
+    "nombre": "Barna Sabor Trubača",
+    "sala": "C. del Cardenal Reig, 35",
+    "sala_id": "barcelona:via65200-35",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400791392": {
     "barrio": "Vallcarca i els Penitents",
     "caducado": "2026-12-16",
@@ -16719,6 +16862,34 @@
     "sala_id": "barcelona:via54000-44",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400791446": {
+    "barrio": "el Bon Pastor",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-12-17",
+    "descripcion": {
+      "ca": "\"A taula!\" és un espectacle còmic per a tots els públics protagonitzat per l'\"Stefi\", un personatge solitari i desconfiat que es troba sol el dia del dinar de Nadal. La casa se li fa gran —la taula, les cadires...— perquè no hi ha ningú amb qui compartir-la. Sota el to còmic i tendre, la proposta amaga una capa de lectura més profunda: la realitat de la gent gran que passa les festes en solitud."
+    },
+    "direccion": "Jardins d'Isabel Domínguez Paniagua 0",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-a-taula-ajornat_99400791446.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791446",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/8.3_NUB_A_TAULA.760x428.fe020691.jpg",
+    "lat": 41.43612955945953,
+    "lon": 2.2058136223247278,
+    "nombre": "A taula!",
+    "publico": "todos los públicos",
+    "sala": "Jardins Isabel Domínguez",
+    "sala_id": "barcelona:via701886-0",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400791455": {
     "barrio": "Sant Andreu",
     "caducado": "2026-12-05",
@@ -16811,6 +16982,43 @@
     "nombre": "Stand Up Comedy",
     "sala": "Ateneu La Bòbila de Porta",
     "sala_id": "barcelona:via117609-1",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400791806": {
+    "barrio": "la Prosperitat",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-11-27",
+    "descripcion": {
+      "ca": "A càrrec de la cia. Bitxicleta Organitza: el Raconet, espai familiar del Casal"
+    },
+    "direccion": "Pl Àngel Pestaña 1",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Bitxicleta"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-magia-pallassos-i-cancons_99400791806.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "17:00"
+      ]
+    ],
+    "generos": [
+      "clown"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791806",
+    "idioma_textos": "ca",
+    "lat": 41.44171279566282,
+    "lon": 2.179926813319305,
+    "nombre": "Màgia, pallassos i cançons",
+    "publico": "familiar",
+    "sala": "Casal de Barri Comunitari de Prosperitat",
+    "sala_id": "barcelona:via16350-1",
+    "subtipo": "clown",
     "tipo": "teatro"
   },
   "open_data_bcn:99400792163": {
@@ -17027,6 +17235,32 @@
     "sala": "Escola Cavall Bernat",
     "sala_id": "barcelona:via30602-113",
     "sala_interior": "Teatre",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400793548": {
+    "barrio": "Sant Andreu",
+    "caducado": "2026-12-17",
+    "comprobado": "2026-12-16",
+    "descripcion": {
+      "ca": "El grup de teatre Els Atrevits del Casal Bascònia oferirà una representació teatral per gaudir d'una estona plena d'humor i cultura."
+    },
+    "direccion": "Carrer de Bascònia 42",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/representacio-a-carrec-del-grup-de-teatre-els-atrevits-del-casal-basconia_99400793548.html",
+    "funciones": [
+      [
+        "2026-12-17",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400793548",
+    "idioma_textos": "ca",
+    "lat": 41.43612220833439,
+    "lon": 2.1870553596811515,
+    "nombre": "Representació a càrrec del grup de teatre Els Atrevits del Casal Bascònia",
+    "sala": "Casal de Gent Gran Bascònia",
+    "sala_id": "barcelona:via354604-42",
     "tipo": "teatro"
   },
   "webs_salas:06cf230b024b496e": {

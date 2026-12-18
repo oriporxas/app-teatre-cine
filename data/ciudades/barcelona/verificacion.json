@@ -2,25 +2,11 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-17",
-    "publicadas": 56
+    "fecha": "2026-12-18",
+    "publicadas": 55
   },
   "escena": {
     "anomalias": [
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400658401",
-        "id": "open_data_bcn:99400702277",
-        "regla": "repetida",
-        "titulo": "Anem al Teatre"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400675203",
-        "id": "open_data_bcn:99400755246",
-        "regla": "repetida",
-        "titulo": "Teatre menuts/des"
-      },
       {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400753780",
@@ -69,20 +55,6 @@
         "id": "open_data_bcn:99400790058",
         "regla": "fecha",
         "titulo": "Misión impro-sible"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400675213",
-        "id": "open_data_bcn:99400791176",
-        "regla": "repetida",
-        "titulo": "Teatre júnior"
-      },
-      {
-        "accion": "aviso",
-        "detalle": "mismo título y sala que open_data_bcn:99400755244",
-        "id": "open_data_bcn:99400791180",
-        "regla": "repetida",
-        "titulo": "Teatre amateur"
       },
       {
         "accion": "aviso",
@@ -174,14 +146,21 @@
         "id": "open_data_bcn:99400793503",
         "regla": "fecha",
         "titulo": "La Ronda"
+      },
+      {
+        "accion": "aviso",
+        "detalle": "mismo título y sala que open_data_bcn:99400793666",
+        "id": "open_data_bcn:99400793667",
+        "regla": "repetida",
+        "titulo": "Fragile"
       }
     ],
     "corregidas_por_regla": {
       "fecha": 15,
-      "repetida": 9,
+      "repetida": 6,
       "sin_funciones": 1
     },
-    "fecha": "2026-12-17",
-    "publicadas": 684
+    "fecha": "2026-12-18",
+    "publicadas": 700
   }
 }
