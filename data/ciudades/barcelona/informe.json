@@ -2,7 +2,7 @@
   "actividades_vigentes": 7013,
   "app": {
     "compra": {
-      "buscadas_hoy": 3,
+      "buscadas_hoy": 1,
       "con_enlace": 342,
       "encontradas": 184,
       "obra": 286,
@@ -16,12 +16,8 @@
       "duracion_nueva": 3,
       "equipo_ampliado": 24,
       "equipo_nuevo": 7,
-      "errores": [
-        "https://teatreapolo.com/cartelera/a-puerta-cerrada/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.salapangoli.com/producto/un-nadal-amb-en-tilikum/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
-      ],
       "ia_hoy": 0,
-      "leidas_hoy": 2,
+      "leidas_hoy": 0,
       "premios_nuevos": 5
     },
     "fichas_personas": {
@@ -107,7 +103,7 @@
       "pendientes": 282
     },
     "personas": {
-      "buscados_hoy": 78,
+      "buscados_hoy": 52,
       "descartados_por_papel": 33,
       "encontrados": 114,
       "nombres": 1808,
@@ -123,9 +119,9 @@
     }
   },
   "biografias": {
-    "buscadas_hoy": 137,
-    "cine": 135,
-    "con_ficha": 375,
+    "buscadas_hoy": 63,
+    "cine": 393,
+    "con_ficha": 633,
     "escena_encontradas": 240,
     "escena_nombres": 1808,
     "leidas_hoy": 0
@@ -139,16 +135,16 @@
         "sesiones": 0
       },
       "Cinema Dididado": {
-        "como": "su web no permite programas (robots.txt)",
+        "como": "sin horarios legibles en su web",
         "sesiones": 0
       },
       "Cinemes Girona": {
-        "como": "sin horarios legibles en su web",
+        "como": "elqueque",
         "sesiones": 0
       },
       "Cinemes Verdi": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 216
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -187,32 +183,32 @@
         "sesiones": 0
       },
       "Institut Italià de Cultura de Barcelona": {
-        "como": "su web no permite programas (robots.txt)",
+        "como": "sin horarios legibles en su web",
         "sesiones": 0
       },
       "Mooby Arenas": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 284
       },
       "Mooby Aribau": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 84
       },
       "Mooby Balmes": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 241
       },
       "Mooby Bosque": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 168
       },
       "Mooby Glòries": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 164
       },
       "Mooby Gran Sarrià": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 207
       },
       "Recursos d'Animació Intercultural RAI": {
         "como": "sin horarios legibles en su web",
@@ -223,11 +219,11 @@
         "sesiones": 144
       },
       "Verdi Park": {
-        "como": "sin horarios legibles en su web",
+        "como": "elqueque",
         "sesiones": 0
       },
       "Yelmo La Maquinista": {
-        "como": "sin horarios legibles en su web",
+        "como": "su web no permite programas (robots.txt)",
         "sesiones": 0
       },
       "Zumzeig Cinecooperativa": {
@@ -235,17 +231,21 @@
         "sesiones": 0
       }
     },
-    "con_sesiones_en_cines": 1,
-    "con_tmdb": 11,
+    "con_sesiones_en_cines": 8,
+    "con_tmdb": 35,
     "fecha": "2026-12-19",
-    "peliculas": 24,
+    "peliculas": 52,
     "sesiones_agenda": 144,
-    "sesiones_cines": 144,
+    "sesiones_cines": 1508,
     "tmdb": {
-      "con_premios": 3,
-      "identificadas": 11,
-      "peliculas": 24,
+      "con_premios": 7,
+      "identificadas": 45,
+      "peliculas": 62,
       "sin_identificar": [
+        "El Cascanueces - The Royal Ballet de Londres",
+        "F. Espectador: La casa de mis abuelos",
+        "Sessió TETA: Fatherland",
+        "Concierto de fin de año ? En directo desde la Berliner Philharmonie Concerthouse",
         "Projeccions de Nadal: Anem al circ!",
         "Atelier of witch hat",
         "El gran nadal dels animals",
@@ -263,7 +263,7 @@
     },
     "verificacion": {
       "corregidas_por_regla": {},
-      "publicadas": 24
+      "publicadas": 52
     }
   },
   "ciudad": {
@@ -279,17 +279,23 @@
   },
   "clasificado_por": {
     "ia": 335,
-    "señales": 862
+    "señales": 863
   },
   "cobertura": {
     "cines_con_horarios": [
+      "Cinemes Verdi",
+      "Mooby Arenas",
+      "Mooby Aribau",
+      "Mooby Balmes",
+      "Mooby Bosque",
+      "Mooby Glòries",
+      "Mooby Gran Sarrià",
       "Renoir Floridablanca"
     ],
     "cines_sin_horarios": {
       "Ateneu Barcelonès": "sin web",
-      "Cinema Dididado": "su web no permite programas (robots.txt)",
-      "Cinemes Girona": "sin horarios legibles en su web",
-      "Cinemes Verdi": "sin horarios legibles en su web",
+      "Cinema Dididado": "sin horarios legibles en su web",
+      "Cinemes Girona": "elqueque",
       "Cinesa Diagonal": "su web no permite programas (robots.txt)",
       "Cinesa Diagonal Mar": "su web no permite programas (robots.txt)",
       "Cinesa SOM Multiespai": "su web no permite programas (robots.txt)",
@@ -299,16 +305,10 @@
       "Filmoteca de Catalunya": "sin horarios legibles en su web",
       "Fàbrica de Creació Ateneu Popular 9 Barris": "sin horarios legibles en su web",
       "Institut Français de Barcelone": "sin horarios legibles en su web",
-      "Institut Italià de Cultura de Barcelona": "su web no permite programas (robots.txt)",
-      "Mooby Arenas": "sin horarios legibles en su web",
-      "Mooby Aribau": "sin horarios legibles en su web",
-      "Mooby Balmes": "sin horarios legibles en su web",
-      "Mooby Bosque": "sin horarios legibles en su web",
-      "Mooby Glòries": "sin horarios legibles en su web",
-      "Mooby Gran Sarrià": "sin horarios legibles en su web",
+      "Institut Italià de Cultura de Barcelona": "sin horarios legibles en su web",
       "Recursos d'Animació Intercultural RAI": "sin horarios legibles en su web",
-      "Verdi Park": "sin horarios legibles en su web",
-      "Yelmo La Maquinista": "sin horarios legibles en su web",
+      "Verdi Park": "elqueque",
+      "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
       "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
     },
     "con_actividades": 89,
@@ -331,19 +331,19 @@
     "sin_actividades": 72
   },
   "compra": {
-    "buscadas_hoy": 3,
+    "buscadas_hoy": 1,
     "con_enlace": 342,
     "encontradas": 184,
     "obra": 286,
     "portadas": 240,
     "sala": 56
   },
-  "con_detalle": 1045,
+  "con_detalle": 1046,
   "con_enlace_compra": 396,
   "con_idioma": 75,
-  "con_precio": 1190,
+  "con_precio": 1191,
   "con_publico": 287,
-  "duracion_minutos": 56.3,
+  "duracion_minutos": 20.1,
   "errores": [],
   "fecha": "2026-12-19",
   "fichas_obra": {
@@ -352,12 +352,8 @@
     "duracion_nueva": 3,
     "equipo_ampliado": 24,
     "equipo_nuevo": 7,
-    "errores": [
-      "https://teatreapolo.com/cartelera/a-puerta-cerrada/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.salapangoli.com/producto/un-nadal-amb-en-tilikum/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
-    ],
     "ia_hoy": 0,
-    "leidas_hoy": 2,
+    "leidas_hoy": 0,
     "premios_nuevos": 5
   },
   "fichas_personas": {
@@ -391,14 +387,14 @@
             "registros": 4970
           }
         },
-        "fecha": "2026-12-19T10:51:44+0000"
+        "fecha": "2026-12-19T17:40:55+0000"
       },
       "equipamientos": 3036,
       "guia": {
         "errores": 0,
-        "fichas_en_cache": 3569,
-        "leidas_hoy": 168,
-        "pendientes": 3544
+        "fichas_en_cache": 3605,
+        "leidas_hoy": 36,
+        "pendientes": 3508
       },
       "por_agenda": {
         "activitats": 2241,
@@ -407,7 +403,8 @@
       }
     },
     "webs_salas": {
-      "con_web": 23,
+      "aviso": "sin tiempo: el resto, mañana",
+      "con_web": 22,
       "descartadas": 21,
       "errores": [
         "https://rai.barcelona: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
@@ -427,22 +424,19 @@
         "https://www.teatredelraval.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
       ],
       "funciones": 1,
       "leidas_ia": 0,
       "obras": 1,
-      "paginas": 29,
+      "paginas": 26,
       "salas_sin_agenda": 35
     }
   },
   "ia": {
     "clasificar": {
       "activa": true,
-      "candidatas": 1953,
+      "candidatas": 1959,
       "detalles": [
         "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
       ],
@@ -456,8 +450,8 @@
         "repetidas_normal": 0
       },
       "modelo": "claude-sonnet-5-5",
-      "pendientes_antes": 1317,
-      "pendientes_despues": 1317,
+      "pendientes_antes": 1323,
+      "pendientes_despues": 1323,
       "tarea": "clasificar",
       "tokens_cache": 0,
       "tokens_cache_escritura": 0,
@@ -559,7 +553,7 @@
     "modelo": "claude-haiku-5-5",
     "pendientes": 282
   },
-  "inicio": "2026-12-19T10:51:44+0000",
+  "inicio": "2026-12-19T17:40:55+0000",
   "magia": {
     "incluye": 2,
     "principal": 22,
@@ -571,7 +565,7 @@
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
     "eventos": 2,
-    "leidas": 802,
+    "leidas": 811,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -591,17 +585,17 @@
       "https://beteve.cat/tag/festivals/feed/": 4,
       "https://beteve.cat/tag/magia/feed/": 7,
       "https://deadline.com/feed/": 12,
-      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 55,
+      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 56,
       "https://geniimagazine.com/feed/": 15,
       "https://playbill.com/rss/news": 10,
-      "https://rss.elconfidencial.com/cultura/": 14,
-      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 35,
+      "https://rss.elconfidencial.com/cultura/": 0,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 34,
       "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 20,
       "https://variety.com/feed/": 10,
-      "https://www.20minutos.es/rss/cinemania/": 82,
+      "https://www.20minutos.es/rss/cinemania/": 87,
       "https://www.20minutos.es/rss/cultura/": 26,
       "https://www.abc.es/rss/2.0/cultura/": 25,
-      "https://www.abc.es/rss/2.0/cultura/teatros/": 0,
+      "https://www.abc.es/rss/2.0/cultura/teatros/": 16,
       "https://www.americantheatre.org/feed/": 18,
       "https://www.ara.cat/rss/cultura/": 65,
       "https://www.elcritic.cat/feed/": 10,
@@ -610,10 +604,10 @@
       "https://www.elmundo.es/rss/cultura/teatro.xml": 1,
       "https://www.espinof.com/index.xml": 20,
       "https://www.europapress.es/rss/rss.aspx?ch=00126": 10,
-      "https://www.fotogramas.es/rss/all.xml/": 50,
+      "https://www.fotogramas.es/rss/all.xml/": 49,
       "https://www.hollywoodreporter.com/feed/": 10,
       "https://www.indiewire.com/feed/": 12,
-      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 74,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 78,
       "https://www.lavanguardia.com/rss/cultura.xml": 100,
       "https://www.masescena.es/feed/": 10,
       "https://www.revistagodot.com/feed/": 12,
@@ -635,7 +629,7 @@
     "publicadas": 13
   },
   "personas": {
-    "buscados_hoy": 78,
+    "buscados_hoy": 52,
     "descartados_por_papel": 33,
     "encontrados": 114,
     "nombres": 1808,
@@ -645,12 +639,12 @@
     "cine": 131,
     "circo": 23,
     "danza": 92,
-    "evento": 397,
+    "evento": 398,
     "magia": 22,
     "musical": 40,
     "teatro": 492
   },
-  "publicadas": 1197,
+  "publicadas": 1198,
   "salas_con_espectaculos": 203,
   "salas_con_nombre": 201,
   "verificacion": {
