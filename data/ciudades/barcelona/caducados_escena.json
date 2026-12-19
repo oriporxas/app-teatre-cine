@@ -1179,47 +1179,6 @@
     "tipo": "eventos",
     "traducido": "es"
   },
-  "open_data_bcn:99400702919": {
-    "barrio": "el Parc i la Llacuna del Poblenou",
-    "caducado": "2026-11-18",
-    "comprobado": "2026-11-17",
-    "descripcion": {
-      "ca": "Benvinguts al cabaret solidari \"Fragments: Des del Riu Fins al Mar\"! Aquest emocionant esdeveniment, reuneix talentosos artistes que es presenten de forma gratuïta per recaptar fons per ajuda sanitària a Gaza. Amb un variat espectacle ple de màgia, acrobàcies i humor, cada actuació promet portar-te a un món de creativitat i emoció, tot mentre recolzem una causa noble. No t'ho perdis!",
-      "es": "¡Bienvenidos al cabaret solidario \"Fragments: Des del Riu Fins al Mar\"! Este emocionante evento reúne a talentosos artistas que actúan de forma gratuita para recaudar fondos para la ayuda sanitaria en Gaza. Con un variado espectáculo lleno de magia, acrobacias y humor, cada actuación promete llevarte a un mundo de creatividad y emoción, mientras apoyamos una causa noble. ¡No te lo pierdas!"
-    },
-    "direccion": "Carrer de Buenaventura Muñoz 21",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-cabaret-des-del-riu-fins-al-mar_99400702919.html",
-    "funciones": [
-      [
-        "2026-11-18",
-        "19:00"
-      ]
-    ],
-    "generos": [
-      "cabaret"
-    ],
-    "id": "open_data_bcn:99400702919",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1720704942_PALESTINALIBRE_FONDO_BLANCO_HORIZONTAL_A3.760x428.c668aa75.jpg",
-    "lat": 41.39174570900244,
-    "lon": 2.184766821590944,
-    "nombre": "Des del riu fins al mar",
-    "sala": "Centre Cívic Parc Sandaru",
-    "sala_id": "barcelona:via50803-21",
-    "temas": {
-      "ca": [
-        "solidaritat",
-        "ajuda humanitària"
-      ],
-      "es": [
-        "solidaridad",
-        "ayuda humanitaria"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
   "open_data_bcn:99400703890": {
     "barrio": "el Parc i la Llacuna del Poblenou",
     "caducado": "2026-11-25",
@@ -1543,6 +1502,33 @@
     "sala_id": "barcelona:via232902-9",
     "tipo": "teatro",
     "traducido": "es"
+  },
+  "open_data_bcn:99400717255": {
+    "barrio": "Vallvidrera, el Tibidabo i les Planes",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-12-16",
+    "descripcion": {
+      "ca": "Descobrirem diferents racons temàtics inspirats en la tardor i el Tió: trobaràs un espai sensorial per experimentar amb elements de la natura, un racó de lectura amb contes i històries de temporada, i un espai de manualitats on aprendrem a ser unes castanyeres de veritat. Cada racó oferirà una proposta diferent perquè els infants puguin explorar, jugar i aprendre al seu ritme. I, per acabar la jornada, compartirem un dels moments més esperats, farem cagar el Tió i celebrarem plegats l'arribada de les festes! Si hi assistiu caldrà indicar l'edat dels infants inscrits contactant al 662 211 287. Aquesta activitat requereix d'acompanyament de la persona adulta responsable de l'infant. En cas contrari, cal posar-se en contacte amb el centre cívic a infants@cclelectric.com per tal de tramitar la inscripció d'un menor no acompanyat."
+    },
+    "direccion": "Carretera de Vallvidrera a les Planes 6",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-caga-tio_99400717255.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "17:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400717255",
+    "idioma_textos": "ca",
+    "lat": 41.419167750404895,
+    "lon": 2.0978915121246664,
+    "nombre": "Caga tió!",
+    "publico": "familiar",
+    "sala": "Centre Cívic l'Elèctric",
+    "sala_id": "barcelona:via700059-6",
+    "tipo": "teatro"
   },
   "open_data_bcn:99400717428": {
     "barrio": "el Parc i la Llacuna del Poblenou",
@@ -3651,6 +3637,44 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400748471": {
+    "barrio": "el Putxet i el Farró",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "El Col·lectiu Iguana, un grup de veïns amants del cinema d'autor, ens proposa una trobada mensual per visionar col·lectivament una pel·lícula. A càrrec del Grup Iguana",
+      "es": "El Colectivo Iguana, un grupo de vecinos amantes del cine de autor, nos propone un encuentro mensual para visionar colectivamente una película. A cargo del Grupo Iguana"
+    },
+    "direccion": "Carrer de Saragossa 29",
+    "disciplina": "cine",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/activitat-cineforum_99400748471.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400748471",
+    "idioma_textos": "ca",
+    "lat": 41.40144911965885,
+    "lon": 2.149816841793133,
+    "nombre": "Cinefòrum",
+    "sala": "Centre Cívic Vil·la Urània",
+    "sala_id": "barcelona:via369306-29",
+    "subtipo": "conferencia o coloquio",
+    "temas": {
+      "ca": [
+        "cinema d'autor"
+      ],
+      "es": [
+        "cine de autor"
+      ]
+    },
+    "tipo": "eventos",
+    "traducido": "es"
+  },
   "open_data_bcn:99400748744": {
     "barrio": "el Congrés i els Indians",
     "caducado": "2026-12-01",
@@ -4079,53 +4103,6 @@
         "igualdad",
         "relaciones tóxicas",
         "feminismo"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400750539": {
-    "barrio": "el Clot",
-    "caducado": "2026-11-18",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A càrrec de la cia. Martín Melinsky Un maldestre oficinista, descontent amb la seva feina i la seva vida, emprèn un viatge cap a la seva pròpia validació, reconeixement i autoestima quan l'avorriment que genera la rutina el porti a jugar amb els seus elements de treball per transportar-se a mons de fantasia. ESPECTACLE DINS L'ESCENA BCN",
-      "es": "A cargo de la cia. Martín Melinsky. Un torpe oficinista, descontento con su trabajo y su vida, emprende un viaje hacia su propia validación, reconocimiento y autoestima cuando el aburrimiento que genera la rutina lo lleve a jugar con sus elementos de trabajo para transportarse a mundos de fantasía. ESPECTÁCULO DENTRO DE L'ESCENA BCN"
-    },
-    "direccion": "Gran Via de les Corts Catalanes 837",
-    "equipo": [
-      [
-        "a càrrec de",
-        "Martín Melinsky"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-unic_99400750539.html",
-    "funciones": [
-      [
-        "2026-11-18",
-        "20:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400750539",
-    "idioma_textos": "ca",
-    "lat": 41.40494645411221,
-    "lon": 2.188461496328564,
-    "nombre": "Únic",
-    "sala": "Centre Cultural La Farinera del Clot",
-    "sala_id": "barcelona:via169409-837",
-    "sala_interior": "Teatre",
-    "temas": {
-      "ca": [
-        "rutina laboral",
-        "autoestima",
-        "fantasia"
-      ],
-      "es": [
-        "rutina laboral",
-        "autoestima",
-        "fantasía"
       ]
     },
     "tipo": "teatro",
@@ -6047,6 +6024,36 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400769474": {
+    "barrio": "la Maternitat i Sant Ramon",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-12-12",
+    "descripcion": {
+      "ca": "Espectacle musical amb el grup Plomes de les Corts. Cançons amb playback"
+    },
+    "direccion": "C Comandant Benítez 6",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-musical-del-taller-de-can-novell_99400769474.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "17:00"
+      ]
+    ],
+    "generos": [
+      "musical"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400769474",
+    "idioma_textos": "ca",
+    "lat": 41.37933185907754,
+    "lon": 2.127776080273165,
+    "nombre": "musical del taller de Can Novell",
+    "sala": "Centre Cívic Joan Oliver",
+    "sala_id": "barcelona:via84703-6",
+    "sala_interior": "Pere Quart",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400769636": {
     "barrio": "la Prosperitat",
     "caducado": "2026-11-19",
@@ -7382,6 +7389,40 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400775783": {
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "És hora de dinar, i cadascú s'espavila com pot per omplir la pan xa. No s'hi val a badar. Un seguit d'accidents, malentesos i en ganys fan que fins i tot els animals més espavilats acabin a la panxa d'algun company de fatigues. Cançons originals i fetes a mida que teixeixen un relat sorprenent i divertit, il·lustrat amb teatre d'ombres, teatrins de paper i titelles de cartró. Obriu bé els ulls i pareu les orelles! Espectacle gratuït del Barcelona Districte Cultural adreçat a infants de més de 2 anys amb inscripció prèvia a la web del centre Organitza: Centre Cultural Albareda",
+      "es": "Es hora de comer, y cada uno se las arregla como puede para llenar la panza. No hay que distraerse. Una serie de accidentes, malentendidos y engaños hace que incluso los animales más espabilados acaben en la panza de algún compañero de fatigas. Canciones originales y hechas a medida que tejen un relato sorprendente y divertido, ilustrado con teatro de sombras, teatrillos de papel y títeres de cartón. ¡Abrid bien los ojos y aguzad el oído! Espectáculo gratuito del Barcelona Districte Cultural dirigido a niños de más de 2 años con inscripción previa en la web del centro. Organiza: Centro Cultural Albareda"
+    },
+    "direccion": "Carrer d'Albareda 22",
+    "edad_min": 2,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-familiar-dins-la-panxa-del-llop_99400775783.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "17:30"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400775783",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Dins_la_panxa_del_llop.760x428.9667e352.jpg",
+    "lat": 41.374005626997096,
+    "lon": 2.1732617379790393,
+    "nombre": "Dins la panxa del llop",
+    "publico": "familiar",
+    "sala": "Centre Cultural Albareda",
+    "sala_id": "barcelona:via5401-22",
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400776438": {
     "barrio": "Sants",
     "caducado": "2026-12-10",
@@ -7878,6 +7919,62 @@
       "es": [
         "comedia",
         "relación jefe y empleado"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400781371": {
+    "artista": "Joaquim Bundó",
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-12-18",
+    "compra": "https://teatrebalmes.com/ca/artes-escenicas/barcelona/vamos-a-tener-que-ir-al-psicologo-despues-de-esto-1",
+    "compra_sala": "https://teatrebalmes.com/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "Juan i Tomás posen fi a la seva relació després d'anys junts, però el que sembla una ruptura més o menys normal està a punt de convertir-se en un autèntic caos. La inesperada visita de l'àvia de Tomás, delicada del cor, els obliga a amagar la veritat i fingir que tot continua bé. El que no s'imaginen és que ella també guarda un secret: Esteban. Mentides, situacions surrealistes, secrets familiars, amor i girs inesperats es barregen en una comèdia esbojarrada en què res és el que sembla. Una nit en què tot pot passar i de la qual, probablement, sortiran pensant que sí… hauran d'anar al psicòleg després d'això!",
+      "es": "Juan y Tomás ponen fin a su relación tras años juntos, pero lo que parece una ruptura más o menos normal está a punto de convertirse en un auténtico caos. La inesperada visita de la abuela de Tomás, delicada del corazón, les obliga a ocultar la verdad y fingir que todo sigue bien. Lo que no se imaginan es que ella también guarda un secreto: Esteban. Mentiras, situaciones surrealistas, secretos familiares, amor y giros inesperados se mezclan en una comedia disparatada en la que nada es lo que parece. Una noche en la que todo puede pasar y de la que, probablemente, saldrán pensando que sí… ¡tendrán que ir al psicólogo después de esto!"
+    },
+    "direccion": "Carrer de Balmes 137",
+    "equipo": [
+      [
+        "autoria",
+        "Joaquim Bundó"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-vamos-a-tener-que-ir-al-psicologo-despues-de-esto-de-joaquim-bundo_99400781371.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "21:40"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400781371",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/psicologo.760x428.5a204f08.jpg",
+    "lat": 41.39362271652966,
+    "lon": 2.15675429900674,
+    "nombre": "Vamos a tener que ir al psicólogo después de esto",
+    "pagina_obra": "https://teatrebalmes.com/ca/artes-escenicas/barcelona/vamos-a-tener-que-ir-al-psicologo-despues-de-esto-1",
+    "precio_max": 18.0,
+    "precio_min": 18.0,
+    "sala": "Balmes Teatre",
+    "sala_id": "barcelona:via32700-137",
+    "temas": {
+      "ca": [
+        "amor",
+        "secrets familiars",
+        "comèdia"
+      ],
+      "es": [
+        "amor",
+        "secretos familiares",
+        "comedia"
       ]
     },
     "tipo": "teatro",
@@ -8999,6 +9096,31 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400784572": {
+    "barrio": "Provençals del Poblenou",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-12-18",
+    "direccion": "Carrer de Josep Pla 174",
+    "disciplina": "teatro",
+    "fuente": "Open Data BCN · Agenda d'actes i activitats",
+    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
+    "funciones": [
+      [
+        "2026-12-18",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400784572",
+    "idioma_textos": "ca",
+    "lat": 41.415869059363075,
+    "lon": 2.206836204315639,
+    "nombre": "Teatre Il·lusió",
+    "sala": "Persones Grans de Ca l'Isidret",
+    "sala_id": "barcelona:via143609-174",
+    "subtipo": "conferencia o coloquio",
+    "tipo": "eventos"
+  },
   "open_data_bcn:99400784576": {
     "barrio": "el Raval",
     "caducado": "2026-12-16",
@@ -9036,6 +9158,41 @@
       ]
     },
     "tipo": "eventos",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400784715": {
+    "barrio": "el Guinardó",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de Lluc Perelló Amb humor, ritme i molta participació del públic, Mag Lluc presenta un espectacle sorprenent on la realitat es barreja amb l'impossible. L'espectacle combina màgia visual, il·lusions impactants i moments inesperats pensats per connectar amb tot tipus de públic! Un show modern, dinàmic i ple d'energia que fa que cada espectador se senti part de l'experiència.",
+      "es": "A cargo de Lluc Perelló. Con humor, ritmo y mucha participación del público, Mag Lluc presenta un espectáculo sorprendente donde la realidad se mezcla con lo imposible. El espectáculo combina magia visual, ilusiones impactantes y momentos inesperados pensados para conectar con todo tipo de público. Un show moderno, dinámico y lleno de energía que hace que cada espectador se sienta parte de la experiencia."
+    },
+    "direccion": "C Teodor Llorente 20",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Lluc Perelló"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-magia-mag-lluc_99400784715.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400784715",
+    "idioma_textos": "ca",
+    "lat": 41.419029908950506,
+    "lon": 2.1787770228527337,
+    "nombre": "Mag Lluc",
+    "sala": "Espai Jove Girapells",
+    "sala_id": "barcelona:via334403-20",
+    "subtipo": "magia general",
+    "tipo": "magia",
     "traducido": "es"
   },
   "open_data_bcn:99400784888": {
@@ -10076,31 +10233,6 @@
     "subtipo": "formación",
     "tipo": "eventos"
   },
-  "open_data_bcn:99400785549": {
-    "barrio": "el Carmel",
-    "caducado": "2026-12-15",
-    "comprobado": "2026-12-15",
-    "direccion": "Carrer del Llobregós 107",
-    "disciplina": "teatro",
-    "fuente": "Open Data BCN · Agenda cultural",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
-    "funciones": [
-      [
-        "2026-12-15",
-        "19:30"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400785549",
-    "idioma_textos": "ca",
-    "lat": 41.424852657837064,
-    "lon": 2.157362406279243,
-    "nombre": "Teatre",
-    "sala": "Inici i fi: C. del Llobregós, 107",
-    "sala_id": "barcelona:via185700-107",
-    "subtipo": "formación",
-    "tipo": "eventos"
-  },
   "open_data_bcn:99400785587": {
     "barrio": "Montbau",
     "caducado": "2026-12-14",
@@ -10601,6 +10733,46 @@
       ],
       "es": [
         "metamorfosis"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400786040": {
+    "barrio": "la Marina de Port",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "Espectacle de clown a càrrec de Grappa Teatre Narra la transformació que pa teix la meticulosa vida d'un modern executiu quan una clo chard (rodamon) es creua en la seva rutina diària.",
+      "es": "Espectáculo de clown a cargo de Grappa Teatre. Narra la transformación que provoca en la meticulosa vida de un moderno ejecutivo la llegada de una clochard (vagabunda) que se cruza en su rutina diaria."
+    },
+    "direccion": "Passeig de la Zona Franca 56",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-teatre-clochard_99400786040.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "20:00"
+      ]
+    ],
+    "generos": [
+      "clown"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786040",
+    "idioma_textos": "ca",
+    "lat": 41.354651782206346,
+    "lon": 2.143312845283593,
+    "nombre": "Clochard",
+    "sala": "Centre Cívic la Marina – Sala Maremar",
+    "sala_id": "barcelona:via369408-56",
+    "subtipo": "clown",
+    "temas": {
+      "ca": [
+        "transformació personal"
+      ],
+      "es": [
+        "transformación personal"
       ]
     },
     "tipo": "teatro",
@@ -12105,6 +12277,50 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400786926": {
+    "barrio": "el Congrés i els Indians",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-11-07",
+    "descripcion": {
+      "ca": "En un futur indeterminat però no massa llunyà. En un mal dia per sortir del li. Barcelona i el món es desperten amb una notícia bomba: hem arribat al punt de no retorn climàtic. | les previsions més pessimistes s'havien quedat cur- tes: en un any, el planeta serà inhabitable pels éssers humans. Què farem davant d'una notícia com aquesta? A càrrec de: Sense Retorn, companyia en residència a Can Clariana Durada: 75 minuts Espectacle recomanat a partir de 14 anys",
+      "es": "En un futuro indeterminado pero no muy lejano. En un mal día para salir de la cama. Barcelona y el mundo se despiertan con una noticia bomba: hemos llegado al punto de no retorno climático.\nLas previsiones más pesimistas se habían quedado cortas: en un año, el planeta será inhabitable para los seres humanos. ¿Qué haremos ante una noticia como esta?\nA cargo de: Sense Retorn, compañía en residencia en Can Clariana\nDuración: 75 minutos\nEspectáculo recomendado a partir de 14 años"
+    },
+    "direccion": "Carrer de Felip II 222",
+    "edad_min": 14,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Sense Retorn"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-punt-de-no-retorn-work-in-progress-teatre-de-text-i-de-musica-en-directe_99400786926.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400786926",
+    "idioma_textos": "ca",
+    "lat": 41.42755131086321,
+    "lon": 2.1784411209301746,
+    "nombre": "Punt de no retorn (work in progress)",
+    "publico": "juvenil y adultos",
+    "sala": "Centre Cívic Can Clariana Cultural",
+    "sala_id": "barcelona:via121402-222",
+    "temas": {
+      "ca": [
+        "crisi climàtica"
+      ],
+      "es": [
+        "crisis climática"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400786949": {
     "barrio": "la Font de la Guatlla",
     "caducado": "2026-12-17",
@@ -12764,6 +12980,41 @@
         "infancia"
       ]
     },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400788000": {
+    "barrio": "el Guinardó",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-11-08",
+    "descripcion": {
+      "ca": "A càrrec de: Juguem amb el català Peça de teatre sobre l'obra i la vida d'en Pau Casals representada per l'alumnat de cicle superior de primària de l'Escola Guinardó.",
+      "es": "A cargo de: Juguem amb el català. Pieza de teatro sobre la obra y la vida de Pau Casals, representada por el alumnado de ciclo superior de primaria de la Escola Guinardó."
+    },
+    "direccion": "C Teodor Llorente 20",
+    "equipo": [
+      [
+        "a càrrec de",
+        "Juguem"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-social-el-cant-de-l-anima_99400788000.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "12:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400788000",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Imatge1.760x428.e1f4ea5b.jpg",
+    "lat": 41.419029908950506,
+    "lon": 2.1787770228527337,
+    "nombre": "El Cant de l’Ànima",
+    "sala": "Espai Jove Girapells",
+    "sala_id": "barcelona:via334403-20",
     "tipo": "teatro",
     "traducido": "es"
   },
@@ -13697,54 +13948,90 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400788810": {
-    "artista": "Cia. Tentacles",
-    "barrio": "Sant Antoni",
-    "caducado": "2026-11-18",
-    "compra": "https://cat.teatremuntaner.com/",
-    "compra_tipo": "sala",
-    "comprobado": "2026-11-07",
-    "descripcion": {
-      "ca": "La Laia, l'Eli i la Carlota són amigues des de fa anys. La seva relació és un espai segur i de confiança; s'ho expliquen tot. Quan es van conèixer, el món els semblava més fàcil; quedaven a totes hores i es divertien parlant de coses trivials. Amb el pas del temps, cada cop se'ls fa més complicat veure's i cada cop se'ls fa més complicat continuar veient el món com quan eren nenes. El pes de la societat patriarcal en la qual viuen els està passant factura, fins al punt que ara, totes les converses que tenen al seu bar de sempre, giren entorn de les violències i discriminacions que pateixen per ser dones. Cadascuna lídia amb les seves vivències personals i, a la vegada, es veu travessada per les històries de les altres; al final, el punt comú, és que totes reben la mateixa pressió i violència social.",
-      "es": "La Laia, l'Eli y la Carlota son amigas desde hace años. Su relación es un espacio seguro y de confianza; se lo cuentan todo. Cuando se conocieron, el mundo les parecía más fácil; quedaban a todas horas y se divertían hablando de cosas triviales. Con el paso del tiempo, cada vez les resulta más complicado verse y cada vez les resulta más complicado seguir viendo el mundo como cuando eran niñas. El peso de la sociedad patriarcal en la que viven les está pasando factura, hasta el punto de que ahora, todas las conversaciones que tienen en su bar de siempre giran en torno a las violencias y discriminaciones que sufren por ser mujeres. Cada una lidia con sus vivencias personales y, a la vez, se ve atravesada por las historias de las otras; al final, el punto común es que todas reciben la misma presión y violencia social."
-    },
-    "direccion": "Carrer de Muntaner 4",
-    "duracion": 75,
+  "open_data_bcn:99400788806": {
+    "artista": "Luis Pardo & M.Minerva",
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-11-17",
+    "direccion": "C Aragó 140",
+    "duracion": 90,
     "equipo": [
       [
         "a càrrec de",
-        "Cia. Tentacles"
+        "Luis Pardo & M.Minerva"
       ]
     ],
     "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-la-resta-be-a-carrec-de-la-cia-tentacles_99400788810.html",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-lo-imposible-esta-en-tu-mente-a-carrec-de-luis-pardo-m-minerva_99400788806.html",
     "funciones": [
       [
-        "2026-11-18",
-        "20:00"
+        "2026-12-18",
+        "22:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400788806",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/luispardo.760x428.098fdf09.jpg",
+    "lat": 41.385402500932365,
+    "lon": 2.1560514695464548,
+    "nombre": "Lo imposible esta...En tu mente",
+    "precio_max": 22.0,
+    "precio_min": 20.0,
+    "sala": "Eixample Teatre",
+    "sala_id": "barcelona:via18505-140",
+    "subtipo": "mentalismo",
+    "tipo": "magia"
+  },
+  "open_data_bcn:99400788807": {
+    "artista": "Comicon Teatre",
+    "barrio": "Sant Antoni",
+    "caducado": "2026-12-18",
+    "compra": "https://cat.teatremuntaner.com/",
+    "compra_tipo": "sala",
+    "comprobado": "2026-11-25",
+    "descripcion": {
+      "ca": "Ser diferents en temps de l'EGB Barcelona, anys 80. Tres joves que no encaixen. Una època obstinada que encaixin. I moltes raons per a riure. Mentre mitjana Espanya taral·lareja a Alaska, veu La Bola de Cristall i somia amb la modernitat, Ana somia amb ser hostessa de vol. Només hi ha un petit problema: els estrictes cànons de bellesa de l'època semblen obstinats a deixar-la en terra. Al seu costat estan Vicente, que vol ballar quan tots esperen que jugui al futbol, i Susana, tan ingènua com valenta. Entre música, situacions absurdes i molt humor, descobriran que créixer sent diferent mai va ser fàcil… encara que vist des d'avui pot resultar tremendament divertit. Les vaques no volen és una comèdia sobre l'amistat, els somnis i el meravellós desastre d'intentar ser un mateix quan tothom espera que siguis una altra cosa. Espectacle per a majors de 12 anys.",
+      "es": "Ser diferentes en tiempos de la EGB Barcelona, años 80. Tres jóvenes que no encajan. Una época obstinada en que encajen. Y muchas razones para reír. Mientras media España tararea a Alaska, ve La Bola de Cristal y sueña con la modernidad, Ana sueña con ser azafata de vuelo. Solo hay un pequeño problema: los estrictos cánones de belleza de la época parecen empeñados en dejarla en tierra. A su lado están Vicente, que quiere bailar cuando todos esperan que juegue al fútbol, y Susana, tan ingenua como valiente. Entre música, situaciones absurdas y mucho humor, descubrirán que crecer siendo diferente nunca fue fácil... aunque visto desde hoy puede resultar tremendamente divertido. Las vacas no vuelan es una comedia sobre la amistad, los sueños y el maravilloso desastre de intentar ser uno mismo cuando todo el mundo espera que seas otra cosa. Espectáculo para mayores de 12 años."
+    },
+    "direccion": "Carrer de Muntaner 4",
+    "duracion": 80,
+    "equipo": [
+      [
+        "a càrrec de",
+        "Comicon Teatre"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-las-vacas-no-vuelan-a-carrec-de-comicon-teatre_99400788807.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "22:30"
       ]
     ],
     "generos": [
-      "drama"
+      "comedia"
     ],
-    "id": "open_data_bcn:99400788810",
+    "id": "open_data_bcn:99400788807",
     "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/larestabe.760x428.a12c79cd.jpg",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/lasvacas.760x428.015155f8.jpg",
     "lat": 41.38403042999847,
     "lon": 2.1630343315494867,
-    "nombre": "La Resta Bé",
-    "precio_max": 16.0,
-    "precio_min": 16.0,
+    "nombre": "Las vacas no vuelan",
+    "precio_max": 20.0,
+    "precio_min": 20.0,
     "sala": "Teatre Muntaner",
     "sala_id": "barcelona:via223606-4",
     "temas": {
       "ca": [
-        "violència masclista",
-        "amistat entre dones"
+        "amistat",
+        "somnis",
+        "ser diferent"
       ],
       "es": [
-        "violencia machista",
-        "amistad entre mujeres"
+        "amistad",
+        "sueños",
+        "ser diferente"
       ]
     },
     "tipo": "teatro",
@@ -15494,37 +15781,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400790011": {
-    "barrio": "les Roquetes",
-    "caducado": "2026-11-18",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A càrrec d'El Racó del Gat",
-      "es": "A cargo de El Racó del Gat"
-    },
-    "direccion": "C Romaní 6",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-titelles-rondalles-llegides-l-altre-pirineu_99400790011.html",
-    "funciones": [
-      [
-        "2026-11-18",
-        "17:30"
-      ]
-    ],
-    "generos": [
-      "títeres"
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400790011",
-    "idioma_textos": "ca",
-    "lat": 41.44644518692781,
-    "lon": 2.1751243525917228,
-    "nombre": "Rondalles llegides: L'altre Pirineu",
-    "sala": "Centre Ton i Guida",
-    "sala_id": "barcelona:via287507-6",
-    "tipo": "teatro",
-    "traducido": "es"
-  },
   "open_data_bcn:99400790019": {
     "barrio": "les Roquetes",
     "caducado": "2026-11-26",
@@ -16360,6 +16616,83 @@
     "tipo": "teatro",
     "traducido": "es"
   },
+  "open_data_bcn:99400790639": {
+    "barrio": "la Maternitat i Sant Ramon",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-11-19",
+    "descripcion": {
+      "ca": "\"Tinc només un pit i no per això el meu cos deixa de ser bell.\" Ada Vilaró sap que quan la vida et parteix en dos es desplega l'oportunitat de travessar el dolor i redescobrir el misteri de la bellesa. Una bellesa política que combat la superficialitat i desafia els estereotips. Perquè 360 grams és un projecte que neix d'una experiència personal d'Ada Vilaró, molt íntima i fràgil i que s'atreveix a compartir. Estrenada el 27 de setembre del 2019 al Festival TNT de Terrassa, la peça va ser premiada com a millor obra al Festival Territorio Violeta de Madrid; i també va rebre el premi a millor interpretació al Festival FITT de Tarragona. Espectacle recomanat per a públic de més de 16 anys Distribució: Magrana Escena",
+      "es": "\"Solo tengo un pecho y eso no hace que mi cuerpo deje de ser bello.\" Ada Vilaró sabe que cuando la vida te parte en dos se despliega la oportunidad de atravesar el dolor y redescubrir el misterio de la belleza. Una belleza política que combate la superficialidad y desafía los estereotipos. Porque 360 grams es un proyecto que nace de una experiencia personal de Ada Vilaró, muy íntima y frágil, y que se atreve a compartir. Estrenada el 27 de septiembre de 2019 en el Festival TNT de Terrassa, la pieza fue premiada como mejor obra en el Festival Territorio Violeta de Madrid; y también recibió el premio a mejor interpretación en el Festival FITT de Tarragona. Espectáculo recomendado para público de más de 16 años. Distribución: Magrana Escena"
+    },
+    "direccion": "Carrer del Comandant Benítez 6",
+    "edad_min": 16,
+    "equipo": [
+      [
+        "autoria i intèrpret",
+        "Ada Vilaró"
+      ],
+      [
+        "creació i direcció",
+        "Maria Stoyanova, Vero Cendoya i Ada Vilaró"
+      ],
+      [
+        "espai escènic i vídeo",
+        "Paula Bosch"
+      ],
+      [
+        "espai sonor",
+        "Carlos Gómez"
+      ],
+      [
+        "disseny de llums",
+        "Sylvia Kuchinow"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-360-grams-d-ada-vilaro_99400790639.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "19:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400790639",
+    "idioma_textos": "ca",
+    "lat": 41.37933180540103,
+    "lon": 2.127776128826079,
+    "nombre": "360 grams\", d'Ada Vilaró",
+    "premios": [
+      {
+        "ca": "premi a millor obra del Festival Territorio Violeta de Madrid",
+        "cita": "la peça va ser premiada com a millor obra al Festival Territorio Violeta de Madrid",
+        "es": "premio a la mejor obra del Festival Territorio Violeta de Madrid"
+      },
+      {
+        "ca": "premi a millor interpretació del Festival FITT de Tarragona",
+        "cita": "va rebre el premi a millor interpretació al Festival FITT de Tarragona",
+        "es": "premio a la mejor interpretación del Festival FITT de Tarragona"
+      }
+    ],
+    "publico": "juvenil y adultos",
+    "sala": "Centre Cívic Joan Oliver",
+    "sala_id": "barcelona:via84703-6",
+    "sala_interior": "Pere Quart",
+    "temas": {
+      "ca": [
+        "bellesa",
+        "estereotips",
+        "experiència personal"
+      ],
+      "es": [
+        "belleza",
+        "estereotipos",
+        "experiencia personal"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400790645": {
     "barrio": "la Nova Esquerra de l'Eixample",
     "caducado": "2026-11-20",
@@ -16890,6 +17223,33 @@
     "sala_id": "barcelona:via701886-0",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400791447": {
+    "barrio": "Navas",
+    "caducado": "2026-12-18",
+    "comprobado": "2026-12-18",
+    "descripcion": {
+      "ca": "Barna Sabor Trubača és un col·lectiu musical amb base a Barcelona que reinterpreta la tradició balcànica des d'una mirada mediterrània, connectant l'energia de les Brass Bands romanís amb la cultura festiva de carrer."
+    },
+    "direccion": "Carrer de Biscaia 452",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-barna-sabor-trubaca_99400791447.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791447",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.3_CV_BARNA_SABOR_TRUBACA.760x428.da744f93.jpg",
+    "lat": 41.42045859682386,
+    "lon": 2.182522421340836,
+    "nombre": "Barna Sabor Trubača",
+    "sala": "Inici i fi: C. de Biscaia, 452",
+    "sala_id": "barcelona:via367300-452",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400791455": {
     "barrio": "Sant Andreu",
     "caducado": "2026-12-05",
@@ -17235,6 +17595,100 @@
     "sala": "Escola Cavall Bernat",
     "sala_id": "barcelona:via30602-113",
     "sala_interior": "Teatre",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400793275": {
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-18",
+    "compra": "https://www.salaarsteatre.com/tarda-de-microteatre-amb-peixospeixeres/",
+    "compra_sala": "https://www.salaarsteatre.com",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-12",
+    "descripcion": {
+      "ca": "Dues històries, dues situacions inesperades i molt d'humor en una tarda de microteatre a la Sala B de la Sala Ars. Amb tot l'esperança de Sir Kingsley , ens embarcarem en una visita immobiliària que aviat deixarà de ser convencional per convertir-se en una situació cada cop més absurda i extravagant. Una comèdia amb humor i crítica social sobre les dificultats de trobar un lloc on viure. Al SER (Servei d'Entrenament en Relacions) , l'Enric i l'Eva es trobaran en una teràpia inusual per superar les seves ruptures. Una caixa, un objecte i una prova de sinceritat absoluta seran el punt de partida d'un viatge ple d'emocions, secrets i revelacions inesperades. Dues peces curtes per gaudir del teatre d'atrezzo, amb històries sorprenents i una bona dosi d'humor i emocions."
+    },
+    "direccion": "C Jonqueres 15",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-tarda-de-microteatre-amb-peixospeixeres_99400793275.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "20:15"
+      ]
+    ],
+    "generos": [
+      "comedia"
+    ],
+    "id": "open_data_bcn:99400793275",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/microteatre.760x428.37525523.jpg",
+    "lat": 41.388513663974706,
+    "lon": 2.1739032470683863,
+    "nombre": "Tarda de microteatre amb Peixospeixeres",
+    "pagina_obra": "https://www.salaarsteatre.com/tarda-de-microteatre-amb-peixospeixeres/",
+    "precio_max": 15.0,
+    "precio_min": 10.0,
+    "sala": "Sala Ars Teatre BCN",
+    "sala_id": "barcelona:via175106-15",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400793278": {
+    "barrio": "Sant Pere, Santa Caterina i la Ribera",
+    "caducado": "2026-12-18",
+    "compra": "https://www.salaarsteatre.com/oficina-de-los-recuerdos-olvidados/",
+    "compra_sala": "https://www.salaarsteatre.com",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-12",
+    "direccion": "C Jonqueres 15",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-oficina-de-los-recuerdos-olvidados_99400793278.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "22:15"
+      ]
+    ],
+    "id": "open_data_bcn:99400793278",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/recuerdosolvidados.760x428.db895c6e.jpg",
+    "lat": 41.388513663974706,
+    "lon": 2.1739032470683863,
+    "nombre": "Oficina de los recuerdos olvidados",
+    "pagina_obra": "https://www.salaarsteatre.com/oficina-de-los-recuerdos-olvidados/",
+    "precio_max": 15.0,
+    "precio_min": 11.0,
+    "sala": "Sala Ars Teatre BCN",
+    "sala_id": "barcelona:via175106-15",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400793495": {
+    "barrio": "l'Antiga Esquerra de l'Eixample",
+    "caducado": "2026-12-18",
+    "compra": "https://dice.fm/event/2olw3o-variets-by-churros-xmas-party-18th-dec-teatre-balmes-barcelona-tickets?lng=es",
+    "compra_tipo": "obra",
+    "comprobado": "2026-12-16",
+    "direccion": "Carrer de Balmes 137",
+    "duracion": 120,
+    "ficha_fuente": "https://dice.fm/event/2olw3o-variets-by-churros-xmas-party-18th-dec-teatre-balmes-barcelona-tickets?lng=es",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-varietes-xmas-party-by-churros_99400793495.html",
+    "funciones": [
+      [
+        "2026-12-18",
+        "23:30"
+      ]
+    ],
+    "id": "open_data_bcn:99400793495",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/varietesbychurros.760x428.202f3b6f.jpg",
+    "lat": 41.39362271652966,
+    "lon": 2.15675429900674,
+    "nombre": "Varietés Xmas Party by Churros",
+    "pagina_obra": "https://dice.fm/event/2olw3o-variets-by-churros-xmas-party-18th-dec-teatre-balmes-barcelona-tickets?lng=es",
+    "precio_max": 16.95,
+    "precio_min": 16.95,
+    "sala": "Balmes Teatre",
+    "sala_id": "barcelona:via32700-137",
     "tipo": "teatro"
   },
   "open_data_bcn:99400793548": {

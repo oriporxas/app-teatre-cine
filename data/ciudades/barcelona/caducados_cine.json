@@ -23,13 +23,6 @@
     "id": "p-t-apnees-i-altres-gramatiques",
     "titulo": "Apnees i altres gramàtiques"
   },
-  "p-t-baraka": {
-    "agenda": "open_data_bcn:99400788850",
-    "caducado": "2026-11-18",
-    "gratis": true,
-    "id": "p-t-baraka",
-    "titulo": "Baraka"
-  },
   "p-t-cinema-menut": {
     "agenda": "open_data_bcn:99400758330",
     "caducado": "2026-12-11",
@@ -113,17 +106,6 @@
     "gratis": true,
     "id": "p-t-fiscal-elola",
     "titulo": "Fiscal Elola"
-  },
-  "p-t-gaudeix-del-ficma-a-turull": {
-    "agenda": "open_data_bcn:99400787444",
-    "caducado": "2026-11-18",
-    "cartel": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1118_SUNCINE_SUN_2.760x428.28b064d0.jpg",
-    "gratis": true,
-    "id": "p-t-gaudeix-del-ficma-a-turull",
-    "sinopsis": {
-      "ca": "L'Aula es converteix en cinema gràcies al SUNCINE - Festival Internacional de Cine del Medi Ambient, que es celebra anualment a Barcelona i Mèxic per ser un punt de trobada de la indústria cinematogràfica, activistes ambientals i ciutadania. Vine a gaudir d'un curtmetratge al Bosc Turull!\nA càrrec de l'Aula Ambiental Bosc Turull.\nActivitat dirigida a públic general.\nEmmarcada en la 33a edició del SUNCINE – Festival Internacional de Cinema del Medi Ambient."
-    },
-    "titulo": "Gaudeix del FICMA a Turull"
   },
   "p-t-hospital-de-campanya": {
     "agenda": "open_data_bcn:99400750806",
@@ -260,13 +242,6 @@
     "id": "p-t-projeccio-de-la-pel-licula-incendis-de-denis-villeneuve",
     "titulo": "Projecció de la pel.lícula “Incendis”, de Denis Villeneuve"
   },
-  "p-t-projeccio-i-col-loqui-miss-carbon": {
-    "agenda": "open_data_bcn:99400749630",
-    "caducado": "2026-11-18",
-    "gratis": true,
-    "id": "p-t-projeccio-i-col-loqui-miss-carbon",
-    "titulo": "Projecció i col•loqui \"Miss Carbón"
-  },
   "p-t-projeccio-sorda": {
     "agenda": "open_data_bcn:99400682417",
     "caducado": "2026-12-02",
@@ -298,13 +273,6 @@
     },
     "titulo": "PyRformance"
   },
-  "p-t-road-movies-el-hidalgo-de-los-mares-raoul-walsh-1951": {
-    "agenda": "open_data_bcn:99400789292",
-    "caducado": "2026-11-18",
-    "gratis": true,
-    "id": "p-t-road-movies-el-hidalgo-de-los-mares-raoul-walsh-1951",
-    "titulo": "Road movies. El hidalgo de los mares (Raoul Walsh, 1951)"
-  },
   "p-t-road-movies-la-princesa-prometida-rob-reiner-1987": {
     "agenda": "open_data_bcn:99400792081",
     "caducado": "2026-12-09",
@@ -317,13 +285,6 @@
     "caducado": "2026-12-06",
     "id": "p-t-salta",
     "titulo": "¡Salta!"
-  },
-  "p-t-setge-a-la-democracia": {
-    "agenda": "open_data_bcn:99400786765",
-    "caducado": "2026-11-18",
-    "gratis": true,
-    "id": "p-t-setge-a-la-democracia",
-    "titulo": "Setge a la democràcia"
   },
   "p-t-stampa-models-de-mirar": {
     "agenda": "open_data_bcn:99400790069",
@@ -349,12 +310,6 @@
     "gratis": true,
     "id": "p-t-tarda-de-cinema",
     "titulo": "Tarda de cinema"
-  },
-  "p-t-temps-de-cinema-migracions": {
-    "agenda": "open_data_bcn:99400786949",
-    "caducado": "2026-11-18",
-    "id": "p-t-temps-de-cinema-migracions",
-    "titulo": "Temps de cinema. Migracions"
   },
   "p-t-transmissions-memories-de-lluis-sala": {
     "agenda": "open_data_bcn:99400786553",
@@ -5372,122 +5327,6 @@
     "tmdb": 1313032,
     "trailer": "svJQu7O26Jo"
   },
-  "tmdb-1320471": {
-    "agenda": "open_data_bcn:99400770504",
-    "anio": 2024,
-    "caducado": "2026-11-18",
-    "cartel": "https://image.tmdb.org/t/p/w500/1tYd4NSyctZPRQm5i0ggWDX8RkU.jpg",
-    "direccion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/ihwI4qQUoumuu2gYdEq3r9XcDN9.jpg",
-        "id": 3774850,
-        "nombre": "Clara Serrano Llorens"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/oRog5xv66HWLv2kj6QVfSozapvE.jpg",
-        "id": 3774884,
-        "nombre": "Gerard Simó Gimeno"
-      }
-    ],
-    "duracion": 74,
-    "estreno": "2024-12-13",
-    "fondo": "https://image.tmdb.org/t/p/w1280/nrvDUtnazg4BS9K2KENaWNs6jpe.jpg",
-    "generos": [
-      "Drama",
-      "Familia"
-    ],
-    "gratis": true,
-    "guion": [
-      {
-        "id": 4845897,
-        "nombre": "Laura Corominas Espelt"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/ihwI4qQUoumuu2gYdEq3r9XcDN9.jpg",
-        "id": 3774850,
-        "nombre": "Clara Serrano Llorens"
-      },
-      {
-        "id": 3774887,
-        "nombre": "Ariadna Ulldemolins Abad"
-      }
-    ],
-    "id": "tmdb-1320471",
-    "idioma_original": "ca",
-    "imdb": "tt33246300",
-    "musica": [
-      {
-        "id": 4824917,
-        "nombre": "Laura Casaponsa"
-      }
-    ],
-    "paises": [
-      "ES"
-    ],
-    "reparto": [
-      {
-        "id": 4845877,
-        "nombre": "Miquel Mas Martínez",
-        "papel": "Bruno"
-      },
-      {
-        "id": 4845878,
-        "nombre": "Antonia Fernández Mir",
-        "papel": "Natividad"
-      },
-      {
-        "id": 3960217,
-        "nombre": "Nunu Sales",
-        "papel": "Andy"
-      },
-      {
-        "id": 3697864,
-        "nombre": "Claudia Jara",
-        "papel": "Paula"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/8lF47kLdk6v1pybkmub9AUSmzkx.jpg",
-        "id": 3263104,
-        "nombre": "Jan Mediavilla",
-        "papel": "Max"
-      },
-      {
-        "id": 4845883,
-        "nombre": "Albert Caro Aguilera",
-        "papel": "Samu"
-      },
-      {
-        "id": 4845929,
-        "nombre": "Tessa Dela Merced",
-        "papel": "Gloria"
-      },
-      {
-        "id": 5702252,
-        "nombre": "Josep Sarrà",
-        "papel": "Pintor"
-      },
-      {
-        "id": 5702253,
-        "nombre": "Rosa Català Mallofré",
-        "papel": "Tarotista"
-      },
-      {
-        "id": 5702255,
-        "nombre": "Miquel Roig Segura",
-        "papel": "Lampista youtuber"
-      }
-    ],
-    "sinopsis": {
-      "ca": "La vida d’en Bruno, un noi de divuit anys, es veu cada vegada més limitada per la creixent dependència de la seva àvia Nati. El jove fa malabars entre cuidar la seva àvia, treballar i passar temps amb els seus amics. Quan rep la trucada d’una residència que ofereix una plaça pública per a la seva àvia, en Bruno intentarà mantenir l’equilibri per no perdre l’única família que ha conegut. Una pel·lícula sobre les relacions intergeneracionals, la família i la joventut.",
-      "en": "Bruno’s (18) life is increasingly limited by the growing dependence of his grandmother Natividad (86), the only family he has ever known. When the opportunity to take her to a nursing home arises, both will have to deal with a decision they had not allowed themselves to consider before.",
-      "es": "La vida de Bruno (18) se ve cada vez más limitada por la creciente dependencia de su abuela Natividad (86), la única familia que el joven ha conocido. Cuando surge la oportunidad de llevarla a una residencia geriátrica, ambos tendrán que enfrentarse a una decisión que no se habían permitido formular."
-    },
-    "titulo": "L’edat imminent",
-    "titulo_ca": "L’edat imminent",
-    "titulo_original": "L’edat imminent",
-    "tmdb": 1320471,
-    "trailer": "SlmD8vaSzZc"
-  },
   "tmdb-1321656": {
     "agenda": "open_data_bcn:99400770506",
     "anio": 2025,
@@ -7199,6 +7038,116 @@
     "tmdb": 1437511,
     "trailer": "tKtg0S1rm2M"
   },
+  "tmdb-1440185": {
+    "agenda": "open_data_bcn:99400770639",
+    "anio": 2025,
+    "caducado": "2026-12-18",
+    "cartel": "https://image.tmdb.org/t/p/w500/o1jsDGlUrT6A1JGQGXz3XtgR81A.jpg",
+    "direccion": [
+      {
+        "id": 2270948,
+        "nombre": "Sara Fantova"
+      }
+    ],
+    "duracion": 80,
+    "estreno": "2025-09-12",
+    "fondo": "https://image.tmdb.org/t/p/w1280/4Nttep9FdxEOcFJbUCFQoOnmU8p.jpg",
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "gratis": true,
+    "guion": [
+      {
+        "id": 2270948,
+        "nombre": "Sara Fantova"
+      },
+      {
+        "id": 5270914,
+        "nombre": "Nuria Martín Esteban"
+      },
+      {
+        "id": 2345851,
+        "nombre": "Núria Dunjó"
+      }
+    ],
+    "id": "tmdb-1440185",
+    "idioma_original": "eu",
+    "imdb": "tt29736723",
+    "musica": [
+      {
+        "id": 5270918,
+        "nombre": "Pablo Seijo"
+      },
+      {
+        "id": 5270919,
+        "nombre": "Pablo Seijo"
+      }
+    ],
+    "paises": [
+      "ES"
+    ],
+    "reparto": [
+      {
+        "id": 4964589,
+        "nombre": "Olaia Aguayo",
+        "papel": "Jone"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/gCodSmrUd3ostW5nFwqAqsiy75j.jpg",
+        "id": 2828107,
+        "nombre": "Ainhoa Artetxe",
+        "papel": "Olga",
+        "premios": [
+          {
+            "anio": 2013,
+            "premio": "Premio Buero Vallejo",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q98803942"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/iTswC5Qjmv8McucuShSDwVl6Smu.jpg",
+        "id": 840814,
+        "nombre": "Josean Bengoetxea",
+        "papel": "Aita",
+        "premios": [],
+        "wikidata": "Q12260748"
+      },
+      {
+        "id": 5272192,
+        "nombre": "Adrián Santos",
+        "papel": "Fantasma"
+      },
+      {
+        "id": 5677446,
+        "nombre": "Elorri Arrizabalaga"
+      },
+      {
+        "id": 5692037,
+        "nombre": "Otule Garai"
+      },
+      {
+        "id": 5692038,
+        "nombre": "Irantzu Pérez de Anuzita"
+      },
+      {
+        "id": 5692039,
+        "nombre": "Klaudia Erkiaga"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Bilbao, ple agost. Jone, de 20 anys, viu amb el seu pare i la seva germana petita, la Marta. El pare de la Jone ha hagut de deixar el seu treball a causa de les conseqüències del seu Parkinson. Al mateix temps, comencen les festes de la Setmana Gran de Bilbao, en les quals la Jone s’enamorarà per primera vegada. Durant aquest estiu, la Jone viurà entre la sensació d’immortalitat que transita amb l’Olga, la noia de la qual s’enamora, i la por de quedar-se sola a causa de la malaltia del seu pare.",
+      "en": "Bilbao, August. Jone, 20 years old, lives with her father and younger sister Marta. Aita, Jone's father, had to quit his job due to the consequences of his Parkinson's disease. Meanwhile, Bilbao's Semana Grande festivities kick off, setting the stage for Jone's first experience of love. Throughout this summer, Jone will navigate the dichotomy between the sense of invincibility she shares with Olga, the girl she falls in love with, and the fear of being left alone due to her father's illnes",
+      "es": "Bilbao, pleno agosto. Jone, 20 años, vive con su padre y su hermana pequeña Marta. Aita, el padre de Jone, ha tenido que dejar su trabajo debido a las consecuencias de su Parkinson. Al mismo tiempo, empiezan las fiestas de la Semana Grande de Bilbao en las que Jone se enamorará por primera vez. Durante este verano, Jone vivirá entre la sensación de inmortalidad que transita con Olga, la chica de la que se enamora, y el miedo a quedarse sola debido a la enfermedad de su padre."
+    },
+    "titulo": "Jone, a veces",
+    "titulo_ca": "Jone, a vegades",
+    "titulo_original": "Jone, batzuetan",
+    "tmdb": 1440185,
+    "trailer": "vUmqDgGht4c"
+  },
   "tmdb-1443576": {
     "agenda": "open_data_bcn:99400748735",
     "anio": 2025,
@@ -7631,135 +7580,6 @@
     "titulo_original": "Sanguine",
     "tmdb": 1468846,
     "trailer": "ubo-f-N9yx0"
-  },
-  "tmdb-1490133": {
-    "agenda": "open_data_bcn:99400786550",
-    "anio": 2025,
-    "caducado": "2026-11-18",
-    "cartel": "https://image.tmdb.org/t/p/w500/jcF3JByHhZNIFMKaHCA7YL7m62S.jpg",
-    "direccion": [
-      {
-        "id": 5473023,
-        "nombre": "David Serrano Blanquer"
-      }
-    ],
-    "estreno": "2025-06-06",
-    "fondo": "https://image.tmdb.org/t/p/w1280/8ZE6BjcFWYlLB1rZteGWN14Gd72.jpg",
-    "generos": [
-      "Documental"
-    ],
-    "gratis": true,
-    "guion": [
-      {
-        "id": 5473023,
-        "nombre": "David Serrano Blanquer"
-      }
-    ],
-    "id": "tmdb-1490133",
-    "idioma_original": "ca",
-    "imdb": "tt34712941",
-    "paises": [
-      "ES"
-    ],
-    "reparto": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/audN7D8wL67Zpm1JWav9eCejgyJ.jpg",
-        "id": 942619,
-        "nombre": "Jordi Boixaderas",
-        "papel": "Arcadi (voice)",
-        "premios": [],
-        "wikidata": "Q9012655"
-      },
-      {
-        "id": 5473030,
-        "nombre": "Fernando Alcoya",
-        "papel": "Quimet"
-      },
-      {
-        "id": 5473031,
-        "nombre": "Mariona Armengol",
-        "papel": "Noia de la casa"
-      },
-      {
-        "id": 5473032,
-        "nombre": "Xavi P. Fornés",
-        "papel": "Tinent Jordà"
-      },
-      {
-        "id": 5473033,
-        "nombre": "Jordi Llop",
-        "papel": "Arcadi jove"
-      },
-      {
-        "id": 5473036,
-        "nombre": "Antoni Martí",
-        "papel": "Arcadi gran"
-      },
-      {
-        "id": 5473037,
-        "nombre": "Maria Nogueras",
-        "papel": "Conxa"
-      },
-      {
-        "id": 5473038,
-        "nombre": "Raimond J. Serrès",
-        "papel": "El solitari"
-      }
-    ],
-    "sinopsis": {
-      "ca": "L’Arcadi s’asseu davant la pantalla de la seva moviola i repassa les pel·lícules que ha filmat al llarg de la seva vida. Mentre les contempla, la memòria el transporta insistentment cap a allò que va marcar el seu destí: la cruesa de la primera línia del front durant la guerra i la descoberta de l’amor."
-    },
-    "titulo": "Arcadi",
-    "titulo_original": "Arcadi",
-    "tmdb": 1490133,
-    "trailer": "VizUz0xkyFQ"
-  },
-  "tmdb-1496903": {
-    "anio": 2025,
-    "caducado": "2026-11-18",
-    "cartel": "https://image.tmdb.org/t/p/w500/dRfDBbdVFsiRAKC5dhKcsIlPJI5.jpg",
-    "direccion": [
-      {
-        "id": 1046702,
-        "nombre": "David Bickerstaff",
-        "premios": [],
-        "wikidata": "Q22946162"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/vCHuenz9BmE8H3j08yYr7VL07rF.jpg",
-        "id": 106093,
-        "nombre": "Phil Grabsky",
-        "premios": [],
-        "wikidata": "Q7181929"
-      }
-    ],
-    "duracion": 101,
-    "estreno": "2025-11-11",
-    "fondo": "https://image.tmdb.org/t/p/w1280/iIWciu5fiLSyUQHYzr6KMpLYKu2.jpg",
-    "generos": [
-      "Documental"
-    ],
-    "id": "tmdb-1496903",
-    "idioma_original": "en",
-    "imdb": "tt38351366",
-    "paises": [
-      "GB"
-    ],
-    "reparto": [
-      {
-        "id": 2361932,
-        "nombre": "Jack Bannell",
-        "papel": "Caravaggio"
-      }
-    ],
-    "sinopsis": {
-      "ca": "Després de cinc anys de preparació, aquest és el documental més extens mai realitzat sobre Caravaggio. Amb una obra mestra rere l’altra i el testimoni de destacats experts d’arreu del món, submergeix el públic en els relats ocults de la vida de l’artista, desentrellant pistes incrustades en la seva obra.",
-      "en": "Five years in production, this is the most extensive film ever made about one of the greatest artists of all time – Caravaggio. Featuring masterpiece after masterpiece and with first-hand testimony from the artist himself on the eve of his mysterious disappearance, this beautiful new film reveals Caravaggio as never before. Multi-award-winning filmmakers David Bickerstaff and Phil Grabsky delve into the hidden narratives of Caravaggio’s life, piecing together clues embedded within his incredible art. The intriguing self-depictions within his works — sometimes disguised, sometimes in plain sight — offer a rare window into his psyche and personal struggles. Join us as we unravel the story of one of history’s most brilliant, complex and controversial figures."
-    },
-    "titulo": "Caravaggio",
-    "titulo_original": "Caravaggio",
-    "tmdb": 1496903,
-    "trailer": "P4bzA9uNXEU"
   },
   "tmdb-1496928": {
     "anio": 2026,
@@ -9072,6 +8892,125 @@
     "titulo_original": "La vida és Verdi",
     "tmdb": 1634018
   },
+  "tmdb-1648662": {
+    "agenda": "open_data_bcn:99400785862",
+    "anio": 2026,
+    "caducado": "2026-12-18",
+    "cartel": "https://image.tmdb.org/t/p/w500/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/2lKXLzJp2VC8bAw8KuuVcgOpuxU.jpg",
+        "id": 2203960,
+        "nombre": "Rafa Molés"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zoMw8PpfPiZNrqgQAL8w7UVNpWh.jpg",
+        "id": 2203959,
+        "nombre": "Pepe Andreu"
+      }
+    ],
+    "duracion": 82,
+    "estreno": "2026-12-03",
+    "fondo": "https://image.tmdb.org/t/p/w1280/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg",
+    "generos": [
+      "Documental"
+    ],
+    "gratis": true,
+    "guion": [
+      {
+        "id": 6060987,
+        "nombre": "Ólafur Rögnavaldsson"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/oIZZkntuWV2YhAWOW1XAUFUxEfF.jpg",
+        "id": 550068,
+        "nombre": "Arūnas Matelis"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zoMw8PpfPiZNrqgQAL8w7UVNpWh.jpg",
+        "id": 2203959,
+        "nombre": "Pepe Andreu"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/2lKXLzJp2VC8bAw8KuuVcgOpuxU.jpg",
+        "id": 2203960,
+        "nombre": "Rafa Molés"
+      }
+    ],
+    "id": "tmdb-1648662",
+    "idioma_original": "is",
+    "imdb": "tt40150394",
+    "paises": [
+      "ES",
+      "IS",
+      "LT"
+    ],
+    "reparto": [
+      {
+        "id": 1056199,
+        "nombre": "Ragnar Axelsson",
+        "papel": "Self"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/m7pllSNc0HRorwZmT6flaR3LdRE.jpg",
+        "id": 55584,
+        "nombre": "Ingvar E. Sigurðsson",
+        "papel": "Voiceover",
+        "premios": [
+          {
+            "anio": 1999,
+            "premio": "Premi Edda al millor intèrpret",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2000,
+            "premio": "Premio Jameson del público al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2000,
+            "premio": "Premi Edda al millor intèrpret",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Premi Edda al millor intèrpret",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2014,
+            "premio": "Premi Edda al millor intèrpret",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2000,
+            "premio": "Premio del Cine Europeo al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Premio Jameson del público al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Premio del Cine Europeo al mejor actor",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q496913"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Fa més d'un segle, Flosi Björnsson i els seus germans es van aïllar als peus de la major glacera d'Islàndia. Cap es va casar ni va tenir fills; van dedicar les seves vides a la glacera abans que ningú parlés del seu desglaç. La seva granja va romandre segellada fins ara. El fotògraf Ragnar Axelsson torna i invoca la veu de Flosi, que atreu a pelegrins. La glacera canta un rèquiem, embolicat en un sudari blanc",
+      "en": "At the foot of Europe’s largest glacier, seven Icelandic siblings once lived in deliberate isolation, dedicating their lives to observing ice and nature long before climate change had a name. Their abandoned farmhouse becomes a living archive, animated by photographs, objects, and a 16mm film that restores gestures, spaces, and a vanished way of being in the world.",
+      "es": "Hace más de un siglo, Flosi Björnsson y sus ocho hermanos se aislaron al pie del Vatnajökull, el glaciar más grande de Islandia. Ninguno de ellos se casó ni tuvo hijos. Consagraron sus vidas al glaciar mucho antes de que nadie hablara de su deshielo.  Como el esqueleto de una ballena varado en la orilla, su granja ha permanecido sellada hasta ahora. El fotógrafo Ragnar Axelsson regresa al lugar donde pasó los veranos de su infancia. Al abrir las puertas de la granja, la voz de Flosi resuena una vez más, llamando invisiblemente a otros peregrinos que acuden al glaciar. Su crujido compone un réquiem. Un inmenso manto blanco cubre la piel del glaciar, como un sudario sobre el cuerpo de un hijo moribundo."
+    },
+    "titulo": "La pietà",
+    "titulo_original": "La pietà",
+    "tmdb": 1648662,
+    "trailer": "-0Ck1TgYl2c"
+  },
   "tmdb-1707785": {
     "anio": 2026,
     "caducado": "2026-12-05",
@@ -9837,75 +9776,6 @@
     "titulo_original": "Un hombre en un puente",
     "tmdb": 1740884,
     "trailer": "-amALUDN_s4"
-  },
-  "tmdb-1755565": {
-    "anio": 2026,
-    "caducado": "2026-11-18",
-    "cartel": "https://image.tmdb.org/t/p/w500/7pksyM5i9GeCJzlDscQ5te13vaL.jpg",
-    "direccion": [
-      {
-        "id": 2725308,
-        "nombre": "Paula Serra"
-      },
-      {
-        "id": 5882480,
-        "nombre": "Clàudia Serra"
-      }
-    ],
-    "duracion": 89,
-    "estreno": "2026-11-06",
-    "generos": [
-      "Terror",
-      "Suspense"
-    ],
-    "guion": [
-      {
-        "id": 2619613,
-        "nombre": "Clara Esteban"
-      },
-      {
-        "id": 133425,
-        "nombre": "Andrea Martínez"
-      },
-      {
-        "id": 3775082,
-        "nombre": "Pau Pujol"
-      }
-    ],
-    "id": "tmdb-1755565",
-    "idioma_original": "ca",
-    "imdb": "tt42205124",
-    "paises": [
-      "ES"
-    ],
-    "reparto": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/n6XCImQ0cLhAAeLlUcMP0MxV7aj.jpg",
-        "id": 6213180,
-        "nombre": "Jael Borràs"
-      },
-      {
-        "id": 3698073,
-        "nombre": "Mia Sala-Patau"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/8VDS2NnHHoinvCuqi9MdEJaUwVx.jpg",
-        "id": 2869815,
-        "nombre": "Pablo Scapigliati"
-      },
-      {
-        "id": 1330982,
-        "nombre": "Marc Vila"
-      }
-    ],
-    "sinopsis": {
-      "ca": "L’Àlex, una cap de cau alegre i decidida, es queda atrapada amb el seu grup en una casa dels Pirineus durant una tempesta de neu. Però no estan sols: al refugi apareix el Leo, un nen misteriós que ningú sap d’on ha sortit. L’Àlex intenta garantir la seguretat de tothom mentre no arriba el rescat que els traurà d’allà, però el Leo complica la situació i porta la cap al límit de les seves forces i de la seva moral. En la lluita per protegir els seus, l’Àlex es veu obligada a fer coses que mai no hauria imaginat.",
-      "en": "Follow a group of eight explorers and two leaders who reach a mountain refuge in the Pyrenees, only to be cut off by a snowstorm. When they take a headcount, they discover an extra child that no one remembers."
-    },
-    "titulo": "11",
-    "titulo_original": "11",
-    "tmdb": 1755565,
-    "trailer": "rSciGK2clh8"
   },
   "tmdb-1778515": {
     "anio": 2026,
@@ -10932,6 +10802,453 @@
     "titulo_original": "La La Land",
     "tmdb": 313369,
     "trailer": "zBRkZZ6K1YU"
+  },
+  "tmdb-331781": {
+    "anio": 2015,
+    "caducado": "2026-12-18",
+    "cartel": "https://image.tmdb.org/t/p/w500/AjzrnMUZsEYfXwDjkzzxq6ODRxC.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/5FuAWpePS3R5UcIysUrmeNZEGFe.jpg",
+        "id": 55251,
+        "nombre": "Asif Kapadia",
+        "premios": [
+          {
+            "anio": 2016,
+            "premio": "Óscar al mejor documental largo",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Trofeu Sutherland",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
+            "premio": "BAFTA a la mejor película británica",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
+            "premio": "BAFTA al mejor director, guionista o productor británico novel",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "BAFTA al mejor documental",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Premio del Cine Europeo al mejor documental",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Starlight International Cinema Award",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Óscar al mejor documental largo",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premi BIFA a la millor pel·lícula britànica independent",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "BAFTA a la mejor película de habla no inglesa",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "BAFTA al mejor director, guionista o productor británico novel",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "BAFTA a la mejor película británica",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premi BIFA a la millor pel·lícula britànica independent",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "BAFTA al mejor documental",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "BAFTA a la mejor película británica",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2002,
+            "premio": "Premio del Cine Europeo al descubrimiento del año",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Premio del Cine Europeo al mejor documental",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q2318712"
+      }
+    ],
+    "duracion": 128,
+    "estreno": "2015-07-02",
+    "fondo": "https://image.tmdb.org/t/p/w1280/8YiAnbmo8ARHNVt25Cp5fVt4rNd.jpg",
+    "generos": [
+      "Documental",
+      "Música"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/5FuAWpePS3R5UcIysUrmeNZEGFe.jpg",
+        "id": 55251,
+        "nombre": "Asif Kapadia"
+      }
+    ],
+    "id": "tmdb-331781",
+    "idioma_original": "en",
+    "imdb": "tt2870648",
+    "lema": "La chica detrás del nombre",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/uATHC7UJFOj6vfw6UbzjzlXfqwj.jpg",
+        "id": 8576,
+        "nombre": "Antonio Pinto"
+      }
+    ],
+    "nota": 7.6,
+    "paises": [
+      "GB"
+    ],
+    "premios": [
+      {
+        "anio": 2016,
+        "premio": "Óscar al mejor documental largo",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2015,
+        "premio": "Premio del Cine Europeo al mejor documental",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2016,
+        "premio": "Óscar al mejor documental largo",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 2015,
+        "premio": "Premio del Cine Europeo al mejor documental",
+        "tipo": "nominado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7Imqp8eqt1je4kMwJrV7WfhAZnW.jpg",
+        "id": 558820,
+        "nombre": "Amy Winehouse",
+        "papel": "Self (archive footage)",
+        "premios": [
+          {
+            "anio": 2008,
+            "premio": "Premio Grammy por mejor artista novel",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2009,
+            "premio": "Echo Pop Award for the Album of the Year",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Premio Grammy por mejor artista novel",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q15897"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/8GTi2eUkcirPDtYMh1GlvjACvTv.jpg",
+        "id": 77071,
+        "nombre": "Mark Ronson",
+        "papel": "Self",
+        "premios": [
+          {
+            "anio": 2019,
+            "premio": "Óscar a la mejor canción original",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Globo de Oro a la mejor canción original",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Premio Grammy al productor del año, no clásico",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2026,
+            "premio": "Brit Award for Outstanding Contribution to Music",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2019,
+            "premio": "Óscar a la mejor canción original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2024,
+            "premio": "Óscar a la mejor canción original",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q425821"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/gcbLJMKNsbhkvOobTDOT7DfdDZF.jpg",
+        "id": 138986,
+        "nombre": "Tony Bennett",
+        "papel": "Self",
+        "premios": [
+          {
+            "anio": 2007,
+            "premio": "Premi Primetime Emmy al millor espai de varietats, música o comèdia especial",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2001,
+            "premio": "Premio Grammy a la carrera artística",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Persona del año MusiCares",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Llegenda Viva de la Biblioteca del Congrés dels Estats Units",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Premio Kennedy Center Honors",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2017,
+            "premio": "Premi Gershwin",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2006,
+            "premio": "NEA Jazz Masters",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1969,
+            "premio": "Medalló de Bronze",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Long Island Music Hall of Fame",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Passeig de la Fama Internacional dels Drets Civils",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "New Jersey Hall of Fame",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1963,
+            "premio": "Premio Grammy a la mejor interpretación vocal pop masculina",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1963,
+            "premio": "Premio Grammy a la grabación del año",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1993,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Premio Grammy al álbum del año",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1997,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1998,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2000,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2006,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Premio Grammy a la mejor colaboración vocal de pop",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio Grammy a la mejor interpretación de pop de dúo/grupo",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Premio Grammy al mejor álbum de pop vocal tradicional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1996,
+            "premio": "Primetime Emmy a la mejor performance individual en un programa musical o de variedades",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Primetime Emmy a la mejor performance individual en un programa musical o de variedades",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Estrella de Bronce",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q296729"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/qEkGJHViga2ROaiEJnyUP4HfbnW.jpg",
+        "id": 208635,
+        "nombre": "Pete Doherty",
+        "papel": "Self",
+        "premios": [],
+        "wikidata": "Q311875"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/yt7ToSiIC5ffbcxtV7BEc1AVSIa.jpg",
+        "id": 1480431,
+        "nombre": "Juliette Ashby",
+        "papel": "Self"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/cu6pZ0ThtrT9Mo3l2cKk3UjYhmE.jpg",
+        "id": 4239,
+        "nombre": "Yasiin Bey",
+        "papel": "Self"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/z0xsTK60uUjYLnEM0TGLjWOe3Ah.jpg",
+        "id": 3152309,
+        "nombre": "Mitch Winehouse",
+        "papel": "Self"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/yEw1cmx462BWJqM4jBVCKS0pGt2.jpg",
+        "id": 3152311,
+        "nombre": "Tyler James",
+        "papel": "Self"
+      },
+      {
+        "id": 4725578,
+        "nombre": "Nick Shymansky",
+        "papel": "Self"
+      },
+      {
+        "id": 58853,
+        "nombre": "Salaam Remi",
+        "papel": "Self"
+      }
+    ],
+    "sinopsis": {
+      "ca": "La vida de la cantant i compositora Amy Winehouse. A través d'un gran nombre de vídeos casolans, entrevistes i imatges de concerts, es fa un repàs de la convulsa vida de l'artista, marcada per les relacions sentimentals tempestuoses, la bulímia, la persecució mediàtica i l'addicció a les drogues i l'alcohol. Després d'una carrera meteòrica, Amy Winehouse va aparèixer morta el 23 de juliol del 2011 a causa d'una intoxicació etílica, a l'edat de 27 anys, al seu domicili de Camden, al nord de Londres.",
+      "en": "A documentary on the life of Amy Winehouse, the immensely talented yet doomed songstress. We see her from her teen years, where she already showed her singing abilities, to her finding success and then her downward spiral into alcoholism and drugs.",
+      "es": "Documental sobre la famosa cantante británica Amy Winehouse, que cuenta con imágenes inéditas de archivo y entrevistas con la malograda estrella, que murió en julio del 2011 a los veintisiete años de edad por parada cardíaca a consecuencia de sus excesos con las drogas y el alcohol, adicciones agravadas por su bulimia. Amy Winehouse, ganadora de seis Premios Grammy, se vio desde muy joven afectada por el divorcio de sus padres. Tenía un talento natural para el jazz y el soul y una voz prodigiosa que pronto la convirtió en una estrella mundial a pesar de lanzar sólo dos discos; pero la fama, la prensa sensacionalista, los intereses de la industria -y de su entorno- y su turbulento amor con el que fue su marido, Blake Fielder-Civil, la condujeron finalmente a su trágico destino en su piso de Camden, Londres."
+    },
+    "titulo": "Amy (La chica detrás del nombre)",
+    "titulo_ca": "Amy. La noia darrere del nom",
+    "titulo_original": "Amy",
+    "tmdb": 331781,
+    "trailer": "fq4oqmUs92U"
   },
   "tmdb-390": {
     "anio": 1994,
