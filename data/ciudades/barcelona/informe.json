@@ -2,7 +2,7 @@
   "actividades_vigentes": 6824,
   "app": {
     "compra": {
-      "buscadas_hoy": 45,
+      "buscadas_hoy": 8,
       "con_enlace": 340,
       "encontradas": 181,
       "obra": 283,
@@ -16,15 +16,8 @@
       "duracion_nueva": 3,
       "equipo_ampliado": 24,
       "equipo_nuevo": 6,
-      "errores": [
-        "https://www.espairandom.cat/daniel-arbones-random-off-magia/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.espairandom.cat/iconic-de-daniel-arbones/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://elmalda.cat/espectacle/escenes-duna-separacio-2/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://teatrebalmes.com/ca/humor/barcelona/digamelon: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://teatrebalmes.com/ca/artes-escenicas/barcelona/hipnonautas-el-show-de-hipnosis-de-jorge-astyaro: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
-      ],
       "ia_hoy": 0,
-      "leidas_hoy": 5,
+      "leidas_hoy": 0,
       "premios_nuevos": 5
     },
     "fichas_personas": {
@@ -108,7 +101,7 @@
       "pendientes": 281
     },
     "personas": {
-      "buscados_hoy": 76,
+      "buscados_hoy": 12,
       "descartados_por_papel": 34,
       "encontrados": 112,
       "nombres": 1778,
@@ -124,9 +117,9 @@
     }
   },
   "biografias": {
-    "buscadas_hoy": 161,
-    "cine": 135,
-    "con_ficha": 372,
+    "buscadas_hoy": 69,
+    "cine": 315,
+    "con_ficha": 552,
     "escena_encontradas": 237,
     "escena_nombres": 1778,
     "leidas_hoy": 0
@@ -140,16 +133,16 @@
         "sesiones": 0
       },
       "Cinema Dididado": {
-        "como": "su web no permite programas (robots.txt)",
+        "como": "sin horarios legibles en su web",
         "sesiones": 0
       },
       "Cinemes Girona": {
-        "como": "sin horarios legibles en su web",
+        "como": "elqueque",
         "sesiones": 0
       },
       "Cinemes Verdi": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 178
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -192,28 +185,28 @@
         "sesiones": 0
       },
       "Mooby Arenas": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 242
       },
       "Mooby Aribau": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 70
       },
       "Mooby Balmes": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 199
       },
       "Mooby Bosque": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 147
       },
       "Mooby Glòries": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 143
       },
       "Mooby Gran Sarrià": {
-        "como": "sin horarios legibles en su web",
-        "sesiones": 0
+        "como": "elqueque",
+        "sesiones": 177
       },
       "Recursos d'Animació Intercultural RAI": {
         "como": "sin horarios legibles en su web",
@@ -224,11 +217,11 @@
         "sesiones": 119
       },
       "Verdi Park": {
-        "como": "sin horarios legibles en su web",
+        "como": "elqueque",
         "sesiones": 0
       },
       "Yelmo La Maquinista": {
-        "como": "sin horarios legibles en su web",
+        "como": "su web no permite programas (robots.txt)",
         "sesiones": 0
       },
       "Zumzeig Cinecooperativa": {
@@ -236,17 +229,20 @@
         "sesiones": 0
       }
     },
-    "con_sesiones_en_cines": 1,
-    "con_tmdb": 11,
+    "con_sesiones_en_cines": 8,
+    "con_tmdb": 28,
     "fecha": "2026-12-20",
-    "peliculas": 22,
+    "peliculas": 42,
     "sesiones_agenda": 140,
-    "sesiones_cines": 119,
+    "sesiones_cines": 1275,
     "tmdb": {
-      "con_premios": 3,
-      "identificadas": 11,
-      "peliculas": 22,
+      "con_premios": 7,
+      "identificadas": 38,
+      "peliculas": 52,
       "sin_identificar": [
+        "F. Espectador: La casa de mis abuelos",
+        "Sessió TETA: Fatherland",
+        "Concierto de fin de año ? En directo desde la Berliner Philharmonie Concerthouse",
         "Projeccions de Nadal: Anem al circ!",
         "El aprendiz de Papá Noel",
         "Planeta Polaris",
@@ -262,7 +258,7 @@
     },
     "verificacion": {
       "corregidas_por_regla": {},
-      "publicadas": 22
+      "publicadas": 42
     }
   },
   "ciudad": {
@@ -282,13 +278,19 @@
   },
   "cobertura": {
     "cines_con_horarios": [
+      "Cinemes Verdi",
+      "Mooby Arenas",
+      "Mooby Aribau",
+      "Mooby Balmes",
+      "Mooby Bosque",
+      "Mooby Glòries",
+      "Mooby Gran Sarrià",
       "Renoir Floridablanca"
     ],
     "cines_sin_horarios": {
       "Ateneu Barcelonès": "sin web",
-      "Cinema Dididado": "su web no permite programas (robots.txt)",
-      "Cinemes Girona": "sin horarios legibles en su web",
-      "Cinemes Verdi": "sin horarios legibles en su web",
+      "Cinema Dididado": "sin horarios legibles en su web",
+      "Cinemes Girona": "elqueque",
       "Cinesa Diagonal": "su web no permite programas (robots.txt)",
       "Cinesa Diagonal Mar": "su web no permite programas (robots.txt)",
       "Cinesa SOM Multiespai": "su web no permite programas (robots.txt)",
@@ -299,15 +301,9 @@
       "Fàbrica de Creació Ateneu Popular 9 Barris": "sin horarios legibles en su web",
       "Institut Français de Barcelone": "sin horarios legibles en su web",
       "Institut Italià de Cultura de Barcelona": "sin horarios legibles en su web",
-      "Mooby Arenas": "sin horarios legibles en su web",
-      "Mooby Aribau": "sin horarios legibles en su web",
-      "Mooby Balmes": "sin horarios legibles en su web",
-      "Mooby Bosque": "sin horarios legibles en su web",
-      "Mooby Glòries": "sin horarios legibles en su web",
-      "Mooby Gran Sarrià": "sin horarios legibles en su web",
       "Recursos d'Animació Intercultural RAI": "sin horarios legibles en su web",
-      "Verdi Park": "sin horarios legibles en su web",
-      "Yelmo La Maquinista": "sin horarios legibles en su web",
+      "Verdi Park": "elqueque",
+      "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
       "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
     },
     "con_actividades": 89,
@@ -330,7 +326,7 @@
     "sin_actividades": 72
   },
   "compra": {
-    "buscadas_hoy": 45,
+    "buscadas_hoy": 8,
     "con_enlace": 340,
     "encontradas": 181,
     "obra": 283,
@@ -342,7 +338,7 @@
   "con_idioma": 75,
   "con_precio": 1173,
   "con_publico": 280,
-  "duracion_minutos": 56.2,
+  "duracion_minutos": 15.2,
   "errores": [],
   "fecha": "2026-12-20",
   "fichas_obra": {
@@ -351,15 +347,8 @@
     "duracion_nueva": 3,
     "equipo_ampliado": 24,
     "equipo_nuevo": 6,
-    "errores": [
-      "https://www.espairandom.cat/daniel-arbones-random-off-magia/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.espairandom.cat/iconic-de-daniel-arbones/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://elmalda.cat/espectacle/escenes-duna-separacio-2/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://teatrebalmes.com/ca/humor/barcelona/digamelon: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://teatrebalmes.com/ca/artes-escenicas/barcelona/hipnonautas-el-show-de-hipnosis-de-jorge-astyaro: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
-    ],
     "ia_hoy": 0,
-    "leidas_hoy": 5,
+    "leidas_hoy": 0,
     "premios_nuevos": 5
   },
   "fichas_personas": {
@@ -391,14 +380,14 @@
             "registros": 4865
           }
         },
-        "fecha": "2026-12-20T10:54:51+0000"
+        "fecha": "2026-12-20T17:49:49+0000"
       },
       "equipamientos": 3036,
       "guia": {
         "errores": 0,
-        "fichas_en_cache": 3659,
-        "leidas_hoy": 168,
-        "pendientes": 3250
+        "fichas_en_cache": 3694,
+        "leidas_hoy": 36,
+        "pendientes": 3214
       },
       "por_agenda": {
         "activitats": 2139,
@@ -445,7 +434,7 @@
   "ia": {
     "clasificar": {
       "activa": true,
-      "candidatas": 1887,
+      "candidatas": 1889,
       "detalles": [
         "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
       ],
@@ -459,8 +448,8 @@
         "repetidas_normal": 0
       },
       "modelo": "claude-sonnet-5-5",
-      "pendientes_antes": 1288,
-      "pendientes_despues": 1288,
+      "pendientes_antes": 1290,
+      "pendientes_despues": 1290,
       "tarea": "clasificar",
       "tokens_cache": 0,
       "tokens_cache_escritura": 0,
@@ -562,7 +551,7 @@
     "modelo": "claude-haiku-5-5",
     "pendientes": 281
   },
-  "inicio": "2026-12-20T10:54:51+0000",
+  "inicio": "2026-12-20T17:49:49+0000",
   "magia": {
     "incluye": 2,
     "principal": 20,
@@ -574,7 +563,7 @@
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
     "eventos": 2,
-    "leidas": 793,
+    "leidas": 815,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -597,14 +586,14 @@
       "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 57,
       "https://geniimagazine.com/feed/": 15,
       "https://playbill.com/rss/news": 10,
-      "https://rss.elconfidencial.com/cultura/": 14,
+      "https://rss.elconfidencial.com/cultura/": 15,
       "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 36,
-      "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 19,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 20,
       "https://variety.com/feed/": 10,
-      "https://www.20minutos.es/rss/cinemania/": 79,
+      "https://www.20minutos.es/rss/cinemania/": 81,
       "https://www.20minutos.es/rss/cultura/": 26,
       "https://www.abc.es/rss/2.0/cultura/": 25,
-      "https://www.abc.es/rss/2.0/cultura/teatros/": 0,
+      "https://www.abc.es/rss/2.0/cultura/teatros/": 16,
       "https://www.americantheatre.org/feed/": 18,
       "https://www.ara.cat/rss/cultura/": 64,
       "https://www.elcritic.cat/feed/": 10,
@@ -616,7 +605,7 @@
       "https://www.fotogramas.es/rss/all.xml/": 49,
       "https://www.hollywoodreporter.com/feed/": 10,
       "https://www.indiewire.com/feed/": 12,
-      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 70,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 74,
       "https://www.lavanguardia.com/rss/cultura.xml": 100,
       "https://www.masescena.es/feed/": 10,
       "https://www.revistagodot.com/feed/": 12,
@@ -638,7 +627,7 @@
     "publicadas": 13
   },
   "personas": {
-    "buscados_hoy": 76,
+    "buscados_hoy": 12,
     "descartados_por_papel": 34,
     "encontrados": 112,
     "nombres": 1778,
