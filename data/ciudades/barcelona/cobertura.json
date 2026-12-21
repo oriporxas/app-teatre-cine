@@ -28,8 +28,8 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 89,
-  "fecha": "2026-12-20",
+  "con_actividades": 87,
+  "fecha": "2026-12-21",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
@@ -41,11 +41,11 @@
     },
     "teatro": {
       "oficiales": 121,
-      "sin_actividades": 49
+      "sin_actividades": 51
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 72,
+  "sin_actividades": 74,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -772,6 +772,22 @@
     },
     {
       "actividades": 0,
+      "barrio": "les Tres Torres",
+      "calle": "C Ganduxer",
+      "clave": "via139805-85",
+      "codigo_postal": "08022",
+      "distrito": "Sarrià-Sant Gervasi",
+      "id": "92086006167",
+      "lat": 41.399968634043724,
+      "lon": 2.1335788480441584,
+      "nombre": "Centre Educatiu Santa Teresa - Ganduxer",
+      "numero": "85",
+      "tipo": [
+        "teatro"
+      ]
+    },
+    {
+      "actividades": 0,
       "barrio": "el Raval",
       "calle": "C Sant Antoni Abat",
       "clave": "via296600-12",
@@ -878,6 +894,22 @@
       "lon": 2.15883709685629,
       "nombre": "El Teatre Més Petit",
       "numero": "25",
+      "tipo": [
+        "teatro"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Bordeta",
+      "calle": "Rbla Badal",
+      "clave": "via30602-113",
+      "codigo_postal": "08014",
+      "distrito": "Sants-Montjuïc",
+      "id": "99400108472",
+      "lat": 41.37105397510644,
+      "lon": 2.1319459303712893,
+      "nombre": "Escola Cavall Bernat",
+      "numero": "113",
       "tipo": [
         "teatro"
       ]
