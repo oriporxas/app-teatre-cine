@@ -28,12 +28,12 @@
     "Yelmo La Maquinista": "sin horarios legibles en su web",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 87,
-  "fecha": "2026-12-21",
+  "con_actividades": 86,
+  "fecha": "2026-12-22",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
-      "sin_actividades": 8
+      "sin_actividades": 9
     },
     "cine": {
       "oficiales": 25,
@@ -45,7 +45,7 @@
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 74,
+  "sin_actividades": 75,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -75,6 +75,22 @@
       "lon": 2.1668129104163323,
       "nombre": "Centre d'Estudis i Recursos Culturals - Pati Manning",
       "numero": "7",
+      "tipo": [
+        "auditorio"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Dreta de l'Eixample",
+      "calle": "Carrer del Bruc",
+      "clave": "via49509-110",
+      "codigo_postal": "08009",
+      "distrito": "Eixample",
+      "id": "92086009592",
+      "lat": 41.39564643402851,
+      "lon": 2.167959616957582,
+      "nombre": "Conservatori Municipal de Música de Barcelona",
+      "numero": "110",
       "tipo": [
         "auditorio"
       ]

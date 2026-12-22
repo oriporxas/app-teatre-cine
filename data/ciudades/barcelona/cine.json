@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "atribucion": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "caducadas": [
     {
@@ -14687,39 +14687,6 @@
       "titulo": "Diversión Navideña con Peppa: La Experiencia en Cines",
       "titulo_original": "Festive Fun with Peppa",
       "tmdb": 1778515
-    },
-    {
-      "agenda": "open_data_bcn:99400790365",
-      "caducado": "2026-11-21",
-      "gratis": true,
-      "id": "p-t-fiscal-elola",
-      "titulo": "Fiscal Elola"
-    },
-    {
-      "anio": 2026,
-      "caducado": "2026-11-21",
-      "cartel": "https://image.tmdb.org/t/p/w500/kbwAR849GqMmZs01Uwm5MXL6CWd.jpg",
-      "direccion": [
-        {
-          "id": 4124423,
-          "nombre": "Ha Jung-jae"
-        }
-      ],
-      "duracion": 195,
-      "estreno": "2026-11-21",
-      "fondo": "https://image.tmdb.org/t/p/w1280/aYjogDhuege2grxfxnNu9NDOqPA.jpg",
-      "generos": [
-        "Música"
-      ],
-      "id": "tmdb-1820083",
-      "idioma_original": "en",
-      "imdb": "tt50486016",
-      "sinopsis": {
-        "en": "The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join the roar of the crowds in Kaohsiung in November and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide."
-      },
-      "titulo": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
-      "titulo_original": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
-      "tmdb": 1820083
     }
   ],
   "cines": [
@@ -15262,26 +15229,6 @@
       "sesiones": [
         [
           "agenda:barcelona:via701629-26",
-          "2026-12-21",
-          "12:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via701629-26",
-          "2026-12-21",
-          "17:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via701629-26",
           "2026-12-22",
           "12:00",
           null,
@@ -15593,6 +15540,26 @@
         [
           "agenda:barcelona:via701629-26",
           "2027-01-04",
+          "17:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via701629-26",
+          "2027-01-05",
+          "12:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via701629-26",
+          "2027-01-05",
           "17:00",
           null,
           null,
@@ -15610,26 +15577,6 @@
       "sesiones": [
         [
           "agenda:barcelona:via701629-26",
-          "2026-12-21",
-          "11:00",
-          null,
-          "Planetari",
-          "https://guia.barcelona.cat/ca/detall/projeccio-planetari-kiru-i-el-misteri-de-la-lluna-perduda_99400776862.html",
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via701629-26",
-          "2026-12-21",
-          "16:00",
-          null,
-          "Planetari",
-          "https://guia.barcelona.cat/ca/detall/projeccio-planetari-kiru-i-el-misteri-de-la-lluna-perduda_99400776862.html",
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via701629-26",
           "2026-12-22",
           "11:00",
           null,
@@ -15941,6 +15888,26 @@
         [
           "agenda:barcelona:via701629-26",
           "2027-01-04",
+          "16:00",
+          null,
+          "Planetari",
+          "https://guia.barcelona.cat/ca/detall/projeccio-planetari-kiru-i-el-misteri-de-la-lluna-perduda_99400776862.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via701629-26",
+          "2027-01-05",
+          "11:00",
+          null,
+          "Planetari",
+          "https://guia.barcelona.cat/ca/detall/projeccio-planetari-kiru-i-el-misteri-de-la-lluna-perduda_99400776862.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via701629-26",
+          "2027-01-05",
           "16:00",
           null,
           "Planetari",
@@ -16088,46 +16055,6 @@
         }
       ],
       "sesiones": [
-        [
-          "2086161222",
-          "2026-12-21",
-          "15:50",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1101645/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "18:10",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1101647/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "20:25",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1101649/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "22:45",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1101651/",
-          null,
-          1
-        ],
         [
           "2086161222",
           "2026-12-22",
@@ -16335,6 +16262,46 @@
           "VOSE",
           "Sala 7",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102679/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "15:50",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102680/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "18:10",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102684/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "20:25",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102686/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "22:45",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102688/",
           null,
           1
         ]
@@ -16717,46 +16684,6 @@
       "sesiones": [
         [
           "2086161222",
-          "2026-12-21",
-          "15:45",
-          "VOSE",
-          "Sala 5",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1101600/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "17:40",
-          "VOSE",
-          "Sala 5",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1101573/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "20:00",
-          "VOSE",
-          "Sala 5",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1101603/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "22:00",
-          "VOSE",
-          "Sala 5",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1101575/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
           "2026-12-22",
           "15:45",
           "VOSE",
@@ -16962,6 +16889,46 @@
           "VOSE",
           "Sala 2",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1102658/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "15:45",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1102590/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "17:40",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1102643/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "20:00",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1102594/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "22:10",
+          "VOSE",
+          "Sala 2",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1102659/",
           null,
           1
         ]
@@ -17450,46 +17417,6 @@
       "sesiones": [
         [
           "2086161222",
-          "2026-12-21",
-          "16:00",
-          "VOSE",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1101601/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "18:30",
-          "VOSE",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1101602/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "20:25",
-          "VOSE",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1101604/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "22:45",
-          "VOSE",
-          "Sala 4",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1101605/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
           "2026-12-22",
           "16:00",
           "VOSE",
@@ -17695,6 +17622,46 @@
           "VOSE",
           "Sala 4",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1102589/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "16:00",
+          "VOSE",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1102642/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "18:30",
+          "VOSE",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1102593/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "20:25",
+          "VOSE",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1102644/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "22:45",
+          "VOSE",
+          "Sala 4",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1102597/",
           null,
           1
         ]
@@ -18055,36 +18022,6 @@
       "sesiones": [
         [
           "2086161222",
-          "2026-12-21",
-          "15:50",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/vengadores-doomsday/1101546/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "18:50",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/vengadores-doomsday/1101549/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "21:50",
-          "VOSE",
-          "Sala 2",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/vengadores-doomsday/1101550/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
           "2026-12-22",
           "15:50",
           "VOSE",
@@ -18230,6 +18167,36 @@
           "VOSE",
           "Sala 3",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/vengadores-doomsday/1102641/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "15:50",
+          "VOSE",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/vengadores-doomsday/1102626/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "18:50",
+          "VOSE",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/vengadores-doomsday/1102627/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "22:00",
+          "VOSE",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/vengadores-doomsday/1102645/",
           null,
           1
         ]
@@ -18805,36 +18772,6 @@
       "sesiones": [
         [
           "2086161222",
-          "2026-12-21",
-          "15:45",
-          "VOSE",
-          "Sala 6",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1101644/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "17:55",
-          "VOSE",
-          "Sala 6",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1101646/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "20:05",
-          "VOSE",
-          "Sala 6",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1101648/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
           "2026-12-22",
           "15:45",
           "VOSE",
@@ -18972,6 +18909,26 @@
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1102588/",
           null,
           1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "18:05",
+          "VOSE",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1102592/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "22:25",
+          "VOSE",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1102596/",
+          null,
+          1
         ]
       ],
       "sinopsis": {
@@ -18990,16 +18947,6 @@
       "sesiones": [
         [
           "agenda:barcelona:via701629-26",
-          "2026-12-21",
-          "18:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via701629-26",
           "2026-12-22",
           "18:00",
           null,
@@ -19131,6 +19078,16 @@
         [
           "agenda:barcelona:via701629-26",
           "2027-01-04",
+          "18:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via701629-26",
+          "2027-01-05",
           "18:00",
           null,
           null,
@@ -19147,16 +19104,6 @@
       "sesiones": [
         [
           "agenda:barcelona:via701629-26",
-          "2026-12-21",
-          "19:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via701629-26",
           "2026-12-22",
           "19:00",
           null,
@@ -19288,6 +19235,16 @@
         [
           "agenda:barcelona:via701629-26",
           "2027-01-04",
+          "19:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via701629-26",
+          "2027-01-05",
           "19:00",
           null,
           null,
@@ -19304,16 +19261,6 @@
       "sesiones": [
         [
           "agenda:barcelona:via701629-26",
-          "2026-12-21",
-          "13:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via701629-26",
           "2026-12-22",
           "13:00",
           null,
@@ -19445,6 +19392,16 @@
         [
           "agenda:barcelona:via701629-26",
           "2027-01-04",
+          "13:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via701629-26",
+          "2027-01-05",
           "13:00",
           null,
           null,
@@ -19599,797 +19556,19 @@
           null,
           null,
           0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2027-01-05",
+          "11:30",
+          null,
+          null,
+          null,
+          null,
+          0
         ]
       ],
       "titulo": "Projeccions de Nadal: Anem al circ!"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/irtmJtX5dlO0pfJcPEb3SntxCsF.jpg",
-          "id": 1200444,
-          "nombre": "Dani de la Orden",
-          "premios": [],
-          "wikidata": "Q23663310"
-        }
-      ],
-      "duracion": 113,
-      "estreno": "2026-11-20",
-      "fondo": "https://image.tmdb.org/t/p/w1280/2hDvcWbWaCOkh8bwrVl0w6FJNog.jpg",
-      "generos": [
-        "Drama"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gEaGF65MQPXpD4oONMzOtFrIiD0.jpg",
-          "id": 24971,
-          "nombre": "Michel Gaztambide"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/6LTfV2pIaa1IaHTaDhBm2pAe4xI.jpg",
-          "id": 2115410,
-          "nombre": "Alejandro Hernández"
-        }
-      ],
-      "id": "tmdb-1550356",
-      "idioma_original": "es",
-      "imdb": "tt38454494",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aGq6y0w122eueR5TQXS9jxtiCbg.jpg",
-          "id": 4429702,
-          "nombre": "Maria Chiara Casà"
-        }
-      ],
-      "paises": [
-        "ES"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/6TreWuZXVK9qYoHC0qLSbnHA1e0.jpg",
-          "id": 1149067,
-          "nombre": "David Verdaguer",
-          "papel": "David Jiménez",
-          "premios": [
-            {
-              "anio": 2024,
-              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q23728778"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aHRMtaTfwm9KBcKwBcbJu9Sm8G2.jpg",
-          "id": 27462,
-          "nombre": "Alberto San Juan",
-          "papel": "Cardenal",
-          "premios": [
-            {
-              "anio": 2021,
-              "premio": "Premio Gaudí al mejor actor secundario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Feroz al mejor actor de reparto de una serie",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q3326153"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vSdHZj7kvyree6UmwWExZDfQLRe.jpg",
-          "id": 555785,
-          "nombre": "Joan Carreras",
-          "papel": "Julio",
-          "premios": [],
-          "wikidata": "Q17148001"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4Fi8RVieA8TNNeBwOjj59sX9dDx.jpg",
-          "id": 27460,
-          "nombre": "Guillermo Toledo",
-          "papel": "Vidal",
-          "premios": [],
-          "wikidata": "Q533571"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/u1a2wGiuyqulFtKiOZmgENUJZU1.jpg",
-          "id": 37561,
-          "nombre": "Fernando Colomo",
-          "papel": "Fernando"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/8iZCN30b7wUlWCk7RDsBSzZmuRT.jpg",
-          "id": 1141781,
-          "nombre": "Anna Alarcón",
-          "papel": "Elena"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rlyC5BuoLBUAX0M4bDY24fbT1MI.jpg",
-          "id": 102222,
-          "nombre": "Carmen Machi",
-          "papel": "Vicepresidenta"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/pE7URsKqz7LgkLgXReOHczfZMZp.jpg",
-          "id": 58285,
-          "nombre": "Emma Vilarasau",
-          "papel": "Julia"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/sglfXHNFlzOBBLuRrbDkxghSW4H.jpg",
-          "id": 51902,
-          "nombre": "Fernando Cayo",
-          "papel": "Ministro del Interior"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/y8TEc4i2sdERhtXjYDTT5jnakiI.jpg",
-          "id": 2270206,
-          "nombre": "Xavi Sáez",
-          "papel": "Aurelio Ortiz"
-        }
-      ],
-      "sesiones": [
-        [
-          "2086161222",
-          "2026-12-21",
-          "15:50",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101547/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "18:00",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101548/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-22",
-          "15:50",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101552/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-22",
-          "18:00",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101553/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-23",
-          "15:50",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101557/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-23",
-          "18:00",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101558/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-24",
-          "15:50",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101561/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-24",
-          "18:00",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101563/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-25",
-          "20:15",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1102725/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-26",
-          "20:15",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1102579/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-27",
-          "20:15",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1102587/",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Després de més de dues dècades treballant com a corresponsal de guerra, David Jiménez és nomenat director d'un dels principals diaris del país. La defensa d'un periodisme independent i rigorós xoca ràpidament amb els interessos de l'empresa editora i amb en Cardenal, l'home encarregat de protegir-los. Mentre les seves investigacions tornen prestigi al diari, en David descobreix que també està trencant delicats equilibris entre mitjans, empreses i poder polític.",
-        "en": "War correspondent David Jiménez becomes editor of El Mundo newspaper and discovers hidden deals with elites while pushing digital changes. His fight for editorial independence leads to his removal after a year.",
-        "es": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político."
-      },
-      "titulo": "El director",
-      "titulo_original": "El director",
-      "tmdb": 1550356,
-      "trailer": "Hu6Mi3uyFzg"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
-          "id": 2269274,
-          "nombre": "Roberto Bueso"
-        }
-      ],
-      "duracion": 120,
-      "estreno": "2026-11-20",
-      "fondo": "https://image.tmdb.org/t/p/w1280/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
-      "generos": [
-        "Comedia",
-        "Drama"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
-          "id": 2269274,
-          "nombre": "Roberto Bueso"
-        },
-        {
-          "id": 3481167,
-          "nombre": "Oscar Díaz"
-        }
-      ],
-      "id": "tmdb-1736705",
-      "idioma_original": "es",
-      "imdb": "tt43662678",
-      "paises": [
-        "ES"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1oBOegVHnzjNAU3PFsulfYApEb8.jpg",
-          "id": 87015,
-          "nombre": "Eduard Fernández",
-          "papel": "Santiago Balmes",
-          "premios": [
-            {
-              "anio": 2011,
-              "premio": "Premio Gaudí al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premio Gaudí al mejor actor secundario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premio Gaudí al mejor actor secundario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2003,
-              "premio": "Premio Goya a la mejor interpretación masculina de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Premio Concha de Plata al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Premio al mejor actor del Festival de Cine de Sitges",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Cruz de San Jorge",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Premio Nacional de Cinematografía",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Premio Gaudí al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Premio Gaudí al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Gaudí al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Feroz al mejor actor protagonista de una película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor actor protagonista del año",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premi Forqué a la millor interpretació masculina",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q1224788"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ek6ShDVDB0vJycxYxwI6VjumLrS.jpg",
-          "id": 1071955,
-          "nombre": "Adam Jezierski",
-          "papel": "Alberto",
-          "premios": [
-            {
-              "anio": 2022,
-              "premio": "Premio Feroz al mejor actor de reparto de una serie",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q747950"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/x1S2YalAc65MMv88fJenTJ0X2ma.jpg",
-          "id": 1442194,
-          "nombre": "Francesco Carril",
-          "papel": "Damián",
-          "premios": [],
-          "wikidata": "Q113164284"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/y05TVrcbLSwiQSNsp3hyTeWN2AA.jpg",
-          "id": 1573069,
-          "nombre": "Meritxell Calvo",
-          "papel": "Clara"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/bAX2sTh4hMJiqiNDZraAqUFtaOu.jpg",
-          "id": 234620,
-          "nombre": "Cristina Plazas",
-          "papel": "Diana"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/uXA6MlApppuPKdHCRPEuzANyZBN.jpg",
-          "id": 1617786,
-          "nombre": "María Maroto",
-          "papel": "Irene"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vBrjhb8msj8We4Ply1wMY1qbvFz.jpg",
-          "id": 4576256,
-          "nombre": "Joan Solé Martí",
-          "papel": "Enric"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7XBv3LQYOecwy8r4gudSPh4ekGG.jpg",
-          "id": 6505947,
-          "nombre": "Berta Bolufer",
-          "papel": "Sofía"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3dCeLMVuexRKeCIzjwv3c0JCpm6.jpg",
-          "id": 929712,
-          "nombre": "Sonia Almarcha",
-          "papel": "Eloísa"
-        },
-        {
-          "id": 6038260,
-          "nombre": "Carles San Jaime",
-          "papel": "Rafa"
-        }
-      ],
-      "sesiones": [
-        [
-          "2086161222",
-          "2026-12-21",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101517/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "18:05",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101518/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-22",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101521/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-22",
-          "18:05",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101522/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-23",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101525/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-23",
-          "18:05",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101526/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-24",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101529/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-24",
-          "18:05",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101530/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-26",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102575/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102583/",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "After years of estrangement, the famous writer and academic Santiago Balmes gathers his three children for a last request: to spend Christmas in the house where they used to spend summers as kids.",
-        "es": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños."
-      },
-      "titulo": "El mal padre",
-      "titulo_original": "El mal padre",
-      "tmdb": 1736705,
-      "trailer": "3-AgW_RineQ"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/i1hmPzhaOSJ3pu7KYnbC9E6OoLm.jpg",
-          "id": 95606,
-          "nombre": "Javier Ambrossi",
-          "premios": [
-            {
-              "anio": 2026,
-              "premio": "Premio del Festival de Cannes al mejor director",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q5927386"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4XfEHAholH6DI1flBpQDHYGSC1l.jpg",
-          "id": 1443615,
-          "nombre": "Javier Calvo",
-          "premios": [],
-          "wikidata": "Q2665604"
-        }
-      ],
-      "duracion": 159,
-      "edad": "16",
-      "estreno": "2026-09-25",
-      "fondo": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
-      "generos": [
-        "Drama",
-        "Bélica"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/i1hmPzhaOSJ3pu7KYnbC9E6OoLm.jpg",
-          "id": 95606,
-          "nombre": "Javier Ambrossi"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4XfEHAholH6DI1flBpQDHYGSC1l.jpg",
-          "id": 1443615,
-          "nombre": "Javier Calvo"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/8WhdUiWnYm5nFkbLjzujXjVkwY.jpg",
-          "id": 931316,
-          "nombre": "Federico García Lorca"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/tghRS8sl5XZB5x7MUV2zaGG27sk.jpg",
-          "id": 3337887,
-          "nombre": "Alberto Conejero"
-        }
-      ],
-      "id": "tmdb-1422041",
-      "idioma_original": "es",
-      "imdb": "tt35511966",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ijMVFPi2yTxYOEz6xH9UDElDy8c.jpg",
-          "id": 2271551,
-          "nombre": "Raül Refree"
-        }
-      ],
-      "nota": 7.8,
-      "paises": [
-        "ES",
-        "FR"
-      ],
-      "premios": [
-        {
-          "anio": null,
-          "premio": "Premio del Festival de Cannes al mejor director",
-          "tipo": "ganado"
-        }
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/pawgiLDdntzzkbIua8kZVR7Styn.jpg",
-          "id": 3153596,
-          "nombre": "Guitarricadelafuente",
-          "papel": "Sebastián",
-          "premios": [],
-          "wikidata": "Q86694039"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7Hs5wRB9RnDniCRY8EXiH491FlC.jpg",
-          "id": 1846370,
-          "nombre": "Miguel Bernardeau",
-          "papel": "Rafael",
-          "premios": [],
-          "wikidata": "Q57584369"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/78Ufexf1EsfFrrexfFkEN5aPkYb.jpg",
-          "id": 3070857,
-          "nombre": "Carlos González",
-          "papel": "Alberto"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vniYP6wozDkntBQImES2kJrBSOW.jpg",
-          "id": 5883927,
-          "nombre": "Milo Quifes",
-          "papel": "Carlos",
-          "premios": [],
-          "wikidata": "Q139784770"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/i0jGxljHTZ9PzWGhwsrBtvkcJ7f.jpg",
-          "id": 2759,
-          "nombre": "Lola Dueñas",
-          "papel": "Teresa"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/n5SFgmvJSENQt8poE4qYacUnKOi.jpg",
-          "id": 955,
-          "nombre": "Penélope Cruz",
-          "papel": "Nené Romero"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg",
-          "id": 515,
-          "nombre": "Glenn Close",
-          "papel": "Isabelle Durand"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/oveoXN7fZFIeL5G1fJ7Dk5SJeNc.jpg",
-          "id": 1659144,
-          "nombre": "Julio Torres",
-          "papel": "Juan Pablo"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dQd6cPTCqFYnBpITjvjiS92Lywb.jpg",
-          "id": 4627757,
-          "nombre": "Yenesi",
-          "papel": "Goyita"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kuBQoAnIuLI1wSuEVZST4vfEJhO.jpg",
-          "id": 1526594,
-          "nombre": "Lorenzo Zurzolo",
-          "papel": "Riccardo"
-        }
-      ],
-      "sesiones": [
-        [
-          "2086161222",
-          "2026-12-21",
-          "20:10",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1101574/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "22:15",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1101650/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-22",
-          "22:15",
-          "Castellano",
-          "Sala 6",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1101658/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-23",
-          "20:10",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1101579/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-23",
-          "22:15",
-          "Castellano",
-          "Sala 3",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1101666/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-25",
-          "22:10",
-          "Castellano",
-          "Sala 6",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1102739/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-26",
-          "22:10",
-          "Castellano",
-          "Sala 6",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1102669/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-27",
-          "22:10",
-          "Castellano",
-          "Sala 6",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1102678/",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Les vides interconnectades de tres homes en tres èpoques diferents. Tres existències íntimament lligades per la sexualitat i el desig, el dolor i l’herència; i una de les últimes obres, inacabada, de Federico García Lorca",
-        "en": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-        "es": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia."
-      },
-      "titulo": "La bola negra",
-      "titulo_original": "La bola negra",
-      "tmdb": 1422041,
-      "trailer": "9NNU-vSeOB0"
     },
     {
       "anio": 2026,
@@ -20622,6 +19801,36 @@
           "VOSE",
           "Sala 5",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1102625/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "15:50",
+          "VOSE",
+          "Sala 5",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1102681/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "19:00",
+          "VOSE",
+          "Sala 5",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1102719/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "21:55",
+          "VOSE",
+          "Sala 5",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1102628/",
           null,
           1
         ]
@@ -21021,6 +20230,36 @@
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/sucedera-esta-noche/1102676/",
           null,
           1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "16:00",
+          "VOSE",
+          "Sala 6",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/sucedera-esta-noche/1102682/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "18:05",
+          "VOSE",
+          "Sala 6",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/sucedera-esta-noche/1102714/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "20:10",
+          "VOSE",
+          "Sala 6",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/sucedera-esta-noche/1102685/",
+          null,
+          1
         ]
       ],
       "sinopsis": {
@@ -21033,197 +20272,761 @@
     },
     {
       "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+      "cartel": "https://image.tmdb.org/t/p/w500/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
       "direccion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/z1V9XvXsmKmcnsFLMTdXDGagoYY.jpg",
-          "id": 1584382,
-          "nombre": "İlker Çatak",
-          "premios": [
-            {
-              "anio": 2023,
-              "premio": "Premio del Cine Europeo al mejor guionista",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q19312263"
+          "foto": "https://image.tmdb.org/t/p/w185/irtmJtX5dlO0pfJcPEb3SntxCsF.jpg",
+          "id": 1200444,
+          "nombre": "Dani de la Orden",
+          "premios": [],
+          "wikidata": "Q23663310"
         }
       ],
-      "duracion": 128,
-      "estreno": "2026-03-05",
-      "fondo": "https://image.tmdb.org/t/p/w1280/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
+      "duracion": 113,
+      "estreno": "2026-11-20",
+      "fondo": "https://image.tmdb.org/t/p/w1280/2hDvcWbWaCOkh8bwrVl0w6FJNog.jpg",
       "generos": [
         "Drama"
       ],
       "guion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/z1V9XvXsmKmcnsFLMTdXDGagoYY.jpg",
-          "id": 1584382,
-          "nombre": "İlker Çatak"
+          "foto": "https://image.tmdb.org/t/p/w185/gEaGF65MQPXpD4oONMzOtFrIiD0.jpg",
+          "id": 24971,
+          "nombre": "Michel Gaztambide"
         },
         {
-          "id": 4824090,
-          "nombre": "Ayda Meryem Çatak"
-        },
-        {
-          "id": 1716841,
-          "nombre": "Enis Köstepen"
+          "foto": "https://image.tmdb.org/t/p/w185/6LTfV2pIaa1IaHTaDhBm2pAe4xI.jpg",
+          "id": 2115410,
+          "nombre": "Alejandro Hernández"
         }
       ],
-      "id": "tmdb-1315657",
-      "idioma_original": "tr",
-      "imdb": "tt32888226",
+      "id": "tmdb-1550356",
+      "idioma_original": "es",
+      "imdb": "tt38454494",
       "musica": [
         {
-          "id": 2318218,
-          "nombre": "Marvin Miller"
+          "foto": "https://image.tmdb.org/t/p/w185/aGq6y0w122eueR5TQXS9jxtiCbg.jpg",
+          "id": 4429702,
+          "nombre": "Maria Chiara Casà"
         }
       ],
-      "nota": 6.9,
       "paises": [
-        "FR",
-        "DE",
-        "TR"
+        "ES"
       ],
       "reparto": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/i2qUbe9wYZJFgY79KrfhRVnscMz.jpg",
-          "id": 89760,
-          "nombre": "Özgü Namal",
-          "papel": "Derya",
+          "foto": "https://image.tmdb.org/t/p/w185/6TreWuZXVK9qYoHC0qLSbnHA1e0.jpg",
+          "id": 1149067,
+          "nombre": "David Verdaguer",
+          "papel": "David Jiménez",
+          "premios": [
+            {
+              "anio": 2024,
+              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q23728778"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aHRMtaTfwm9KBcKwBcbJu9Sm8G2.jpg",
+          "id": 27462,
+          "nombre": "Alberto San Juan",
+          "papel": "Cardenal",
+          "premios": [
+            {
+              "anio": 2021,
+              "premio": "Premio Gaudí al mejor actor secundario",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Feroz al mejor actor de reparto de una serie",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q3326153"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vSdHZj7kvyree6UmwWExZDfQLRe.jpg",
+          "id": 555785,
+          "nombre": "Joan Carreras",
+          "papel": "Julio",
           "premios": [],
-          "wikidata": "Q307835"
+          "wikidata": "Q17148001"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/1My3j7HCAHTBGVCkDUbBY8kt0DX.jpg",
-          "id": 999758,
-          "nombre": "Tansu Biçer",
-          "papel": "Aziz",
+          "foto": "https://image.tmdb.org/t/p/w185/4Fi8RVieA8TNNeBwOjj59sX9dDx.jpg",
+          "id": 27460,
+          "nombre": "Guillermo Toledo",
+          "papel": "Vidal",
           "premios": [],
-          "wikidata": "Q6090738"
+          "wikidata": "Q533571"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/cmFNIqTHgVzZG7wFjES9HMQs1fn.jpg",
-          "id": 1576308,
-          "nombre": "İpek Bilgin",
-          "papel": "Güngör",
-          "premios": [],
-          "wikidata": "Q6450064"
+          "foto": "https://image.tmdb.org/t/p/w185/u1a2wGiuyqulFtKiOZmgENUJZU1.jpg",
+          "id": 37561,
+          "nombre": "Fernando Colomo",
+          "papel": "Fernando"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/ssooA6wbuIh1KvmfbLoCJkQMQxd.jpg",
-          "id": 4810483,
-          "nombre": "Leyla Smyrna Cabas",
-          "papel": "Ezgi",
-          "premios": [],
-          "wikidata": "Q138307789"
+          "foto": "https://image.tmdb.org/t/p/w185/8iZCN30b7wUlWCk7RDsBSzZmuRT.jpg",
+          "id": 1141781,
+          "nombre": "Anna Alarcón",
+          "papel": "Elena"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/vDn3fKe80dBB5BsTC7HKiitOl03.jpg",
-          "id": 1052796,
-          "nombre": "Kerem Can",
-          "papel": "Raşit"
+          "foto": "https://image.tmdb.org/t/p/w185/rlyC5BuoLBUAX0M4bDY24fbT1MI.jpg",
+          "id": 102222,
+          "nombre": "Carmen Machi",
+          "papel": "Vicepresidenta"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/qHhYjbiTZUMLvpjUo7ust18jfTj.jpg",
-          "id": 230761,
-          "nombre": "Yusuf Akgün",
-          "papel": "Fikret"
+          "foto": "https://image.tmdb.org/t/p/w185/pE7URsKqz7LgkLgXReOHczfZMZp.jpg",
+          "id": 58285,
+          "nombre": "Emma Vilarasau",
+          "papel": "Julia"
         },
         {
-          "id": 5146152,
-          "nombre": "Emre Bakar",
-          "papel": "Iso"
+          "foto": "https://image.tmdb.org/t/p/w185/sglfXHNFlzOBBLuRrbDkxghSW4H.jpg",
+          "id": 51902,
+          "nombre": "Fernando Cayo",
+          "papel": "Ministro del Interior"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/c4Xo3ysMTRleXYBDOkBwGaRKLCk.jpg",
-          "id": 1911402,
-          "nombre": "Aziz Çapkurt",
-          "papel": "Baran"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/bkL8kf2XPuLFNeZdO6IceRijkbW.jpg",
-          "id": 239799,
-          "nombre": "Şiir Eloğlu",
-          "papel": "Rector"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gYtVM2FDObyaS61hcjwu8Gk8F2d.jpg",
-          "id": 46063,
-          "nombre": "Elit İşcan",
-          "papel": "Cemre"
+          "foto": "https://image.tmdb.org/t/p/w185/y8TEc4i2sdERhtXjYDTT5jnakiI.jpg",
+          "id": 2270206,
+          "nombre": "Xavi Sáez",
+          "papel": "Aurelio Ortiz"
         }
       ],
       "sesiones": [
         [
           "2086161222",
-          "2026-12-21",
-          "20:15",
-          "VOSE",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101519/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-21",
-          "22:40",
-          "VOSE",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101520/",
+          "2026-12-22",
+          "15:50",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101552/",
           null,
           1
         ],
         [
           "2086161222",
           "2026-12-22",
-          "20:15",
-          "VOSE",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101523/",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-22",
-          "22:40",
-          "VOSE",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101524/",
+          "18:00",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101553/",
           null,
           1
         ],
         [
           "2086161222",
           "2026-12-23",
-          "20:15",
-          "VOSE",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101527/",
+          "15:50",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101557/",
           null,
           1
         ],
         [
           "2086161222",
           "2026-12-23",
-          "22:40",
-          "VOSE",
+          "18:00",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101558/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-24",
+          "15:50",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101561/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-24",
+          "18:00",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1101563/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-25",
+          "20:15",
+          "Castellano",
           "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101528/",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1102725/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-26",
+          "20:15",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1102579/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-27",
+          "20:15",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1102587/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "20:15",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1102595/",
           null,
           1
         ]
       ],
       "sinopsis": {
-        "en": "The marriage of Derya and Aziz is under pressure after losing their jobs because of state arbitrariness and moving to Istanbul to live with Aziz's parents. They and their 13-year-old daughter Ezgi have to redefine their way of life.",
-        "es": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia."
+        "ca": "Després de més de dues dècades treballant com a corresponsal de guerra, David Jiménez és nomenat director d'un dels principals diaris del país. La defensa d'un periodisme independent i rigorós xoca ràpidament amb els interessos de l'empresa editora i amb en Cardenal, l'home encarregat de protegir-los. Mentre les seves investigacions tornen prestigi al diari, en David descobreix que també està trencant delicats equilibris entre mitjans, empreses i poder polític.",
+        "en": "War correspondent David Jiménez becomes editor of El Mundo newspaper and discovers hidden deals with elites while pushing digital changes. His fight for editorial independence leads to his removal after a year.",
+        "es": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político."
       },
-      "titulo": "Cartas de estado",
-      "titulo_original": "Sarı Zarflar",
-      "tmdb": 1315657,
-      "trailer": "WcXLKPI-Yb4"
+      "titulo": "El director",
+      "titulo_original": "El director",
+      "tmdb": 1550356,
+      "trailer": "Hu6Mi3uyFzg"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
+          "id": 2269274,
+          "nombre": "Roberto Bueso"
+        }
+      ],
+      "duracion": 120,
+      "estreno": "2026-11-20",
+      "fondo": "https://image.tmdb.org/t/p/w1280/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
+      "generos": [
+        "Comedia",
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
+          "id": 2269274,
+          "nombre": "Roberto Bueso"
+        },
+        {
+          "id": 3481167,
+          "nombre": "Oscar Díaz"
+        }
+      ],
+      "id": "tmdb-1736705",
+      "idioma_original": "es",
+      "imdb": "tt43662678",
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1oBOegVHnzjNAU3PFsulfYApEb8.jpg",
+          "id": 87015,
+          "nombre": "Eduard Fernández",
+          "papel": "Santiago Balmes",
+          "premios": [
+            {
+              "anio": 2011,
+              "premio": "Premio Gaudí al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premio Gaudí al mejor actor secundario",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premio Gaudí al mejor actor secundario",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2003,
+              "premio": "Premio Goya a la mejor interpretación masculina de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Premio Concha de Plata al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Premio al mejor actor del Festival de Cine de Sitges",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Cruz de San Jorge",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Premio Nacional de Cinematografía",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Premio Gaudí al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Premio Gaudí al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Gaudí al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Feroz al mejor actor protagonista de una película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor actor protagonista del año",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premi Forqué a la millor interpretació masculina",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q1224788"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ek6ShDVDB0vJycxYxwI6VjumLrS.jpg",
+          "id": 1071955,
+          "nombre": "Adam Jezierski",
+          "papel": "Alberto",
+          "premios": [
+            {
+              "anio": 2022,
+              "premio": "Premio Feroz al mejor actor de reparto de una serie",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q747950"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/x1S2YalAc65MMv88fJenTJ0X2ma.jpg",
+          "id": 1442194,
+          "nombre": "Francesco Carril",
+          "papel": "Damián",
+          "premios": [],
+          "wikidata": "Q113164284"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/y05TVrcbLSwiQSNsp3hyTeWN2AA.jpg",
+          "id": 1573069,
+          "nombre": "Meritxell Calvo",
+          "papel": "Clara"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bAX2sTh4hMJiqiNDZraAqUFtaOu.jpg",
+          "id": 234620,
+          "nombre": "Cristina Plazas",
+          "papel": "Diana"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uXA6MlApppuPKdHCRPEuzANyZBN.jpg",
+          "id": 1617786,
+          "nombre": "María Maroto",
+          "papel": "Irene"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vBrjhb8msj8We4Ply1wMY1qbvFz.jpg",
+          "id": 4576256,
+          "nombre": "Joan Solé Martí",
+          "papel": "Enric"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7XBv3LQYOecwy8r4gudSPh4ekGG.jpg",
+          "id": 6505947,
+          "nombre": "Berta Bolufer",
+          "papel": "Sofía"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3dCeLMVuexRKeCIzjwv3c0JCpm6.jpg",
+          "id": 929712,
+          "nombre": "Sonia Almarcha",
+          "papel": "Eloísa"
+        },
+        {
+          "id": 6038260,
+          "nombre": "Carles San Jaime",
+          "papel": "Rafa"
+        }
+      ],
+      "sesiones": [
+        [
+          "2086161222",
+          "2026-12-22",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101521/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-22",
+          "18:05",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101522/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-23",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101525/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-23",
+          "18:05",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101526/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-24",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101529/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-24",
+          "18:05",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1101530/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-26",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102575/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-27",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102583/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102591/",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "After years of estrangement, the famous writer and academic Santiago Balmes gathers his three children for a last request: to spend Christmas in the house where they used to spend summers as kids.",
+        "es": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños."
+      },
+      "titulo": "El mal padre",
+      "titulo_original": "El mal padre",
+      "tmdb": 1736705,
+      "trailer": "3-AgW_RineQ"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/i1hmPzhaOSJ3pu7KYnbC9E6OoLm.jpg",
+          "id": 95606,
+          "nombre": "Javier Ambrossi",
+          "premios": [
+            {
+              "anio": 2026,
+              "premio": "Premio del Festival de Cannes al mejor director",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q5927386"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4XfEHAholH6DI1flBpQDHYGSC1l.jpg",
+          "id": 1443615,
+          "nombre": "Javier Calvo",
+          "premios": [],
+          "wikidata": "Q2665604"
+        }
+      ],
+      "duracion": 159,
+      "edad": "16",
+      "estreno": "2026-09-25",
+      "fondo": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+      "generos": [
+        "Drama",
+        "Bélica"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/i1hmPzhaOSJ3pu7KYnbC9E6OoLm.jpg",
+          "id": 95606,
+          "nombre": "Javier Ambrossi"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4XfEHAholH6DI1flBpQDHYGSC1l.jpg",
+          "id": 1443615,
+          "nombre": "Javier Calvo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8WhdUiWnYm5nFkbLjzujXjVkwY.jpg",
+          "id": 931316,
+          "nombre": "Federico García Lorca"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tghRS8sl5XZB5x7MUV2zaGG27sk.jpg",
+          "id": 3337887,
+          "nombre": "Alberto Conejero"
+        }
+      ],
+      "id": "tmdb-1422041",
+      "idioma_original": "es",
+      "imdb": "tt35511966",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ijMVFPi2yTxYOEz6xH9UDElDy8c.jpg",
+          "id": 2271551,
+          "nombre": "Raül Refree"
+        }
+      ],
+      "nota": 7.8,
+      "paises": [
+        "ES",
+        "FR"
+      ],
+      "premios": [
+        {
+          "anio": null,
+          "premio": "Premio del Festival de Cannes al mejor director",
+          "tipo": "ganado"
+        }
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pawgiLDdntzzkbIua8kZVR7Styn.jpg",
+          "id": 3153596,
+          "nombre": "Guitarricadelafuente",
+          "papel": "Sebastián",
+          "premios": [],
+          "wikidata": "Q86694039"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7Hs5wRB9RnDniCRY8EXiH491FlC.jpg",
+          "id": 1846370,
+          "nombre": "Miguel Bernardeau",
+          "papel": "Rafael",
+          "premios": [],
+          "wikidata": "Q57584369"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/78Ufexf1EsfFrrexfFkEN5aPkYb.jpg",
+          "id": 3070857,
+          "nombre": "Carlos González",
+          "papel": "Alberto"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vniYP6wozDkntBQImES2kJrBSOW.jpg",
+          "id": 5883927,
+          "nombre": "Milo Quifes",
+          "papel": "Carlos",
+          "premios": [],
+          "wikidata": "Q139784770"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/i0jGxljHTZ9PzWGhwsrBtvkcJ7f.jpg",
+          "id": 2759,
+          "nombre": "Lola Dueñas",
+          "papel": "Teresa"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/n5SFgmvJSENQt8poE4qYacUnKOi.jpg",
+          "id": 955,
+          "nombre": "Penélope Cruz",
+          "papel": "Nené Romero"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg",
+          "id": 515,
+          "nombre": "Glenn Close",
+          "papel": "Isabelle Durand"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/oveoXN7fZFIeL5G1fJ7Dk5SJeNc.jpg",
+          "id": 1659144,
+          "nombre": "Julio Torres",
+          "papel": "Juan Pablo"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dQd6cPTCqFYnBpITjvjiS92Lywb.jpg",
+          "id": 4627757,
+          "nombre": "Yenesi",
+          "papel": "Goyita"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kuBQoAnIuLI1wSuEVZST4vfEJhO.jpg",
+          "id": 1526594,
+          "nombre": "Lorenzo Zurzolo",
+          "papel": "Riccardo"
+        }
+      ],
+      "sesiones": [
+        [
+          "2086161222",
+          "2026-12-22",
+          "22:15",
+          "Castellano",
+          "Sala 6",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1101658/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-23",
+          "20:10",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1101579/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-23",
+          "22:15",
+          "Castellano",
+          "Sala 3",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1101666/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-25",
+          "22:10",
+          "Castellano",
+          "Sala 6",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1102739/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-26",
+          "22:10",
+          "Castellano",
+          "Sala 6",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1102669/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-27",
+          "22:10",
+          "Castellano",
+          "Sala 6",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1102678/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "22:10",
+          "Castellano",
+          "Sala 6",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1102687/",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Les vides interconnectades de tres homes en tres èpoques diferents. Tres existències íntimament lligades per la sexualitat i el desig, el dolor i l’herència; i una de les últimes obres, inacabada, de Federico García Lorca",
+        "en": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+        "es": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia."
+      },
+      "titulo": "La bola negra",
+      "titulo_original": "La bola negra",
+      "tmdb": 1422041,
+      "trailer": "9NNU-vSeOB0"
     },
     {
       "agenda": "open_data_bcn:99400785800",
@@ -21294,35 +21097,178 @@
       "titulo": "El gran nadal dels animals"
     },
     {
-      "agenda": "open_data_bcn:99400791737",
-      "gratis": true,
-      "id": "p-t-tarda-de-cine",
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/z1V9XvXsmKmcnsFLMTdXDGagoYY.jpg",
+          "id": 1584382,
+          "nombre": "İlker Çatak",
+          "premios": [
+            {
+              "anio": 2023,
+              "premio": "Premio del Cine Europeo al mejor guionista",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q19312263"
+        }
+      ],
+      "duracion": 128,
+      "estreno": "2026-03-05",
+      "fondo": "https://image.tmdb.org/t/p/w1280/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/z1V9XvXsmKmcnsFLMTdXDGagoYY.jpg",
+          "id": 1584382,
+          "nombre": "İlker Çatak"
+        },
+        {
+          "id": 4824090,
+          "nombre": "Ayda Meryem Çatak"
+        },
+        {
+          "id": 1716841,
+          "nombre": "Enis Köstepen"
+        }
+      ],
+      "id": "tmdb-1315657",
+      "idioma_original": "de",
+      "imdb": "tt32888226",
+      "musica": [
+        {
+          "id": 2318218,
+          "nombre": "Marvin Miller"
+        }
+      ],
+      "nota": 7.0,
+      "paises": [
+        "FR",
+        "DE",
+        "TR"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/i2qUbe9wYZJFgY79KrfhRVnscMz.jpg",
+          "id": 89760,
+          "nombre": "Özgü Namal",
+          "papel": "Derya",
+          "premios": [],
+          "wikidata": "Q307835"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1My3j7HCAHTBGVCkDUbBY8kt0DX.jpg",
+          "id": 999758,
+          "nombre": "Tansu Biçer",
+          "papel": "Aziz",
+          "premios": [],
+          "wikidata": "Q6090738"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ssooA6wbuIh1KvmfbLoCJkQMQxd.jpg",
+          "id": 4810483,
+          "nombre": "Leyla Smyrna Cabas",
+          "papel": "Ezgi",
+          "premios": [],
+          "wikidata": "Q138307789"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cmFNIqTHgVzZG7wFjES9HMQs1fn.jpg",
+          "id": 1576308,
+          "nombre": "İpek Bilgin",
+          "papel": "Güngör",
+          "premios": [],
+          "wikidata": "Q6450064"
+        },
+        {
+          "id": 2072369,
+          "nombre": "Aydin Isik",
+          "papel": "Salih"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/c4Xo3ysMTRleXYBDOkBwGaRKLCk.jpg",
+          "id": 1911402,
+          "nombre": "Aziz Çapkurt",
+          "papel": "Baran"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nc8PcWiZYi6HJQMUxGRFqYcqO7z.jpg",
+          "id": 2882680,
+          "nombre": "Sultan Ulutaş",
+          "papel": "Rojda"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qHhYjbiTZUMLvpjUo7ust18jfTj.jpg",
+          "id": 230761,
+          "nombre": "Yusuf Akgün",
+          "papel": "Fikret"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iHEmvk5p5xG2TT5HbePtTxDEDEz.jpg",
+          "id": 22380,
+          "nombre": "Jale Arıkan",
+          "papel": "Kübra"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1wqprqsX9aHKmlikTM6LfO4A7Vt.jpg",
+          "id": 1829861,
+          "nombre": "Uygar Tamer",
+          "papel": "Kadriye"
+        }
+      ],
       "sesiones": [
         [
-          "agenda:barcelona:via117609-1",
-          "2026-12-21",
-          "19:00",
+          "2086161222",
+          "2026-12-22",
+          "20:15",
+          "VOSE",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101523/",
           null,
-          null,
-          "https://guia.barcelona.cat/ca/detall/tarda-de-cine_99400791737.html",
-          null,
-          0
+          1
         ],
         [
-          "agenda:barcelona:via117609-1",
-          "2026-12-28",
-          "19:00",
+          "2086161222",
+          "2026-12-22",
+          "22:40",
+          "VOSE",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101524/",
           null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-23",
+          "20:15",
+          "VOSE",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101527/",
           null,
-          "https://guia.barcelona.cat/ca/detall/tarda-de-cine_99400791737.html",
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-23",
+          "22:40",
+          "VOSE",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1101528/",
           null,
-          0
+          1
         ]
       ],
       "sinopsis": {
-        "ca": "Cicle de projeccions audiovisuals per gaudir del cinema en companyia a l'espai La Peixera."
+        "en": "The marriage of Derya and Aziz is under pressure after losing their jobs because of state arbitrariness and moving to Istanbul to live with Aziz's parents. They and their 13-year-old daughter Ezgi have to redefine their way of life.",
+        "es": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia."
       },
-      "titulo": "Tarda de cine"
+      "titulo": "Cartas de estado",
+      "titulo_original": "Gelbe Briefe",
+      "tmdb": 1315657,
+      "trailer": "WcXLKPI-Yb4"
     },
     {
       "agenda": "open_data_bcn:99400753553",
@@ -21629,6 +21575,27 @@
       "titulo": "Plácido",
       "titulo_original": "Plácido",
       "tmdb": 51317
+    },
+    {
+      "agenda": "open_data_bcn:99400791737",
+      "gratis": true,
+      "id": "p-t-tarda-de-cine",
+      "sesiones": [
+        [
+          "agenda:barcelona:via117609-1",
+          "2026-12-28",
+          "19:00",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/tarda-de-cine_99400791737.html",
+          null,
+          0
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Cicle de projeccions audiovisuals per gaudir del cinema en companyia a l'espai La Peixera."
+      },
+      "titulo": "Tarda de cine"
     }
   ]
 }
