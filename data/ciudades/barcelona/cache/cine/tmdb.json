@@ -1397,12 +1397,13 @@
         }
       ],
       "duracion": 150,
-      "edad": null,
+      "edad": "12",
       "estreno": "2026-12-15",
       "fondo": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "generos": [
         "Ciencia ficción",
-        "Aventura"
+        "Drama",
+        "Acción"
       ],
       "guion": [
         {
@@ -1431,7 +1432,7 @@
           "nombre": "Hans Zimmer"
         }
       ],
-      "nota_tmdb": null,
+      "nota_tmdb": 7.5,
       "paises": [
         "US",
         "AE"
@@ -1444,7 +1445,7 @@
           "papel": "Paul Atreides"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg",
           "id": 505710,
           "nombre": "Zendaya",
           "papel": "Chani"
@@ -1453,31 +1454,13 @@
           "foto": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg",
           "id": 117642,
           "nombre": "Jason Momoa",
-          "papel": "Hayt"
+          "papel": "Hayt / Duncan Idaho"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
           "id": 1373737,
           "nombre": "Florence Pugh",
-          "papel": "Princess Irulan"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/lJloTOheuQSirSLXNA3JHsrMNfH.jpg",
-          "id": 933238,
-          "nombre": "Rebecca Ferguson",
-          "papel": "Lady Jessica"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aGjABQBgTA3tduuh54hzWx0aQ44.jpg",
-          "id": 4812,
-          "nombre": "Isaach de Bankolé",
-          "papel": "Farok"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7fhg5FCcl0VfYERP5D0unpybqgx.jpg",
-          "id": 44079,
-          "nombre": "Charlotte Rampling",
-          "papel": "Reverend Mother Mohiam"
+          "papel": "Empress Irulan"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/qYNofOjlRke2MlJVihmJmEdQI4v.jpg",
@@ -1490,6 +1473,24 @@
           "id": 11288,
           "nombre": "Robert Pattinson",
           "papel": "Scytale"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg",
+          "id": 1406066,
+          "nombre": "Dave Whitehead",
+          "papel": "Guild Navigator (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg",
+          "id": 4070075,
+          "nombre": "Ida Brooke",
+          "papel": "Ghanima"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/y5dhw5L3M0ZVgaJm7qA67cQGOsJ.jpg",
+          "id": 1722814,
+          "nombre": "Nakoa-Wolf Momoa",
+          "papel": "Leto"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg",
@@ -1510,7 +1511,7 @@
       "trailer": "qdfXYN5kMBY",
       "wikidata": "Q124714245"
     },
-    "fecha": "2026-12-09"
+    "fecha": "2026-12-23"
   },
   "it:dune:villeneuve": {
     "datos": {
@@ -3273,6 +3274,136 @@
       "wikidata": "Q1212650"
     },
     "fecha": "2026-11-20"
+  },
+  "it:intocable:toledano": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/edPWyHqknFuxFY3sdmC3LtJITWC.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cLfpk5eIT8h7NnZcz6Iti3DPkRu.jpg",
+          "id": 84426,
+          "nombre": "Olivier Nakache"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9axN13gdsRpQLKqmvibsc9jqK2q.jpg",
+          "id": 84425,
+          "nombre": "Éric Toledano"
+        }
+      ],
+      "duracion": 112,
+      "edad": "7",
+      "estreno": "2011-11-02",
+      "fondo": "https://image.tmdb.org/t/p/w1280/q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg",
+      "generos": [
+        "Drama",
+        "Comedia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9axN13gdsRpQLKqmvibsc9jqK2q.jpg",
+          "id": 84425,
+          "nombre": "Éric Toledano"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cLfpk5eIT8h7NnZcz6Iti3DPkRu.jpg",
+          "id": 84426,
+          "nombre": "Olivier Nakache"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bT1BIEtTF9NYr2IjtVpSrolJwNp.jpg",
+          "id": 1031923,
+          "nombre": "Philippe Pozzo di Borgo"
+        }
+      ],
+      "idioma_original": "fr",
+      "imdb": "tt1675434",
+      "lema": "A veces tienes que buscar en el mundo de otra persona para descubrir qué falta en el tuyo.",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/e0XPd7u1aVKRKUjikSYJPmrw9wk.jpg",
+          "id": 70526,
+          "nombre": "Ludovico Einaudi"
+        }
+      ],
+      "nota_tmdb": 8.3,
+      "paises": [
+        "FR"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4ioxRGRJdSjItLxAQ2pp7byWkd3.jpg",
+          "id": 33161,
+          "nombre": "François Cluzet",
+          "papel": "Philippe"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/Uuy6WuizieB4fOIGFp0gY90Yq2.jpg",
+          "id": 78423,
+          "nombre": "Omar Sy",
+          "papel": "Driss"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/eyvOUlmpllkSTRRT2mmGcUUrKZR.jpg",
+          "id": 19370,
+          "nombre": "Anne Le Ny",
+          "papel": "Yvonne"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/83wsYI6oRWrtkcKr7ozobh1VWrm.jpg",
+          "id": 219708,
+          "nombre": "Audrey Fleurot",
+          "papel": "Magalie"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kpkTzxQTcVhaANLEtqX5TKZ9Njr.jpg",
+          "id": 84430,
+          "nombre": "Joséphine de Meaux",
+          "papel": "La DRH société de courses"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pu1sHxq0mvv61gTJGRhYGfMbZ18.jpg",
+          "id": 2411,
+          "nombre": "Clotilde Mollet",
+          "papel": "Marcelle"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/t867vdItkJURwMcdSpewBlWZBYO.jpg",
+          "id": 26107,
+          "nombre": "Alba Gaïa Bellugi",
+          "papel": "Elisa"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9yLrfKP5h4RKCyUKtKvuez9sfgM.jpg",
+          "id": 581728,
+          "nombre": "Cyril Mendy",
+          "papel": "Adama"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3opCuVDzaArRYo8RYZ2tDAwYqdf.jpg",
+          "id": 1411815,
+          "nombre": "Salimata Kamate",
+          "papel": "Fatou"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rFFyQTOJnQtrPJVbeXI1kX1zWkf.jpg",
+          "id": 1411817,
+          "nombre": "Absa Diatou Toure",
+          "papel": "Mina"
+        }
+      ],
+      "sinopsis": {
+        "ca": "Després d'un accident de parapent, en Philippe, un ric aristòcrata, contracta a Driss com a assistent i cuidador, un jove procedent d'un barri d'habitatges públics que ha sortit recentment de la presó. En unes altres paraules, la persona menys indicada per aquest treball. Junts barregen Vivaldi i “Earth, Wind & Fire”, la dicció elegant i l'argot de carrer, els vestits i els pantalons de xandall. Dos mons que xoquen i que hauran d'entendre's per donar lloc a una amistat tan demencial, còmica i sòlida com inesperada. Una relació singular que genera energia i els fa… intocables!",
+        "en": "A true story of two men who should never have met – a quadriplegic aristocrat who was injured in a paragliding accident and a young man from the projects.",
+        "es": "Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada."
+      },
+      "titulo": "Intocable",
+      "titulo_ca": "Intocable",
+      "titulo_original": "Intouchables",
+      "tmdb": 77338,
+      "trailer": "Mg2JD7HQr8g",
+      "wikidata": "Q595"
+    },
+    "fecha": "2026-12-23"
   },
   "it:jacob mimi i els gossos del barri": {
     "datos": null,
@@ -5645,7 +5776,7 @@
   },
   "it:petit pantalla": {
     "datos": null,
-    "fecha": "2026-12-09"
+    "fecha": "2026-12-23"
   },
   "it:petits moments magics": {
     "datos": null,
@@ -6786,7 +6917,7 @@
   },
   "it:sucedera esta noche:moretti": {
     "datos": {
-      "cartel": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+      "cartel": "https://image.tmdb.org/t/p/w500/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
       "direccion": [
         {
           "foto": "https://image.tmdb.org/t/p/w185/zbZr2fbJp1xCX0xG77yUOPpWtHJ.jpg",
@@ -6835,7 +6966,7 @@
           "nombre": "Alberto Iglesias"
         }
       ],
-      "nota_tmdb": null,
+      "nota_tmdb": 6.4,
       "paises": [
         "IT",
         "ES",
@@ -6903,6 +7034,7 @@
         }
       ],
       "sinopsis": {
+        "ca": "En Matteo (Louis Garrel) està jugant un partit de tennis quan una dona vestida de núvia irromp a la pista. És la Greta (Jasmine Trinca), que es treu les sabates, agafa una raqueta i li proposa jugar. Durant set anys, en Matteo no deixarà de pensar en aquella dona. Mentre tots dos segueixen els seus propis camins i menen vides paral·leles, el destí sembla entestat a no tornar-los a fer coincidir. Però un dia es retroben i potser, ara sí, ha arribat el seu moment. Serà aquesta nit?",
         "en": "In Oslo, Thea and Matteo are awaiting the birth of their child. Meanwhile, in Mumbai, Charles asks Greta to marry him in public. Seven years later, in Rome, Matteo is playing tennis when Greta shows up for a match, dressed as a bride. For him it's love at first sight, but she's just married. Life goes on, yet Matteo cannot forget Greta. Seven years later, they meet again by chance; both are married and have children with other people. Love always brings them together at the wrong time. Loosely based on the short story collection \"Legami\" by Eshkol Nevo.",
         "es": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo."
       },
@@ -6910,10 +7042,10 @@
       "titulo_ca": null,
       "titulo_original": "Succederà questa notte",
       "tmdb": 1499546,
-      "trailer": null,
+      "trailer": "TPJgDh_ZU4Y",
       "wikidata": "Q138095047"
     },
-    "fecha": "2026-12-09"
+    "fecha": "2026-12-23"
   },
   "it:tarda de cine": {
     "datos": null,
@@ -14393,7 +14525,7 @@
           "nombre": "Enis Köstepen"
         }
       ],
-      "idioma_original": "tr",
+      "idioma_original": "de",
       "imdb": "tt32888226",
       "lema": null,
       "musica": [
@@ -14422,33 +14554,21 @@
           "papel": "Aziz"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/cmFNIqTHgVzZG7wFjES9HMQs1fn.jpg",
-          "id": 1576308,
-          "nombre": "İpek Bilgin",
-          "papel": "Güngör"
-        },
-        {
           "foto": "https://image.tmdb.org/t/p/w185/ssooA6wbuIh1KvmfbLoCJkQMQxd.jpg",
           "id": 4810483,
           "nombre": "Leyla Smyrna Cabas",
           "papel": "Ezgi"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/vDn3fKe80dBB5BsTC7HKiitOl03.jpg",
-          "id": 1052796,
-          "nombre": "Kerem Can",
-          "papel": "Raşit"
+          "foto": "https://image.tmdb.org/t/p/w185/cmFNIqTHgVzZG7wFjES9HMQs1fn.jpg",
+          "id": 1576308,
+          "nombre": "İpek Bilgin",
+          "papel": "Güngör"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/qHhYjbiTZUMLvpjUo7ust18jfTj.jpg",
-          "id": 230761,
-          "nombre": "Yusuf Akgün",
-          "papel": "Fikret"
-        },
-        {
-          "id": 5146152,
-          "nombre": "Emre Bakar",
-          "papel": "Iso"
+          "id": 2072369,
+          "nombre": "Aydin Isik",
+          "papel": "Salih"
         },
         {
           "foto": "https://image.tmdb.org/t/p/w185/c4Xo3ysMTRleXYBDOkBwGaRKLCk.jpg",
@@ -14457,16 +14577,28 @@
           "papel": "Baran"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/bkL8kf2XPuLFNeZdO6IceRijkbW.jpg",
-          "id": 239799,
-          "nombre": "Şiir Eloğlu",
-          "papel": "Rector"
+          "foto": "https://image.tmdb.org/t/p/w185/nc8PcWiZYi6HJQMUxGRFqYcqO7z.jpg",
+          "id": 2882680,
+          "nombre": "Sultan Ulutaş",
+          "papel": "Rojda"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/gYtVM2FDObyaS61hcjwu8Gk8F2d.jpg",
-          "id": 46063,
-          "nombre": "Elit İşcan",
-          "papel": "Cemre"
+          "foto": "https://image.tmdb.org/t/p/w185/qHhYjbiTZUMLvpjUo7ust18jfTj.jpg",
+          "id": 230761,
+          "nombre": "Yusuf Akgün",
+          "papel": "Fikret"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iHEmvk5p5xG2TT5HbePtTxDEDEz.jpg",
+          "id": 22380,
+          "nombre": "Jale Arıkan",
+          "papel": "Kübra"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1wqprqsX9aHKmlikTM6LfO4A7Vt.jpg",
+          "id": 1829861,
+          "nombre": "Uygar Tamer",
+          "papel": "Kadriye"
         }
       ],
       "sinopsis": {
@@ -14475,12 +14607,12 @@
       },
       "titulo": "Cartas de estado",
       "titulo_ca": null,
-      "titulo_original": "Sarı Zarflar",
+      "titulo_original": "Gelbe Briefe",
       "tmdb": 1315657,
       "trailer": "WcXLKPI-Yb4",
       "wikidata": "Q136163095"
     },
-    "fecha": "2026-12-09"
+    "fecha": "2026-12-23"
   },
   "itt32888226-1": {
     "datos": null,
@@ -21531,6 +21663,7 @@
   "p19274": "Q220308",
   "p19278": "Q14537",
   "p19360": "Q441676",
+  "p19370": "Q2851174",
   "p19426": "Q313279",
   "p1946699": "Q43288763",
   "p1949402": "Q134397020",
@@ -21562,6 +21695,7 @@
   "p217924": "Q1142547",
   "p2192": "Q115735",
   "p2192826": "Q77825529",
+  "p219708": "Q457089",
   "p2203959": "",
   "p2203960": "",
   "p2213460": "",
@@ -21695,6 +21829,7 @@
   "p3287533": "",
   "p3291": "Q163286",
   "p3292": "Q298347",
+  "p33161": "Q600051",
   "p33410": "Q8346586",
   "p3353845": "",
   "p3383": "Q317026",
@@ -21957,6 +22092,7 @@
   "p77008": "Q3086808",
   "p77071": "Q425821",
   "p77498": "Q462256",
+  "p78423": "Q357387",
   "p79288": "Q3453612",
   "p79510": "Q61473527",
   "p80591": "Q540608",
@@ -30803,6 +30939,18 @@
       "tipo": "ganado"
     }
   ],
+  "wQ2851174": [
+    {
+      "anio": null,
+      "premio": "Caballero de la Orden de las Artes y las Letras",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Caballero de la Orden Nacional del Mérito",
+      "tipo": "ganado"
+    }
+  ],
   "wQ28541392": [],
   "wQ286890": [
     {
@@ -32303,6 +32451,33 @@
     {
       "anio": 1982,
       "premio": "Razzie al peor actor",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ357387": [
+    {
+      "anio": null,
+      "premio": "Globe de cristal",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2012,
+      "premio": "César al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2021,
+      "premio": "Time 100",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premio del Cine Europeo al mejor actor",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2015,
+      "premio": "Premi del públic a la millor pel·lícula europea",
       "tipo": "nominado"
     }
   ],
@@ -34856,6 +35031,13 @@
     }
   ],
   "wQ45647": [],
+  "wQ457089": [
+    {
+      "anio": 2018,
+      "premio": "Caballero de la Orden de las Artes y las Letras",
+      "tipo": "ganado"
+    }
+  ],
   "wQ4573": [
     {
       "anio": 1971,
@@ -36988,6 +37170,43 @@
   ],
   "wQ5928157": [],
   "wQ5939592": [],
+  "wQ595": [
+    {
+      "anio": 2012,
+      "premio": "Premio Satellite a la mejor película extranjera",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2012,
+      "premio": "David de Donatello a la mejor película europea",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premio del Cine Europeo al mejor actor",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premi del públic a la millor pel·lícula europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premio del Cine Europeo al mejor guionista",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premio del Cine Europeo a la mejor película",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2013,
+      "premio": "Candidata internacional als Premis Oscar",
+      "tipo": "nominado"
+    }
+  ],
   "wQ59824": [
     {
       "anio": 1952,
@@ -37026,6 +37245,23 @@
       "anio": 1987,
       "premio": "David de Donatello al mejor actor de reparto",
       "tipo": "ganado"
+    }
+  ],
+  "wQ600051": [
+    {
+      "anio": 2007,
+      "premio": "César al mejor actor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2011,
+      "premio": "Premi del públic a la millor pel·lícula europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premio del Cine Europeo al mejor actor",
+      "tipo": "nominado"
     }
   ],
   "wQ60229363": [],

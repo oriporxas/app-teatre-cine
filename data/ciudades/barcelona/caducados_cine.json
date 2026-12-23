@@ -79,13 +79,6 @@
     "id": "p-t-el-preu-de-somiar",
     "titulo": "El preu de somiar"
   },
-  "p-t-el-secret-de-la-mallarenga": {
-    "agenda": "open_data_bcn:99400786556",
-    "caducado": "2026-11-22",
-    "gratis": true,
-    "id": "p-t-el-secret-de-la-mallarenga",
-    "titulo": "El secret de la mallarenga"
-  },
   "p-t-el-tresor-de-barracuda": {
     "agenda": "open_data_bcn:99400728778",
     "caducado": "2026-12-15",
@@ -233,13 +226,6 @@
     "id": "p-t-projeccio-sorda",
     "titulo": "Projecció ''Sorda"
   },
-  "p-t-projeccio-talent-km-0": {
-    "agenda": "open_data_bcn:99400720049",
-    "caducado": "2026-11-22",
-    "gratis": true,
-    "id": "p-t-projeccio-talent-km-0",
-    "titulo": "Projecció \"Talent Km. 0"
-  },
   "p-t-pyrformance": {
     "agenda": "open_data_bcn:99400792414",
     "caducado": "2026-12-10",
@@ -329,6 +315,20 @@
     "imdb": "tt32888226-1",
     "titulo": "F. Espectador: Cartas de Estado",
     "titulo_original": "Yellow Letters"
+  },
+  "p-tt33888334-1": {
+    "anio": 2026,
+    "caducado": "2026-12-22",
+    "direccion": [
+      {
+        "nombre": "Simon Verhoeven"
+      }
+    ],
+    "duracion": 137,
+    "id": "p-tt33888334-1",
+    "imdb": "tt33888334-1",
+    "titulo": "F. Espectador: La casa de mis abuelos",
+    "titulo_original": "Ach, diese Lücke, diese entsetzliche Lücke"
   },
   "p-tt38584018": {
     "caducado": "2026-12-03",
@@ -8595,58 +8595,6 @@
     "tmdb": 1740884,
     "trailer": "-amALUDN_s4"
   },
-  "tmdb-1778515": {
-    "anio": 2026,
-    "caducado": "2026-11-22",
-    "cartel": "https://image.tmdb.org/t/p/w500/rkoVLCKCqVCo3c7u4QktJf2ATEM.jpg",
-    "duracion": 60,
-    "edad": "Ai",
-    "estreno": "2026-11-14",
-    "fondo": "https://image.tmdb.org/t/p/w1280/cetFNvBn6N5JkdjeJB18xRUHvFg.jpg",
-    "generos": [
-      "Animación",
-      "Familia"
-    ],
-    "id": "tmdb-1778515",
-    "idioma_original": "en",
-    "imdb": "tt46666063",
-    "reparto": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/oraLxvDNim7ixQEcJz9nVqgy0eT.jpg",
-        "id": 59070,
-        "nombre": "Morwenna Banks",
-        "premios": [
-          {
-            "anio": 2015,
-            "premio": "Tinniswood Award",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q6915202"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/eH3QE45JSgJtw0j14PLcGmEaVOG.jpg",
-        "id": 6645,
-        "nombre": "Richard Ridings",
-        "premios": [],
-        "wikidata": "Q3431161"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/2sAIKIeHia3k2SVJB0oyJQz7QoN.jpg",
-        "id": 2769219,
-        "nombre": "Amelie Bea Smith",
-        "premios": [],
-        "wikidata": "Q95233135"
-      }
-    ],
-    "sinopsis": {
-      "en": "Join Peppa Pig and her family as they celebrate baby Evie’s first Christmas. This festive cinema experience brings together seven classic festive-themed Peppa Pig episodes, new interstitial content, and four brand-new songs with music videos. From snowy adventures and festive plays to decorating the Christmas tree, Peppa and her family share treasured Christmas memories in this special big-screen experience.",
-      "es": "Hay divas que no necesitan presentación y Peppa Pig es una de ellas. Esta vez, la popular cerdita y su familia se preparan para celebrar una ocasión muy especial: la primera Navidad de la pequeña Evie, la nueva integrante de la familia. Entre aventuras en la nieve, representaciones navideñas y los preparativos para decorar el árbol, Peppa, George y sus seres queridos compartirán algunos de sus momentos favoritos de estas fiestas navideñas."
-    },
-    "titulo": "Diversión Navideña con Peppa: La Experiencia en Cines",
-    "titulo_original": "Festive Fun with Peppa",
-    "tmdb": 1778515
-  },
   "tmdb-1828101": {
     "anio": 2026,
     "caducado": "2026-11-23",
@@ -11145,6 +11093,263 @@
     "titulo_original": "Canaletto & the Art of Venice",
     "tmdb": 470671,
     "trailer": "leMvPFVlb0c"
+  },
+  "tmdb-51317": {
+    "anio": 1962,
+    "caducado": "2026-12-22",
+    "cartel": "https://image.tmdb.org/t/p/w500/9xzbq4B8z9i53KGvIhBIKSDyoCa.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1LSPcSK6S1UxVYlMir7V1R7jeCr.jpg",
+        "id": 37493,
+        "nombre": "Luis García Berlanga",
+        "premios": [
+          {
+            "anio": 1986,
+            "premio": "Premio Princesa de Asturias de las Artes",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Premio Goya a la mejor dirección",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1989,
+            "premio": "Doctor honoris causa por la Universidad Complutense de Madrid",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1982,
+            "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Premio Goya a la mejor dirección",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1988,
+            "premio": "Premio Goya al mejor guion original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1994,
+            "premio": "Premio Goya al mejor guion original",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q381234"
+      }
+    ],
+    "duracion": 84,
+    "estreno": "1962-06-27",
+    "fondo": "https://image.tmdb.org/t/p/w1280/txL0KJhlfEd9n43yOxCFG0uxfxT.jpg",
+    "generos": [
+      "Comedia"
+    ],
+    "guion": [
+      {
+        "id": 143846,
+        "nombre": "José Luis Colina"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/lmNHJhGZAClCrw7YH3l6LMkAA0e.jpg",
+        "id": 37590,
+        "nombre": "Rafael Azcona"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1LSPcSK6S1UxVYlMir7V1R7jeCr.jpg",
+        "id": 37493,
+        "nombre": "Luis García Berlanga"
+      },
+      {
+        "id": 143847,
+        "nombre": "José Luis Font"
+      }
+    ],
+    "id": "tmdb-51317",
+    "idioma_original": "es",
+    "imdb": "tt0055310",
+    "lema": "Berlanga vuelve con un motocarro, una estrella de oriente y un pobre diablo…",
+    "musica": [
+      {
+        "id": 37581,
+        "nombre": "Miguel Asins Arbó"
+      }
+    ],
+    "nota": 7.7,
+    "paises": [
+      "ES"
+    ],
+    "premios": [
+      {
+        "anio": 1962,
+        "premio": "Óscar a la mejor película de habla no inglesa",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 1962,
+        "premio": "Candidata internacional als Premis Oscar",
+        "tipo": "nominado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tWDpcvH0ylgY3OibVfPGDD9v7hT.jpg",
+        "id": 548743,
+        "nombre": "Cassen",
+        "papel": "Plácido",
+        "premios": [],
+        "wikidata": "Q8342076"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3Gkpq4ZxUdsnz0XiqVXUVME6IGE.jpg",
+        "id": 231170,
+        "nombre": "José Luis López Vázquez",
+        "papel": "Gabino Quintanilla",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Premios Emmy",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1985,
+            "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1997,
+            "premio": "Medalla de Oro al Mérito en el Trabajo",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Premio Goya de honor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio Nacional de Teatro",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio TP de Oro al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premios ACE",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premio Sant Jordi de Cine",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Silver Hugo for Best Actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Espiga de Oro",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premios Fotogramas de Plata",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medallas del Círculo de Escritores Cinematográficos",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q727726"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3UxG7SuS6em9Tkn7GGTW9nbezHP.jpg",
+        "id": 143849,
+        "nombre": "Elvira Quintillá",
+        "papel": "Emilia",
+        "premios": [],
+        "wikidata": "Q8775193"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/bPPMH8tRq4isCbXvxiuOxerBq6L.jpg",
+        "id": 89574,
+        "nombre": "Manuel Alexandre",
+        "papel": "Julián",
+        "premios": [
+          {
+            "anio": 2003,
+            "premio": "Premio Goya de honor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Gran Cruz de la Orden Civil de Alfonso X el Sabio",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Medalla al Mérito en el Trabajo",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2002,
+            "premio": "Medalla de Oro al Mérito en las Bellas Artes",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q983626"
+      },
+      {
+        "id": 1033016,
+        "nombre": "Mario Bustos",
+        "papel": "Rodolfo"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/h2S4yrKPjnJmL7pCrxxnVkYl2R1.jpg",
+        "id": 1175453,
+        "nombre": "María Francés",
+        "papel": "Nun"
+      },
+      {
+        "id": 1628951,
+        "nombre": "Carmen Yepes",
+        "papel": "Martita"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/4zvNOIRaHjRAVVIjrFKEEJr1i2L.jpg",
+        "id": 1174834,
+        "nombre": "Jesús Puche"
+      },
+      {
+        "id": 1314020,
+        "nombre": "Roberto Llamas",
+        "papel": "Olmedo"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/8E7bOY2uA7o7MLTIE5V51N4yJo0.jpg",
+        "id": 1172891,
+        "nombre": "Amelia de la Torre",
+        "papel": "Mrs. Galán"
+      }
+    ],
+    "sinopsis": {
+      "en": "In a small Spanish town, during the Christmas holidays, a group of rich old ladies organize a peculiar event that consists of inviting a homeless person to sit down to dinner at their wealthy table. Plácido, a humble worker, is hired by the organizers to participate in a parade with his three-wheeled vehicle, a seemingly simple mission that will not be easy for him to accomplish.",
+      "es": "En una pequeña ciudad española, durante las fiestas de Navidad, un grupo de ricas ancianas organizan un evento peculiar que consiste en invitar a una persona sin hogar a sentarse a cenar en su abundante mesa. Plácido, un humilde trabajador, es contratado por las organizadoras para participar en una cabalgata con su motocarro, un encargo aparentemente simple que, sin embargo, no le será fácil cumplir."
+    },
+    "titulo": "Plácido",
+    "titulo_original": "Plácido",
+    "tmdb": 51317
   },
   "tmdb-5961": {
     "anio": 1982,
