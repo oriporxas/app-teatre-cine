@@ -163,6 +163,7 @@
     "wQ124734629": [],
     "wQ125199892": [],
     "wQ125219887": [],
+    "wQ125946943": [],
     "wQ126477722": [],
     "wQ126540336": [],
     "wQ130552781": [],
@@ -3287,7 +3288,7 @@
   },
   "arnau-vinos": {
     "datos": {},
-    "fecha": "2026-11-24",
+    "fecha": "2026-12-24",
     "nombre": "Arnau Vinós",
     "v": 3
   },
@@ -4937,6 +4938,12 @@
     "nombre": "Cia. Petit",
     "v": 3
   },
+  "cia-petit-comite": {
+    "datos": {},
+    "fecha": "2026-12-24",
+    "nombre": "Cia. Petit Comitè",
+    "v": 3
+  },
   "cia-planeta-trampoli": {
     "datos": {},
     "fecha": "2026-12-06",
@@ -5326,6 +5333,12 @@
     "datos": {},
     "fecha": "2026-12-06",
     "nombre": "Compañía Non Sin Tri",
+    "v": 3
+  },
+  "companyia-8": {
+    "datos": {},
+    "fecha": "2026-12-24",
+    "nombre": "Companyia 8",
     "v": 3
   },
   "companyia-arenal-teatre": {
@@ -6501,7 +6514,7 @@
   },
   "electrico-express": {
     "datos": {},
-    "fecha": "2026-11-24",
+    "fecha": "2026-12-24",
     "nombre": "Eléctrico Express",
     "v": 3
   },
@@ -7380,7 +7393,7 @@
   },
   "fira-tarrega": {
     "datos": {},
-    "fecha": "2026-11-24",
+    "fecha": "2026-12-24",
     "nombre": "Fira Tàrrega",
     "v": 3
   },
@@ -7858,7 +7871,7 @@
   },
   "graz-kultur": {
     "datos": {},
-    "fecha": "2026-11-24",
+    "fecha": "2026-12-24",
     "nombre": "Graz Kultur",
     "v": 3
   },
@@ -8298,7 +8311,7 @@
   },
   "in-situ": {
     "datos": {},
-    "fecha": "2026-11-24",
+    "fecha": "2026-12-24",
     "nombre": "IN SITU",
     "v": 3
   },
@@ -9579,6 +9592,12 @@
     "nombre": "Jordi Solé",
     "v": 3
   },
+  "jordi-soriano": {
+    "datos": {},
+    "fecha": "2026-12-24",
+    "nombre": "Jordi Soriano",
+    "v": 3
+  },
   "jordi-thomas": {
     "datos": {},
     "fecha": "2026-12-12",
@@ -10613,7 +10632,7 @@
   },
   "land-steiermark-kultur": {
     "datos": {},
-    "fecha": "2026-11-24",
+    "fecha": "2026-12-24",
     "nombre": "Land Steiermark Kultur",
     "v": 3
   },
@@ -12320,6 +12339,12 @@
     "nombre": "Maria Voronkova",
     "v": 3
   },
+  "mariajo-marti": {
+    "datos": {},
+    "fecha": "2026-12-24",
+    "nombre": "Mariajo Martí",
+    "v": 3
+  },
   "mariana-echeverri": {
     "datos": {},
     "fecha": "2026-12-04",
@@ -12937,6 +12962,12 @@
     "datos": {},
     "fecha": "2026-12-19",
     "nombre": "Mercè Badia",
+    "v": 3
+  },
+  "merce-comes": {
+    "datos": {},
+    "fecha": "2026-12-24",
+    "nombre": "Mercè Comes",
     "v": 3
   },
   "merce-paloma": {
@@ -15969,6 +16000,23 @@
     "nombre": "Rómulo Assereto",
     "v": 3
   },
+  "rosa-andreu": {
+    "datos": {
+      "descripcion": {
+        "ca": "actriu catalana"
+      },
+      "foto": null,
+      "oficios": [
+        "Q33999",
+        "Q947873"
+      ],
+      "wikidata": "Q125946943",
+      "wikipedia": "https://ca.wikipedia.org/wiki/Rosa_Andreu"
+    },
+    "fecha": "2026-12-24",
+    "nombre": "Rosa Andreu",
+    "v": 3
+  },
   "rosa-bigas": {
     "datos": {},
     "fecha": "2026-11-18",
@@ -17137,7 +17185,7 @@
   },
   "theaterland-steiermark": {
     "datos": {},
-    "fecha": "2026-11-24",
+    "fecha": "2026-12-24",
     "nombre": "Theaterland Steiermark",
     "v": 3
   },
