@@ -192,6 +192,16 @@
     "id": "p-t-peixet-el-petit-aventurer",
     "titulo": "Peixet, el petit aventurer"
   },
+  "p-t-petit-pantalla": {
+    "agenda": "open_data_bcn:99400775165",
+    "caducado": "2026-12-23",
+    "gratis": true,
+    "id": "p-t-petit-pantalla",
+    "sinopsis": {
+      "ca": "El Petit Pantalla és una proposta de cinema familiar que forma part de Barcelona Districte Cultural. Es tracta d'una cita mensual per apropar el cinema als més petits a través de pel·lícules d'animació presentades per un personatge molt especial.\nConsulteu la programació detallada a la nostra pàgina web."
+    },
+    "titulo": "Petit Pantalla"
+  },
   "p-t-petits-moments-magics": {
     "agenda": "open_data_bcn:99400765343",
     "caducado": "2026-12-16",
@@ -8388,82 +8398,6 @@
     "tmdb": 1732872,
     "trailer": "WH0pAHGJf04"
   },
-  "tmdb-1736729": {
-    "anio": 2026,
-    "caducado": "2026-11-23",
-    "cartel": "https://image.tmdb.org/t/p/w500/6eJaRsrcmguzLDAGP1nWXzLDYTY.jpg",
-    "direccion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/dmJkmADTUF00IQwZpJlYGH5BPdL.jpg",
-        "id": 588973,
-        "nombre": "Isaki Lacuesta",
-        "premios": [
-          {
-            "anio": 2017,
-            "premio": "Gaudí a la millor pel·lícula",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2018,
-            "premio": "Concha de Oro a la mejor película",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2011,
-            "premio": "Concha de Oro a la mejor película",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Premio Gaudí de la mejor pelicula en lengua no catalana",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Premio Gaudí a la mejor dirección",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2017,
-            "premio": "Premio Gaudí al mejor guion",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2010,
-            "premio": "Premio Gaudí al mejor guion",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2012,
-            "premio": "Premio Nacional de Cine de Cataluña",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Gaudí al millor guió adaptat",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q535622"
-      }
-    ],
-    "duracion": 78,
-    "estreno": "2026-09-26",
-    "generos": [
-      "Documental"
-    ],
-    "id": "tmdb-1736729",
-    "idioma_original": "es",
-    "imdb": "tt43621154",
-    "sinopsis": {
-      "ca": "«Què pot explicar el flamenc sobre el món en què vivim? Jaleos redescobreix aquest art universal a través d’un fascinant viatge per la seva història més desconeguda. Amb les veus de C. Tangana, Alba Flores, Soleá Morente, Rocío Molina, Georges Didi-Huberman i Pedro G. Romero, la pel·lícula revela els seus inesperats vincles amb el cinema, la tecnologia, les avantguardes artístiques i fins i tot el nazisme. Un documental sorprenent que connecta flamenc, política, art i història per a descobrir un llegat més viu i contemporani que mai»(Lastor Media)",
-      "en": "What can flamenco tell us about the world we live in? Jaleos rediscovers this universal art form through a fascinating journey through its lesser-known history. Featuring the voices of C. Tangana, Alba Flores, Soleá Morente, Rocío Molina, Georges Didi-Huberman, and Pedro G. Romero, the film reveals flamenco’s unexpected connections to cinema, technology, the artistic avant-garde, and even Nazism. A surprising documentary that weaves together flamenco, politics, art, and history to uncover a legacy that is more alive and contemporary than ever.",
-      "es": "A partir de materiales de archivo y una estructura fragmentada y polifónica, la película propone una historia del flamenco que lo vincula con la modernidad, lo popular y lo político. A través de relatos, asociaciones inesperadas y figuras de distintos tiempos y contextos, el filme explora un flamenco impuro, en constante diálogo con el mundo, donde conviven tradición, cultura de masas e imaginario contemporáneo."
-    },
-    "titulo": "Jaleos",
-    "titulo_original": "Jaleos",
-    "tmdb": 1736729
-  },
   "tmdb-1740884": {
     "anio": 2026,
     "caducado": "2026-12-03",
@@ -8594,125 +8528,6 @@
     "titulo_original": "Un hombre en un puente",
     "tmdb": 1740884,
     "trailer": "-amALUDN_s4"
-  },
-  "tmdb-1828101": {
-    "anio": 2026,
-    "caducado": "2026-11-23",
-    "cartel": "https://image.tmdb.org/t/p/w500/d9moHIig8e21mN1RCk8zu80ld3k.jpg",
-    "direccion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/wKOnSxOHgJRXoqd7IaAtb028wsj.jpg",
-        "id": 94155,
-        "nombre": "Stefan Schwartz",
-        "premios": [],
-        "wikidata": "Q3497894"
-      }
-    ],
-    "duracion": 70,
-    "estreno": "2026-11-23",
-    "fondo": "https://image.tmdb.org/t/p/w1280/soJPwfGLYvFEuDCC25HsCLP2hjw.jpg",
-    "generos": [
-      "Drama",
-      "Aventura",
-      "Fantasía"
-    ],
-    "guion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/U2bwiLRz8HfVXN4JJGpZBVDMRu.jpg",
-        "id": 129,
-        "nombre": "J. R. R. Tolkien"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/tcZE30s0wA9H85598aGFaXgvoqA.jpg",
-        "id": 1276959,
-        "nombre": "John D. Payne"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/mzPLmSrqMQkQc0n8Kft07Han3zu.jpg",
-        "id": 1276960,
-        "nombre": "Patrick McKay"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/7bTwDKXb8BsvI5b1b4UeKQhBCCN.jpg",
-        "id": 1301304,
-        "nombre": "Justin Doble"
-      }
-    ],
-    "id": "tmdb-1828101",
-    "idioma_original": "en",
-    "imdb": "tt41902195",
-    "paises": [
-      "US"
-    ],
-    "reparto": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/1wqSZVvB018H2mZbemMSn6gH4zq.jpg",
-        "id": 1648346,
-        "nombre": "Robert Aramayo",
-        "papel": "Elrond",
-        "premios": [
-          {
-            "anio": 2026,
-            "premio": "BAFTA al mejor actor",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q21155102"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/ljqVjVzp9pgcfTTU3oJbKtnd6im.jpg",
-        "id": 1274938,
-        "nombre": "Owain Arthur",
-        "papel": "Prince Durin IV",
-        "premios": [],
-        "wikidata": "Q23770470"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/kG1Xg85F9yAggCMquo4XouAOjdo.jpg",
-        "id": 1321628,
-        "nombre": "Morfydd Clark",
-        "papel": "Galadriel",
-        "premios": [
-          {
-            "anio": 2021,
-            "premio": "BAFTA Cymru",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2021,
-            "premio": "Premi del Cercle de Crítics Cinematogràfics de Londres a la millor actriu britànica de l'any",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2023,
-            "premio": "Canneseries",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q24572561"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/fRglwdtHHjLGAMIoCkqXwQ9bIfd.jpg",
-        "id": 2056333,
-        "nombre": "Sophia Nomvete",
-        "papel": "Princess Disa",
-        "premios": [],
-        "wikidata": "Q110498189"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/52AAfocWk3d8J3a15iznfD3cabW.jpg",
-        "id": 2309879,
-        "nombre": "Charlie Vickers",
-        "papel": "Sauron"
-      }
-    ],
-    "sinopsis": {
-      "en": "As Middle-earth's fate hangs in the balance, Sauron reaches the height of his power in his quest for the One Ring."
-    },
-    "titulo": "The Lord of the Rings: The Rings of Power – Forging the One Ring",
-    "titulo_original": "The Lord of the Rings: The Rings of Power – Forging the One Ring",
-    "tmdb": 1828101,
-    "trailer": "maP_Kyy3DCA"
   },
   "tmdb-213": {
     "anio": 1959,

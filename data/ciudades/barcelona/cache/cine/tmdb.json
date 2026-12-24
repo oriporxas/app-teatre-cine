@@ -2130,7 +2130,7 @@
   },
   "it:el gran nadal dels animals": {
     "datos": null,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-24"
   },
   "it:el mal padre": {
     "datos": {
@@ -15104,7 +15104,7 @@
       ],
       "guion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/qXmhOHLsE0AqyDb2UYayJVeIi6i.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/kAzWKFtiqgUhK4daMPt0g6qmfVS.jpg",
           "id": 128219,
           "nombre": "Ludovica Rampoldi"
         },
@@ -15122,7 +15122,7 @@
       "imdb": "tt33586629",
       "lema": null,
       "musica": [],
-      "nota_tmdb": 7.0,
+      "nota_tmdb": 7.1,
       "paises": [
         "FR",
         "IT"
@@ -15198,7 +15198,7 @@
       "trailer": "D3iiufsSf_o",
       "wikidata": "Q131753323"
     },
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-24"
   },
   "itt33764258": {
     "datos": {
@@ -15918,6 +15918,125 @@
       "wikidata": "Q141164382"
     },
     "fecha": "2026-12-07"
+  },
+  "itt35410859": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zqw1IxK1L62GaQgot1HymcVOaug.jpg",
+          "id": 20657,
+          "nombre": "Cristian Mungiu"
+        }
+      ],
+      "duracion": 146,
+      "edad": "12",
+      "estreno": "2026-06-13",
+      "fondo": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zqw1IxK1L62GaQgot1HymcVOaug.jpg",
+          "id": 20657,
+          "nombre": "Cristian Mungiu"
+        }
+      ],
+      "idioma_original": "ro",
+      "imdb": "tt35410859",
+      "lema": null,
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7dSQ7Bp2MWuHgS10d6Vf6FopZB3.jpg",
+          "id": 1427139,
+          "nombre": "Kaspar Kaae"
+        }
+      ],
+      "nota_tmdb": 7.3,
+      "paises": [
+        "RO",
+        "NO",
+        "FR",
+        "FI",
+        "DK",
+        "SE",
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/v20RLWst39klatsqUgSrwHxhwee.jpg",
+          "id": 60898,
+          "nombre": "Sebastian Stan",
+          "papel": "Mihai"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/q0ljTd4fyFSJKxPgmcrKtdg3HKo.jpg",
+          "id": 1576786,
+          "nombre": "Renate Reinsve",
+          "papel": "Lisbet"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/r6vxXVZfiTgOHumGRtPTQpXQtKz.jpg",
+          "id": 1111176,
+          "nombre": "Lisa Carlehed",
+          "papel": "Mia"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ynXvnMlMCCn0Uk6AOwRHLQRF9nZ.jpg",
+          "id": 79331,
+          "nombre": "Ellen Dorrit Petersen",
+          "papel": "Gunda"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pm5y6qrZqinsYZW0Rud1DjYU4mP.jpg",
+          "id": 1310711,
+          "nombre": "Lisa Loven Kongsli",
+          "papel": "Frida"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1uGyDvAwm9uyhLtnXtPahhnUYHY.jpg",
+          "id": 3580174,
+          "nombre": "Henrikke Lund Olsen",
+          "papel": "Noora"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fUS5Vpl1dj4Fd06quvd0FruAHtF.jpg",
+          "id": 6194923,
+          "nombre": "Vanessa Ceban",
+          "papel": "Elia"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gZ7f4zkmX8hluHkP6OCLpiofQNC.jpg",
+          "id": 47647,
+          "nombre": "Christian Rubeck",
+          "papel": "Attorney Jacobsen"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ubDlfMGerK0RePOESlud0mpTpJu.jpg",
+          "id": 563067,
+          "nombre": "Markus Tønseth",
+          "papel": "Mats"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gbokW1fpI189V7kKsDES1tHJqgr.jpg",
+          "id": 147691,
+          "nombre": "Øyvind Venstad Kjeksrud",
+          "papel": "Åke"
+        }
+      ],
+      "sinopsis": {
+        "en": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+        "es": "Los Gheorghius, una pareja rumano‑noruega muy devota, se instala en un pueblo remoto junto a un fiordo, donde entablan una estrecha amistad con sus vecinos, los Halbergs. Sus hijos se hacen amigos pese a haber sido educados de forma muy distinta. Todo cambia cuando la adolescente Elia Gheorghiu aparece en el colegio con moratones, y la comunidad se pregunta si la educación tradicional que reciben los hijos de los Gheorghiu puede estar relacionada."
+      },
+      "titulo": "Fjord",
+      "titulo_ca": null,
+      "titulo_original": "Fjord",
+      "tmdb": 1401459,
+      "trailer": "frg59VOungA",
+      "wikidata": "Q137652478"
+    },
+    "fecha": "2026-12-24"
   },
   "itt35511966": {
     "datos": {
@@ -21440,6 +21559,7 @@
   "p10989": "Q19190",
   "p1099354": "Q57167212",
   "p1105225": "Q91013477",
+  "p1111176": "Q4941851",
   "p112": "Q80966",
   "p112131": "Q66753809",
   "p112132": "Q710314",
@@ -21596,6 +21716,7 @@
   "p1573069": "",
   "p15735": "Q349391",
   "p1576308": "Q6450064",
+  "p1576786": "Q28718257",
   "p1579717": "Q112437119",
   "p1584382": "Q19312263",
   "p1589570": "Q106367065",
@@ -21686,6 +21807,7 @@
   "p204": "Q202765",
   "p2056333": "Q110498189",
   "p2064168": "Q20888373",
+  "p20657": "Q314353",
   "p20664": "Q333194",
   "p206905": "Q1411012",
   "p208635": "Q311875",
@@ -22015,6 +22137,7 @@
   "p6066231": "",
   "p6069174": "",
   "p608": "Q55400",
+  "p60898": "Q455898",
   "p6091": "Q62557",
   "p6092122": "",
   "p6092125": "",
@@ -22098,6 +22221,7 @@
   "p77498": "Q462256",
   "p78423": "Q357387",
   "p79288": "Q3453612",
+  "p79331": "Q7710540",
   "p79510": "Q61473527",
   "p80591": "Q540608",
   "p81051": "Q981690",
@@ -24872,6 +24996,13 @@
   "wQ137535221": [],
   "wQ137546026": [],
   "wQ137609329": [],
+  "wQ137652478": [
+    {
+      "anio": 2026,
+      "premio": "Palma de Oro",
+      "tipo": "ganado"
+    }
+  ],
   "wQ1377022": [
     {
       "anio": 2018,
@@ -31001,6 +31132,43 @@
       "tipo": "nominado"
     }
   ],
+  "wQ28718257": [
+    {
+      "anio": 2014,
+      "premio": "Hedda Award for Best Actress in a Supporting Role",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2021,
+      "premio": "Premio del Festival de Cannes a la mejor actriz",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2022,
+      "premio": "Premi Amanda a la millor actriu",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2025,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2021,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Premio del Cine Europeo a la mejor actriz europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": null,
+      "premio": "Óscar a la mejor actriz",
+      "tipo": "nominado"
+    }
+  ],
   "wQ28858393": [],
   "wQ29000781": [],
   "wQ29250": [
@@ -31521,6 +31689,93 @@
     {
       "anio": null,
       "premio": "BAFTA al mejor guion adaptado",
+      "tipo": "nominado"
+    }
+  ],
+  "wQ314353": [
+    {
+      "anio": null,
+      "premio": "Caballero de la Orden de la Estrella de Romania",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Palma de Oro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio Fipresci",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premio del Festival de Cannes al mejor guion",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2016,
+      "premio": "Premio del Festival de Cannes al mejor director",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Cine Europeo a la mejor película",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Cine Europeo al mejor director",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2024,
+      "premio": "Orde d'Honor",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2026,
+      "premio": "Palma de Oro",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Cine Europeo a la mejor película",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Cine Europeo al mejor director",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2007,
+      "premio": "Premio del Cine Europeo al mejor guionista",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2012,
+      "premio": "Premio del Cine Europeo al mejor guionista",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2016,
+      "premio": "Premio del Cine Europeo al mejor director",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2016,
+      "premio": "Premio del Cine Europeo al mejor guionista",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2017,
+      "premio": "Premi del públic a la millor pel·lícula europea",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2016,
+      "premio": "Premio del Cine Europeo Universitario",
       "tipo": "nominado"
     }
   ],
@@ -35034,6 +35289,23 @@
       "tipo": "ganado"
     }
   ],
+  "wQ455898": [
+    {
+      "anio": 2025,
+      "premio": "Canadian Screen Award for Best Lead Performance in a Drama Film",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2023,
+      "premio": "Globo de Oro al mejor actor de miniserie o telefilme",
+      "tipo": "nominado"
+    },
+    {
+      "anio": 2025,
+      "premio": "Óscar al mejor actor",
+      "tipo": "nominado"
+    }
+  ],
   "wQ45647": [],
   "wQ457089": [
     {
@@ -35726,6 +35998,7 @@
   "wQ491333": [],
   "wQ4924402": [],
   "wQ4935163": [],
+  "wQ4941851": [],
   "wQ4947838": [],
   "wQ49547": [],
   "wQ496913": [
@@ -38626,6 +38899,28 @@
     }
   ],
   "wQ7682072": [],
+  "wQ7710540": [
+    {
+      "anio": 2009,
+      "premio": "Premi Amanda a la millor actriu",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Premi Amanda a la millor actriu",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2014,
+      "premio": "Premi Kanon a la millor actriu protagonista",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2017,
+      "premio": "Premio Gullruten",
+      "tipo": "ganado"
+    }
+  ],
   "wQ77825529": [],
   "wQ779875": [
     {

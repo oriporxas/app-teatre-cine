@@ -25,15 +25,15 @@
     "Institut Italià de Cultura de Barcelona": "sin horarios legibles en su web",
     "Recursos d'Animació Intercultural RAI": "sin horarios legibles en su web",
     "Verdi Park": "elqueque",
-    "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
-    "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
+    "Yelmo La Maquinista": "sin horarios legibles en su web",
+    "Zumzeig Cinecooperativa": "su web no permite programas (robots.txt)"
   },
-  "con_actividades": 87,
-  "fecha": "2026-12-23",
+  "con_actividades": 86,
+  "fecha": "2026-12-24",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
-      "sin_actividades": 8
+      "sin_actividades": 9
     },
     "cine": {
       "oficiales": 25,
@@ -41,11 +41,11 @@
     },
     "teatro": {
       "oficiales": 121,
-      "sin_actividades": 51
+      "sin_actividades": 52
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 74,
+  "sin_actividades": 75,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -174,6 +174,23 @@
       "tipo": [
         "auditorio",
         "cine"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Vila de Gràcia",
+      "calle": "Trvs Sant Antoni",
+      "clave": "via344407-6",
+      "codigo_postal": "08012",
+      "distrito": "Gràcia",
+      "id": "99400165038",
+      "lat": 41.40254484377345,
+      "lon": 2.1547130775919525,
+      "nombre": "Centre Artesà Tradicionàrius",
+      "numero": "6",
+      "tipo": [
+        "auditorio",
+        "teatro"
       ]
     },
     {

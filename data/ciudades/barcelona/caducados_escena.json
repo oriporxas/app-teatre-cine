@@ -224,6 +224,32 @@
     "tipo": "eventos",
     "traducido": "es"
   },
+  "open_data_bcn:99400613329": {
+    "barrio": "Pedralbes",
+    "caducado": "2026-12-23",
+    "comprobado": "2026-12-23",
+    "descripcion": {
+      "ca": "Durant la campanya de Nadal, tindrem els Mickey's per desitjar un Bon Nadal a tothom"
+    },
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-mickey-i-minnie-mouse-al-mirall-de-pedralbes_99400613329.html",
+    "funciones": [
+      [
+        "2026-12-23",
+        "10:00"
+      ],
+      [
+        "2026-12-23",
+        "16:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400613329",
+    "idioma_textos": "ca",
+    "nombre": "Mickey i Minnie Mouse al Mirall de Pedralbes",
+    "sala": "Activitats a diferents equipaments de la ciutat",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400655936": {
     "barrio": "Sant Gervasi - la Bonanova",
     "caducado": "2026-11-25",
@@ -341,6 +367,61 @@
     "lon": 2.1698476163540947,
     "nombre": "Clam",
     "publico": "todos los públicos",
+    "sala": "La Plaça de Catalunya",
+    "sala_id": "barcelona:via74404-2",
+    "tipo": "circo"
+  },
+  "open_data_bcn:99400660856": {
+    "artista": "Hors Surface",
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-23",
+    "comprobado": "2026-12-07",
+    "descripcion": {
+      "ca": "França. Circ i dansa La persistència i la capacitat de superar-se de l'ésser humà són les protagonistes d'un espectacle de circ que combina l'exigència acrobàtica amb la poesia visual. Individualisme, confiança, ambició... Sobre aquests assumptes us parla Le Poids des Nuages, una proposta que explora dos personatges durant un viatge en el qual travessen mons i fronteres, de vegades reals i de vegades imaginaris. Tot és possible en aquest món del circ que ens convida... a imaginar normes noves. Com l'Ícar del mite, aquests homes lluitaran per volar, en una representació escènica de la persistència i la capacitat de superar-se a si mateix de l'ésser humà. L'espectacle, un dels que porten al festival les companyies internacionals, es veu per primera vegada a Barcelona."
+    },
+    "direccion": "Plaça de Catalunya 2",
+    "duracion": 35,
+    "equipo": [
+      [
+        "interpretació",
+        "Damien Droin (o Aris Colangelo) i Emilien Janneteau (o Mohamed Nahhas) ·"
+      ],
+      [
+        "coreografia",
+        "Damien Droin ·"
+      ],
+      [
+        "compositor",
+        "Matthieu Tomi ·"
+      ],
+      [
+        "director tècnic",
+        "Charles Périchaud (o Kob) ·"
+      ],
+      [
+        "mirada externa",
+        "Yann Eucauvre ·"
+      ],
+      [
+        "associat artístic",
+        "Dominique Bovin ·"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-le-poids-des-nuages-a-carrec-de-hors-surface_99400660856.html",
+    "funciones": [
+      [
+        "2026-12-23",
+        "17:15"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400660856",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN1_JO2024_MtStMichel_CamilleLaVerde_AvecLogoHS_004.760x428.31b0e7cb.jpg",
+    "lat": 41.387012550502,
+    "lon": 2.1698476163540947,
+    "nombre": "Le Poids des Nuages",
     "sala": "La Plaça de Catalunya",
     "sala_id": "barcelona:via74404-2",
     "tipo": "circo"
@@ -890,6 +971,33 @@
     "sala_id": "barcelona:via85400-36",
     "subtipo": "formación",
     "tipo": "eventos"
+  },
+  "open_data_bcn:99400700935": {
+    "barrio": "la Barceloneta",
+    "caducado": "2026-12-23",
+    "comprobado": "2026-12-13",
+    "descripcion": {
+      "ca": "El Pare Noel instal·la el seu campament al barri, acompanyat d'un espectacle de circ i un taller de rens solidaris per als més petits. Organitza: Associació de Veïns de la Barceloneta. Col·labora: Slow Mind Art, Bar Piñol i Opium Barcelona"
+    },
+    "direccion": "Plaça del Poeta Boscà 1",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/campament-del-pare-noel_99400700935.html",
+    "funciones": [
+      [
+        "2026-12-23",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400700935",
+    "idioma_textos": "ca",
+    "lat": 41.38022014021097,
+    "lon": 2.1892574754159586,
+    "nombre": "Campament del Pare Noel",
+    "publico": "infantil",
+    "sala": "Plaça del Poeta Boscà",
+    "sala_id": "barcelona:via260908-1",
+    "tipo": "circo"
   },
   "open_data_bcn:99400701032": {
     "artista": "Bucraá Circus",
@@ -1600,102 +1708,6 @@
         "lucha interior"
       ]
     },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400720613": {
-    "barrio": "el Barri Gòtic",
-    "caducado": "2026-11-23",
-    "compra": "https://elmalda.cat/espectacle/guillermotta/",
-    "compra_sala": "https://elmalda.cat/",
-    "compra_tipo": "obra",
-    "comprobado": "2026-11-20",
-    "descripcion": {
-      "ca": "Teatre musical. L'espectacle homenatge a Guillermina Motta torna al Maldà per cinquena temporada. Sinopsi Torna per cinquena temporada el concert íntim de cançons de la Guillermina Motta interpretades per un alter ego molt particular, anomenat Guillermotta, encarnat per Jordi Vidal, acompanyat de Jordi Cornudella al piano, sota la direcció de Jordi Prat i Coll. Distribució: Monicadegira. Espectacle en català. Durada: 95 minuts.",
-      "es": "Teatro musical. El espectáculo homenaje a Guillermina Motta vuelve al Maldà por quinta temporada. Sinopsis: Vuelve por quinta temporada el concierto íntimo de canciones de Guillermina Motta interpretadas por un alter ego muy particular, llamado Guillermotta, encarnado por Jordi Vidal, acompañado por Jordi Cornudella al piano, bajo la dirección de Jordi Prat i Coll. Distribución: Monicadegira. Espectáculo en catalán. Duración: 95 minutos."
-    },
-    "direccion": "C Pi 5",
-    "duracion": 95,
-    "equipo": [
-      [
-        "direcció",
-        "Jordi Prat i Coll"
-      ],
-      [
-        "dramatúrgia i direcció",
-        "Jordi Prat i Coll"
-      ],
-      [
-        "intèrpret",
-        "Jordi Vidal"
-      ],
-      [
-        "direcció musical i piano",
-        "Jordi Cornudella"
-      ],
-      [
-        "vestuari",
-        "Míriam Compte"
-      ],
-      [
-        "caracterització",
-        "Núria Llunell"
-      ],
-      [
-        "espai escènic i il·luminació",
-        "Joan Griset"
-      ],
-      [
-        "disseny de cartell",
-        "David Pintó"
-      ],
-      [
-        "fotografies",
-        "Pere Elies"
-      ],
-      [
-        "Direcció musical",
-        "Jordi Cornudella"
-      ],
-      [
-        "Piano",
-        "Jordi Cornudella"
-      ],
-      [
-        "Disseny cartell",
-        "David Pintó"
-      ],
-      [
-        "Distribució",
-        "Monicadegira"
-      ]
-    ],
-    "ficha_fuente": "https://elmalda.cat/espectacle/guillermotta/",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-guillermotta_99400720613.html",
-    "funciones": [
-      [
-        "2026-11-23",
-        "20:00"
-      ]
-    ],
-    "generos": [
-      "musical"
-    ],
-    "id": "open_data_bcn:99400720613",
-    "idioma_textos": "ca",
-    "idiomas": [
-      "catalan"
-    ],
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/GUILLERMOTTA.760x428.084b165a.jpg",
-    "lat": 41.38316871916782,
-    "lon": 2.1739331803151103,
-    "nombre": "Guillermotta",
-    "pagina_obra": "https://elmalda.cat/espectacle/guillermotta/",
-    "precio_max": 24.0,
-    "precio_min": 24.0,
-    "sala": "Teatre El Maldà",
-    "sala_id": "barcelona:via256004-5",
     "tipo": "teatro",
     "traducido": "es"
   },
@@ -6566,44 +6578,6 @@
     "sala": "Centre Cívic Barceloneta",
     "sala_id": "barcelona:via88908-1",
     "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400774244": {
-    "barrio": "la Barceloneta",
-    "caducado": "2026-11-23",
-    "comprobado": "2026-11-19",
-    "descripcion": {
-      "ca": "A càrrec de Sílvia Comes. Amb 365 Dones l'Any, el TNC impulsa un cicle dedicat a recuperar el llegat de grans dones de la història catalana, que en moltes ocasions no han rebut la rellevància i reconeixement que mereixien. Després de quatre edicions dedicades a Aurora Bertrana, Anna Maria Martínez Sagi, Marina Ginestà i Margarida Rugall, respectivament, enguany l'artista plàstica Remedios Varo n'és la protagonista. Remedios Varo va ser una pintora surrealista destacada per la seva capacitat d'integrar ciència, màgia i misticisme en mons imaginaris plens de simbolisme. La seva obra és important per la visió femenina i introspectiva amb una estètica detallista i onírica única. La dramaturga Eu Manzanares ha dut a terme una investigació sobre aquesta pintora catalana establerta a Mèxic creant el text \"La Reme i jo\", que presentarem al CCBarceloneta sota la direcció teatral de Sílvia Comes.",
-      "es": "A cargo de Sílvia Comes. Con 365 Dones l'Any, el TNC impulsa un ciclo dedicado a recuperar el legado de grandes mujeres de la historia catalana, que en muchas ocasiones no han recibido la relevancia y el reconocimiento que merecían. Después de cuatro ediciones dedicadas a Aurora Bertrana, Anna Maria Martínez Sagi, Marina Ginestà y Margarida Rugall, respectivamente, este año la artista plástica Remedios Varo es la protagonista. Remedios Varo fue una pintora surrealista destacada por su capacidad para integrar ciencia, magia y misticismo en mundos imaginarios llenos de simbolismo. Su obra es importante por la visión femenina e introspectiva con una estética detallista y onírica única. La dramaturga Eu Manzanares ha llevado a cabo una investigación sobre esta pintora catalana establecida en México y ha creado el texto «La Reme i jo», que presentaremos en el CCBarceloneta bajo la dirección teatral de Sílvia Comes."
-    },
-    "direccion": "Carrer de la Conreria 1",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-per-a-dones-la-reme-i-jo-de-remedios-varo-eu-manzanares_99400774244.html",
-    "funciones": [
-      [
-        "2026-11-23",
-        "19:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400774244",
-    "idioma_textos": "ca",
-    "lat": 41.38026816937647,
-    "lon": 2.192288054869178,
-    "nombre": "per a dones “La Reme i jo” de Remedios Varo Eu Manzanares",
-    "sala": "Centre Cívic Barceloneta",
-    "sala_id": "barcelona:via88908-1",
-    "subtipo": "formación",
-    "temas": {
-      "ca": [
-        "dones artistes"
-      ],
-      "es": [
-        "mujeres artistas"
-      ]
-    },
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -14030,53 +14004,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400790269": {
-    "barrio": "Sant Genís dels Agudells",
-    "caducado": "2026-11-23",
-    "comprobado": "2026-11-17",
-    "descripcion": {
-      "ca": "Una comèdia on les dones més iconoclastes de la història baixen del cel per a disputar-se i alliberar un món en crisi, amb les interferències d'un malvat de pacotilla que intenta sabotejar el recompte. A càrrec de: Grup de Dones de Montbau i Natalia Alfaro. Organitza: Espai de Persones Grans de Sant Genís.",
-      "es": "Una comedia donde las mujeres más iconoclastas de la historia bajan del cielo para disputarse y liberar un mundo en crisis, con las interferencias de un malvado de pacotilla que intenta sabotear el recuento. A cargo de: Grup de Dones de Montbau y Natalia Alfaro. Organiza: Espai de Persones Grans de Sant Genís."
-    },
-    "direccion": "Carrer de Naïm 10",
-    "equipo": [
-      [
-        "a càrrec de",
-        "Grup de Dones de Montbau i Natalia Alfaro"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-de-teatre-la-ultima-urna-presidenta-o-caos_99400790269.html",
-    "funciones": [
-      [
-        "2026-11-23",
-        "17:00"
-      ]
-    ],
-    "generos": [
-      "comedia"
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400790269",
-    "idioma_textos": "ca",
-    "lat": 41.42596467160077,
-    "lon": 2.138071440353443,
-    "nombre": "La última urna: ¡Presidenta o Caos!",
-    "sala": "Espai de Persones Grans de Sant Genís dels Agudells",
-    "sala_id": "barcelona:via225204-10",
-    "temas": {
-      "ca": [
-        "comèdia",
-        "crisi mundial"
-      ],
-      "es": [
-        "comedia",
-        "crisis mundial"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
   "open_data_bcn:99400790343": {
     "artista": "Paco Zarzoso",
     "barrio": "el Putxet i el Farró",
@@ -14781,6 +14708,48 @@
     "sala_id": "barcelona:via65200-35",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400791392": {
+    "barrio": "Vallcarca i els Penitents",
+    "caducado": "2026-12-23",
+    "comprobado": "2026-12-22",
+    "descripcion": {
+      "ca": "\"A taula!\" és un espectacle còmic per a tots els públics protagonitzat per l'\"Stefi\", un personatge solitari i desconfiat que es troba sol el dia del dinar de Nadal. La casa se li fa gran —la taula, les cadires...— perquè no hi ha ningú amb qui compartir-la. Sota el to còmic i tendre, la proposta amaga una capa de lectura més profunda: la realitat de la gent gran que passa les festes en solitud.",
+      "es": "\"¡A la mesa!\" es un espectáculo cómico para todos los públicos protagonizado por la \"Stefi\", un personaje solitario y desconfiado que se encuentra sola el día de la comida de Navidad. La casa se le hace grande —la mesa, las sillas...— porque no hay nadie con quien compartirla. Bajo el tono cómico y tierno, la propuesta esconde una capa de lectura más profunda: la realidad de las personas mayores que pasan las fiestas en soledad."
+    },
+    "direccion": "Avinguda de Vallcarca 35",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-a-taula_99400791392.html",
+    "funciones": [
+      [
+        "2026-12-23",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791392",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/6.3_GRA_A_TAULA.760x428.1411e4ca.jpg",
+    "lat": 41.40842221831753,
+    "lon": 2.1484388405234074,
+    "nombre": "A taula!",
+    "publico": "todos los públicos",
+    "sala": "Pl. de les Obreres",
+    "sala_id": "barcelona:via158107-35",
+    "temas": {
+      "ca": [
+        "solitud",
+        "gent gran",
+        "nadal"
+      ],
+      "es": [
+        "soledad",
+        "personas mayores",
+        "navidad"
+      ]
+    },
+    "tipo": "teatro",
+    "traducido": "es"
+  },
   "open_data_bcn:99400791393": {
     "barrio": "la Vila de Gràcia",
     "caducado": "2026-12-19",
@@ -15183,6 +15152,33 @@
     "nombre": "Stand Up Comedy",
     "sala": "Ateneu La Bòbila de Porta",
     "sala_id": "barcelona:via117609-1",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400791770": {
+    "barrio": "la Trinitat Nova",
+    "caducado": "2026-12-23",
+    "comprobado": "2026-11-28",
+    "descripcion": {
+      "ca": "Dissabte 12 de desembre: - 11 h · Activitat infantil: Decoracions nadalenques, a càrrec de 9Barris Conviu. - 12.30 h · Sons de ciutat: Concert de rumba. Artista: Rumberto. Dilluns 14 de desembre: - 18 h · Exhibició de kung fu: mostra del grup del Casal. - 19.15 h · Concert d'Entrecuerdas: Concert de Nadal. - Tastet d'Experimentem Cuina. Dimarts 15 de desembre: - 18.30 h · Sevillanes: mostra del grup del Casal. - 19.30 h · Mostra de Zumba Dance i dansa del ventre. Dimecres 16 de desembre: - 18.30 h · Encesa de l'arbre de Nadal, amb l'acompanyament de Sublims (Cant coral) - 19 h · Obra de teatre (falta concretar nom de l'obra) Dijous 17 de desembre - 18 h · Karaoke. - 19.30 h · Mostra de ball en línia. Divendres 18 de desembre: 17 h · Classe de cúmbia i mostra gastronòmica. Dissabte 19 de desembre: - 17h Concert Nadal de Coral Simfònica VOZES + Coral gent gran VOZES."
+    },
+    "direccion": "Carrer de Garbí 3",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/programacio-de-nadal-al-casal-de-barri-trinitat-nova_99400791770.html",
+    "funciones": [
+      [
+        "2026-12-23",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791770",
+    "idioma_textos": "ca",
+    "lat": 41.452674128445565,
+    "lon": 2.1875023372106566,
+    "nombre": "Programació de Nadal al Casal de Barri Trinitat Nova",
+    "publico": "infantil",
+    "sala": "Casal de Barri Comunitari de Trinitat Nova",
+    "sala_id": "barcelona:via139907-3",
     "tipo": "teatro"
   },
   "open_data_bcn:99400791806": {
