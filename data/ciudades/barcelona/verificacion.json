@@ -2,11 +2,18 @@
   "cine": {
     "anomalias": [],
     "corregidas_por_regla": {},
-    "fecha": "2026-12-24",
-    "publicadas": 49
+    "fecha": "2026-12-25",
+    "publicadas": 50
   },
   "escena": {
     "anomalias": [
+      {
+        "accion": "función quitada",
+        "detalle": "2027-03-27 fuera del periodo 2026-12-29–2027-03-26",
+        "id": "open_data_bcn:99400759010",
+        "regla": "fecha",
+        "titulo": "Ellas y ellos"
+      },
       {
         "accion": "aviso",
         "detalle": "mismo título y sala que open_data_bcn:99400753780",
@@ -34,6 +41,13 @@
         "id": "open_data_bcn:99400788144",
         "regla": "fecha",
         "titulo": "Digamelón"
+      },
+      {
+        "accion": "función quitada",
+        "detalle": "2027-03-07 fuera del periodo 2026-12-28–2027-01-10",
+        "id": "open_data_bcn:99400788812",
+        "regla": "fecha",
+        "titulo": "Fabulós"
       },
       {
         "accion": "función quitada",
@@ -156,11 +170,11 @@
       }
     ],
     "corregidas_por_regla": {
-      "fecha": 15,
+      "fecha": 17,
       "repetida": 6,
       "sin_funciones": 1
     },
-    "fecha": "2026-12-24",
-    "publicadas": 691
+    "fecha": "2026-12-25",
+    "publicadas": 709
   }
 }

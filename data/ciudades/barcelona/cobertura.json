@@ -28,8 +28,8 @@
     "Yelmo La Maquinista": "su web no permite programas (robots.txt)",
     "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
   },
-  "con_actividades": 86,
-  "fecha": "2026-12-24",
+  "con_actividades": 85,
+  "fecha": "2026-12-25",
   "por_tipo": {
     "auditorio": {
       "oficiales": 26,
@@ -41,11 +41,11 @@
     },
     "teatro": {
       "oficiales": 121,
-      "sin_actividades": 52
+      "sin_actividades": 53
     }
   },
   "salas_oficiales": 161,
-  "sin_actividades": 75,
+  "sin_actividades": 76,
   "sin_actividades_detalle": [
     {
       "actividades": 0,
@@ -1087,6 +1087,22 @@
       "lon": 2.1595773944945718,
       "nombre": "La Perla 29",
       "numero": "21",
+      "tipo": [
+        "teatro"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Bordeta",
+      "calle": "C Constitució",
+      "clave": "via89707-17",
+      "codigo_postal": "08014",
+      "distrito": "Sants-Montjuïc",
+      "id": "1179141110",
+      "lat": 41.36980570082707,
+      "lon": 2.1377953451607983,
+      "nombre": "Parròquia de Sant Medir",
+      "numero": "17",
       "tipo": [
         "teatro"
       ]
