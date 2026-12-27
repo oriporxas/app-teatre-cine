@@ -2,39 +2,27 @@
   "actividades_vigentes": 6902,
   "app": {
     "compra": {
-      "buscadas_hoy": 49,
+      "buscadas_hoy": 10,
       "con_enlace": 353,
-      "encontradas": 162,
-      "obra": 263,
+      "encontradas": 165,
+      "obra": 266,
       "portadas": 252,
-      "sala": 90
+      "sala": 87
     },
     "espectaculos_app": 705,
     "fichas_obra": {
       "cartel_nuevo": 0,
-      "con_pagina": 259,
+      "con_pagina": 262,
       "duracion_nueva": 1,
       "equipo_ampliado": 18,
       "equipo_nuevo": 5,
       "errores": [
-        "https://eventos.lluita.org/peopleinred: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.teatreneu.com/ca/cartellera/c/652-agencia-matrimonial-damor.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://teatreapolo.com/cartelera/busco-pis/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.salaarsteatre.com/la-caputxeta-i-el-llop/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.sat-teatre.cat/ca/p/c/759-delicades.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.sat-teatre.cat/ca/p/c/734-ta-circ-tun-quan-lamor-i-lhumor-alimenten-la-.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.teatreromea.cat/ca/ex/gegant/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.balanaenviu.com/espectaculo/la-sindrome-natalia: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.balanaenviu.com/espectaculo/la-convidada: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.teatreneu.com/ca/cartellera/c/659-canta-por-mi-musical.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.teatregoya.cat/ca/ex/los-dias-perfectos/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.teatregoya.cat/ca/ex/les-filles/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.lavillarroel.cat/ca/ex/una-canco-llunyana/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.lavillarroel.cat/ca/ex/diseccion-de-la-bondad-en-tres-actos/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://www.salaarsteatre.com/la-pequena-cabana-del-apocalipsis/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+        "https://www.salaarsteatre.com/la-soga/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+        "https://www.salaarsteatre.com/jo-tambe-vull-dir-te-que-ho-sento/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+        "https://www.eixampleteatre.cat/ca/programacio/c/105-the-locos.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
       ],
       "ia_hoy": 0,
-      "leidas_hoy": 15,
+      "leidas_hoy": 3,
       "premios_nuevos": 5
     },
     "fichas_personas": {
@@ -127,9 +115,9 @@
       "pendientes": 329
     },
     "personas": {
-      "buscados_hoy": 39,
-      "descartados_por_papel": 35,
-      "encontrados": 116,
+      "buscados_hoy": 46,
+      "descartados_por_papel": 36,
+      "encontrados": 117,
       "nombres": 1779,
       "uno_a_uno": true
     },
@@ -143,10 +131,10 @@
     }
   },
   "biografias": {
-    "buscadas_hoy": 5,
+    "buscadas_hoy": 0,
     "cine": 434,
-    "con_ficha": 674,
-    "escena_encontradas": 240,
+    "con_ficha": 675,
+    "escena_encontradas": 241,
     "escena_nombres": 1779,
     "leidas_hoy": 0
   },
@@ -168,7 +156,7 @@
       },
       "Cinemes Verdi": {
         "como": "elqueque",
-        "sesiones": 170
+        "sesiones": 161
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -212,27 +200,27 @@
       },
       "Mooby Arenas": {
         "como": "elqueque",
-        "sesiones": 215
+        "sesiones": 188
       },
       "Mooby Aribau": {
         "como": "elqueque",
-        "sesiones": 63
+        "sesiones": 56
       },
       "Mooby Balmes": {
         "como": "elqueque",
-        "sesiones": 222
+        "sesiones": 175
       },
       "Mooby Bosque": {
         "como": "elqueque",
-        "sesiones": 118
+        "sesiones": 101
       },
       "Mooby Glòries": {
         "como": "elqueque",
-        "sesiones": 147
+        "sesiones": 137
       },
       "Mooby Gran Sarrià": {
         "como": "elqueque",
-        "sesiones": 157
+        "sesiones": 138
       },
       "Recursos d'Animació Intercultural RAI": {
         "como": "sin horarios legibles en su web",
@@ -260,7 +248,7 @@
     "fecha": "2026-12-27",
     "peliculas": 52,
     "sesiones_agenda": 113,
-    "sesiones_cines": 1207,
+    "sesiones_cines": 1071,
     "tmdb": {
       "con_premios": 9,
       "identificadas": 48,
@@ -352,46 +340,34 @@
     "sin_actividades": 76
   },
   "compra": {
-    "buscadas_hoy": 49,
+    "buscadas_hoy": 10,
     "con_enlace": 353,
-    "encontradas": 162,
-    "obra": 263,
+    "encontradas": 165,
+    "obra": 266,
     "portadas": 252,
-    "sala": 90
+    "sala": 87
   },
   "con_detalle": 1103,
   "con_enlace_compra": 408,
   "con_idioma": 78,
   "con_precio": 1240,
   "con_publico": 287,
-  "duracion_minutos": 49.4,
+  "duracion_minutos": 10.9,
   "errores": [],
   "fecha": "2026-12-27",
   "fichas_obra": {
     "cartel_nuevo": 0,
-    "con_pagina": 259,
+    "con_pagina": 262,
     "duracion_nueva": 1,
     "equipo_ampliado": 18,
     "equipo_nuevo": 5,
     "errores": [
-      "https://eventos.lluita.org/peopleinred: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.teatreneu.com/ca/cartellera/c/652-agencia-matrimonial-damor.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://teatreapolo.com/cartelera/busco-pis/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.salaarsteatre.com/la-caputxeta-i-el-llop/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.sat-teatre.cat/ca/p/c/759-delicades.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.sat-teatre.cat/ca/p/c/734-ta-circ-tun-quan-lamor-i-lhumor-alimenten-la-.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.teatreromea.cat/ca/ex/gegant/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.balanaenviu.com/espectaculo/la-sindrome-natalia: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.balanaenviu.com/espectaculo/la-convidada: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.teatreneu.com/ca/cartellera/c/659-canta-por-mi-musical.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.teatregoya.cat/ca/ex/los-dias-perfectos/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.teatregoya.cat/ca/ex/les-filles/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.lavillarroel.cat/ca/ex/una-canco-llunyana/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.lavillarroel.cat/ca/ex/diseccion-de-la-bondad-en-tres-actos/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://www.salaarsteatre.com/la-pequena-cabana-del-apocalipsis/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+      "https://www.salaarsteatre.com/la-soga/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+      "https://www.salaarsteatre.com/jo-tambe-vull-dir-te-que-ho-sento/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+      "https://www.eixampleteatre.cat/ca/programacio/c/105-the-locos.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
     ],
     "ia_hoy": 0,
-    "leidas_hoy": 15,
+    "leidas_hoy": 3,
     "premios_nuevos": 5
   },
   "fichas_personas": {
@@ -423,14 +399,14 @@
             "registros": 4748
           }
         },
-        "fecha": "2026-12-27T11:52:36+0000"
+        "fecha": "2026-12-27T18:30:08+0000"
       },
       "equipamientos": 3036,
       "guia": {
         "errores": 0,
-        "fichas_en_cache": 4545,
-        "leidas_hoy": 168,
-        "pendientes": 2421
+        "fichas_en_cache": 4581,
+        "leidas_hoy": 36,
+        "pendientes": 2385
       },
       "por_agenda": {
         "activitats": 2255,
@@ -439,7 +415,8 @@
       }
     },
     "webs_salas": {
-      "con_web": 24,
+      "aviso": "sin tiempo: el resto, mañana",
+      "con_web": 14,
       "descartadas": 3,
       "errores": [
         "http://www.tradicionarius.cat: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
@@ -449,37 +426,19 @@
         "http://www.atelierbarcelona.com: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://www.cityhallbarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://www.cityhallbarcelona.com/event-details/monday-perreo-tributo-al-reggaeton-old-school-nicky-jam-main-room: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.cityhallbarcelona.com/event-details/roberta-secret-room-all-night-long: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "http://www.iccic.edu: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "http://www.laperla29.cat: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.laperla29.cat/ca/temporada/c/temporada-2627-27.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.laperla29.cat/ca/historic-espectacles.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.labadabadoc-teatro.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.labadabadoc-teatro.com/ca/programacio.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.labadabadoc-teatro.com/ca/programacio/c/186-cap-lloc-de-tot.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://teatroflamencobarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://teatrometamorfosis.com/es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://teatrometamorfosis.com/es/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://teatrometamorfosis.com/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.teatredelraval.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
+        "https://www.cityhallbarcelona.com/event-details/roberta-secret-room-all-night-long: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
       ],
       "funciones": 0,
       "leidas_ia": 0,
       "obras": 0,
-      "paginas": 31,
+      "paginas": 12,
       "salas_sin_agenda": 37
     }
   },
   "ia": {
     "clasificar": {
       "activa": true,
-      "candidatas": 1957,
+      "candidatas": 1958,
       "detalles": [
         "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
       ],
@@ -493,8 +452,8 @@
         "repetidas_normal": 0
       },
       "modelo": "claude-sonnet-5-5",
-      "pendientes_antes": 1455,
-      "pendientes_despues": 1455,
+      "pendientes_antes": 1456,
+      "pendientes_despues": 1456,
       "tarea": "clasificar",
       "tokens_cache": 0,
       "tokens_cache_escritura": 0,
@@ -605,7 +564,7 @@
     "modelo": "claude-haiku-5-5",
     "pendientes": 329
   },
-  "inicio": "2026-12-27T11:52:36+0000",
+  "inicio": "2026-12-27T18:30:08+0000",
   "magia": {
     "incluye": 2,
     "principal": 20,
@@ -617,7 +576,7 @@
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
     "eventos": 1,
-    "leidas": 775,
+    "leidas": 780,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -649,7 +608,7 @@
       "https://www.abc.es/rss/2.0/cultura/": 25,
       "https://www.abc.es/rss/2.0/cultura/teatros/": 14,
       "https://www.americantheatre.org/feed/": 13,
-      "https://www.ara.cat/rss/cultura/": 62,
+      "https://www.ara.cat/rss/cultura/": 64,
       "https://www.elcritic.cat/feed/": 10,
       "https://www.eldiario.es/rss/cultura/teatro": 3,
       "https://www.elespanol.com/rss/cultura/": 0,
@@ -659,7 +618,7 @@
       "https://www.fotogramas.es/rss/all.xml/": 50,
       "https://www.hollywoodreporter.com/feed/": 10,
       "https://www.indiewire.com/feed/": 12,
-      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 58,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 61,
       "https://www.lavanguardia.com/rss/cultura.xml": 100,
       "https://www.masescena.es/feed/": 10,
       "https://www.revistagodot.com/feed/": 12,
@@ -681,9 +640,9 @@
     "publicadas": 12
   },
   "personas": {
-    "buscados_hoy": 39,
-    "descartados_por_papel": 35,
-    "encontrados": 116,
+    "buscados_hoy": 46,
+    "descartados_por_papel": 36,
+    "encontrados": 117,
     "nombres": 1779,
     "uno_a_uno": true
   },

@@ -11842,7 +11842,8 @@
       "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
       "id": "agenda:barcelona:via268003-450",
       "lat": 41.40395313063026,
-      "lon": 2.173925859874078
+      "lon": 2.173925859874078,
+      "nombre": "Temple Expiatori de la Sagrada Família"
     },
     {
       "barrio": "el Raval",
@@ -12583,222 +12584,12 @@
       ],
       "sesiones": [
         [
-          "99400267342",
-          "2026-12-27",
-          "11:50",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195673&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120063&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "12:00",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120058&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "12:00",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195676&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190761&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "15:30",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123410&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:30",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195963&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-27",
           "15:50",
           "VOSE",
           "Sala 3",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/vengadores-doomsday/1102623/",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143391&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195334&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70639&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224061&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "16:00",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119985&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191049&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "17:00",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123425&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "17:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191048&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "17:25",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196033&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "17:30",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195326&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-27",
-          "17:45",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70439&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "18:05",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142975&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "18:10",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123239&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "18:15",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190500&language=esp&theatre=29",
           null,
           1
         ],
@@ -13173,16 +12964,6 @@
           1
         ],
         [
-          "99400331613",
-          "2026-12-28",
-          "16:00",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191088&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "95122123236",
           "2026-12-28",
           "17:00",
@@ -13399,16 +13180,6 @@
           "VOSE",
           "Sala 01",
           "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142982&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-28",
-          "21:20",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143405&language=esp&theatre=27",
           null,
           1
         ],
@@ -15010,152 +14781,12 @@
       ],
       "sesiones": [
         [
-          "99400267342",
-          "2026-12-27",
-          "11:50",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195674&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120062&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "12:00",
-          "Castellano",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195675&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190760&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:30",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195979&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-27",
           "15:45",
           "VOSE",
           "Sala 2",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1102582/",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "15:45",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120016&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-27",
-          "15:50",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70647&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143386&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195337&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224042&language=ESP",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "16:00",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123438&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191052&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "17:00",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143383&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "17:30",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195327&language=esp&theatre=24",
           null,
           1
         ],
@@ -15170,16 +14801,6 @@
           1
         ],
         [
-          "92086003023",
-          "2026-12-27",
-          "18:20",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142978&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
           "95122123236",
           "2026-12-27",
           "18:20",
@@ -15190,42 +14811,12 @@
           1
         ],
         [
-          "99217141611",
-          "2026-12-27",
-          "18:25",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119671&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "18:25",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190498&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "99400267342",
           "2026-12-27",
           "18:30",
           "Castellano",
           "Sala 06",
           "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195332&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-27",
-          "18:45",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70649&language=esp&theatre=28",
           null,
           1
         ],
@@ -15504,8 +15095,8 @@
           "2026-12-28",
           "16:00",
           "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191092&language=esp&theatre=29",
+          "Sala 10",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191227&language=esp&theatre=29",
           null,
           1
         ],
@@ -15536,16 +15127,6 @@
           "VOSE",
           "Sala 2",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/dune-parte-tres/1102643/",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-28",
-          "18:20",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142986&language=esp&theatre=27",
           null,
           1
         ],
@@ -15856,16 +15437,6 @@
           "Castellano",
           "Sala 03",
           "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123445&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "16:00",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191125&language=esp&theatre=29",
           null,
           1
         ],
@@ -16210,16 +15781,6 @@
           1
         ],
         [
-          "99400331613",
-          "2026-12-30",
-          "16:00",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191157&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "92086003023",
           "2026-12-30",
           "17:00",
@@ -16560,16 +16121,6 @@
           1
         ],
         [
-          "99400331613",
-          "2026-12-31",
-          "16:30",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191187&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "92086003023",
           "2026-12-31",
           "17:00",
@@ -16846,142 +16397,12 @@
       ],
       "sesiones": [
         [
-          "99217141611",
-          "2026-12-27",
-          "11:45",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120061&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "11:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120060&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "11:50",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195672&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "11:50",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190759&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-27",
           "15:50",
           "VOSE",
           "Sala 5",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1102672/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70642&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "16:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119933&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190488&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "17:30",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195328&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "17:40",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120072&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "18:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142973&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "18:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123094&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "18:15",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190218&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-27",
-          "18:20",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70646&language=esp&theatre=28",
           null,
           1
         ],
@@ -18260,96 +17681,6 @@
       ],
       "sesiones": [
         [
-          "99400331613",
-          "2026-12-27",
-          "12:10",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190968&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "12:15",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195894&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:30",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196023&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "15:35",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123504&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "15:45",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123373&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142976&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 12",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195907&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "15:50",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190969&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "17:50",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195893&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "75990131879",
           "2026-12-27",
           "17:55",
@@ -18360,32 +17691,12 @@
           1
         ],
         [
-          "92086003023",
-          "2026-12-27",
-          "18:20",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142979&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
           "95122123236",
           "2026-12-27",
           "18:20",
           "Castellano",
           "Sala 05",
           "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123374&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "18:25",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190967&language=esp&theatre=29",
           null,
           1
         ],
@@ -19371,861 +18682,6 @@
     },
     {
       "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
-          "id": 1760947,
-          "nombre": "Jordan Firstman",
-          "premios": [
-            {
-              "anio": 2023,
-              "premio": "Out100",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q100194041"
-        }
-      ],
-      "duracion": 122,
-      "edad": "16",
-      "estreno": "2026-11-04",
-      "fondo": "https://image.tmdb.org/t/p/w1280/megaft44gjiiDm7KD074VsjXY4Q.jpg",
-      "generos": [
-        "Comedia",
-        "Drama"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
-          "id": 1760947,
-          "nombre": "Jordan Firstman"
-        }
-      ],
-      "id": "tmdb-1585239",
-      "idioma_original": "en",
-      "imdb": "tt38058097",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/p7Wj8KkSKTM5JGR22tethLlVMXJ.jpg",
-          "id": 1554206,
-          "nombre": "Cristóbal Tapia de Veer"
-        }
-      ],
-      "nota": 7.9,
-      "paises": [
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
-          "id": 1760947,
-          "nombre": "Jordan Firstman",
-          "papel": "Peter Green",
-          "premios": [
-            {
-              "anio": 2023,
-              "premio": "Out100",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q100194041"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xm5tTBhdtljTh4hugT4ap0HX3Rd.jpg",
-          "id": 5171095,
-          "nombre": "Reggie Absolom",
-          "papel": "Arlo Baker"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/c4tJZGeygZf0tX2VCyOqzxICijb.jpg",
-          "id": 1289968,
-          "nombre": "Cara Delevingne",
-          "papel": "Sophie",
-          "premios": [
-            {
-              "anio": 2018,
-              "premio": "Premi del públic a la millor pel·lícula europea",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q1395624"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/6JrirYMMyt7xuWICSvROipsMjOm.jpg",
-          "id": 1413390,
-          "nombre": "Diego Calva",
-          "papel": "Oscar",
-          "premios": [
-            {
-              "anio": 2023,
-              "premio": "Globo de Oro al mejor actor - Comedia o musical",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q95817312"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg",
-          "id": 1532312,
-          "nombre": "Kirby Howell-Baptiste",
-          "papel": "Edison"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg",
-          "id": 13023,
-          "nombre": "Colleen Camp",
-          "papel": "Evelyn"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/yjB62bE4jH1KtAKDMjlicd27Em2.jpg",
-          "id": 1248292,
-          "nombre": "Vicki Pepperdine",
-          "papel": "Lydia Chestworth"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg",
-          "id": 2061080,
-          "nombre": "Nigil Whyte",
-          "papel": "Devon"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg",
-          "id": 5857295,
-          "nombre": "Eldar İsgəndərov",
-          "papel": "Nicky"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dN8FoFvDRwLBMYOog2n4jdtperV.jpg",
-          "id": 4786524,
-          "nombre": "Saturn Risin9",
-          "papel": "Saffron"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400331613",
-          "2026-12-27",
-          "12:10",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191070&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-27",
-          "15:50",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102671/",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123466&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191043&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "18:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224066&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "18:00",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143379&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-27",
-          "18:10",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102675/",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "18:40",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196119&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-27",
-          "18:55",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70638&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-27",
-          "20:25",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102677/",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "20:25",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224067&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "21:30",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191054&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "21:35",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196065&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "21:40",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120017&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-27",
-          "22:45",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102679/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-28",
-          "12:10",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191091&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-28",
-          "15:50",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102680/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-28",
-          "16:00",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191079&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-28",
-          "18:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224101&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-28",
-          "18:00",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143397&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-28",
-          "18:10",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102684/",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-28",
-          "18:40",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123472&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-28",
-          "18:40",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196066&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-28",
-          "18:55",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70651&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-28",
-          "19:00",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191093&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-28",
-          "20:25",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102686/",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-28",
-          "20:25",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224102&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-28",
-          "21:35",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196067&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-28",
-          "21:35",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191094&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-28",
-          "21:40",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120025&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-28",
-          "22:45",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102688/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:10",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191124&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-29",
-          "15:50",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102689/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "16:00",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191112&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
-          "16:10",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120044&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-29",
-          "18:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224135&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-29",
-          "18:00",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143415&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-29",
-          "18:10",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102693/",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "18:40",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196068&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-29",
-          "18:55",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70662&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "19:00",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191126&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "20:05",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123474&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-29",
-          "20:25",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102695/",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-29",
-          "20:25",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224136&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "21:35",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196069&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "21:35",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191127&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
-          "21:40",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120026&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-29",
-          "22:45",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102697/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-30",
-          "12:10",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191156&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-30",
-          "15:50",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102699/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-30",
-          "16:00",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191143&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-30",
-          "18:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224168&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-30",
-          "18:00",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143435&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-30",
-          "18:10",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102702/",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-30",
-          "18:40",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123478&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-30",
-          "18:55",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70674&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-30",
-          "19:00",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191158&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-30",
-          "20:25",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102704/",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-30",
-          "20:25",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224169&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "21:35",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196071&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-30",
-          "21:35",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191159&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-30",
-          "21:40",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120037&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-30",
-          "22:45",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102706/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-31",
-          "12:10",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191186&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-31",
-          "15:50",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102708/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-31",
-          "16:00",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191177&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-31",
-          "18:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224187&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-31",
-          "18:00",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143452&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-31",
-          "18:10",
-          "VOSE",
-          "Sala 7",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102711/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-31",
-          "18:20",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70686&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-31",
-          "18:35",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123482&language=esp&theatre=25",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "La vida decadent d’un novaiorquès promotor de festes underground fa un gir inesperat quan es veu obligat a tenir cura de l'Arlo: un fill que no sabia que tenia",
-        "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-        "es": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
-      },
-      "titulo": "Club Kid",
-      "titulo_original": "Club Kid",
-      "tmdb": 1585239,
-      "trailer": "guKEdb_iRXw"
-    },
-    {
-      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
       "direccion": [
         {
@@ -20351,72 +18807,12 @@
       ],
       "sesiones": [
         [
-          "99217141611",
-          "2026-12-27",
-          "12:00",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119901&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "15:55",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143388&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "15:55",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123503&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224069&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "16:00",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119889&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
           "75990131879",
           "2026-12-27",
           "18:10",
           "VOSE",
           null,
           "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224070&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "18:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119890&language=esp&theatre=26",
           null,
           1
         ],
@@ -20461,6 +18857,16 @@
           1
         ],
         [
+          "99217141611",
+          "2026-12-27",
+          "21:55",
+          "VOSE",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119935&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
           "92086003023",
           "2026-12-27",
           "22:00",
@@ -20487,16 +18893,6 @@
           "Castellano",
           "Sala 02",
           "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119902&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-28",
-          "15:55",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143406&language=esp&theatre=27",
           null,
           1
         ],
@@ -21002,6 +19398,711 @@
     },
     {
       "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
+          "id": 1760947,
+          "nombre": "Jordan Firstman",
+          "premios": [
+            {
+              "anio": 2023,
+              "premio": "Out100",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q100194041"
+        }
+      ],
+      "duracion": 122,
+      "edad": "16",
+      "estreno": "2026-11-04",
+      "fondo": "https://image.tmdb.org/t/p/w1280/megaft44gjiiDm7KD074VsjXY4Q.jpg",
+      "generos": [
+        "Comedia",
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
+          "id": 1760947,
+          "nombre": "Jordan Firstman"
+        }
+      ],
+      "id": "tmdb-1585239",
+      "idioma_original": "en",
+      "imdb": "tt38058097",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/p7Wj8KkSKTM5JGR22tethLlVMXJ.jpg",
+          "id": 1554206,
+          "nombre": "Cristóbal Tapia de Veer"
+        }
+      ],
+      "nota": 7.9,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
+          "id": 1760947,
+          "nombre": "Jordan Firstman",
+          "papel": "Peter Green",
+          "premios": [
+            {
+              "anio": 2023,
+              "premio": "Out100",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q100194041"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xm5tTBhdtljTh4hugT4ap0HX3Rd.jpg",
+          "id": 5171095,
+          "nombre": "Reggie Absolom",
+          "papel": "Arlo Baker"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/c4tJZGeygZf0tX2VCyOqzxICijb.jpg",
+          "id": 1289968,
+          "nombre": "Cara Delevingne",
+          "papel": "Sophie",
+          "premios": [
+            {
+              "anio": 2018,
+              "premio": "Premi del públic a la millor pel·lícula europea",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q1395624"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/6JrirYMMyt7xuWICSvROipsMjOm.jpg",
+          "id": 1413390,
+          "nombre": "Diego Calva",
+          "papel": "Oscar",
+          "premios": [
+            {
+              "anio": 2023,
+              "premio": "Globo de Oro al mejor actor - Comedia o musical",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q95817312"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg",
+          "id": 1532312,
+          "nombre": "Kirby Howell-Baptiste",
+          "papel": "Edison"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg",
+          "id": 13023,
+          "nombre": "Colleen Camp",
+          "papel": "Evelyn"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/yjB62bE4jH1KtAKDMjlicd27Em2.jpg",
+          "id": 1248292,
+          "nombre": "Vicki Pepperdine",
+          "papel": "Lydia Chestworth"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg",
+          "id": 2061080,
+          "nombre": "Nigil Whyte",
+          "papel": "Devon"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg",
+          "id": 5857295,
+          "nombre": "Eldar İsgəndərov",
+          "papel": "Nicky"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dN8FoFvDRwLBMYOog2n4jdtperV.jpg",
+          "id": 4786524,
+          "nombre": "Saturn Risin9",
+          "papel": "Saffron"
+        }
+      ],
+      "sesiones": [
+        [
+          "2086161222",
+          "2026-12-27",
+          "15:50",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102671/",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-27",
+          "18:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224066&language=ESP",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-27",
+          "18:10",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102675/",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-27",
+          "18:40",
+          "VOSE",
+          "Sala 10",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196119&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-27",
+          "18:55",
+          "VOSE",
+          "Sala 01",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70638&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-27",
+          "20:25",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102677/",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-27",
+          "20:25",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224067&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-27",
+          "21:35",
+          "VOSE",
+          "Sala 10",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196065&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-27",
+          "21:40",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120017&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-27",
+          "22:45",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102679/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "15:50",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102680/",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-28",
+          "16:00",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191079&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-28",
+          "18:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224101&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-28",
+          "18:00",
+          "VOSE",
+          "Sala 02",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143397&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "18:10",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102684/",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-28",
+          "18:40",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123472&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-28",
+          "18:40",
+          "VOSE",
+          "Sala 10",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196066&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-28",
+          "18:55",
+          "VOSE",
+          "Sala 01",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70651&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "20:25",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102686/",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-28",
+          "20:25",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224102&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-28",
+          "21:35",
+          "VOSE",
+          "Sala 10",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196067&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-28",
+          "21:40",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120025&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "22:45",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102688/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-29",
+          "15:50",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102689/",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-29",
+          "16:00",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191112&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-29",
+          "16:10",
+          "Castellano",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120044&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-29",
+          "18:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224135&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-29",
+          "18:00",
+          "VOSE",
+          "Sala 02",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143415&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-29",
+          "18:10",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102693/",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-29",
+          "18:40",
+          "VOSE",
+          "Sala 10",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196068&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-29",
+          "18:55",
+          "VOSE",
+          "Sala 01",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70662&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-29",
+          "20:05",
+          "VOSE",
+          "Sala 02",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123474&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-29",
+          "20:25",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102695/",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-29",
+          "20:25",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224136&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-29",
+          "21:35",
+          "VOSE",
+          "Sala 10",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196069&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-29",
+          "21:40",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120026&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-29",
+          "22:45",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102697/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-30",
+          "15:50",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102699/",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-30",
+          "16:00",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191143&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-30",
+          "18:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224168&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-30",
+          "18:00",
+          "VOSE",
+          "Sala 02",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143435&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-30",
+          "18:10",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102702/",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-30",
+          "18:40",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123478&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-30",
+          "18:55",
+          "VOSE",
+          "Sala 01",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70674&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-30",
+          "20:25",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102704/",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-30",
+          "20:25",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224169&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "21:35",
+          "VOSE",
+          "Sala 10",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196071&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-30",
+          "21:40",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120037&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-30",
+          "22:45",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102706/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-31",
+          "15:50",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102708/",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-31",
+          "16:00",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191177&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-31",
+          "18:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224187&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-31",
+          "18:00",
+          "VOSE",
+          "Sala 02",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143452&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-31",
+          "18:10",
+          "VOSE",
+          "Sala 7",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1102711/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-31",
+          "18:20",
+          "VOSE",
+          "Sala 01",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70686&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-31",
+          "18:35",
+          "VOSE",
+          "Sala 04",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123482&language=esp&theatre=25",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "La vida decadent d’un novaiorquès promotor de festes underground fa un gir inesperat quan es veu obligat a tenir cura de l'Arlo: un fill que no sabia que tenia",
+        "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+        "es": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
+      },
+      "titulo": "Club Kid",
+      "titulo_original": "Club Kid",
+      "tmdb": 1585239,
+      "trailer": "guKEdb_iRXw"
+    },
+    {
+      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
       "direccion": [
         {
@@ -21233,56 +20334,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99400331613",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191064&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "12:15",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195954&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:30",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195943&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143393&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "15:50",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191038&language=esp&theatre=29",
-          null,
-          1
-        ],
         [
           "95122123236",
           "2026-12-27",
@@ -21540,16 +20591,6 @@
           "Castellano",
           "Sala 04",
           "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195949&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "15:50",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191108&language=esp&theatre=29",
           null,
           1
         ],
@@ -22317,46 +21358,6 @@
           1
         ],
         [
-          "99217141611",
-          "2026-12-27",
-          "16:00",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119949&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "16:05",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224053&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "16:05",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143381&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "18:20",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191045&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-27",
           "18:30",
@@ -23065,26 +22066,6 @@
           1
         ],
         [
-          "99217141611",
-          "2026-12-27",
-          "16:00",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120015&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191056&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "75990131879",
           "2026-12-27",
           "17:45",
@@ -23095,32 +22076,12 @@
           1
         ],
         [
-          "99217141611",
-          "2026-12-27",
-          "17:55",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119965&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-27",
           "18:05",
           "VOSE",
           "Sala 6",
           "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/sucedera-esta-noche/1102713/",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "18:15",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191057&language=esp&theatre=29",
           null,
           1
         ],
@@ -23494,744 +22455,6 @@
       "titulo_original": "Succederà questa notte",
       "tmdb": 1499546,
       "trailer": "TPJgDh_ZU4Y"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gepbkgavGdDXdNbQzdFaxayTpoH.jpg",
-          "id": 1461394,
-          "nombre": "Jason Hand",
-          "premios": [],
-          "wikidata": "Q29000781"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xk9R1RsUOcckKRgcqVqZNbxv12P.jpg",
-          "id": 2375591,
-          "nombre": "ฝน วีระสุนทร",
-          "premios": [],
-          "wikidata": "Q120931616"
-        }
-      ],
-      "duracion": 103,
-      "estreno": "2026-11-25",
-      "fondo": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "generos": [
-        "Animación",
-        "Aventura",
-        "Fantasía",
-        "Familia",
-        "Comedia"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg",
-          "id": 1447307,
-          "nombre": "Josie Trinidad"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg",
-          "id": 1318201,
-          "nombre": "Jared Bush"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1I3PoFUABjxIxuPQKI9zAaoyMj3.jpg",
-          "id": 1513971,
-          "nombre": "Dana Ledoux Miller"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vJyBKru0qi8YKiTPSxaZj08mkOS.jpg",
-          "id": 567562,
-          "nombre": "Phil Johnston"
-        }
-      ],
-      "id": "tmdb-1538497",
-      "idioma_original": "en",
-      "imdb": "tt38077943",
-      "lema": "Algo le está pasando a Billie…",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qL0TnImRmCRIcoQy1d3GjTPKCLn.jpg",
-          "id": 1802871,
-          "nombre": "Kris Bowers"
-        }
-      ],
-      "nota": 6.5,
-      "paises": [
-        "US",
-        "CA"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
-          "id": 130640,
-          "nombre": "Hailee Steinfeld",
-          "papel": "Billie Doe (voice)",
-          "premios": [
-            {
-              "anio": 2017,
-              "premio": "Billboard Music Award",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "MTV Europe Music Award al Mejor Acto de Empuje",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2018,
-              "premio": "MTV Europe Music Award al millor pop",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premi Max Mara Cara del futur",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q231726"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/cgWGm9eYCretBWeljPVtpRV7n6V.jpg",
-          "id": 80591,
-          "nombre": "Rashida Jones",
-          "papel": "Alice Doe (voice)",
-          "premios": [
-            {
-              "anio": 2025,
-              "premio": "Time 100",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q540608"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg",
-          "id": 1038,
-          "nombre": "Jodie Foster",
-          "papel": "Queen Celeste (voice)",
-          "premios": [
-            {
-              "anio": 2013,
-              "premio": "Premio Cecil B. DeMille",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1992,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1991,
-              "premio": "Premios Globo de Oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1978,
-              "premio": "Premios Saturn",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1977,
-              "premio": "Premi BAFTA a la millor nova promesa",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1977,
-              "premio": "BAFTA a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1989,
-              "premio": "David de Donatello a la mejor actriz extranjera",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1988,
-              "premio": "Globo de Oro a la mejor actriz - Drama",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1992,
-              "premio": "BAFTA a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1994,
-              "premio": "David de Donatello a la mejor actriz extranjera",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Independent Spirit Award a la mejor actriz protagonista",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1995,
-              "premio": "Premio del Sindicato de Actores a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Premio Saturn a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1996,
-              "premio": "Premio Cristal",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Premio Jameson del público a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Globo de Oro a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premi Mary Pickford",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Gran Premio Honorífico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1992,
-              "premio": "Hasty Pudding Woman of the Year",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Júpiter",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Globo de Oro a la mejor actriz de miniserie o telefilme",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2026,
-              "premio": "Caballero de la Orden Nacional de la Legión de Honor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1977,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1992,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1995,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q41351"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg",
-          "id": 27740,
-          "nombre": "Walton Goggins",
-          "papel": "Beef Roger Crummchuk (voice)",
-          "premios": [],
-          "wikidata": "Q516690"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/c35LVOjB1gbY5iYzhN9PGIXUHWt.jpg",
-          "id": 31903,
-          "nombre": "Henry Winkler",
-          "papel": "Nigel (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg",
-          "id": 221018,
-          "nombre": "Dan Stevens",
-          "papel": "Hieronymous / Crystal Ball Greeter (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ub2IuMWFNQGYghHTPq0lpmn2Ue0.jpg",
-          "id": 224197,
-          "nombre": "Brett Gelman",
-          "papel": "Principal Huggins (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/cmug3uUXKBo9fhCcJk3pkgt1nvM.jpg",
-          "id": 30364,
-          "nombre": "Tracey Ullman",
-          "papel": "Quill (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dH7GuUZ8QPM9RN99ak9KKOkSkdS.jpg",
-          "id": 11275,
-          "nombre": "Stephen Fry",
-          "papel": "Quire (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg",
-          "id": 1346535,
-          "nombre": "Samson Kayo",
-          "papel": "Constable Beans (voice)"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400267342",
-          "2026-12-27",
-          "12:15",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196013&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195993&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "15:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143378&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "15:50",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191104&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-27",
-          "15:55",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123487&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224049&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-28",
-          "11:30",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224205&language=ESP",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-28",
-          "12:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123513&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-28",
-          "12:15",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196014&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-28",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195996&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-28",
-          "15:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143396&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-28",
-          "15:50",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191103&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-28",
-          "15:55",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123488&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-28",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224080&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-28",
-          "17:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196015&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-28",
-          "18:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143413&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "12:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123514&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:15",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196016&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195999&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-29",
-          "15:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143414&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "15:50",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191132&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "15:55",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123489&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-29",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224111&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-30",
-          "11:30",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224196&language=ESP",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-30",
-          "12:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123515&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "12:15",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196019&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196002&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-30",
-          "15:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143434&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-30",
-          "15:50",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191168&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-30",
-          "15:55",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123490&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-30",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224144&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-30",
-          "18:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143448&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-31",
-          "11:30",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224189&language=ESP",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-31",
-          "12:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123516&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "12:15",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196022&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-31",
-          "15:30",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123491&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196005&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-31",
-          "15:50",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191196&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "17:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196021&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-31",
-          "18:45",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224171&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-31",
-          "18:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143462&language=esp&theatre=27",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Una adolescent impulsiva i poc convencional anomenada Billie descobreix habilitats màgiques secretes que, un cop alliberades, la impulsen a un viatge ple d'espectacles fora dels suburbis i cap a un immens regne de bruixes anomenat Hexe. Obligades a formar equip amb la seva cautelosa mare, l'Alice, descobreixen misteris familiars que podrien canviar el món de les bruixes per sempre.",
-        "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-        "es": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas."
-      },
-      "titulo": "Hechizo: Bienvenidos a Hexe",
-      "titulo_ca": "Encanteri. Benvinguts a Hexe",
-      "titulo_original": "Hexed",
-      "tmdb": 1538497,
-      "trailer": "wkr5TpxKOTw"
     },
     {
       "anio": 2026,
@@ -24793,26 +23016,6 @@
       ],
       "sesiones": [
         [
-          "75990017485",
-          "2026-12-27",
-          "15:55",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70644&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224057&language=ESP",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-27",
           "18:05",
@@ -25185,6 +23388,684 @@
     },
     {
       "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gepbkgavGdDXdNbQzdFaxayTpoH.jpg",
+          "id": 1461394,
+          "nombre": "Jason Hand",
+          "premios": [],
+          "wikidata": "Q29000781"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xk9R1RsUOcckKRgcqVqZNbxv12P.jpg",
+          "id": 2375591,
+          "nombre": "ฝน วีระสุนทร",
+          "premios": [],
+          "wikidata": "Q120931616"
+        }
+      ],
+      "duracion": 103,
+      "estreno": "2026-11-25",
+      "fondo": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "generos": [
+        "Animación",
+        "Aventura",
+        "Fantasía",
+        "Familia",
+        "Comedia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg",
+          "id": 1447307,
+          "nombre": "Josie Trinidad"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg",
+          "id": 1318201,
+          "nombre": "Jared Bush"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1I3PoFUABjxIxuPQKI9zAaoyMj3.jpg",
+          "id": 1513971,
+          "nombre": "Dana Ledoux Miller"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vJyBKru0qi8YKiTPSxaZj08mkOS.jpg",
+          "id": 567562,
+          "nombre": "Phil Johnston"
+        }
+      ],
+      "id": "tmdb-1538497",
+      "idioma_original": "en",
+      "imdb": "tt38077943",
+      "lema": "Algo le está pasando a Billie…",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qL0TnImRmCRIcoQy1d3GjTPKCLn.jpg",
+          "id": 1802871,
+          "nombre": "Kris Bowers"
+        }
+      ],
+      "nota": 6.5,
+      "paises": [
+        "US",
+        "CA"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
+          "id": 130640,
+          "nombre": "Hailee Steinfeld",
+          "papel": "Billie Doe (voice)",
+          "premios": [
+            {
+              "anio": 2017,
+              "premio": "Billboard Music Award",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "MTV Europe Music Award al Mejor Acto de Empuje",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2018,
+              "premio": "MTV Europe Music Award al millor pop",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premi Max Mara Cara del futur",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q231726"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cgWGm9eYCretBWeljPVtpRV7n6V.jpg",
+          "id": 80591,
+          "nombre": "Rashida Jones",
+          "papel": "Alice Doe (voice)",
+          "premios": [
+            {
+              "anio": 2025,
+              "premio": "Time 100",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q540608"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg",
+          "id": 1038,
+          "nombre": "Jodie Foster",
+          "papel": "Queen Celeste (voice)",
+          "premios": [
+            {
+              "anio": 2013,
+              "premio": "Premio Cecil B. DeMille",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1992,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1991,
+              "premio": "Premios Globo de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1978,
+              "premio": "Premios Saturn",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1977,
+              "premio": "Premi BAFTA a la millor nova promesa",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1977,
+              "premio": "BAFTA a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "David de Donatello a la mejor actriz extranjera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1988,
+              "premio": "Globo de Oro a la mejor actriz - Drama",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1992,
+              "premio": "BAFTA a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1994,
+              "premio": "David de Donatello a la mejor actriz extranjera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Independent Spirit Award a la mejor actriz protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1995,
+              "premio": "Premio del Sindicato de Actores a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Premio Saturn a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1996,
+              "premio": "Premio Cristal",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Premio Jameson del público a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Globo de Oro a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premi Mary Pickford",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Gran Premio Honorífico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1992,
+              "premio": "Hasty Pudding Woman of the Year",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Júpiter",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Globo de Oro a la mejor actriz de miniserie o telefilme",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2026,
+              "premio": "Caballero de la Orden Nacional de la Legión de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1977,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1992,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1995,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q41351"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg",
+          "id": 27740,
+          "nombre": "Walton Goggins",
+          "papel": "Beef Roger Crummchuk (voice)",
+          "premios": [],
+          "wikidata": "Q516690"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/c35LVOjB1gbY5iYzhN9PGIXUHWt.jpg",
+          "id": 31903,
+          "nombre": "Henry Winkler",
+          "papel": "Nigel (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg",
+          "id": 221018,
+          "nombre": "Dan Stevens",
+          "papel": "Hieronymous / Crystal Ball Greeter (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ub2IuMWFNQGYghHTPq0lpmn2Ue0.jpg",
+          "id": 224197,
+          "nombre": "Brett Gelman",
+          "papel": "Principal Huggins (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cmug3uUXKBo9fhCcJk3pkgt1nvM.jpg",
+          "id": 30364,
+          "nombre": "Tracey Ullman",
+          "papel": "Quill (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dH7GuUZ8QPM9RN99ak9KKOkSkdS.jpg",
+          "id": 11275,
+          "nombre": "Stephen Fry",
+          "papel": "Quire (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg",
+          "id": 1346535,
+          "nombre": "Samson Kayo",
+          "papel": "Constable Beans (voice)"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-28",
+          "11:30",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224205&language=ESP",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-28",
+          "12:10",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123513&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-28",
+          "12:15",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196014&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-28",
+          "15:30",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195996&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-28",
+          "15:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143396&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-28",
+          "15:50",
+          "VOSE",
+          "Sala 09",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191103&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-28",
+          "15:55",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123488&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-28",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224080&language=ESP",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-28",
+          "17:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196015&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-28",
+          "18:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143413&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-29",
+          "12:10",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123514&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-29",
+          "12:15",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196016&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-29",
+          "15:30",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195999&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-29",
+          "15:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143414&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-29",
+          "15:50",
+          "VOSE",
+          "Sala 09",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191132&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-29",
+          "15:55",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123489&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-29",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224111&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-30",
+          "11:30",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224196&language=ESP",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-30",
+          "12:10",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123515&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "12:15",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196019&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "15:30",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196002&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-30",
+          "15:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143434&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-30",
+          "15:50",
+          "VOSE",
+          "Sala 09",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191168&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-30",
+          "15:55",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123490&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-30",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224144&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-30",
+          "18:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143448&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-31",
+          "11:30",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224189&language=ESP",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-31",
+          "12:10",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123516&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "12:15",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196022&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-31",
+          "15:30",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123491&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "15:30",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196005&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-31",
+          "15:50",
+          "VOSE",
+          "Sala 09",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191196&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "17:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196021&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-31",
+          "18:45",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224171&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-31",
+          "18:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143462&language=esp&theatre=27",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Una adolescent impulsiva i poc convencional anomenada Billie descobreix habilitats màgiques secretes que, un cop alliberades, la impulsen a un viatge ple d'espectacles fora dels suburbis i cap a un immens regne de bruixes anomenat Hexe. Obligades a formar equip amb la seva cautelosa mare, l'Alice, descobreixen misteris familiars que podrien canviar el món de les bruixes per sempre.",
+        "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+        "es": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas."
+      },
+      "titulo": "Hechizo: Bienvenidos a Hexe",
+      "titulo_ca": "Encanteri. Benvinguts a Hexe",
+      "titulo_original": "Hexed",
+      "tmdb": 1538497,
+      "trailer": "wkr5TpxKOTw"
+    },
+    {
+      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
       "direccion": [
         {
@@ -25329,26 +24210,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99217141611",
-          "2026-12-27",
-          "11:50",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120059&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "12:00",
-          "Castellano",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191071&language=esp&theatre=29",
-          null,
-          1
-        ],
         [
           "75990131879",
           "2026-12-27",
@@ -25811,16 +24672,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99400331613",
-          "2026-12-27",
-          "18:35",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191041&language=esp&theatre=29",
-          null,
-          1
-        ],
         [
           "92086003023",
           "2026-12-27",
@@ -27501,46 +26352,6 @@
         [
           "99217141611",
           "2026-12-27",
-          "12:00",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120057&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119966&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-27",
-          "15:55",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143389&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224064&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
           "19:55",
           "Castellano",
           "Sala 08",
@@ -28103,16 +26914,6 @@
       ],
       "sesiones": [
         [
-          "99400331613",
-          "2026-12-27",
-          "16:00",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191044&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "99400267342",
           "2026-12-27",
           "21:35",
@@ -28624,6 +27425,427 @@
       "titulo": "Planetari Postals d’uns altres mons"
     },
     {
+      "agenda": "open_data_bcn:99400736426",
+      "cartel": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/anem_al_circ_baner_1920x1080.760x428.fe106a30.jpg",
+      "gratis": true,
+      "id": "p-t-projeccions-de-nadal-anem-al-circ",
+      "sesiones": [
+        [
+          "agenda:barcelona:via216906-5",
+          "2026-12-27",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2026-12-28",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2026-12-29",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2026-12-30",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2026-12-31",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2027-01-01",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2027-01-02",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2027-01-03",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2027-01-04",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2027-01-05",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via216906-5",
+          "2027-01-06",
+          "11:30",
+          null,
+          null,
+          "https://guia.barcelona.cat/ca/detall/projeccions-de-nadal-anem-al-circ_99400736426.html",
+          null,
+          0
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Cinema familiar. Una selecció de petites històries curtes vinculades a l'univers del circ, que es poden veure de forma gratuïta.\nAquest Nadal entrem a la pista d'un circ farcit de sorpreses. Veurem l'arribada de la\ntroupe a la ciutat, el maquillatge dels pallassos, números d'acròbates i malabaristes, i també les extraordinàries figures en miniatura d'Alexander Calder.\nL'entrada és gratuïta.\nConsulteu la\nprogramació."
+      },
+      "titulo": "Projeccions de Nadal: Anem al circ!"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
+          "id": 2269274,
+          "nombre": "Roberto Bueso"
+        }
+      ],
+      "duracion": 120,
+      "estreno": "2026-11-20",
+      "fondo": "https://image.tmdb.org/t/p/w1280/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
+      "generos": [
+        "Comedia",
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
+          "id": 2269274,
+          "nombre": "Roberto Bueso"
+        },
+        {
+          "id": 3481167,
+          "nombre": "Oscar Díaz"
+        }
+      ],
+      "id": "tmdb-1736705",
+      "idioma_original": "es",
+      "imdb": "tt43662678",
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1oBOegVHnzjNAU3PFsulfYApEb8.jpg",
+          "id": 87015,
+          "nombre": "Eduard Fernández",
+          "papel": "Santiago Balmes",
+          "premios": [
+            {
+              "anio": 2011,
+              "premio": "Premio Gaudí al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premio Gaudí al mejor actor secundario",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premio Gaudí al mejor actor secundario",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2003,
+              "premio": "Premio Goya a la mejor interpretación masculina de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Premio Concha de Plata al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2001,
+              "premio": "Premio al mejor actor del Festival de Cine de Sitges",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Cruz de San Jorge",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Premio Nacional de Cinematografía",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Premio Gaudí al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Premio Gaudí al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Gaudí al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Feroz al mejor actor protagonista de una película",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor actor protagonista del año",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premi Forqué a la millor interpretació masculina",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q1224788"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ek6ShDVDB0vJycxYxwI6VjumLrS.jpg",
+          "id": 1071955,
+          "nombre": "Adam Jezierski",
+          "papel": "Alberto",
+          "premios": [
+            {
+              "anio": 2022,
+              "premio": "Premio Feroz al mejor actor de reparto de una serie",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q747950"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/x1S2YalAc65MMv88fJenTJ0X2ma.jpg",
+          "id": 1442194,
+          "nombre": "Francesco Carril",
+          "papel": "Damián",
+          "premios": [],
+          "wikidata": "Q113164284"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/y05TVrcbLSwiQSNsp3hyTeWN2AA.jpg",
+          "id": 1573069,
+          "nombre": "Meritxell Calvo",
+          "papel": "Clara"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bAX2sTh4hMJiqiNDZraAqUFtaOu.jpg",
+          "id": 234620,
+          "nombre": "Cristina Plazas",
+          "papel": "Diana"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uXA6MlApppuPKdHCRPEuzANyZBN.jpg",
+          "id": 1617786,
+          "nombre": "María Maroto",
+          "papel": "Irene"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vBrjhb8msj8We4Ply1wMY1qbvFz.jpg",
+          "id": 4576256,
+          "nombre": "Joan Solé Martí",
+          "papel": "Enric"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7XBv3LQYOecwy8r4gudSPh4ekGG.jpg",
+          "id": 6505947,
+          "nombre": "Berta Bolufer",
+          "papel": "Sofía"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3dCeLMVuexRKeCIzjwv3c0JCpm6.jpg",
+          "id": 929712,
+          "nombre": "Sonia Almarcha",
+          "papel": "Eloísa"
+        },
+        {
+          "id": 6038260,
+          "nombre": "Carles San Jaime",
+          "papel": "Rafa"
+        }
+      ],
+      "sesiones": [
+        [
+          "2086161222",
+          "2026-12-27",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102583/",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-28",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102591/",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-28",
+          "16:00",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120022&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-29",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102599/",
+          null,
+          1
+        ],
+        [
+          "75990017485",
+          "2026-12-29",
+          "15:55",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70673&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-29",
+          "16:00",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120029&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-29",
+          "16:30",
+          "Castellano",
+          "Sala 08",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143432&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-30",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102607/",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-30",
+          "16:00",
+          "Castellano",
+          "Sala 03",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120034&language=esp&theatre=26",
+          null,
+          1
+        ],
+        [
+          "2086161222",
+          "2026-12-31",
+          "15:50",
+          "Castellano",
+          "Sala 1",
+          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102615/",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "After years of estrangement, the famous writer and academic Santiago Balmes gathers his three children for a last request: to spend Christmas in the house where they used to spend summers as kids.",
+        "es": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños."
+      },
+      "titulo": "El mal padre",
+      "titulo_original": "El mal padre",
+      "tmdb": 1736705,
+      "trailer": "3-AgW_RineQ"
+    },
+    {
       "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
       "direccion": [
@@ -28997,26 +28219,6 @@
       "sesiones": [
         [
           "99400267342",
-          "2026-12-27",
-          "12:15",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195962&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
-          "12:15",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191069&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
           "2026-12-28",
           "12:15",
           "VOSE",
@@ -29125,433 +28327,6 @@
       "titulo_original": "Ebenezer",
       "tmdb": 1567605,
       "trailer": "H8awcDUhl84"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
-          "id": 2269274,
-          "nombre": "Roberto Bueso"
-        }
-      ],
-      "duracion": 120,
-      "estreno": "2026-11-20",
-      "fondo": "https://image.tmdb.org/t/p/w1280/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
-      "generos": [
-        "Comedia",
-        "Drama"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vQ6rC8o8zjfJX7CpMBxV8aPncRP.jpg",
-          "id": 2269274,
-          "nombre": "Roberto Bueso"
-        },
-        {
-          "id": 3481167,
-          "nombre": "Oscar Díaz"
-        }
-      ],
-      "id": "tmdb-1736705",
-      "idioma_original": "es",
-      "imdb": "tt43662678",
-      "paises": [
-        "ES"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1oBOegVHnzjNAU3PFsulfYApEb8.jpg",
-          "id": 87015,
-          "nombre": "Eduard Fernández",
-          "papel": "Santiago Balmes",
-          "premios": [
-            {
-              "anio": 2011,
-              "premio": "Premio Gaudí al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premio Gaudí al mejor actor secundario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premio Gaudí al mejor actor secundario",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2003,
-              "premio": "Premio Goya a la mejor interpretación masculina de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Premio Concha de Plata al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2001,
-              "premio": "Premio al mejor actor del Festival de Cine de Sitges",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Cruz de San Jorge",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Premio Nacional de Cinematografía",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Premio Gaudí al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Premio Gaudí al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Gaudí al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Feroz al mejor actor protagonista de una película",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor actor protagonista del año",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premi Forqué a la millor interpretació masculina",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Goya a la mejor interpretación masculina protagonista",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q1224788"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ek6ShDVDB0vJycxYxwI6VjumLrS.jpg",
-          "id": 1071955,
-          "nombre": "Adam Jezierski",
-          "papel": "Alberto",
-          "premios": [
-            {
-              "anio": 2022,
-              "premio": "Premio Feroz al mejor actor de reparto de una serie",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q747950"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/x1S2YalAc65MMv88fJenTJ0X2ma.jpg",
-          "id": 1442194,
-          "nombre": "Francesco Carril",
-          "papel": "Damián",
-          "premios": [],
-          "wikidata": "Q113164284"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/y05TVrcbLSwiQSNsp3hyTeWN2AA.jpg",
-          "id": 1573069,
-          "nombre": "Meritxell Calvo",
-          "papel": "Clara"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/bAX2sTh4hMJiqiNDZraAqUFtaOu.jpg",
-          "id": 234620,
-          "nombre": "Cristina Plazas",
-          "papel": "Diana"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/uXA6MlApppuPKdHCRPEuzANyZBN.jpg",
-          "id": 1617786,
-          "nombre": "María Maroto",
-          "papel": "Irene"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vBrjhb8msj8We4Ply1wMY1qbvFz.jpg",
-          "id": 4576256,
-          "nombre": "Joan Solé Martí",
-          "papel": "Enric"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/7XBv3LQYOecwy8r4gudSPh4ekGG.jpg",
-          "id": 6505947,
-          "nombre": "Berta Bolufer",
-          "papel": "Sofía"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3dCeLMVuexRKeCIzjwv3c0JCpm6.jpg",
-          "id": 929712,
-          "nombre": "Sonia Almarcha",
-          "papel": "Eloísa"
-        },
-        {
-          "id": 6038260,
-          "nombre": "Carles San Jaime",
-          "papel": "Rafa"
-        }
-      ],
-      "sesiones": [
-        [
-          "2086161222",
-          "2026-12-27",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102583/",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-27",
-          "16:00",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120014&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-28",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102591/",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-28",
-          "16:00",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120022&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-29",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102599/",
-          null,
-          1
-        ],
-        [
-          "75990017485",
-          "2026-12-29",
-          "15:55",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70673&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
-          "16:00",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120029&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-29",
-          "16:30",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143432&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-30",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102607/",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-30",
-          "16:00",
-          "Castellano",
-          "Sala 03",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120034&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "2086161222",
-          "2026-12-31",
-          "15:50",
-          "Castellano",
-          "Sala 1",
-          "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1102615/",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "After years of estrangement, the famous writer and academic Santiago Balmes gathers his three children for a last request: to spend Christmas in the house where they used to spend summers as kids.",
-        "es": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños."
-      },
-      "titulo": "El mal padre",
-      "titulo_original": "El mal padre",
-      "tmdb": 1736705,
-      "trailer": "3-AgW_RineQ"
-    },
-    {
-      "agenda": "open_data_bcn:99400736426",
-      "gratis": true,
-      "id": "p-t-projeccions-de-nadal-anem-al-circ",
-      "sesiones": [
-        [
-          "agenda:barcelona:via216906-5",
-          "2026-12-27",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2026-12-28",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2026-12-29",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2026-12-30",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2026-12-31",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2027-01-01",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2027-01-02",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2027-01-03",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2027-01-04",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2027-01-05",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via216906-5",
-          "2027-01-06",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ]
-      ],
-      "titulo": "Projeccions de Nadal: Anem al circ!"
     },
     {
       "anio": 2026,
@@ -30089,16 +28864,6 @@
       "sesiones": [
         [
           "75990131879",
-          "2026-12-27",
-          "16:00",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224045&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
           "2026-12-28",
           "11:30",
           "Castellano",
@@ -30196,548 +28961,6 @@
       "titulo_original": "Animal Farm",
       "tmdb": 539745,
       "trailer": "X1b6_699HqY"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5JmhiYsF0H1geSwbX5NtByZuJjC.jpg",
-          "id": 1033661,
-          "nombre": "Travis Knight",
-          "premios": [
-            {
-              "anio": 2015,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2020,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q7836302"
-        }
-      ],
-      "duracion": 132,
-      "edad": "12",
-      "estreno": "2026-10-22",
-      "fondo": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "generos": [
-        "Animación",
-        "Fantasía",
-        "Aventura"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3Gi6tkPagXnoZHQkDmZUtqd2hrx.jpg",
-          "id": 154705,
-          "nombre": "Chris Butler"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gZ1Y7izxwByITTwzzPVHTbmHRAy.jpg",
-          "id": 1194157,
-          "nombre": "Colin Meloy"
-        },
-        {
-          "id": 3526351,
-          "nombre": "Carson Ellis"
-        }
-      ],
-      "id": "tmdb-791523",
-      "idioma_original": "en",
-      "imdb": "tt2056785",
-      "lema": "¿Hasta dónde llegarías por quienes amas?.",
-      "musica": [
-        {
-          "id": 11269,
-          "nombre": "Dario Marianelli"
-        }
-      ],
-      "nota": 8.3,
-      "paises": [
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hnEl4HxqGNGHCJ7Y8l3dJ21WHeG.jpg",
-          "id": 1768964,
-          "nombre": "Peyton Elizabeth Lee",
-          "papel": "Prue McKeel (voice)",
-          "premios": [],
-          "wikidata": "Q30069887"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg",
-          "id": 1277188,
-          "nombre": "Jacob Tremblay",
-          "papel": "Curtis Mehlberg (voice)",
-          "premios": [],
-          "wikidata": "Q20965633"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg",
-          "id": 36662,
-          "nombre": "Carey Mulligan",
-          "papel": "Alexandra (voice)",
-          "premios": [
-            {
-              "anio": 2009,
-              "premio": "Premi Hollywood a la millor actriu",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "BAFTA a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios de la Crítica Cinematográfica",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Independent Spirit",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Cristal",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Globo de Oro a la mejor actriz - Drama",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Premio del Cine Europeo a la mejor actriz europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Globo de Oro a la mejor actriz de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q219655"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg",
-          "id": 932967,
-          "nombre": "Mahershala Ali",
-          "papel": "Brenden (voice)",
-          "premios": [
-            {
-              "anio": 2017,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Globo de Oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "BAFTA al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q360531"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/92oaBntIXhndCxUXaGywUyILIIE.jpg",
-          "id": 20766,
-          "nombre": "Richard E. Grant",
-          "papel": "Owl Rex (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/tKnuviliyeKNGlo26IU5gIrJAtd.jpg",
-          "id": 9780,
-          "nombre": "Angela Bassett",
-          "papel": "The General (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg",
-          "id": 1625558,
-          "nombre": "Awkwafina",
-          "papel": "Septima (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg",
-          "id": 561869,
-          "nombre": "Amandla Stenberg",
-          "papel": "Niamh (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg",
-          "id": 2887,
-          "nombre": "Tom Waits",
-          "papel": "Maksim (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg",
-          "id": 95101,
-          "nombre": "Charlie Day",
-          "papel": "Dmitri (voice)"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400331613",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191066&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "12:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195978&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-28",
-          "12:00",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191171&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-28",
-          "12:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195983&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191170&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195984&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-30",
-          "12:00",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191169&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "12:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195989&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-31",
-          "12:00",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191172&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "12:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195990&language=esp&theatre=24",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "La Prue, una nena valenta, emprèn la recerca del seu germà petit, segrestat i retingut al bosc prohibit, habitat per criatures encantades, aliats inesperats i adversaris temibles. El que comença com una cerca personal esdevé aviat una aventura espectacular de proporcions colossals, en què el destí de tot un món ocult depèn ara de les seves decisions.",
-        "en": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-        "es": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
-      },
-      "titulo": "Wildwood: El Bosque Salvaje",
-      "titulo_original": "Wildwood",
-      "tmdb": 791523,
-      "trailer": "qWX1ba0f-Qg"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/yo3DA4cmoDDe9hvE2PTjTYYUszq.jpg",
-          "id": 1569523,
-          "nombre": "Nobuharu Kamanaka",
-          "premios": [],
-          "wikidata": "Q11650847"
-        }
-      ],
-      "duracion": 93,
-      "estreno": "2026-10-22",
-      "fondo": "https://image.tmdb.org/t/p/w1280/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
-      "generos": [
-        "Animación",
-        "Acción",
-        "Misterio",
-        "Crimen"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/63Q2lgYVU13RCU6ljdKCQswO2j1.jpg",
-          "id": 1076573,
-          "nombre": "櫻井武晴"
-        }
-      ],
-      "id": "tmdb-1777750",
-      "idioma_original": "ja",
-      "imdb": "tt46656123",
-      "paises": [
-        "JP"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg",
-          "id": 68470,
-          "nombre": "Minami Takayama",
-          "papel": "Conan Edogawa (voice)",
-          "premios": [],
-          "wikidata": "Q1323029"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg",
-          "id": 90133,
-          "nombre": "Akemi Okamura",
-          "papel": "Ran Mouri (voice)",
-          "premios": [],
-          "wikidata": "Q264348"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg",
-          "id": 68472,
-          "nombre": "Kappei Yamaguchi",
-          "papel": "Shinichi Kudo (voice)",
-          "premios": [
-            {
-              "anio": 2019,
-              "premio": "Premi Kei Tomiyama",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q355173"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg",
-          "id": 237076,
-          "nombre": "Rikiya Koyama",
-          "papel": "Kogoro Mouri (voice)",
-          "premios": [
-            {
-              "anio": 2011,
-              "premio": "Premi Kei Tomiyama",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q1204898"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9O5oVUq06ao6MXbYxQ93y8MwTMP.jpg",
-          "id": 1691461,
-          "nombre": "池田エライザ",
-          "papel": "Toko Satomi (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg",
-          "id": 142704,
-          "nombre": "Kenichi Ogata",
-          "papel": "Hiroshi Agasa (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg",
-          "id": 40325,
-          "nombre": "Megumi Hayashibara",
-          "papel": "Ai Haibara  (voice)"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400267342",
-          "2026-12-27",
-          "12:15",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196047&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "15:30",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196034&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-28",
-          "12:15",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196048&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-28",
-          "15:30",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196037&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:15",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196049&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "12:15",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196051&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "15:30",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196043&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "12:15",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196052&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "15:30",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196046&language=esp&theatre=24",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Amb motiu de l'emissió d'un nou bitllet de 10.000 iens que presenta el disseny de la Torre Touto —fet que ha desfermat una gran expectació al país—, en Conan i la Lliga de Detectius Júnior, acompanyats pel professor Agasa, la Ran i la Sonoko, visiten la fàbrica de Nagano de l'Oficina d'Impressió de Bitllets del Japó. Mentrestant, es descobreixen bitllets falsos a l'escenari d'un assassinat a Tòquio, fet que porta el Departament de Policia Metropolitana a establir un centre d'investigació. Davant la confusió generalitzada que provoca la circulació inèdita de nous bitllets falsificats, en Conan i en Heiji es dirigeixen a Osaka, on se sospita que s'han imprès els bitllets falsos.",
-        "en": "As a new 10,000-yen banknote featuring the Touto Tower design is issued and the nation is swept up in excitement, Conan and the Junior Detective League, accompanied by Professor Agasa, Ran, and Sonoko, visit the Nagano factory of the Japan Banknote Printing Bureau. Meanwhile, counterfeit money is discovered at the scene of a murder in Tokyo, prompting the Metropolitan Police Department to establish an investigation headquarters. As the unprecedented circulation of counterfeit new banknotes throws the public into confusion, Conan and Heiji head to Osaka, where the counterfeit money is believed to have been printed.",
-        "es": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación."
-      },
-      "titulo": "Detective Conan: El caso especial número 30",
-      "titulo_ca": "El detectiu Conan. El cas especial número 30",
-      "titulo_original": "名探偵コナン 30号殺人事件",
-      "tmdb": 1777750,
-      "trailer": "j7avfamNcXE"
     },
     {
       "anio": 2026,
@@ -31204,16 +29427,6 @@
         [
           "99400331613",
           "2026-12-27",
-          "15:55",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191061&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-27",
           "22:10",
           "VOSE",
           "Sala 10",
@@ -31301,6 +29514,508 @@
       "titulo_original": "The Invite",
       "tmdb": 950028,
       "trailer": "nelkiuezJxg"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5JmhiYsF0H1geSwbX5NtByZuJjC.jpg",
+          "id": 1033661,
+          "nombre": "Travis Knight",
+          "premios": [
+            {
+              "anio": 2015,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2020,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q7836302"
+        }
+      ],
+      "duracion": 132,
+      "edad": "12",
+      "estreno": "2026-10-22",
+      "fondo": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "generos": [
+        "Animación",
+        "Fantasía",
+        "Aventura"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3Gi6tkPagXnoZHQkDmZUtqd2hrx.jpg",
+          "id": 154705,
+          "nombre": "Chris Butler"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gZ1Y7izxwByITTwzzPVHTbmHRAy.jpg",
+          "id": 1194157,
+          "nombre": "Colin Meloy"
+        },
+        {
+          "id": 3526351,
+          "nombre": "Carson Ellis"
+        }
+      ],
+      "id": "tmdb-791523",
+      "idioma_original": "en",
+      "imdb": "tt2056785",
+      "lema": "¿Hasta dónde llegarías por quienes amas?.",
+      "musica": [
+        {
+          "id": 11269,
+          "nombre": "Dario Marianelli"
+        }
+      ],
+      "nota": 8.3,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hnEl4HxqGNGHCJ7Y8l3dJ21WHeG.jpg",
+          "id": 1768964,
+          "nombre": "Peyton Elizabeth Lee",
+          "papel": "Prue McKeel (voice)",
+          "premios": [],
+          "wikidata": "Q30069887"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg",
+          "id": 1277188,
+          "nombre": "Jacob Tremblay",
+          "papel": "Curtis Mehlberg (voice)",
+          "premios": [],
+          "wikidata": "Q20965633"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg",
+          "id": 36662,
+          "nombre": "Carey Mulligan",
+          "papel": "Alexandra (voice)",
+          "premios": [
+            {
+              "anio": 2009,
+              "premio": "Premi Hollywood a la millor actriu",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "BAFTA a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios de la Crítica Cinematográfica",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Independent Spirit",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Cristal",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Globo de Oro a la mejor actriz - Drama",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Globo de Oro a la mejor actriz de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q219655"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg",
+          "id": 932967,
+          "nombre": "Mahershala Ali",
+          "papel": "Brenden (voice)",
+          "premios": [
+            {
+              "anio": 2017,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Globo de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "BAFTA al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q360531"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/92oaBntIXhndCxUXaGywUyILIIE.jpg",
+          "id": 20766,
+          "nombre": "Richard E. Grant",
+          "papel": "Owl Rex (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tKnuviliyeKNGlo26IU5gIrJAtd.jpg",
+          "id": 9780,
+          "nombre": "Angela Bassett",
+          "papel": "The General (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg",
+          "id": 1625558,
+          "nombre": "Awkwafina",
+          "papel": "Septima (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg",
+          "id": 561869,
+          "nombre": "Amandla Stenberg",
+          "papel": "Niamh (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg",
+          "id": 2887,
+          "nombre": "Tom Waits",
+          "papel": "Maksim (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg",
+          "id": 95101,
+          "nombre": "Charlie Day",
+          "papel": "Dmitri (voice)"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400331613",
+          "2026-12-28",
+          "12:00",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191171&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-28",
+          "12:15",
+          "VOSE",
+          "Sala 06",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195983&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-29",
+          "12:00",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191170&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-29",
+          "12:15",
+          "VOSE",
+          "Sala 06",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195984&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-30",
+          "12:00",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191169&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "12:15",
+          "VOSE",
+          "Sala 06",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195989&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-31",
+          "12:00",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191172&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "12:15",
+          "VOSE",
+          "Sala 06",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195990&language=esp&theatre=24",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "La Prue, una nena valenta, emprèn la recerca del seu germà petit, segrestat i retingut al bosc prohibit, habitat per criatures encantades, aliats inesperats i adversaris temibles. El que comença com una cerca personal esdevé aviat una aventura espectacular de proporcions colossals, en què el destí de tot un món ocult depèn ara de les seves decisions.",
+        "en": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+        "es": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
+      },
+      "titulo": "Wildwood: El Bosque Salvaje",
+      "titulo_original": "Wildwood",
+      "tmdb": 791523,
+      "trailer": "qWX1ba0f-Qg"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/yo3DA4cmoDDe9hvE2PTjTYYUszq.jpg",
+          "id": 1569523,
+          "nombre": "Nobuharu Kamanaka",
+          "premios": [],
+          "wikidata": "Q11650847"
+        }
+      ],
+      "duracion": 93,
+      "estreno": "2026-10-22",
+      "fondo": "https://image.tmdb.org/t/p/w1280/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
+      "generos": [
+        "Animación",
+        "Acción",
+        "Misterio",
+        "Crimen"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/63Q2lgYVU13RCU6ljdKCQswO2j1.jpg",
+          "id": 1076573,
+          "nombre": "櫻井武晴"
+        }
+      ],
+      "id": "tmdb-1777750",
+      "idioma_original": "ja",
+      "imdb": "tt46656123",
+      "paises": [
+        "JP"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg",
+          "id": 68470,
+          "nombre": "Minami Takayama",
+          "papel": "Conan Edogawa (voice)",
+          "premios": [],
+          "wikidata": "Q1323029"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg",
+          "id": 90133,
+          "nombre": "Akemi Okamura",
+          "papel": "Ran Mouri (voice)",
+          "premios": [],
+          "wikidata": "Q264348"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg",
+          "id": 68472,
+          "nombre": "Kappei Yamaguchi",
+          "papel": "Shinichi Kudo (voice)",
+          "premios": [
+            {
+              "anio": 2019,
+              "premio": "Premi Kei Tomiyama",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q355173"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg",
+          "id": 237076,
+          "nombre": "Rikiya Koyama",
+          "papel": "Kogoro Mouri (voice)",
+          "premios": [
+            {
+              "anio": 2011,
+              "premio": "Premi Kei Tomiyama",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q1204898"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9O5oVUq06ao6MXbYxQ93y8MwTMP.jpg",
+          "id": 1691461,
+          "nombre": "池田エライザ",
+          "papel": "Toko Satomi (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg",
+          "id": 142704,
+          "nombre": "Kenichi Ogata",
+          "papel": "Hiroshi Agasa (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg",
+          "id": 40325,
+          "nombre": "Megumi Hayashibara",
+          "papel": "Ai Haibara  (voice)"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400267342",
+          "2026-12-28",
+          "12:15",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196048&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-28",
+          "15:30",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196037&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-29",
+          "12:15",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196049&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "12:15",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196051&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "15:30",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196043&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "12:15",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196052&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "15:30",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196046&language=esp&theatre=24",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Amb motiu de l'emissió d'un nou bitllet de 10.000 iens que presenta el disseny de la Torre Touto —fet que ha desfermat una gran expectació al país—, en Conan i la Lliga de Detectius Júnior, acompanyats pel professor Agasa, la Ran i la Sonoko, visiten la fàbrica de Nagano de l'Oficina d'Impressió de Bitllets del Japó. Mentrestant, es descobreixen bitllets falsos a l'escenari d'un assassinat a Tòquio, fet que porta el Departament de Policia Metropolitana a establir un centre d'investigació. Davant la confusió generalitzada que provoca la circulació inèdita de nous bitllets falsificats, en Conan i en Heiji es dirigeixen a Osaka, on se sospita que s'han imprès els bitllets falsos.",
+        "en": "As a new 10,000-yen banknote featuring the Touto Tower design is issued and the nation is swept up in excitement, Conan and the Junior Detective League, accompanied by Professor Agasa, Ran, and Sonoko, visit the Nagano factory of the Japan Banknote Printing Bureau. Meanwhile, counterfeit money is discovered at the scene of a murder in Tokyo, prompting the Metropolitan Police Department to establish an investigation headquarters. As the unprecedented circulation of counterfeit new banknotes throws the public into confusion, Conan and Heiji head to Osaka, where the counterfeit money is believed to have been printed.",
+        "es": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación."
+      },
+      "titulo": "Detective Conan: El caso especial número 30",
+      "titulo_ca": "El detectiu Conan. El cas especial número 30",
+      "titulo_original": "名探偵コナン 30号殺人事件",
+      "tmdb": 1777750,
+      "trailer": "j7avfamNcXE"
     },
     {
       "anio": 2026,
@@ -31839,16 +30554,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-12-27",
-          "16:05",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224068&language=ESP",
-          null,
-          1
-        ],
         [
           "75990131879",
           "2026-12-28",
@@ -32445,16 +31150,6 @@
       "sesiones": [
         [
           "99400331613",
-          "2026-12-27",
-          "12:10",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191065&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
           "2026-12-28",
           "12:10",
           "VOSE",
@@ -32503,6 +31198,54 @@
       "titulo_original": "Digger",
       "tmdb": 1248832,
       "trailer": "xU2jWSsaWY0"
+    },
+    {
+      "agenda": "open_data_bcn:99400785800",
+      "gratis": true,
+      "id": "p-t-el-gran-nadal-dels-animals",
+      "sesiones": [
+        [
+          "agenda:barcelona:via84703-6",
+          "2026-12-28",
+          "11:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via168803-27",
+          "2026-12-28",
+          "11:30",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via22400-75",
+          "2026-12-29",
+          "11:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via22400-75",
+          "2026-12-29",
+          "12:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ]
+      ],
+      "titulo": "El gran nadal dels animals"
     },
     {
       "anio": 2026,
@@ -32649,16 +31392,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99400331613",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191067&language=esp&theatre=29",
-          null,
-          1
-        ],
         [
           "99400331613",
           "2026-12-28",
@@ -33182,16 +31915,6 @@
       "sesiones": [
         [
           "99400331613",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191068&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
           "2026-12-28",
           "12:00",
           "VOSE",
@@ -33641,16 +32364,6 @@
       "sesiones": [
         [
           "99400267342",
-          "2026-12-27",
-          "12:00",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196082&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
           "2026-12-28",
           "12:00",
           "VOSE",
@@ -33699,6 +32412,44 @@
       "titulo_original": "रामायणम्",
       "tmdb": 656908,
       "trailer": "tPf0_b026Ck"
+    },
+    {
+      "id": "p-tt113410",
+      "imdb": "tt113410",
+      "sesiones": [
+        [
+          "75990017485",
+          "2026-12-31",
+          "17:30",
+          null,
+          "Sala 03",
+          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68775&language=esp&theatre=28",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-31",
+          "17:30",
+          null,
+          "Sala 01",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139527&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99217141611",
+          "2026-12-31",
+          "17:30",
+          null,
+          "Sala 05",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=116330&language=esp&theatre=26",
+          null,
+          1
+        ]
+      ],
+      "titulo": "Concierto de fin de año ? En directo desde la Berliner Philharmonie Concerthouse",
+      "titulo_original": "Concierto de Fin de Año de la Filarmónica de Berlín 2026"
     },
     {
       "anio": 2026,
@@ -33852,26 +32603,6 @@
       ],
       "sesiones": [
         [
-          "99400331613",
-          "2026-12-27",
-          "16:15",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191059&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-27",
-          "17:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195992&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "95122123236",
           "2026-12-27",
           "18:40",
@@ -33902,92 +32633,6 @@
       "titulo_original": "The Angry Birds Movie 3",
       "tmdb": 1300926,
       "trailer": "-EFxXA0mPII"
-    },
-    {
-      "agenda": "open_data_bcn:99400785800",
-      "gratis": true,
-      "id": "p-t-el-gran-nadal-dels-animals",
-      "sesiones": [
-        [
-          "agenda:barcelona:via84703-6",
-          "2026-12-28",
-          "11:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via168803-27",
-          "2026-12-28",
-          "11:30",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via22400-75",
-          "2026-12-29",
-          "11:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via22400-75",
-          "2026-12-29",
-          "12:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ]
-      ],
-      "titulo": "El gran nadal dels animals"
-    },
-    {
-      "id": "p-tt113410",
-      "imdb": "tt113410",
-      "sesiones": [
-        [
-          "75990017485",
-          "2026-12-31",
-          "17:30",
-          null,
-          "Sala 03",
-          "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68775&language=esp&theatre=28",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-31",
-          "17:30",
-          null,
-          "Sala 01",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139527&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-31",
-          "17:30",
-          null,
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=116330&language=esp&theatre=26",
-          null,
-          1
-        ]
-      ],
-      "titulo": "Concierto de fin de año ? En directo desde la Berliner Philharmonie Concerthouse",
-      "titulo_original": "Concierto de Fin de Año de la Filarmónica de Berlín 2026"
     },
     {
       "agenda": "open_data_bcn:99400794044",

@@ -49,22 +49,6 @@
   "sin_actividades_detalle": [
     {
       "actividades": 0,
-      "barrio": "la Vila Olímpica del Poblenou",
-      "calle": "Ramon Trias Fargas",
-      "clave": "via132908-23",
-      "codigo_postal": "08005",
-      "distrito": "Sant Martí",
-      "id": "98357090249",
-      "lat": 41.38924681822701,
-      "lon": 2.1909833351708046,
-      "nombre": "Auditori Universitat Pompeu Fabra *R T Fargas",
-      "numero": "23",
-      "tipo": [
-        "auditorio"
-      ]
-    },
-    {
-      "actividades": 0,
       "barrio": "el Raval",
       "calle": "C Montalegre",
       "clave": "via216906-7",
@@ -91,6 +75,22 @@
       "lon": 2.1197872902346204,
       "nombre": "Facultat de Biologia - UB",
       "numero": "643",
+      "tipo": [
+        "auditorio"
+      ]
+    },
+    {
+      "actividades": 0,
+      "barrio": "la Vila Olímpica del Poblenou",
+      "calle": "Ramon Trias Fargas",
+      "clave": "via132908-23",
+      "codigo_postal": "08005",
+      "distrito": "Sant Martí",
+      "id": "97035175013",
+      "lat": 41.38924681822701,
+      "lon": 2.1909833351708046,
+      "nombre": "Facultat de Ciències Econòmiques i Empresarials - UPF",
+      "numero": "23",
       "tipo": [
         "auditorio"
       ]
@@ -183,7 +183,7 @@
       "clave": "via344407-6",
       "codigo_postal": "08012",
       "distrito": "Gràcia",
-      "id": "99400165038",
+      "id": "92086003106",
       "lat": 41.40254484377345,
       "lon": 2.1547130775919525,
       "nombre": "Centre Artesà Tradicionàrius",
@@ -457,9 +457,9 @@
       "clave": "via65607-12",
       "codigo_postal": "08003",
       "distrito": "Ciutat Vella",
-      "id": "99400164747",
-      "lat": 41.38611764845972,
-      "lon": 2.1802665555913836,
+      "id": "99400504551",
+      "lat": 41.38619023824582,
+      "lon": 2.1800919458135435,
       "nombre": "Recursos d'Animació Intercultural RAI",
       "numero": "12",
       "tipo": [
