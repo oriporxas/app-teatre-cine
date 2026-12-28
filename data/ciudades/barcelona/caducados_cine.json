@@ -186,12 +186,15 @@
     "id": "p-t-salta",
     "titulo": "¡Salta!"
   },
-  "p-t-submarinisme-la-mar-la-meva-passio": {
-    "agenda": "open_data_bcn:99400747330",
-    "caducado": "2026-11-28",
+  "p-t-tarda-de-cine": {
+    "agenda": "open_data_bcn:99400791737",
+    "caducado": "2026-12-28",
     "gratis": true,
-    "id": "p-t-submarinisme-la-mar-la-meva-passio",
-    "titulo": "Submarinisme la mar la meva passió"
+    "id": "p-t-tarda-de-cine",
+    "sinopsis": {
+      "ca": "Cicle de projeccions audiovisuals per gaudir del cinema en companyia a l'espai La Peixera."
+    },
+    "titulo": "Tarda de cine"
   },
   "p-t-tarda-de-cinema": {
     "agenda": "open_data_bcn:99400715073",
@@ -4791,77 +4794,6 @@
     "titulo_original": "Sacamantecas",
     "tmdb": 1371661,
     "trailer": "w4Af1KDSkgs"
-  },
-  "tmdb-1390154": {
-    "agenda": "open_data_bcn:99400741659",
-    "anio": 2025,
-    "caducado": "2026-12-09",
-    "cartel": "https://image.tmdb.org/t/p/w500/dG0Ts4NTE7QQoaabfuz1xzubLcf.jpg",
-    "direccion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/oK4ufGSoJzlvTJ9rnz6zOIkxqUp.jpg",
-        "id": 2876635,
-        "nombre": "Ingride Santos Piñol"
-      }
-    ],
-    "duracion": 85,
-    "edad": "12",
-    "estreno": "2025-11-28",
-    "fondo": "https://image.tmdb.org/t/p/w1280/sfozbnbUPvZHLLblRXdzGrRdPKS.jpg",
-    "generos": [
-      "Drama",
-      "Música"
-    ],
-    "gratis": true,
-    "guion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/oK4ufGSoJzlvTJ9rnz6zOIkxqUp.jpg",
-        "id": 2876635,
-        "nombre": "Ingride Santos Piñol"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/3tgQlfFFf4NkQP4GpPphrZjSrZK.jpg",
-        "id": 1436742,
-        "nombre": "Lluís Segura"
-      }
-    ],
-    "id": "tmdb-1390154",
-    "idioma_original": "es",
-    "imdb": "tt34678593",
-    "paises": [
-      "ES"
-    ],
-    "reparto": [
-      {
-        "id": 5068639,
-        "nombre": "Latifa Drame",
-        "papel": "Lati"
-      },
-      {
-        "id": 5068640,
-        "nombre": "Judith Álvarez",
-        "papel": "Judy"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/pJO25OPMh8Yx1OKD5OoT3LeCpvy.jpg",
-        "id": 2690922,
-        "nombre": "Asaari Bibang"
-      },
-      {
-        "id": 5273310,
-        "nombre": "Lobo Estepario"
-      }
-    ],
-    "sinopsis": {
-      "ca": "La Lati va trobar refugi en el rap després de la mort del seu pare i, dos anys més tard, somia triomfar en el món de les batalles de freestyle. Tanmateix, la seva mare, una dona rigorosa, no tolera aquesta vocació perquè la considera perillosa i vulgar. La Lati entrenarà d’amagat amb la Judy, una antiga promesa del freestyle que l’ajudarà a enfrontar-se als seus propis límits, descobrint que la veritable batalla no es lliura només a l’escenari, sinó també al seu interior.",
-      "en": "Lati, a young rapper of African descent, must confront her mother to succeed in the world of freestyle.",
-      "es": "Lati encontró refugio en el rap tras la muerte de su padre y, dos años después, sueña con triunfar en el mundo de las batallas de freestyle. Sin embargo, su madre, una mujer rigurosa, no tolera esa vocación al considerarla peligrosa y vulgar. Lati entrenará a escondidas con Judy, una antigua promesa del freestyle que la ayudará a enfrentarse a sus propios límites, descubriendo que la verdadera batalla no se libra solo en el escenario, sino también en su interior."
-    },
-    "titulo": "Ruido",
-    "titulo_ca": "Soroll",
-    "titulo_original": "Ruido",
-    "tmdb": 1390154,
-    "trailer": "S17HKz9cPg8"
   },
   "tmdb-1423191": {
     "anio": 2026,
