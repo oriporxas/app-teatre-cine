@@ -9,13 +9,6 @@
     },
     "titulo": "592 metroz goiti"
   },
-  "p-t-antes-del-silencio": {
-    "agenda": "open_data_bcn:99400786956",
-    "caducado": "2026-11-27",
-    "gratis": true,
-    "id": "p-t-antes-del-silencio",
-    "titulo": "Antes del silencio"
-  },
   "p-t-atelier-of-witch-hat": {
     "agenda": "open_data_bcn:99400739130",
     "caducado": "2026-12-19",
@@ -29,13 +22,6 @@
     "gratis": true,
     "id": "p-t-cinema-menut",
     "titulo": "Cinema menut"
-  },
-  "p-t-cinema-mut-sunrise-a-song-of-two-humans": {
-    "agenda": "open_data_bcn:99400783941",
-    "caducado": "2026-11-27",
-    "gratis": true,
-    "id": "p-t-cinema-mut-sunrise-a-song-of-two-humans",
-    "titulo": "Cinema mut ''SUNRISE. A song of two humans."
   },
   "p-t-cinema-per-a-tota-la-familia-tot-allo-que-balla": {
     "agenda": "open_data_bcn:99400789846",
@@ -135,13 +121,6 @@
     "id": "p-t-merce-d-horta",
     "titulo": "Mercè d'Horta"
   },
-  "p-t-natura-sagrada": {
-    "agenda": "open_data_bcn:99400766552",
-    "caducado": "2026-11-27",
-    "gratis": true,
-    "id": "p-t-natura-sagrada",
-    "titulo": "Natura sagrada"
-  },
   "p-t-palestinian-vibes": {
     "agenda": "open_data_bcn:99400748279",
     "caducado": "2026-12-10",
@@ -175,13 +154,6 @@
       "ca": "Un llac amaga un món sota el gel, un peix globus intenta semblar més valent del que és, un esquirol només pensa en els núvols i un transbordador espacial perd el rumb. Set curtmetratges d'animació que encadenen petites aventures plenes d'humor, imaginació i descobertes inesperades.\nPeülles sobre patins (Ignas Meilūnas, Lituània, 2024): dos amics patinen sobre un llac gelat fins que un món desconegut apareix sota el gel.\nPeix globus (Julia Ocker, Alemanya, 2022): en un oceà ple de depredadors, un petit peix globus intenta semblar més ferotge del que realment és.\nEl cap als núvols (Rémi Durin, França i Bèlgica, 2023): l'Alphonse, un jove esquirol fascinat pels núvols, haurà de defensar una manera de veure el món que els altres no acaben d'entendre.\nEl petit ventilador (Sveta Yuferova, Alemanya, 2023): un ventilador emprèn un viatge inesperat que el portarà a trobar algú amb qui compartir e"
     },
     "titulo": "Petits moments màgics"
-  },
-  "p-t-projeccio-de-la-pel-licula-incendis-de-denis-villeneuve": {
-    "agenda": "open_data_bcn:99400766981",
-    "caducado": "2026-11-27",
-    "gratis": true,
-    "id": "p-t-projeccio-de-la-pel-licula-incendis-de-denis-villeneuve",
-    "titulo": "Projecció de la pel.lícula “Incendis”, de Denis Villeneuve"
   },
   "p-t-projeccio-sorda": {
     "agenda": "open_data_bcn:99400682417",
@@ -3653,6 +3625,168 @@
     "tmdb": 1280400,
     "trailer": "FpMYYjljEnk"
   },
+  "tmdb-1300926": {
+    "anio": 2026,
+    "caducado": "2026-12-27",
+    "cartel": "https://image.tmdb.org/t/p/w500/Ac6pEfyqB2Aqvw5VQ2gYwESWHNz.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/mJ1A7pv4NlvfpD8ZqqXGLo8IGAm.jpg",
+        "id": 93883,
+        "nombre": "John Rice",
+        "premios": [],
+        "wikidata": "Q16885569"
+      }
+    ],
+    "duracion": 96,
+    "estreno": "2026-12-23",
+    "fondo": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "generos": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Ciencia ficción"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/kKiWFAtDPInyBltWzdCKsDkmZsZ.jpg",
+        "id": 1245730,
+        "nombre": "Thurop Van Orman"
+      }
+    ],
+    "id": "tmdb-1300926",
+    "idioma_original": "en",
+    "imdb": "tt32557122",
+    "lema": "Una gran familia enfadada.",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/6ar1oObMu4Ge1aTXybzPLTBTEZ8.jpg",
+        "id": 59706,
+        "nombre": "Heitor Pereira"
+      }
+    ],
+    "paises": [
+      "FI",
+      "JP",
+      "US",
+      "IN",
+      "HK",
+      "GB"
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg",
+        "id": 58224,
+        "nombre": "Jason Sudeikis",
+        "papel": "Red (voice)",
+        "premios": [
+          {
+            "anio": 2021,
+            "premio": "Time 100",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2021,
+            "premio": "Primetime Emmy al mejor actor - Serie de comedia",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q14539"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg",
+        "id": 54415,
+        "nombre": "Josh Gad",
+        "papel": "Chuck (voice)",
+        "premios": [
+          {
+            "anio": 2014,
+            "premio": "Premios Annie",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Premios Annie",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Leyendas Disney",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premio Tony al mejor actor principal en un musical",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q1190319"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg",
+        "id": 1453801,
+        "nombre": "Rachel Bloom",
+        "papel": "Silver (voice)",
+        "premios": [],
+        "wikidata": "Q16199509"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/v1Y8RP39135ZOary9M4MbkrCAdn.jpg",
+        "id": 2604515,
+        "nombre": "Emma Myers",
+        "papel": "June (voice)",
+        "premios": [],
+        "wikidata": "Q115411254"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg",
+        "id": 2867506,
+        "nombre": "Walker Scobell",
+        "papel": "Glider (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg",
+        "id": 62862,
+        "nombre": "Danny McBride",
+        "papel": "Bomb (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg",
+        "id": 3725495,
+        "nombre": "Marcello Hernández",
+        "papel": "Kurt (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg",
+        "id": 1500059,
+        "nombre": "Tim Robinson",
+        "papel": "Porkchop (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/fdWbljGWJ0T9ViOYB3BohnArM16.jpg",
+        "id": 1683266,
+        "nombre": "Anna Cathcart",
+        "papel": "Noelle (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/sLOiWUGC9nKIYCetNvC00Razztc.jpg",
+        "id": 2602879,
+        "nombre": "Maitreyi Ramakrishnan",
+        "papel": "Ava (voice)"
+      }
+    ],
+    "sinopsis": {
+      "ca": "En Red s'enfronta al repte més gran de la seva vida: ser pare i, de passada, salvar el món.",
+      "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "es": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo."
+    },
+    "titulo": "Angry Birds 3: La Pelicula",
+    "titulo_ca": "Angry Birds 3: La pel·lícula",
+    "titulo_original": "The Angry Birds Movie 3",
+    "tmdb": 1300926,
+    "trailer": "-EFxXA0mPII"
+  },
   "tmdb-1303613": {
     "agenda": "open_data_bcn:99400787998",
     "anio": 2025,
@@ -6822,452 +6956,546 @@
     "tmdb": 1740884,
     "trailer": "-amALUDN_s4"
   },
-  "tmdb-313369": {
-    "anio": 2016,
-    "caducado": "2026-11-27",
-    "cartel": "https://image.tmdb.org/t/p/w500/7pFsAaJmiOppVHcldBzg8JKBHwe.jpg",
+  "tmdb-258480": {
+    "anio": 2015,
+    "caducado": "2026-12-27",
+    "cartel": "https://image.tmdb.org/t/p/w500/fjuwXnCTg54axtd4O3Mhpm5akts.jpg",
     "direccion": [
       {
-        "foto": "https://image.tmdb.org/t/p/w185/14kRZ3XxNMyBv717YQSXr3wCucy.jpg",
-        "id": 136495,
-        "nombre": "Damien Chazelle",
+        "foto": "https://image.tmdb.org/t/p/w185/wBDazO2j49uoquoHTEDxcniyGGC.jpg",
+        "id": 16863,
+        "nombre": "Todd Haynes",
         "premios": [
           {
-            "anio": 2014,
+            "anio": 1991,
             "premio": "Premio del Gan Jurado a la Película Dramática del Festival de Cine de Sundance",
             "tipo": "ganado"
           },
           {
-            "anio": 2017,
-            "premio": "Óscar al mejor director",
+            "anio": 2002,
+            "premio": "Premio del Círculo de Críticos de Cine de Nueva York a la mejor película",
             "tipo": "ganado"
           },
           {
-            "anio": 2017,
-            "premio": "BAFTA al mejor director",
+            "anio": 2002,
+            "premio": "New York Film Critics Circle Award a la millor direcció",
             "tipo": "ganado"
           },
           {
-            "anio": 2015,
-            "premio": "Óscar al mejor guion adaptado",
-            "tipo": "nominado"
+            "anio": 2002,
+            "premio": "San Francisco Film Critics Circle Award for Best Director",
+            "tipo": "ganado"
           },
           {
-            "anio": 2017,
-            "premio": "Óscar al mejor director",
-            "tipo": "nominado"
+            "anio": 2003,
+            "premio": "GLAAD Stephen F. Kolzak Award",
+            "tipo": "ganado"
           },
           {
-            "anio": 2017,
+            "anio": 2003,
+            "premio": "Premi Satellite a la millor direcció",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Independent Spirit Award al mejor director",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "León de Plata - Gran Premio del Jurado",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
             "premio": "Óscar al mejor guion original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1992,
+            "premio": "Independent Spirit Award a la mejor ópera prima",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1992,
+            "premio": "Independent Spirit Award al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1995,
+            "premio": "National Society of Film Critics Award al millor guió",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1995,
+            "premio": "Premio de la National Society of Film Critics al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1996,
+            "premio": "Independent Spirit Award al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1996,
+            "premio": "Independent Spirit Award al mejor guion",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1999,
+            "premio": "Independent Spirit Award al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2002,
+            "premio": "Globo de Oro al mejor guion",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Premi Satellite a la millor direcció",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Independent Spirit Award al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Satellite al mejor guion original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Premi del Sindicat de Guionistes d'Amèrica al millor guió original",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Independent Spirit Award al mejor director",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premi Primetime Emmy a la millor minisèrie o pel·lícula",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Primetime Emmy al mejor guion - Miniserie, telefilme o especial dramático",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Primetime Emmy a la mejor dirección - Miniserie, telefilme o especial dramático",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2002,
+            "premio": "Premio del Cine Europeo a la mejor película no europea",
             "tipo": "nominado"
           }
         ],
-        "wikidata": "Q18350026"
+        "wikidata": "Q446580"
       }
     ],
-    "duracion": 128,
+    "duracion": 118,
     "edad": "12",
-    "estreno": "2016-12-01",
-    "fondo": "https://image.tmdb.org/t/p/w1280/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+    "estreno": "2015-11-20",
+    "fondo": "https://image.tmdb.org/t/p/w1280/2giW19Qb8Lmyd5XCyVU2avABvhZ.jpg",
     "generos": [
-      "Comedia",
-      "Drama",
-      "Romance"
+      "Romance",
+      "Drama"
     ],
     "guion": [
       {
-        "foto": "https://image.tmdb.org/t/p/w185/14kRZ3XxNMyBv717YQSXr3wCucy.jpg",
-        "id": 136495,
-        "nombre": "Damien Chazelle"
+        "foto": "https://image.tmdb.org/t/p/w185/rm0ucxiO1b37EFTYQhLirn8T5Md.jpg",
+        "id": 12491,
+        "nombre": "Patricia Highsmith"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/rv0vvtXxjePYb751FOJbqJus9py.jpg",
+        "id": 1034086,
+        "nombre": "Phyllis Nagy"
       }
     ],
-    "id": "tmdb-313369",
+    "id": "tmdb-258480",
     "idioma_original": "en",
-    "imdb": "tt3783958",
-    "lema": "Para los que se atreven a soñar.",
+    "imdb": "tt2402927",
+    "lema": "Algunas personas cambian tu vida para siempre.",
     "musica": [
       {
-        "foto": "https://image.tmdb.org/t/p/w185/4a03MPhWE8u0NGJF9wt0wbBcFWn.jpg",
-        "id": 1419631,
-        "nombre": "Justin Hurwitz"
+        "foto": "https://image.tmdb.org/t/p/w185/dj5QcSYfXWoUnnL45kj8yoE8KdB.jpg",
+        "id": 1225,
+        "nombre": "Carter Burwell"
       }
     ],
-    "nota": 7.9,
+    "nota": 7.5,
     "paises": [
+      "GB",
       "US"
     ],
     "premios": [
       {
-        "anio": 2017,
-        "premio": "Óscar a la mejor canción original",
-        "tipo": "ganado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar al mejor diseño de producción",
-        "tipo": "ganado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar al mejor director",
-        "tipo": "ganado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar a la mejor actriz",
-        "tipo": "ganado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar a la mejor fotografía",
-        "tipo": "ganado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar a la mejor banda sonora",
+        "anio": null,
+        "premio": "Premi internacional AACTA per a la millor actriu protagonista",
         "tipo": "ganado"
       },
       {
         "anio": null,
-        "premio": "Globo de Oro a la mejor película - comedia o musical",
+        "premio": "Premi internacional AACTA per a la millor actriu de repartiment",
         "tipo": "ganado"
       },
       {
-        "anio": null,
-        "premio": "Globo de Oro al mejor actor - Comedia o musical",
+        "anio": 2015,
+        "premio": "Premi Dorian a la pel·lícula LGBTQ de l'any",
         "tipo": "ganado"
       },
       {
-        "anio": null,
-        "premio": "Globo de Oro a la mejor actriz - Comedia o musical",
+        "anio": 2015,
+        "premio": "Premi Dorian a la pel·lícula de l'any",
         "tipo": "ganado"
       },
       {
-        "anio": null,
-        "premio": "Globo de Oro al mejor director",
+        "anio": 2015,
+        "premio": "Queer Palm",
         "tipo": "ganado"
       },
       {
-        "anio": null,
-        "premio": "Globo de Oro a la mejor banda sonora",
-        "tipo": "ganado"
-      },
-      {
-        "anio": null,
-        "premio": "Globo de Oro a la mejor canción original",
-        "tipo": "ganado"
-      },
-      {
-        "anio": null,
-        "premio": "Globo de Oro al mejor guion",
-        "tipo": "ganado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar al mejor director",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar al mejor actor",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
+        "anio": 2016,
         "premio": "Óscar a la mejor actriz",
         "tipo": "nominado"
       },
       {
-        "anio": 2017,
+        "anio": 2016,
+        "premio": "Óscar a la mejor actriz de reparto",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 2016,
+        "premio": "Óscar al mejor guion adaptado",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 2016,
         "premio": "Óscar a la mejor banda sonora",
         "tipo": "nominado"
       },
       {
-        "anio": 2017,
-        "premio": "Óscar al mejor sonido",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar a la mejor edición de sonido",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar al mejor montaje",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar a la mejor fotografía",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar al mejor diseño de producción",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
+        "anio": 2016,
         "premio": "Óscar al mejor diseño de vestuario",
         "tipo": "nominado"
       },
       {
-        "anio": null,
-        "premio": "Óscar al mejor guion original",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar a la mejor película",
-        "tipo": "nominado"
-      },
-      {
-        "anio": 2017,
-        "premio": "Óscar a la mejor canción original",
+        "anio": 2016,
+        "premio": "Óscar a la mejor fotografía",
         "tipo": "nominado"
       }
     ],
     "reparto": [
       {
-        "foto": "https://image.tmdb.org/t/p/w185/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg",
-        "id": 30614,
-        "nombre": "Ryan Gosling",
-        "papel": "Sebastian",
+        "foto": "https://image.tmdb.org/t/p/w185/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg",
+        "id": 112,
+        "nombre": "Cate Blanchett",
+        "papel": "Carol Aird",
         "premios": [
           {
-            "anio": null,
-            "premio": "Premios India Catalina",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2017,
-            "premio": "Globo de Oro al mejor actor - Comedia o musical",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2007,
-            "premio": "Óscar al mejor actor",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2017,
-            "premio": "Óscar al mejor actor",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Oscar al mejor actor de reparto",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2007,
-            "premio": "Premios del Sindicato de Actores",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2008,
-            "premio": "Premios del Sindicato de Actores",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q193815"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/ak2Y9wOI3wi2pNQU6OWSvVvWPj5.jpg",
-        "id": 54693,
-        "nombre": "Emma Stone",
-        "papel": "Mia",
-        "premios": [
-          {
-            "anio": 2017,
-            "premio": "Globo de Oro a la mejor actriz - Comedia o musical",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2017,
+            "anio": 2014,
             "premio": "Óscar a la mejor actriz",
             "tipo": "ganado"
           },
           {
+            "anio": 2005,
+            "premio": "Óscar a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1999,
+            "premio": "Globo de Oro a la mejor actriz - Drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1999,
+            "premio": "BAFTA a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
+            "premio": "Copa Volpi a la mejor interpretación femenina",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Premio del Sindicato de Actores a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Independent Spirit Award a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1999,
+            "premio": "Premio Empire a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2014,
+            "premio": "Premio Cristal",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Caballero de la Orden de las Artes y las Letras",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2014,
+            "premio": "Premio del Sindicato de Actores a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2014,
+            "premio": "Independent Spirit Award a la mejor actriz protagonista",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premios Empire",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Doctor honoris causa por la Universidad de Sídney",
+            "tipo": "ganado"
+          },
+          {
             "anio": 2017,
+            "premio": "Compañero de la Orden de Australia",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premi Crystal",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Estrella del Paseo de la Fama de Hollywood",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Premio Goya Internacional",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Globo de Oro a la mejor actriz - Drama",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Sydney Theatre Awards",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2014,
             "premio": "BAFTA a la mejor actriz",
             "tipo": "ganado"
           },
           {
             "anio": 2023,
-            "premio": "Globo de Oro a la mejor actriz - Comedia o musical",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Óscar a la mejor actriz",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2016,
-            "premio": "Copa Volpi a la mejor interpretación femenina",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Globus d'Or a la millor actriu",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
             "premio": "BAFTA a la mejor actriz",
             "tipo": "ganado"
           },
           {
-            "anio": 2015,
+            "anio": 2005,
+            "premio": "BAFTA a la mejor actriz de reparto",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Copa Volpi a la mejor interpretación femenina",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Canadian Screen Award for Best Lead Performance in a Comedy Film",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Premios Bambi",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Medalla del Centenario",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2022,
+            "premio": "Premios César",
+            "tipo": "ganado"
+          },
+          {
+            "anio": null,
+            "premio": "Premios de la Crítica Cinematográfica",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2013,
+            "premio": "Premios AACTA",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2025,
+            "premio": "Fredom of the City of London",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2007,
             "premio": "Óscar a la mejor actriz de reparto",
             "tipo": "nominado"
           },
           {
-            "anio": 2017,
+            "anio": 2014,
             "premio": "Óscar a la mejor actriz",
             "tipo": "nominado"
           },
-          {
-            "anio": 2019,
-            "premio": "Premi del públic a la millor pel·lícula europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2019,
-            "premio": "Óscar a la mejor actriz de reparto",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Óscar a la mejor actriz",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Óscar a la mejor película",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q147077"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/mvEUY4XURqTHSxnIDmEW1rcIxgm.jpg",
-        "id": 113461,
-        "nombre": "John Legend",
-        "papel": "Keith",
-        "premios": [
-          {
-            "anio": 2006,
-            "premio": "Premio Grammy por mejor artista novel",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "NAACP Image Award for Outstanding Music Video",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2015,
-            "premio": "Óscar a la mejor canción original",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Doctor honoris causa pel Berklee College of Music",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Primetime Emmy Award for Outstanding Special Class Program",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Premio Tony al mejor reestreno de una obra",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Globo de Oro a la mejor canción original",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2006,
-            "premio": "Premio Grammy por mejor artista novel",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2018,
-            "premio": "Premio Tony a la mejor banda sonora original",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q44857"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/44sxIdGtYN24R14OmnZbCpcd8J8.jpg",
-        "id": 14892,
-        "nombre": "Rosemarie DeWitt",
-        "papel": "Laura",
-        "premios": [
           {
             "anio": 2008,
-            "premio": "Satellite a la mejor actriz de reparto - drama",
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2008,
+            "premio": "Óscar a la mejor actriz de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2005,
+            "premio": "Óscar a la mejor actriz de reparto",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 1999,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q80966"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/zT6UyHFHEQ9RcKykplWCycKBnoS.jpg",
+        "id": 108916,
+        "nombre": "Rooney Mara",
+        "papel": "Therese Belivet",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Premio del Festival de Cannes a la mejor actriz",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Óscar a la mejor actriz",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2016,
+            "premio": "Óscar a la mejor actriz de reparto",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q228766"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/66n7XNj1dyYkzCBWR3Lq8Vz4PJ1.jpg",
+        "id": 3497,
+        "nombre": "Kyle Chandler",
+        "papel": "Harge Aird",
+        "premios": [
+          {
+            "anio": 2011,
+            "premio": "Primetime Emmy al mejor actor - Serie dramática",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 1997,
+            "premio": "Premi Saturn al millor actor de televisió",
             "tipo": "ganado"
           }
         ],
-        "wikidata": "Q236956"
+        "wikidata": "Q359604"
       },
       {
-        "foto": "https://image.tmdb.org/t/p/w185/gwGMGTmli0uBF7eAhhXePWhYNFJ.jpg",
-        "id": 168877,
-        "nombre": "Finn Wittrock",
-        "papel": "Greg"
+        "foto": "https://image.tmdb.org/t/p/w185/qU6n9EaesBGqhNLlj5BecUrb5LW.jpg",
+        "id": 496470,
+        "nombre": "Jake Lacy",
+        "papel": "Richard Semco",
+        "premios": [],
+        "wikidata": "Q6124807"
       },
       {
-        "foto": "https://image.tmdb.org/t/p/w185/doMXlhTAYCy8gH43yYA6m9ymxhd.jpg",
-        "id": 1486488,
-        "nombre": "Callie Hernandez",
-        "papel": "Tracy"
+        "foto": "https://image.tmdb.org/t/p/w185/tJnhBV516yrekR3hTDUw15UMbxS.jpg",
+        "id": 34490,
+        "nombre": "Sarah Paulson",
+        "papel": "Abby Gerhard"
       },
       {
-        "foto": "https://image.tmdb.org/t/p/w185/WVROOHuk6G6QgVe0pU8R2i1fsE.jpg",
-        "id": 1457238,
-        "nombre": "Sonoya Mizuno",
-        "papel": "Caitlin"
+        "foto": "https://image.tmdb.org/t/p/w185/ah4Jm4Lmrgab9xdHwRId80S4REd.jpg",
+        "id": 37154,
+        "nombre": "John Magaro",
+        "papel": "Dannie McElroy"
       },
       {
-        "foto": "https://image.tmdb.org/t/p/w185/oItPXy56W0Y5taqIMZilRtnPDMn.jpg",
-        "id": 1427680,
-        "nombre": "Jessica Rothe",
-        "papel": "Alexis"
+        "foto": "https://image.tmdb.org/t/p/w185/g9mXErE0CiFN8TTWaTCnurpcAeS.jpg",
+        "id": 1367617,
+        "nombre": "Cory Michael Smith",
+        "papel": "Tommy Tucker"
       },
       {
-        "foto": "https://image.tmdb.org/t/p/w185/nVDihOvsSm7kmeyHLtAcEzrrSYC.jpg",
-        "id": 16857,
-        "nombre": "Tom Everett Scott",
-        "papel": "David"
+        "foto": "https://image.tmdb.org/t/p/w185/uRVsf1zx3EUA8nTpoEWkWNDyuKX.jpg",
+        "id": 1213105,
+        "nombre": "Kevin Crowley",
+        "papel": "Fred Haymes"
       },
       {
-        "foto": "https://image.tmdb.org/t/p/w185/tkDFl0BEVCUcwKR30ICeG3yCTbr.jpg",
-        "id": 928532,
-        "nombre": "Josh Pence",
-        "papel": "Josh"
+        "foto": "https://image.tmdb.org/t/p/w185/o8TG3ID734kjLw9tZsOKJxBxrXX.jpg",
+        "id": 1545496,
+        "nombre": "Nik Pajic",
+        "papel": "Phil McElroy"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3sjiZL9K8TwbL6BO5rWVhkeafbx.jpg",
+        "id": 586998,
+        "nombre": "Carrie Brownstein",
+        "papel": "Genevieve Cantrell"
       }
     ],
     "sinopsis": {
-      "ca": "Mia, una jove aspirant a actriu que treballa com a cambrera mentre va a càstings, Sebastian, un pianista de jazz que es guanya la vida tocant en sòrdids tuguris, s'enamoren, però la seva gran ambició per arribar al cim en les seves carreres artístiques amenaça de separar-los.",
-      "en": "Mia, an aspiring actress, serves lattes to movie stars in between auditions and Sebastian, a jazz musician, scrapes by playing cocktail party gigs in dingy bars, but as success mounts they are faced with decisions that begin to fray the fragile fabric of their love affair, and the dreams they worked so hard to maintain in each other threaten to rip them apart.",
-      "es": "Mia, una joven aspirante a actriz que compagina los castings con su trabajo de camarera, y Sebastian, un pianista de jazz que se gana la vida tocando en sórdidos tugurios, se enamoran. Pero la gran ambición por llegar a la cima en sus carreras artísticas amenaza con separarlos."
+      "ca": "Nova York, anys 50. La Therese Belivet, una jove dependenta d'uns grans magatzems de Manhattan que somia amb una vida millor, coneix un dia la Carol Aird, una dona elegant i sofisticada que es troba atrapada en un matrimoni infeliç.",
+      "en": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
+      "es": "Nueva York, años 50. Therese Belivet es una joven dependienta de una tienda de Manhattan que sueña con una vida mejor cuando un día conoce a Carol Aird, una mujer elegante y sofisticada que se encuentra atrapada en un matrimonio infeliz. Entre ellas surge una conexión inmediata que irá haciéndose más intensa y profunda, cambiando la vida de ambas para siempre."
     },
-    "titulo": "La ciudad de las estrellas (La La Land)",
-    "titulo_ca": "La La Land",
-    "titulo_original": "La La Land",
-    "tmdb": 313369,
-    "trailer": "zBRkZZ6K1YU"
+    "titulo": "Carol",
+    "titulo_ca": "Carol",
+    "titulo_original": "Carol",
+    "tmdb": 258480,
+    "trailer": "c7wzuu2of50"
   },
   "tmdb-331781": {
     "anio": 2015,
