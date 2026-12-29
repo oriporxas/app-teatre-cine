@@ -22159,6 +22159,99 @@
     },
     "fecha": "2026-12-04"
   },
+  "itt49723300": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
+      "direccion": [
+        {
+          "id": 82726,
+          "nombre": "Curro Velázquez"
+        }
+      ],
+      "duracion": null,
+      "edad": null,
+      "estreno": "2027-01-01",
+      "fondo": null,
+      "generos": [
+        "Comedia"
+      ],
+      "guion": [
+        {
+          "id": 82726,
+          "nombre": "Curro Velázquez"
+        }
+      ],
+      "idioma_original": "es",
+      "imdb": null,
+      "lema": null,
+      "musica": [],
+      "nota_tmdb": null,
+      "paises": [
+        "ES"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/nVlxRKjijyxLOslF8xCNGt20EBv.jpg",
+          "id": 1423088,
+          "nombre": "Leo Harlem"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/awxI3u7yUNEgUuQfYOVJkmKTtnR.jpg",
+          "id": 1119394,
+          "nombre": "El Langui"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wkVjpWajYRV1Bj7OyJmmFcb5ixF.jpg",
+          "id": 114460,
+          "nombre": "Alexandra Jiménez",
+          "papel": "Teniente Martínez"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pmTSpDOL3C1cH1ZKwVFp1Y041jd.jpg",
+          "id": 1050908,
+          "nombre": "Carlos Santos"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rjnxRiyNJK8JLGVxfDihCFhB7um.jpg",
+          "id": 560275,
+          "nombre": "María Adánez"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kKyWxRgwsZIpdb9jrg4C7ZbWjtM.jpg",
+          "id": 2272490,
+          "nombre": "Luna Fulgencio"
+        },
+        {
+          "id": 2321571,
+          "nombre": "Eduardo Rodríguez"
+        },
+        {
+          "id": 5584048,
+          "nombre": "Pablo Cabello"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zVgiW4y1vzm3FU1Of0XvGjmqnFu.jpg",
+          "id": 374832,
+          "nombre": "Mariano Peña"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uDGKTKKv9v2JRutCZJjKwpJVKOs.jpg",
+          "id": 1027740,
+          "nombre": "Paco Tous"
+        }
+      ],
+      "sinopsis": {
+        "es": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: “No hay niños malos, solo niños que no se han cruzado en mi camino”. Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo."
+      },
+      "titulo": "Vaya tropa",
+      "titulo_ca": null,
+      "titulo_original": "Vaya tropa",
+      "tmdb": 1783068,
+      "trailer": null,
+      "wikidata": null
+    },
+    "fecha": "2026-12-29"
+  },
   "itt50486016": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/kbwAR849GqMmZs01Uwm5MXL6CWd.jpg",
@@ -22410,6 +22503,7 @@
   "p1043788": "Q137437386",
   "p1046702": "Q22946162",
   "p1046739": "Q22114868",
+  "p1050908": "Q8338310",
   "p1051058": "Q3837061",
   "p10538": "Q129429",
   "p10539": "Q59824",
@@ -22428,6 +22522,7 @@
   "p1099354": "Q57167212",
   "p1105225": "Q91013477",
   "p1111176": "Q4941851",
+  "p1119394": "Q5822281",
   "p112": "Q80966",
   "p112131": "Q66753809",
   "p112132": "Q710314",
@@ -22437,6 +22532,7 @@
   "p1133349": "Q5362676",
   "p113461": "Q44857",
   "p1136406": "Q2023710",
+  "p114460": "Q2833293",
   "p1144604": "Q15972939",
   "p1149067": "Q23728778",
   "p1150114": "Q6036248",
@@ -22535,6 +22631,7 @@
   "p141317": "Q37615",
   "p1413390": "Q95817312",
   "p1413918": "Q20021106",
+  "p1423088": "Q2892279",
   "p1423493": "Q5725385",
   "p1425014": "",
   "p1427948": "Q18097962",
@@ -23114,6 +23211,7 @@
   "p81749": "Q43264",
   "p81848": "Q9032829",
   "p819": "Q125904",
+  "p82726": "Q114908293",
   "p840814": "Q12260748",
   "p84425": "Q2778106",
   "p84426": "Q74428",
@@ -24543,6 +24641,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ114908293": [],
   "wQ114944989": [],
   "wQ115325763": [
     {
@@ -32000,6 +32099,18 @@
     }
   ],
   "wQ2827523": [],
+  "wQ2833293": [
+    {
+      "anio": 2017,
+      "premio": "Premio Gaudi a La Mejor Actriz Secundaria",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 2016,
+      "premio": "Biznaga de Plata a la mejor actriz",
+      "tipo": "ganado"
+    }
+  ],
   "wQ2834938": [],
   "wQ28493": [
     {
@@ -32181,6 +32292,7 @@
     }
   ],
   "wQ28858393": [],
+  "wQ2892279": [],
   "wQ29000781": [],
   "wQ29250": [
     {
@@ -38460,6 +38572,7 @@
   "wQ5765653": [],
   "wQ5778766": [],
   "wQ580414": [],
+  "wQ5822281": [],
   "wQ58444": [
     {
       "anio": 2000,
@@ -40612,6 +40725,7 @@
       "tipo": "ganado"
     }
   ],
+  "wQ8338310": [],
   "wQ83410": [
     {
       "anio": 1969,

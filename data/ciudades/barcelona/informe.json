@@ -2,26 +2,22 @@
   "actividades_vigentes": 6867,
   "app": {
     "compra": {
-      "buscadas_hoy": 48,
+      "buscadas_hoy": 6,
       "con_enlace": 347,
-      "encontradas": 167,
-      "obra": 266,
+      "encontradas": 168,
+      "obra": 267,
       "portadas": 248,
-      "sala": 81
+      "sala": 80
     },
     "espectaculos_app": 694,
     "fichas_obra": {
       "cartel_nuevo": 0,
-      "con_pagina": 262,
+      "con_pagina": 263,
       "duracion_nueva": 3,
       "equipo_ampliado": 20,
       "equipo_nuevo": 5,
-      "errores": [
-        "https://entradium.com/ca/events/els-pastorets-del-casal-sant-andreu-de-palomar-08030-barcelona-casal-catolic-de-sant-andreu-de-palomar: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-        "https://teatrebalmes.com/ca/humor/barcelona/impacto-total: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
-      ],
       "ia_hoy": 0,
-      "leidas_hoy": 2,
+      "leidas_hoy": 0,
       "premios_nuevos": 5
     },
     "fichas_personas": {
@@ -114,11 +110,10 @@
       "pendientes": 327
     },
     "personas": {
-      "buscados_hoy": 53,
+      "buscados_hoy": 0,
       "descartados_por_papel": 35,
       "encontrados": 115,
-      "nombres": 1762,
-      "uno_a_uno": true
+      "nombres": 1762
     },
     "verificacion": {
       "corregidas_por_regla": {
@@ -131,15 +126,15 @@
   },
   "biografias": {
     "buscadas_hoy": 0,
-    "cine": 443,
-    "con_ficha": 682,
+    "cine": 466,
+    "con_ficha": 705,
     "escena_encontradas": 239,
     "escena_nombres": 1762,
-    "leidas_hoy": 0
+    "leidas_hoy": 10
   },
   "caducados": 293,
   "cine": {
-    "caducadas": 82,
+    "caducadas": 81,
     "cines": {
       "Ateneu Barcelonès": {
         "como": "sin web",
@@ -155,7 +150,7 @@
       },
       "Cinemes Verdi": {
         "como": "elqueque",
-        "sesiones": 332
+        "sesiones": 339
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -199,27 +194,27 @@
       },
       "Mooby Arenas": {
         "como": "elqueque",
-        "sesiones": 119
+        "sesiones": 414
       },
       "Mooby Aribau": {
         "como": "elqueque",
-        "sesiones": 35
+        "sesiones": 124
       },
       "Mooby Balmes": {
         "como": "elqueque",
-        "sesiones": 125
+        "sesiones": 398
       },
       "Mooby Bosque": {
         "como": "elqueque",
-        "sesiones": 66
+        "sesiones": 46
       },
       "Mooby Glòries": {
         "como": "elqueque",
-        "sesiones": 91
+        "sesiones": 282
       },
       "Mooby Gran Sarrià": {
         "como": "elqueque",
-        "sesiones": 85
+        "sesiones": 256
       },
       "Recursos d'Animació Intercultural RAI": {
         "como": "sin horarios legibles en su web",
@@ -243,15 +238,15 @@
       }
     },
     "con_sesiones_en_cines": 8,
-    "con_tmdb": 39,
+    "con_tmdb": 41,
     "fecha": "2026-12-29",
-    "peliculas": 52,
+    "peliculas": 54,
     "sesiones_agenda": 92,
-    "sesiones_cines": 1013,
+    "sesiones_cines": 2019,
     "tmdb": {
       "con_premios": 8,
-      "identificadas": 52,
-      "peliculas": 65,
+      "identificadas": 54,
+      "peliculas": 67,
       "sin_identificar": [
         "Concierto de fin de año ? En directo desde la Berliner Philharmonie Concerthouse",
         "Projeccions de Nadal: Anem al circ!",
@@ -270,7 +265,7 @@
     },
     "verificacion": {
       "corregidas_por_regla": {},
-      "publicadas": 52
+      "publicadas": 54
     }
   },
   "ciudad": {
@@ -338,33 +333,29 @@
     "sin_actividades": 76
   },
   "compra": {
-    "buscadas_hoy": 48,
+    "buscadas_hoy": 6,
     "con_enlace": 347,
-    "encontradas": 167,
-    "obra": 266,
+    "encontradas": 168,
+    "obra": 267,
     "portadas": 248,
-    "sala": 81
+    "sala": 80
   },
   "con_detalle": 1234,
   "con_enlace_compra": 406,
   "con_idioma": 108,
   "con_precio": 1231,
   "con_publico": 327,
-  "duracion_minutos": 42.3,
+  "duracion_minutos": 10.6,
   "errores": [],
   "fecha": "2026-12-29",
   "fichas_obra": {
     "cartel_nuevo": 0,
-    "con_pagina": 262,
+    "con_pagina": 263,
     "duracion_nueva": 3,
     "equipo_ampliado": 20,
     "equipo_nuevo": 5,
-    "errores": [
-      "https://entradium.com/ca/events/els-pastorets-del-casal-sant-andreu-de-palomar-08030-barcelona-casal-catolic-de-sant-andreu-de-palomar: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
-      "https://teatrebalmes.com/ca/humor/barcelona/impacto-total: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
-    ],
     "ia_hoy": 0,
-    "leidas_hoy": 2,
+    "leidas_hoy": 0,
     "premios_nuevos": 5
   },
   "fichas_personas": {
@@ -396,14 +387,14 @@
             "registros": 4775
           }
         },
-        "fecha": "2026-12-29T13:39:49+0000"
+        "fecha": "2026-12-29T20:50:18+0000"
       },
       "equipamientos": 3036,
       "guia": {
         "errores": 0,
-        "fichas_en_cache": 5037,
-        "leidas_hoy": 168,
-        "pendientes": 1892
+        "fichas_en_cache": 5073,
+        "leidas_hoy": 36,
+        "pendientes": 1856
       },
       "por_agenda": {
         "activitats": 2215,
@@ -412,7 +403,8 @@
       }
     },
     "webs_salas": {
-      "con_web": 24,
+      "aviso": "sin tiempo: el resto, mañana",
+      "con_web": 10,
       "descartadas": 3,
       "errores": [
         "http://www.tradicionarius.cat: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
@@ -422,29 +414,12 @@
         "http://www.atelierbarcelona.com: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://www.cityhallbarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://www.cityhallbarcelona.com/event-details/void-main-room-city-hall-barcelona-2026-12-29-23-59-2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.cityhallbarcelona.com/event-details/pinto-secret-room-all-night-long: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "http://www.iccic.edu: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "http://www.laperla29.cat: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.laperla29.cat/ca/temporada/c/temporada-2627-27.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.laperla29.cat/ca/historic-espectacles.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.labadabadoc-teatro.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.labadabadoc-teatro.com/ca/programacio.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.labadabadoc-teatro.com/ca/programacio/c/186-cap-lloc-de-tot.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://teatroflamencobarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://teatrometamorfosis.com/es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://teatrometamorfosis.com/es/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://teatrometamorfosis.com/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
+        "https://www.cityhallbarcelona.com/event-details/pinto-secret-room-all-night-long: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo"
       ],
       "funciones": 0,
       "leidas_ia": 0,
       "obras": 0,
-      "paginas": 30,
+      "paginas": 11,
       "salas_sin_agenda": 37
     }
   },
@@ -577,7 +552,7 @@
     "modelo": "claude-haiku-5-5",
     "pendientes": 327
   },
-  "inicio": "2026-12-29T13:39:49+0000",
+  "inicio": "2026-12-29T20:50:18+0000",
   "magia": {
     "incluye": 2,
     "principal": 19,
@@ -589,7 +564,7 @@
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
     "eventos": 0,
-    "leidas": 755,
+    "leidas": 760,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -613,7 +588,7 @@
       "https://geniimagazine.com/feed/": 15,
       "https://playbill.com/rss/news": 10,
       "https://rss.elconfidencial.com/cultura/": 15,
-      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 30,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 29,
       "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 11,
       "https://variety.com/feed/": 10,
       "https://www.20minutos.es/rss/cinemania/": 75,
@@ -623,7 +598,7 @@
       "https://www.americantheatre.org/feed/": 11,
       "https://www.ara.cat/rss/cultura/": 61,
       "https://www.elcritic.cat/feed/": 10,
-      "https://www.eldiario.es/rss/cultura/teatro": 2,
+      "https://www.eldiario.es/rss/cultura/teatro": 3,
       "https://www.elespanol.com/rss/cultura/": 0,
       "https://www.elmundo.es/rss/cultura/teatro.xml": 2,
       "https://www.espinof.com/index.xml": 20,
@@ -631,7 +606,7 @@
       "https://www.fotogramas.es/rss/all.xml/": 50,
       "https://www.hollywoodreporter.com/feed/": 10,
       "https://www.indiewire.com/feed/": 12,
-      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 59,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 64,
       "https://www.lavanguardia.com/rss/cultura.xml": 100,
       "https://www.masescena.es/feed/": 10,
       "https://www.revistagodot.com/feed/": 12,
@@ -653,11 +628,10 @@
     "publicadas": 2
   },
   "personas": {
-    "buscados_hoy": 53,
+    "buscados_hoy": 0,
     "descartados_por_papel": 35,
     "encontrados": 115,
-    "nombres": 1762,
-    "uno_a_uno": true
+    "nombres": 1762
   },
   "por_tipo": {
     "cine": 147,
