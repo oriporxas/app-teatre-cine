@@ -1,23 +1,27 @@
 {
-  "actividades_vigentes": 6825,
+  "actividades_vigentes": 6867,
   "app": {
     "compra": {
-      "buscadas_hoy": 0,
+      "buscadas_hoy": 48,
       "con_enlace": 347,
-      "encontradas": 166,
-      "obra": 265,
+      "encontradas": 167,
+      "obra": 266,
       "portadas": 248,
-      "sala": 82
+      "sala": 81
     },
-    "espectaculos_app": 696,
+    "espectaculos_app": 694,
     "fichas_obra": {
       "cartel_nuevo": 0,
-      "con_pagina": 261,
+      "con_pagina": 262,
       "duracion_nueva": 3,
       "equipo_ampliado": 20,
       "equipo_nuevo": 5,
+      "errores": [
+        "https://entradium.com/ca/events/els-pastorets-del-casal-sant-andreu-de-palomar-08030-barcelona-casal-catolic-de-sant-andreu-de-palomar: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+        "https://teatrebalmes.com/ca/humor/barcelona/impacto-total: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+      ],
       "ia_hoy": 0,
-      "leidas_hoy": 0,
+      "leidas_hoy": 2,
       "premios_nuevos": 5
     },
     "fichas_personas": {
@@ -110,10 +114,11 @@
       "pendientes": 327
     },
     "personas": {
-      "buscados_hoy": 0,
+      "buscados_hoy": 53,
       "descartados_por_papel": 35,
       "encontrados": 115,
-      "nombres": 1762
+      "nombres": 1762,
+      "uno_a_uno": true
     },
     "verificacion": {
       "corregidas_por_regla": {
@@ -121,16 +126,16 @@
         "repetida": 6,
         "sin_funciones": 1
       },
-      "publicadas": 696
+      "publicadas": 694
     }
   },
   "biografias": {
     "buscadas_hoy": 0,
-    "cine": 451,
-    "con_ficha": 690,
+    "cine": 443,
+    "con_ficha": 682,
     "escena_encontradas": 239,
     "escena_nombres": 1762,
-    "leidas_hoy": 25
+    "leidas_hoy": 0
   },
   "caducados": 293,
   "cine": {
@@ -150,7 +155,7 @@
       },
       "Cinemes Verdi": {
         "como": "elqueque",
-        "sesiones": 336
+        "sesiones": 332
       },
       "Cinesa Diagonal": {
         "como": "su web no permite programas (robots.txt)",
@@ -194,7 +199,7 @@
       },
       "Mooby Arenas": {
         "como": "elqueque",
-        "sesiones": 131
+        "sesiones": 119
       },
       "Mooby Aribau": {
         "como": "elqueque",
@@ -202,7 +207,7 @@
       },
       "Mooby Balmes": {
         "como": "elqueque",
-        "sesiones": 137
+        "sesiones": 125
       },
       "Mooby Bosque": {
         "como": "elqueque",
@@ -210,11 +215,11 @@
       },
       "Mooby Glòries": {
         "como": "elqueque",
-        "sesiones": 99
+        "sesiones": 91
       },
       "Mooby Gran Sarrià": {
         "como": "elqueque",
-        "sesiones": 92
+        "sesiones": 85
       },
       "Recursos d'Animació Intercultural RAI": {
         "como": "sin horarios legibles en su web",
@@ -238,15 +243,15 @@
       }
     },
     "con_sesiones_en_cines": 8,
-    "con_tmdb": 40,
+    "con_tmdb": 39,
     "fecha": "2026-12-29",
-    "peliculas": 53,
+    "peliculas": 52,
     "sesiones_agenda": 92,
-    "sesiones_cines": 1056,
+    "sesiones_cines": 1013,
     "tmdb": {
       "con_premios": 8,
-      "identificadas": 53,
-      "peliculas": 66,
+      "identificadas": 52,
+      "peliculas": 65,
       "sin_identificar": [
         "Concierto de fin de año ? En directo desde la Berliner Philharmonie Concerthouse",
         "Projeccions de Nadal: Anem al circ!",
@@ -265,7 +270,7 @@
     },
     "verificacion": {
       "corregidas_por_regla": {},
-      "publicadas": 53
+      "publicadas": 52
     }
   },
   "ciudad": {
@@ -281,7 +286,7 @@
   },
   "clasificado_por": {
     "ia": 290,
-    "señales": 945
+    "señales": 947
   },
   "cobertura": {
     "cines_con_horarios": [
@@ -314,7 +319,7 @@
       "Zumzeig Cinecooperativa": "sin horarios legibles en su web"
     },
     "con_actividades": 85,
-    "fecha": "2026-12-28",
+    "fecha": "2026-12-29",
     "por_tipo": {
       "auditorio": {
         "oficiales": 26,
@@ -333,29 +338,33 @@
     "sin_actividades": 76
   },
   "compra": {
-    "buscadas_hoy": 0,
+    "buscadas_hoy": 48,
     "con_enlace": 347,
-    "encontradas": 166,
-    "obra": 265,
+    "encontradas": 167,
+    "obra": 266,
     "portadas": 248,
-    "sala": 82
+    "sala": 81
   },
-  "con_detalle": 1098,
-  "con_enlace_compra": 400,
-  "con_idioma": 75,
-  "con_precio": 1229,
-  "con_publico": 282,
-  "duracion_minutos": 32.1,
+  "con_detalle": 1234,
+  "con_enlace_compra": 406,
+  "con_idioma": 108,
+  "con_precio": 1231,
+  "con_publico": 327,
+  "duracion_minutos": 42.3,
   "errores": [],
   "fecha": "2026-12-29",
   "fichas_obra": {
     "cartel_nuevo": 0,
-    "con_pagina": 261,
+    "con_pagina": 262,
     "duracion_nueva": 3,
     "equipo_ampliado": 20,
     "equipo_nuevo": 5,
+    "errores": [
+      "https://entradium.com/ca/events/els-pastorets-del-casal-sant-andreu-de-palomar-08030-barcelona-casal-catolic-de-sant-andreu-de-palomar: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred",
+      "https://teatrebalmes.com/ca/humor/barcelona/impacto-total: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your cred"
+    ],
     "ia_hoy": 0,
-    "leidas_hoy": 0,
+    "leidas_hoy": 2,
     "premios_nuevos": 5
   },
   "fichas_personas": {
@@ -373,7 +382,7 @@
   },
   "fuentes": {
     "open_data_bcn": {
-      "actividades_vigentes": 6825,
+      "actividades_vigentes": 6867,
       "descarga": {
         "agendas": {
           "activitats": {
@@ -384,22 +393,22 @@
           "cultural": {
             "conjunto": "agenda-cultural",
             "fichero_json_completo": "bloqueado (403)",
-            "registros": 4742
+            "registros": 4775
           }
         },
-        "fecha": "2026-12-28T23:25:12+0000"
+        "fecha": "2026-12-29T13:39:49+0000"
       },
       "equipamientos": 3036,
       "guia": {
         "errores": 0,
-        "fichas_en_cache": 4870,
+        "fichas_en_cache": 5037,
         "leidas_hoy": 168,
-        "pendientes": 2018
+        "pendientes": 1892
       },
       "por_agenda": {
         "activitats": 2215,
         "activitats+cultural": 2118,
-        "cultural": 2492
+        "cultural": 2534
       }
     },
     "webs_salas": {
@@ -412,8 +421,8 @@
         "http://mercevilagodoy.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "http://www.atelierbarcelona.com: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://www.cityhallbarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.cityhallbarcelona.com/event-details/monday-perreo-tributo-al-reggaeton-old-school-nicky-jam-main-room: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.cityhallbarcelona.com/event-details/roberta-secret-room-all-night-long: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.cityhallbarcelona.com/event-details/void-main-room-city-hall-barcelona-2026-12-29-23-59-2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://www.cityhallbarcelona.com/event-details/pinto-secret-room-all-night-long: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "http://www.iccic.edu: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "http://www.laperla29.cat: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://www.laperla29.cat/ca/temporada/c/temporada-2627-27.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
@@ -423,8 +432,8 @@
         "https://www.labadabadoc-teatro.com/ca/programacio/c/186-cap-lloc-de-tot.html: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://teatroflamencobarcelona.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://teatrometamorfosis.com/es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+        "https://teatrometamorfosis.com/es/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://teatrometamorfosis.com/events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-        "https://www.teatredelraval.com/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/all-events/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
         "https://thecomedyclubhouse.es/free-shows/: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
@@ -442,7 +451,7 @@
   "ia": {
     "clasificar": {
       "activa": true,
-      "candidatas": 1938,
+      "candidatas": 1947,
       "detalles": [
         "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
       ],
@@ -456,8 +465,8 @@
         "repetidas_normal": 0
       },
       "modelo": "claude-sonnet-5-5",
-      "pendientes_antes": 1451,
-      "pendientes_despues": 1451,
+      "pendientes_antes": 1460,
+      "pendientes_despues": 1460,
       "tarea": "clasificar",
       "tokens_cache": 0,
       "tokens_cache_escritura": 0,
@@ -465,10 +474,10 @@
       "tokens_salida": 0
     },
     "eventos_cine": {
-      "candidatas": 268,
+      "candidatas": 270,
       "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API.",
-      "eventos": 11,
-      "pendientes": 201
+      "eventos": 9,
+      "pendientes": 246
     },
     "revisar_dudosos": {
       "activa": true,
@@ -568,7 +577,7 @@
     "modelo": "claude-haiku-5-5",
     "pendientes": 327
   },
-  "inicio": "2026-12-28T23:25:12+0000",
+  "inicio": "2026-12-29T13:39:49+0000",
   "magia": {
     "incluye": 2,
     "principal": 19,
@@ -580,7 +589,7 @@
       "lotes: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API."
     ],
     "eventos": 0,
-    "leidas": 747,
+    "leidas": 755,
     "lotes": {
       "en_curso": 0,
       "enviadas": 0,
@@ -600,11 +609,11 @@
       "https://beteve.cat/tag/festivals/feed/": 1,
       "https://beteve.cat/tag/magia/feed/": 6,
       "https://deadline.com/feed/": 12,
-      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 55,
+      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml": 56,
       "https://geniimagazine.com/feed/": 15,
       "https://playbill.com/rss/news": 10,
       "https://rss.elconfidencial.com/cultura/": 15,
-      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 32,
+      "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": 30,
       "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": 11,
       "https://variety.com/feed/": 10,
       "https://www.20minutos.es/rss/cinemania/": 75,
@@ -622,7 +631,7 @@
       "https://www.fotogramas.es/rss/all.xml/": 50,
       "https://www.hollywoodreporter.com/feed/": 10,
       "https://www.indiewire.com/feed/": 12,
-      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 51,
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/": 59,
       "https://www.lavanguardia.com/rss/cultura.xml": 100,
       "https://www.masescena.es/feed/": 10,
       "https://www.revistagodot.com/feed/": 12,
@@ -644,29 +653,30 @@
     "publicadas": 2
   },
   "personas": {
-    "buscados_hoy": 0,
+    "buscados_hoy": 53,
     "descartados_por_papel": 35,
     "encontrados": 115,
-    "nombres": 1762
+    "nombres": 1762,
+    "uno_a_uno": true
   },
   "por_tipo": {
-    "cine": 144,
+    "cine": 147,
     "circo": 18,
-    "danza": 89,
-    "evento": 416,
+    "danza": 90,
+    "evento": 414,
     "magia": 19,
     "musical": 40,
     "teatro": 509
   },
-  "publicadas": 1235,
-  "salas_con_espectaculos": 194,
-  "salas_con_nombre": 194,
+  "publicadas": 1237,
+  "salas_con_espectaculos": 195,
+  "salas_con_nombre": 195,
   "verificacion": {
     "corregidas_por_regla": {
       "fecha": 17,
       "repetida": 6,
       "sin_funciones": 1
     },
-    "publicadas": 696
+    "publicadas": 694
   }
 }

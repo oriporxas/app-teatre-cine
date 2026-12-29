@@ -12256,16 +12256,6 @@
       "nombre": "Centre Cívic Baró de Viver"
     },
     {
-      "barrio": "Porta",
-      "centro": true,
-      "direccion": "Carrer de l'Estudiant 1",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via117609-1",
-      "lat": 41.43262562947904,
-      "lon": 2.176396020265252,
-      "nombre": "Ateneu La Bòbila de Porta"
-    },
-    {
       "barrio": "Hostafrancs",
       "centro": true,
       "direccion": "Carrer del Rector Triadó 53",
@@ -12304,16 +12294,6 @@
       "lat": 41.42397425702554,
       "lon": 2.1891508567064406,
       "nombre": "Centre Cívic La Sagrera La Barraca"
-    },
-    {
-      "barrio": "la Maternitat i Sant Ramon",
-      "centro": true,
-      "direccion": "Carrer del Comandant Benítez 6",
-      "fuente": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-      "id": "agenda:barcelona:via84703-6",
-      "lat": 41.37933180540103,
-      "lon": 2.127776128826079,
-      "nombre": "Centre Cívic Joan Oliver"
     },
     {
       "barrio": "el Poble-sec",
@@ -12743,76 +12723,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99400267342",
-          "2026-12-29",
-          "11:50",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195653&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123253&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "12:00",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123511&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119696&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
-          "12:00",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120053&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:00",
-          "Castellano",
-          "Sala 11",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195656&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190767&language=esp&theatre=29",
-          null,
-          1
-        ],
         [
           "95122123236",
           "2026-12-29",
@@ -14486,56 +14396,6 @@
         [
           "99400267342",
           "2026-12-29",
-          "11:50",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195654&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123252&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119695&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:00",
-          "Castellano",
-          "Sala 10",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195655&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 08",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190766&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
           "15:30",
           "VOSE",
           "Sala 06",
@@ -15840,56 +15700,6 @@
       ],
       "sesiones": [
         [
-          "99217141611",
-          "2026-12-29",
-          "11:45",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119697&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
-          "11:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120055&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "11:50",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123251&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "11:50",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195652&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "11:50",
-          "VOSE",
-          "Sala 02",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190765&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-29",
           "15:50",
@@ -16924,56 +16734,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-12-29",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224198&language=ESP",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "12:00",
-          "Castellano",
-          "Sala 05",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123385&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "12:10",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123448&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:10",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=190973&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:15",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195899&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
           "99400267342",
           "2026-12-29",
           "15:30",
@@ -17858,16 +17618,6 @@
       ],
       "sesiones": [
         [
-          "99400331613",
-          "2026-12-29",
-          "12:10",
-          "VOSE",
-          "Sala 11",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191124&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-29",
           "15:50",
@@ -18684,26 +18434,6 @@
         }
       ],
       "sesiones": [
-        [
-          "75990131879",
-          "2026-12-29",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224199&language=ESP",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
-          "12:00",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119903&language=esp&theatre=26",
-          null,
-          1
-        ],
         [
           "92086003023",
           "2026-12-29",
@@ -21634,16 +21364,6 @@
       ],
       "sesiones": [
         [
-          "75990131879",
-          "2026-12-29",
-          "11:30",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224201&language=ESP",
-          null,
-          1
-        ],
-        [
           "2086161222",
           "2026-12-29",
           "16:00",
@@ -23331,654 +23051,6 @@
     },
     {
       "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gepbkgavGdDXdNbQzdFaxayTpoH.jpg",
-          "id": 1461394,
-          "nombre": "Jason Hand",
-          "premios": [],
-          "wikidata": "Q29000781"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xk9R1RsUOcckKRgcqVqZNbxv12P.jpg",
-          "id": 2375591,
-          "nombre": "ฝน วีระสุนทร",
-          "premios": [],
-          "wikidata": "Q120931616"
-        }
-      ],
-      "duracion": 103,
-      "estreno": "2026-11-25",
-      "fondo": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "generos": [
-        "Animación",
-        "Aventura",
-        "Fantasía",
-        "Familia",
-        "Comedia"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg",
-          "id": 1447307,
-          "nombre": "Josie Trinidad"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg",
-          "id": 1318201,
-          "nombre": "Jared Bush"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1I3PoFUABjxIxuPQKI9zAaoyMj3.jpg",
-          "id": 1513971,
-          "nombre": "Dana Ledoux Miller"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/vJyBKru0qi8YKiTPSxaZj08mkOS.jpg",
-          "id": 567562,
-          "nombre": "Phil Johnston"
-        }
-      ],
-      "id": "tmdb-1538497",
-      "idioma_original": "en",
-      "imdb": "tt38077943",
-      "lema": "Algo le está pasando a Billie…",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qL0TnImRmCRIcoQy1d3GjTPKCLn.jpg",
-          "id": 1802871,
-          "nombre": "Kris Bowers"
-        }
-      ],
-      "nota": 6.5,
-      "paises": [
-        "US",
-        "CA"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
-          "id": 130640,
-          "nombre": "Hailee Steinfeld",
-          "papel": "Billie Doe (voice)",
-          "premios": [
-            {
-              "anio": 2017,
-              "premio": "Billboard Music Award",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "MTV Europe Music Award al Mejor Acto de Empuje",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2018,
-              "premio": "MTV Europe Music Award al millor pop",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2013,
-              "premio": "Premi Max Mara Cara del futur",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2011,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q231726"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/cgWGm9eYCretBWeljPVtpRV7n6V.jpg",
-          "id": 80591,
-          "nombre": "Rashida Jones",
-          "papel": "Alice Doe (voice)",
-          "premios": [
-            {
-              "anio": 2025,
-              "premio": "Time 100",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q540608"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg",
-          "id": 1038,
-          "nombre": "Jodie Foster",
-          "papel": "Queen Celeste (voice)",
-          "premios": [
-            {
-              "anio": 2013,
-              "premio": "Premio Cecil B. DeMille",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1992,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1991,
-              "premio": "Premios Globo de Oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1978,
-              "premio": "Premios Saturn",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1977,
-              "premio": "Premi BAFTA a la millor nova promesa",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1977,
-              "premio": "BAFTA a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1989,
-              "premio": "David de Donatello a la mejor actriz extranjera",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1988,
-              "premio": "Globo de Oro a la mejor actriz - Drama",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1992,
-              "premio": "BAFTA a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1994,
-              "premio": "David de Donatello a la mejor actriz extranjera",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Independent Spirit Award a la mejor actriz protagonista",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1995,
-              "premio": "Premio del Sindicato de Actores a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Premio Saturn a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1996,
-              "premio": "Premio Cristal",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1997,
-              "premio": "Premio Jameson del público a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Globo de Oro a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2016,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premi Mary Pickford",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2005,
-              "premio": "Gran Premio Honorífico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1992,
-              "premio": "Hasty Pudding Woman of the Year",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Júpiter",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2025,
-              "premio": "Globo de Oro a la mejor actriz de miniserie o telefilme",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2026,
-              "premio": "Caballero de la Orden Nacional de la Legión de Honor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1977,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1989,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1992,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1995,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q41351"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg",
-          "id": 27740,
-          "nombre": "Walton Goggins",
-          "papel": "Beef Roger Crummchuk (voice)",
-          "premios": [],
-          "wikidata": "Q516690"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/c35LVOjB1gbY5iYzhN9PGIXUHWt.jpg",
-          "id": 31903,
-          "nombre": "Henry Winkler",
-          "papel": "Nigel (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg",
-          "id": 221018,
-          "nombre": "Dan Stevens",
-          "papel": "Hieronymous / Crystal Ball Greeter (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ub2IuMWFNQGYghHTPq0lpmn2Ue0.jpg",
-          "id": 224197,
-          "nombre": "Brett Gelman",
-          "papel": "Principal Huggins (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/cmug3uUXKBo9fhCcJk3pkgt1nvM.jpg",
-          "id": 30364,
-          "nombre": "Tracey Ullman",
-          "papel": "Quill (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/dH7GuUZ8QPM9RN99ak9KKOkSkdS.jpg",
-          "id": 11275,
-          "nombre": "Stephen Fry",
-          "papel": "Quire (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg",
-          "id": 1346535,
-          "nombre": "Samson Kayo",
-          "papel": "Constable Beans (voice)"
-        }
-      ],
-      "sesiones": [
-        [
-          "95122123236",
-          "2026-12-29",
-          "12:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123514&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:15",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196016&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195999&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-29",
-          "15:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143414&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "15:50",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191132&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-29",
-          "15:55",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123489&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-29",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224111&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-30",
-          "11:30",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224196&language=ESP",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-30",
-          "12:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123515&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "12:15",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196019&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196002&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-30",
-          "15:45",
-          "Castellano",
-          "Sala 01",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143434&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-30",
-          "15:50",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191168&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-30",
-          "15:55",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123490&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-30",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224144&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-30",
-          "18:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143448&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-31",
-          "11:30",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224189&language=ESP",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-31",
-          "12:10",
-          "Castellano",
-          "Sala 02",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123516&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "12:15",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196022&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "95122123236",
-          "2026-12-31",
-          "15:30",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123491&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "15:30",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196005&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-31",
-          "15:50",
-          "VOSE",
-          "Sala 09",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191196&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "17:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196021&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-31",
-          "18:45",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224171&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-31",
-          "18:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143462&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-01",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224235&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-02",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224275&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-03",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224279&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-04",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224345&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-05",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224349&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-06",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224353&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-07",
-          "16:00",
-          "Català",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224357&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Una adolescent impulsiva i poc convencional anomenada Billie descobreix habilitats màgiques secretes que, un cop alliberades, la impulsen a un viatge ple d'espectacles fora dels suburbis i cap a un immens regne de bruixes anomenat Hexe. Obligades a formar equip amb la seva cautelosa mare, l'Alice, descobreixen misteris familiars que podrien canviar el món de les bruixes per sempre.",
-        "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-        "es": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas."
-      },
-      "titulo": "Hechizo: Bienvenidos a Hexe",
-      "titulo_ca": "Encanteri. Benvinguts a Hexe",
-      "titulo_original": "Hexed",
-      "tmdb": 1538497,
-      "trailer": "wkr5TpxKOTw"
-    },
-    {
-      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
       "direccion": [
         {
@@ -24535,6 +23607,634 @@
     },
     {
       "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gepbkgavGdDXdNbQzdFaxayTpoH.jpg",
+          "id": 1461394,
+          "nombre": "Jason Hand",
+          "premios": [],
+          "wikidata": "Q29000781"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xk9R1RsUOcckKRgcqVqZNbxv12P.jpg",
+          "id": 2375591,
+          "nombre": "ฝน วีระสุนทร",
+          "premios": [],
+          "wikidata": "Q120931616"
+        }
+      ],
+      "duracion": 103,
+      "estreno": "2026-11-25",
+      "fondo": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "generos": [
+        "Animación",
+        "Aventura",
+        "Fantasía",
+        "Familia",
+        "Comedia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg",
+          "id": 1447307,
+          "nombre": "Josie Trinidad"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg",
+          "id": 1318201,
+          "nombre": "Jared Bush"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1I3PoFUABjxIxuPQKI9zAaoyMj3.jpg",
+          "id": 1513971,
+          "nombre": "Dana Ledoux Miller"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vJyBKru0qi8YKiTPSxaZj08mkOS.jpg",
+          "id": 567562,
+          "nombre": "Phil Johnston"
+        }
+      ],
+      "id": "tmdb-1538497",
+      "idioma_original": "en",
+      "imdb": "tt38077943",
+      "lema": "Algo le está pasando a Billie…",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qL0TnImRmCRIcoQy1d3GjTPKCLn.jpg",
+          "id": 1802871,
+          "nombre": "Kris Bowers"
+        }
+      ],
+      "nota": 6.5,
+      "paises": [
+        "US",
+        "CA"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
+          "id": 130640,
+          "nombre": "Hailee Steinfeld",
+          "papel": "Billie Doe (voice)",
+          "premios": [
+            {
+              "anio": 2017,
+              "premio": "Billboard Music Award",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "MTV Europe Music Award al Mejor Acto de Empuje",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2018,
+              "premio": "MTV Europe Music Award al millor pop",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2013,
+              "premio": "Premi Max Mara Cara del futur",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2011,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q231726"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cgWGm9eYCretBWeljPVtpRV7n6V.jpg",
+          "id": 80591,
+          "nombre": "Rashida Jones",
+          "papel": "Alice Doe (voice)",
+          "premios": [
+            {
+              "anio": 2025,
+              "premio": "Time 100",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q540608"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg",
+          "id": 1038,
+          "nombre": "Jodie Foster",
+          "papel": "Queen Celeste (voice)",
+          "premios": [
+            {
+              "anio": 2013,
+              "premio": "Premio Cecil B. DeMille",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1992,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1991,
+              "premio": "Premios Globo de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1978,
+              "premio": "Premios Saturn",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1977,
+              "premio": "Premi BAFTA a la millor nova promesa",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1977,
+              "premio": "BAFTA a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "David de Donatello a la mejor actriz extranjera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1988,
+              "premio": "Globo de Oro a la mejor actriz - Drama",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1992,
+              "premio": "BAFTA a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1994,
+              "premio": "David de Donatello a la mejor actriz extranjera",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Independent Spirit Award a la mejor actriz protagonista",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1995,
+              "premio": "Premio del Sindicato de Actores a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Premio Saturn a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1996,
+              "premio": "Premio Cristal",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1997,
+              "premio": "Premio Jameson del público a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Globo de Oro a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2016,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premi Mary Pickford",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2005,
+              "premio": "Gran Premio Honorífico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1992,
+              "premio": "Hasty Pudding Woman of the Year",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Júpiter",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2025,
+              "premio": "Globo de Oro a la mejor actriz de miniserie o telefilme",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2026,
+              "premio": "Caballero de la Orden Nacional de la Legión de Honor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1977,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1989,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1992,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1995,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q41351"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg",
+          "id": 27740,
+          "nombre": "Walton Goggins",
+          "papel": "Beef Roger Crummchuk (voice)",
+          "premios": [],
+          "wikidata": "Q516690"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/c35LVOjB1gbY5iYzhN9PGIXUHWt.jpg",
+          "id": 31903,
+          "nombre": "Henry Winkler",
+          "papel": "Nigel (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg",
+          "id": 221018,
+          "nombre": "Dan Stevens",
+          "papel": "Hieronymous / Crystal Ball Greeter (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ub2IuMWFNQGYghHTPq0lpmn2Ue0.jpg",
+          "id": 224197,
+          "nombre": "Brett Gelman",
+          "papel": "Principal Huggins (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/cmug3uUXKBo9fhCcJk3pkgt1nvM.jpg",
+          "id": 30364,
+          "nombre": "Tracey Ullman",
+          "papel": "Quill (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/dH7GuUZ8QPM9RN99ak9KKOkSkdS.jpg",
+          "id": 11275,
+          "nombre": "Stephen Fry",
+          "papel": "Quire (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg",
+          "id": 1346535,
+          "nombre": "Samson Kayo",
+          "papel": "Constable Beans (voice)"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400267342",
+          "2026-12-29",
+          "15:30",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195999&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-29",
+          "15:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143414&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-29",
+          "15:50",
+          "VOSE",
+          "Sala 09",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191132&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-29",
+          "15:55",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123489&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-29",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224111&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-30",
+          "11:30",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224196&language=ESP",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-30",
+          "12:10",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123515&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "12:15",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196019&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "15:30",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196002&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-30",
+          "15:45",
+          "Castellano",
+          "Sala 01",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143434&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-30",
+          "15:50",
+          "VOSE",
+          "Sala 09",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191168&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-30",
+          "15:55",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123490&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-30",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224144&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-30",
+          "18:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143448&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-31",
+          "11:30",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224189&language=ESP",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-31",
+          "12:10",
+          "Castellano",
+          "Sala 02",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123516&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "12:15",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196022&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "95122123236",
+          "2026-12-31",
+          "15:30",
+          "Castellano",
+          "Sala 06",
+          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123491&language=esp&theatre=25",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "15:30",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196005&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-31",
+          "15:50",
+          "VOSE",
+          "Sala 09",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191196&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "17:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196021&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-31",
+          "18:45",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224171&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-31",
+          "18:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143462&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-01",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224235&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-02",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224275&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-03",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224279&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-04",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224345&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-05",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224349&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-06",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224353&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-07",
+          "16:00",
+          "Català",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224357&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Una adolescent impulsiva i poc convencional anomenada Billie descobreix habilitats màgiques secretes que, un cop alliberades, la impulsen a un viatge ple d'espectacles fora dels suburbis i cap a un immens regne de bruixes anomenat Hexe. Obligades a formar equip amb la seva cautelosa mare, l'Alice, descobreixen misteris familiars que podrien canviar el món de les bruixes per sempre.",
+        "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+        "es": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas."
+      },
+      "titulo": "Hechizo: Bienvenidos a Hexe",
+      "titulo_ca": "Encanteri. Benvinguts a Hexe",
+      "titulo_original": "Hexed",
+      "tmdb": 1538497,
+      "trailer": "wkr5TpxKOTw"
+    },
+    {
+      "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
       "direccion": [
         {
@@ -24766,36 +24466,6 @@
         }
       ],
       "sesiones": [
-        [
-          "95122123236",
-          "2026-12-29",
-          "11:50",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123476&language=esp&theatre=25",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 03",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191107&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:15",
-          "Castellano",
-          "Sala 04",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195956&language=esp&theatre=24",
-          null,
-          1
-        ],
         [
           "99400267342",
           "2026-12-29",
@@ -25668,26 +25338,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99217141611",
-          "2026-12-29",
-          "11:50",
-          "Castellano",
-          "Sala 06",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120054&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:00",
-          "Castellano",
-          "Sala 12",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191128&language=esp&theatre=29",
-          null,
-          1
-        ],
         [
           "75990131879",
           "2026-12-29",
@@ -26708,6 +26358,271 @@
       "trailer": "Hu6Mi3uyFzg"
     },
     {
+      "anio": 2025,
+      "cartel": "https://image.tmdb.org/t/p/w500/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/utpCF1ITG4NYQ1LeclQOPR7m6ql.jpg",
+          "id": 1572397,
+          "nombre": "Damiano Michieletto"
+        }
+      ],
+      "duracion": 111,
+      "estreno": "2025-12-04",
+      "fondo": "https://image.tmdb.org/t/p/w1280/hVQbT0JTPSFvmmSE6vASWSOCTAY.jpg",
+      "generos": [
+        "Historia",
+        "Drama",
+        "Música"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kAzWKFtiqgUhK4daMPt0g6qmfVS.jpg",
+          "id": 128219,
+          "nombre": "Ludovica Rampoldi"
+        },
+        {
+          "id": 2641885,
+          "nombre": "Tiziano Scarpa"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/utpCF1ITG4NYQ1LeclQOPR7m6ql.jpg",
+          "id": 1572397,
+          "nombre": "Damiano Michieletto"
+        }
+      ],
+      "id": "tmdb-1365683",
+      "idioma_original": "it",
+      "imdb": "tt33586629",
+      "nota": 7.1,
+      "paises": [
+        "FR",
+        "IT"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/kMN9VjbZrlNEFWpSGJyD9GnemVm.jpg",
+          "id": 2865221,
+          "nombre": "Tecla Insolia",
+          "papel": "Cecilia"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9ipWrqJVYjZk0c2j2yDAEKZd2Fu.jpg",
+          "id": 124754,
+          "nombre": "Michele Riondino",
+          "papel": "Antonio Vivaldi",
+          "premios": [
+            {
+              "anio": null,
+              "premio": "David de Donatello al mejor actor protagonista",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q3856776"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mFNZkGc0TgbfRbkRBWBH5ieVFW4.jpg",
+          "id": 1878444,
+          "nombre": "Andrea Pennacchi",
+          "papel": "Governatore",
+          "premios": [],
+          "wikidata": "Q95745952"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/zBjLm24LOdAA2PnRdryvgUefcxN.jpg",
+          "id": 67174,
+          "nombre": "Fabrizia Sacchi",
+          "papel": "Priora",
+          "premios": [],
+          "wikidata": "Q3063990"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9IkooHYNyYWa3QovLLLobo6UUdx.jpg",
+          "id": 3118209,
+          "nombre": "Hildegard De Stefano",
+          "papel": "Laura"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/rrnKiMvzgqP39nDaQ5vJaEicOBW.jpg",
+          "id": 3769537,
+          "nombre": "Cosima Centurioni",
+          "papel": "Marietta"
+        },
+        {
+          "id": 2922115,
+          "nombre": "Federica Girardello",
+          "papel": "Agnese"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/83EIV1Qnyj1ytGdCfDZ9WT2t2OE.jpg",
+          "id": 3624690,
+          "nombre": "Rebecca Antonaci",
+          "papel": "Caterina"
+        },
+        {
+          "id": 5922766,
+          "nombre": "Chiara Sacco",
+          "papel": "Maddalena"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xLN90LlPJDVIzoIxDEwn8ZHFpCS.jpg",
+          "id": 1345654,
+          "nombre": "Miko Jarry",
+          "papel": "Frederick IV of Denmark"
+        }
+      ],
+      "sesiones": [
+        [
+          "75990131879",
+          "2026-12-29",
+          "18:05",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224112&language=ESP",
+          null,
+          1
+        ],
+        [
+          "92086003023",
+          "2026-12-29",
+          "18:50",
+          "Castellano",
+          "Sala 07",
+          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143431&language=esp&theatre=27",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-30",
+          "18:05",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224145&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-31",
+          "18:35",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224183&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-01",
+          "16:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224254&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-01",
+          "17:35",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224248&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-02",
+          "16:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224313&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-02",
+          "17:35",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224300&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-03",
+          "16:00",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224317&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-03",
+          "17:35",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224304&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-04",
+          "17:35",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224394&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-05",
+          "17:35",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224398&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-06",
+          "17:35",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224402&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2027-01-07",
+          "17:35",
+          "VOSE",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224406&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "en": "A talented violinist, Cecilia, confined in an orphanage, meets Vivaldi who becomes her teacher. Under his mentorship and through his music, she gains courage to break free from the life she was destined for and pursue her passion.",
+        "es": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable."
+      },
+      "titulo": "Primavera",
+      "titulo_original": "Primavera",
+      "tmdb": 1365683,
+      "trailer": "D3iiufsSf_o"
+    },
+    {
       "anio": 2026,
       "cartel": "https://image.tmdb.org/t/p/w500/gqDV7JMDGjcdcrhMWh1N2sPK1Fj.jpg",
       "direccion": [
@@ -27065,16 +26980,6 @@
         [
           "99217141611",
           "2026-12-29",
-          "12:00",
-          "Castellano",
-          "Sala 08",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120056&language=esp&theatre=26",
-          null,
-          1
-        ],
-        [
-          "99217141611",
-          "2026-12-29",
           "15:50",
           "Castellano",
           "Sala 08",
@@ -27221,271 +27126,6 @@
       "titulo_original": "A Talent for Murder",
       "tmdb": 1084409,
       "trailer": "2AMYg6UmmjM"
-    },
-    {
-      "anio": 2025,
-      "cartel": "https://image.tmdb.org/t/p/w500/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/utpCF1ITG4NYQ1LeclQOPR7m6ql.jpg",
-          "id": 1572397,
-          "nombre": "Damiano Michieletto"
-        }
-      ],
-      "duracion": 111,
-      "estreno": "2025-12-04",
-      "fondo": "https://image.tmdb.org/t/p/w1280/hVQbT0JTPSFvmmSE6vASWSOCTAY.jpg",
-      "generos": [
-        "Historia",
-        "Drama",
-        "Música"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kAzWKFtiqgUhK4daMPt0g6qmfVS.jpg",
-          "id": 128219,
-          "nombre": "Ludovica Rampoldi"
-        },
-        {
-          "id": 2641885,
-          "nombre": "Tiziano Scarpa"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/utpCF1ITG4NYQ1LeclQOPR7m6ql.jpg",
-          "id": 1572397,
-          "nombre": "Damiano Michieletto"
-        }
-      ],
-      "id": "tmdb-1365683",
-      "idioma_original": "it",
-      "imdb": "tt33586629",
-      "nota": 7.1,
-      "paises": [
-        "FR",
-        "IT"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/kMN9VjbZrlNEFWpSGJyD9GnemVm.jpg",
-          "id": 2865221,
-          "nombre": "Tecla Insolia",
-          "papel": "Cecilia"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9ipWrqJVYjZk0c2j2yDAEKZd2Fu.jpg",
-          "id": 124754,
-          "nombre": "Michele Riondino",
-          "papel": "Antonio Vivaldi",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "David de Donatello al mejor actor protagonista",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q3856776"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/mFNZkGc0TgbfRbkRBWBH5ieVFW4.jpg",
-          "id": 1878444,
-          "nombre": "Andrea Pennacchi",
-          "papel": "Governatore",
-          "premios": [],
-          "wikidata": "Q95745952"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/zBjLm24LOdAA2PnRdryvgUefcxN.jpg",
-          "id": 67174,
-          "nombre": "Fabrizia Sacchi",
-          "papel": "Priora",
-          "premios": [],
-          "wikidata": "Q3063990"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9IkooHYNyYWa3QovLLLobo6UUdx.jpg",
-          "id": 3118209,
-          "nombre": "Hildegard De Stefano",
-          "papel": "Laura"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/rrnKiMvzgqP39nDaQ5vJaEicOBW.jpg",
-          "id": 3769537,
-          "nombre": "Cosima Centurioni",
-          "papel": "Marietta"
-        },
-        {
-          "id": 2922115,
-          "nombre": "Federica Girardello",
-          "papel": "Agnese"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/83EIV1Qnyj1ytGdCfDZ9WT2t2OE.jpg",
-          "id": 3624690,
-          "nombre": "Rebecca Antonaci",
-          "papel": "Caterina"
-        },
-        {
-          "id": 5922766,
-          "nombre": "Chiara Sacco",
-          "papel": "Maddalena"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xLN90LlPJDVIzoIxDEwn8ZHFpCS.jpg",
-          "id": 1345654,
-          "nombre": "Miko Jarry",
-          "papel": "Frederick IV of Denmark"
-        }
-      ],
-      "sesiones": [
-        [
-          "75990131879",
-          "2026-12-29",
-          "18:05",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224112&language=ESP",
-          null,
-          1
-        ],
-        [
-          "92086003023",
-          "2026-12-29",
-          "18:50",
-          "Castellano",
-          "Sala 07",
-          "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=143431&language=esp&theatre=27",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-30",
-          "18:05",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224145&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-31",
-          "18:35",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224183&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-01",
-          "16:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224254&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-01",
-          "17:35",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224248&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-02",
-          "16:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224313&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-02",
-          "17:35",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224300&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-03",
-          "16:00",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224317&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-03",
-          "17:35",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224304&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-04",
-          "17:35",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224394&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-05",
-          "17:35",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224398&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-06",
-          "17:35",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224402&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2027-01-07",
-          "17:35",
-          "VOSE",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224406&language=ESP",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "A talented violinist, Cecilia, confined in an orphanage, meets Vivaldi who becomes her teacher. Under his mentorship and through his music, she gains courage to break free from the life she was destined for and pursue her passion.",
-        "es": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable."
-      },
-      "titulo": "Primavera",
-      "titulo_original": "Primavera",
-      "tmdb": 1365683,
-      "trailer": "D3iiufsSf_o"
     },
     {
       "anio": 2026,
@@ -29364,16 +29004,6 @@
         [
           "75990131879",
           "2026-12-29",
-          "11:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224200&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-29",
           "16:00",
           "Castellano",
           null,
@@ -29811,16 +29441,6 @@
         [
           "99400331613",
           "2026-12-29",
-          "12:15",
-          "VOSE",
-          "Sala 10",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191120&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-29",
           "16:00",
           "VOSE",
           "Sala 01",
@@ -29888,469 +29508,6 @@
       "titulo_original": "Ebenezer",
       "tmdb": 1567605,
       "trailer": "H8awcDUhl84"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/5JmhiYsF0H1geSwbX5NtByZuJjC.jpg",
-          "id": 1033661,
-          "nombre": "Travis Knight",
-          "premios": [
-            {
-              "anio": 2015,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2020,
-              "premio": "Óscar a la mejor película de animación",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q7836302"
-        }
-      ],
-      "duracion": 132,
-      "edad": "12",
-      "estreno": "2026-10-22",
-      "fondo": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "generos": [
-        "Animación",
-        "Fantasía",
-        "Aventura",
-        "Familia"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3Gi6tkPagXnoZHQkDmZUtqd2hrx.jpg",
-          "id": 154705,
-          "nombre": "Chris Butler"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gZ1Y7izxwByITTwzzPVHTbmHRAy.jpg",
-          "id": 1194157,
-          "nombre": "Colin Meloy"
-        },
-        {
-          "id": 3526351,
-          "nombre": "Carson Ellis"
-        }
-      ],
-      "id": "tmdb-791523",
-      "idioma_original": "en",
-      "imdb": "tt2056785",
-      "lema": "¿Hasta dónde llegarías por quienes amas?.",
-      "musica": [
-        {
-          "id": 11269,
-          "nombre": "Dario Marianelli"
-        }
-      ],
-      "nota": 8.2,
-      "paises": [
-        "US"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ligDkFcgi5dE5SQpiaPX67FU1wy.jpg",
-          "id": 1768964,
-          "nombre": "Peyton Elizabeth Lee",
-          "papel": "Prue McKeel (voice)",
-          "premios": [],
-          "wikidata": "Q30069887"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg",
-          "id": 1277188,
-          "nombre": "Jacob Tremblay",
-          "papel": "Curtis Mehlberg (voice)",
-          "premios": [],
-          "wikidata": "Q20965633"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg",
-          "id": 36662,
-          "nombre": "Carey Mulligan",
-          "papel": "Alexandra (voice)",
-          "premios": [
-            {
-              "anio": 2009,
-              "premio": "Premi Hollywood a la millor actriu",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "BAFTA a la mejor actriz",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios de la Crítica Cinematográfica",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Independent Spirit",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Cristal",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2015,
-              "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Globo de Oro a la mejor actriz - Drama",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Premio del Cine Europeo a la mejor actriz europea",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2023,
-              "premio": "Globo de Oro a la mejor actriz de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2024,
-              "premio": "Óscar a la mejor actriz",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q219655"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg",
-          "id": 932967,
-          "nombre": "Mahershala Ali",
-          "papel": "Brenden (voice)",
-          "premios": [
-            {
-              "anio": 2017,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Premios Globo de Oro",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2019,
-              "premio": "BAFTA al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2017,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2019,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q360531"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/92oaBntIXhndCxUXaGywUyILIIE.jpg",
-          "id": 20766,
-          "nombre": "Richard E. Grant",
-          "papel": "Owl Rex (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/tKnuviliyeKNGlo26IU5gIrJAtd.jpg",
-          "id": 9780,
-          "nombre": "Angela Bassett",
-          "papel": "The General (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg",
-          "id": 1625558,
-          "nombre": "Awkwafina",
-          "papel": "Septima (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg",
-          "id": 561869,
-          "nombre": "Amandla Stenberg",
-          "papel": "Niamh (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg",
-          "id": 2887,
-          "nombre": "Tom Waits",
-          "papel": "Maksim (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg",
-          "id": 95101,
-          "nombre": "Charlie Day",
-          "papel": "Dmitri (voice)"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191170&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195984&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-30",
-          "12:00",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191169&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "12:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195989&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400331613",
-          "2026-12-31",
-          "12:00",
-          "VOSE",
-          "Sala 05",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191172&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "12:15",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195990&language=esp&theatre=24",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "La Prue, una nena valenta, emprèn la recerca del seu germà petit, segrestat i retingut al bosc prohibit, habitat per criatures encantades, aliats inesperats i adversaris temibles. El que comença com una cerca personal esdevé aviat una aventura espectacular de proporcions colossals, en què el destí de tot un món ocult depèn ara de les seves decisions.",
-        "en": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-        "es": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
-      },
-      "titulo": "Wildwood: El Bosque Salvaje",
-      "titulo_original": "Wildwood",
-      "tmdb": 791523,
-      "trailer": "qWX1ba0f-Qg"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/yo3DA4cmoDDe9hvE2PTjTYYUszq.jpg",
-          "id": 1569523,
-          "nombre": "Nobuharu Kamanaka",
-          "premios": [],
-          "wikidata": "Q11650847"
-        }
-      ],
-      "duracion": 93,
-      "estreno": "2026-10-22",
-      "fondo": "https://image.tmdb.org/t/p/w1280/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
-      "generos": [
-        "Animación",
-        "Acción",
-        "Misterio",
-        "Crimen"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/63Q2lgYVU13RCU6ljdKCQswO2j1.jpg",
-          "id": 1076573,
-          "nombre": "櫻井武晴"
-        }
-      ],
-      "id": "tmdb-1777750",
-      "idioma_original": "ja",
-      "imdb": "tt46656123",
-      "paises": [
-        "JP"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg",
-          "id": 68470,
-          "nombre": "Minami Takayama",
-          "papel": "Conan Edogawa (voice)",
-          "premios": [],
-          "wikidata": "Q1323029"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg",
-          "id": 90133,
-          "nombre": "Akemi Okamura",
-          "papel": "Ran Mouri (voice)",
-          "premios": [],
-          "wikidata": "Q264348"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg",
-          "id": 68472,
-          "nombre": "Kappei Yamaguchi",
-          "papel": "Shinichi Kudo (voice)",
-          "premios": [
-            {
-              "anio": 2019,
-              "premio": "Premi Kei Tomiyama",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q355173"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg",
-          "id": 237076,
-          "nombre": "Rikiya Koyama",
-          "papel": "Kogoro Mouri (voice)",
-          "premios": [
-            {
-              "anio": 2011,
-              "premio": "Premi Kei Tomiyama",
-              "tipo": "ganado"
-            }
-          ],
-          "wikidata": "Q1204898"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/9O5oVUq06ao6MXbYxQ93y8MwTMP.jpg",
-          "id": 1691461,
-          "nombre": "池田エライザ",
-          "papel": "Toko Satomi (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg",
-          "id": 142704,
-          "nombre": "Kenichi Ogata",
-          "papel": "Hiroshi Agasa (voice)"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg",
-          "id": 40325,
-          "nombre": "Megumi Hayashibara",
-          "papel": "Ai Haibara  (voice)"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:15",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196049&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "12:15",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196051&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-30",
-          "15:30",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196043&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "12:15",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196052&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
-          "2026-12-31",
-          "15:30",
-          "Català",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196046&language=esp&theatre=24",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Amb motiu de l'emissió d'un nou bitllet de 10.000 iens que presenta el disseny de la Torre Touto —fet que ha desfermat una gran expectació al país—, en Conan i la Lliga de Detectius Júnior, acompanyats pel professor Agasa, la Ran i la Sonoko, visiten la fàbrica de Nagano de l'Oficina d'Impressió de Bitllets del Japó. Mentrestant, es descobreixen bitllets falsos a l'escenari d'un assassinat a Tòquio, fet que porta el Departament de Policia Metropolitana a establir un centre d'investigació. Davant la confusió generalitzada que provoca la circulació inèdita de nous bitllets falsificats, en Conan i en Heiji es dirigeixen a Osaka, on se sospita que s'han imprès els bitllets falsos.",
-        "en": "As a new 10,000-yen banknote featuring the Touto Tower design is issued and the nation is swept up in excitement, Conan and the Junior Detective League, accompanied by Professor Agasa, Ran, and Sonoko, visit the Nagano factory of the Japan Banknote Printing Bureau. Meanwhile, counterfeit money is discovered at the scene of a murder in Tokyo, prompting the Metropolitan Police Department to establish an investigation headquarters. As the unprecedented circulation of counterfeit new banknotes throws the public into confusion, Conan and Heiji head to Osaka, where the counterfeit money is believed to have been printed.",
-        "es": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación."
-      },
-      "titulo": "Detective Conan: El caso especial número 30",
-      "titulo_ca": "El detectiu Conan. El cas especial número 30",
-      "titulo_original": "名探偵コナン 30号殺人事件",
-      "tmdb": 1777750,
-      "trailer": "j7avfamNcXE"
     },
     {
       "anio": 2026,
@@ -30876,6 +30033,439 @@
       "trailer": "nelkiuezJxg"
     },
     {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/yo3DA4cmoDDe9hvE2PTjTYYUszq.jpg",
+          "id": 1569523,
+          "nombre": "Nobuharu Kamanaka",
+          "premios": [],
+          "wikidata": "Q11650847"
+        }
+      ],
+      "duracion": 93,
+      "estreno": "2026-10-22",
+      "fondo": "https://image.tmdb.org/t/p/w1280/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
+      "generos": [
+        "Animación",
+        "Acción",
+        "Misterio",
+        "Crimen"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/63Q2lgYVU13RCU6ljdKCQswO2j1.jpg",
+          "id": 1076573,
+          "nombre": "櫻井武晴"
+        }
+      ],
+      "id": "tmdb-1777750",
+      "idioma_original": "ja",
+      "imdb": "tt46656123",
+      "paises": [
+        "JP"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg",
+          "id": 68470,
+          "nombre": "Minami Takayama",
+          "papel": "Conan Edogawa (voice)",
+          "premios": [],
+          "wikidata": "Q1323029"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg",
+          "id": 90133,
+          "nombre": "Akemi Okamura",
+          "papel": "Ran Mouri (voice)",
+          "premios": [],
+          "wikidata": "Q264348"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg",
+          "id": 68472,
+          "nombre": "Kappei Yamaguchi",
+          "papel": "Shinichi Kudo (voice)",
+          "premios": [
+            {
+              "anio": 2019,
+              "premio": "Premi Kei Tomiyama",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q355173"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg",
+          "id": 237076,
+          "nombre": "Rikiya Koyama",
+          "papel": "Kogoro Mouri (voice)",
+          "premios": [
+            {
+              "anio": 2011,
+              "premio": "Premi Kei Tomiyama",
+              "tipo": "ganado"
+            }
+          ],
+          "wikidata": "Q1204898"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/9O5oVUq06ao6MXbYxQ93y8MwTMP.jpg",
+          "id": 1691461,
+          "nombre": "池田エライザ",
+          "papel": "Toko Satomi (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg",
+          "id": 142704,
+          "nombre": "Kenichi Ogata",
+          "papel": "Hiroshi Agasa (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg",
+          "id": 40325,
+          "nombre": "Megumi Hayashibara",
+          "papel": "Ai Haibara  (voice)"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400267342",
+          "2026-12-30",
+          "12:15",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196051&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "15:30",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196043&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "12:15",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196052&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "15:30",
+          "Català",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196046&language=esp&theatre=24",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "Amb motiu de l'emissió d'un nou bitllet de 10.000 iens que presenta el disseny de la Torre Touto —fet que ha desfermat una gran expectació al país—, en Conan i la Lliga de Detectius Júnior, acompanyats pel professor Agasa, la Ran i la Sonoko, visiten la fàbrica de Nagano de l'Oficina d'Impressió de Bitllets del Japó. Mentrestant, es descobreixen bitllets falsos a l'escenari d'un assassinat a Tòquio, fet que porta el Departament de Policia Metropolitana a establir un centre d'investigació. Davant la confusió generalitzada que provoca la circulació inèdita de nous bitllets falsificats, en Conan i en Heiji es dirigeixen a Osaka, on se sospita que s'han imprès els bitllets falsos.",
+        "en": "As a new 10,000-yen banknote featuring the Touto Tower design is issued and the nation is swept up in excitement, Conan and the Junior Detective League, accompanied by Professor Agasa, Ran, and Sonoko, visit the Nagano factory of the Japan Banknote Printing Bureau. Meanwhile, counterfeit money is discovered at the scene of a murder in Tokyo, prompting the Metropolitan Police Department to establish an investigation headquarters. As the unprecedented circulation of counterfeit new banknotes throws the public into confusion, Conan and Heiji head to Osaka, where the counterfeit money is believed to have been printed.",
+        "es": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación."
+      },
+      "titulo": "Detective Conan: El caso especial número 30",
+      "titulo_ca": "El detectiu Conan. El cas especial número 30",
+      "titulo_original": "名探偵コナン 30号殺人事件",
+      "tmdb": 1777750,
+      "trailer": "j7avfamNcXE"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/5JmhiYsF0H1geSwbX5NtByZuJjC.jpg",
+          "id": 1033661,
+          "nombre": "Travis Knight",
+          "premios": [
+            {
+              "anio": 2015,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2020,
+              "premio": "Óscar a la mejor película de animación",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q7836302"
+        }
+      ],
+      "duracion": 132,
+      "edad": "12",
+      "estreno": "2026-10-22",
+      "fondo": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "generos": [
+        "Animación",
+        "Fantasía",
+        "Aventura",
+        "Familia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3Gi6tkPagXnoZHQkDmZUtqd2hrx.jpg",
+          "id": 154705,
+          "nombre": "Chris Butler"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gZ1Y7izxwByITTwzzPVHTbmHRAy.jpg",
+          "id": 1194157,
+          "nombre": "Colin Meloy"
+        },
+        {
+          "id": 3526351,
+          "nombre": "Carson Ellis"
+        }
+      ],
+      "id": "tmdb-791523",
+      "idioma_original": "en",
+      "imdb": "tt2056785",
+      "lema": "¿Hasta dónde llegarías por quienes amas?.",
+      "musica": [
+        {
+          "id": 11269,
+          "nombre": "Dario Marianelli"
+        }
+      ],
+      "nota": 8.2,
+      "paises": [
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ligDkFcgi5dE5SQpiaPX67FU1wy.jpg",
+          "id": 1768964,
+          "nombre": "Peyton Elizabeth Lee",
+          "papel": "Prue McKeel (voice)",
+          "premios": [],
+          "wikidata": "Q30069887"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg",
+          "id": 1277188,
+          "nombre": "Jacob Tremblay",
+          "papel": "Curtis Mehlberg (voice)",
+          "premios": [],
+          "wikidata": "Q20965633"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg",
+          "id": 36662,
+          "nombre": "Carey Mulligan",
+          "papel": "Alexandra (voice)",
+          "premios": [
+            {
+              "anio": 2009,
+              "premio": "Premi Hollywood a la millor actriu",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "BAFTA a la mejor actriz",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios de la Crítica Cinematográfica",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Independent Spirit",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Cristal",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2015,
+              "premio": "Premio Tony a la mejor actriz principal en una obra de teatro",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Globo de Oro a la mejor actriz - Drama",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Premio del Cine Europeo a la mejor actriz europea",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2023,
+              "premio": "Globo de Oro a la mejor actriz de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2024,
+              "premio": "Óscar a la mejor actriz",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q219655"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg",
+          "id": 932967,
+          "nombre": "Mahershala Ali",
+          "papel": "Brenden (voice)",
+          "premios": [
+            {
+              "anio": 2017,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Premios Globo de Oro",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2019,
+              "premio": "BAFTA al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2017,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2019,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q360531"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/92oaBntIXhndCxUXaGywUyILIIE.jpg",
+          "id": 20766,
+          "nombre": "Richard E. Grant",
+          "papel": "Owl Rex (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/tKnuviliyeKNGlo26IU5gIrJAtd.jpg",
+          "id": 9780,
+          "nombre": "Angela Bassett",
+          "papel": "The General (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg",
+          "id": 1625558,
+          "nombre": "Awkwafina",
+          "papel": "Septima (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg",
+          "id": 561869,
+          "nombre": "Amandla Stenberg",
+          "papel": "Niamh (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg",
+          "id": 2887,
+          "nombre": "Tom Waits",
+          "papel": "Maksim (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg",
+          "id": 95101,
+          "nombre": "Charlie Day",
+          "papel": "Dmitri (voice)"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400331613",
+          "2026-12-30",
+          "12:00",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191169&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-30",
+          "12:15",
+          "VOSE",
+          "Sala 06",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195989&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "99400331613",
+          "2026-12-31",
+          "12:00",
+          "VOSE",
+          "Sala 05",
+          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191172&language=esp&theatre=29",
+          null,
+          1
+        ],
+        [
+          "99400267342",
+          "2026-12-31",
+          "12:15",
+          "VOSE",
+          "Sala 06",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195990&language=esp&theatre=24",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "La Prue, una nena valenta, emprèn la recerca del seu germà petit, segrestat i retingut al bosc prohibit, habitat per criatures encantades, aliats inesperats i adversaris temibles. El que comença com una cerca personal esdevé aviat una aventura espectacular de proporcions colossals, en què el destí de tot un món ocult depèn ara de les seves decisions.",
+        "en": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+        "es": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
+      },
+      "titulo": "Wildwood: El Bosque Salvaje",
+      "titulo_original": "Wildwood",
+      "tmdb": 791523,
+      "trailer": "qWX1ba0f-Qg"
+    },
+    {
       "id": "p-tt113410",
       "imdb": "tt113410",
       "sesiones": [
@@ -30912,6 +30502,194 @@
       ],
       "titulo": "Concierto de fin de año ? En directo desde la Berliner Philharmonie Concerthouse",
       "titulo_original": "Concierto de Fin de Año de la Filarmónica de Berlín 2026"
+    },
+    {
+      "anio": 2026,
+      "cartel": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xfYLzdL5vJmMHz7faKyy80zY6xI.jpg",
+          "id": 74943,
+          "nombre": "Daniel Monzón",
+          "premios": [
+            {
+              "anio": 2010,
+              "premio": "Premio Goya a la mejor dirección",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Premio Goya al mejor guion adaptado",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Medallas del Círculo de Escritores Cinematográficos",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2021,
+              "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor guion adaptado",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Goya al mejor guion adaptado",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2009,
+              "premio": "Premi Mestre Mateo a la millor direcció",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 2010,
+              "premio": "Premio del Cine Europeo al mejor guionista",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 2022,
+              "premio": "Premio Gaudí a la mejor dirección",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q3701686"
+        }
+      ],
+      "duracion": 136,
+      "estreno": "2026-11-06",
+      "fondo": "https://image.tmdb.org/t/p/w1280/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "generos": [
+        "Drama"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xfYLzdL5vJmMHz7faKyy80zY6xI.jpg",
+          "id": 74943,
+          "nombre": "Daniel Monzón"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qYQR7mQVKtDe4ojUxaCEK83689q.jpg",
+          "id": 3788,
+          "nombre": "Jorge Guerricaechevarría"
+        }
+      ],
+      "id": "tmdb-1522071",
+      "idioma_original": "es",
+      "imdb": "tt37729109",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/aYZZhbkZvOJ8aQUQSqMjnILmbK4.jpg",
+          "id": 14351,
+          "nombre": "Roque Baños"
+        }
+      ],
+      "paises": [
+        "ES",
+        "FR"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/pwjNbRQP4GXVREfB96SuzHh2hqq.jpg",
+          "id": 3578018,
+          "nombre": "Zoe Bonafonte",
+          "papel": "Ana"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vevzhH6YvwBaZrCbbMhCSD3cQb7.jpg",
+          "id": 5594317,
+          "nombre": "Manuela Calle",
+          "papel": "Sole"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/L4IuSo5mhieqh2F7Ydm4PmLGd6.jpg",
+          "id": 3813575,
+          "nombre": "Carla Domínguez",
+          "papel": "Pilar"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/hNjgPdRfRMmoxuZhKmhcZEThT4a.jpg",
+          "id": 4443627,
+          "nombre": "María Gandiaga",
+          "papel": "Marifé"
+        },
+        {
+          "id": 3980931,
+          "nombre": "Shiara Fernández",
+          "papel": "Rosa"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/uC6ZquT9cTTgZfJ1SLMTYZXrU1u.jpg",
+          "id": 1331728,
+          "nombre": "Adelfa Calvo",
+          "papel": "Hermana Socorro"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/mOKV46oz3rM0pHXrUiRrwsGIvrY.jpg",
+          "id": 3654,
+          "nombre": "Malena Gutiérrez",
+          "papel": "Hermana Concha"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/sIrtL9uYojHzvE32mBPpziXlmQT.jpg",
+          "id": 3258938,
+          "nombre": "María Cerezuela",
+          "papel": "Hermana Lucía"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ou2XHlMQaETXzRzm93lqFfLzKXZ.jpg",
+          "id": 2844026,
+          "nombre": "Belén Cruz",
+          "papel": "Hermana Francisca"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/y8TEc4i2sdERhtXjYDTT5jnakiI.jpg",
+          "id": 2270206,
+          "nombre": "Xavi Sáez",
+          "papel": "Rodrigo"
+        }
+      ],
+      "sesiones": [
+        [
+          "99400267342",
+          "2026-12-29",
+          "20:15",
+          "Castellano",
+          "Sala 09",
+          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196038&language=esp&theatre=24",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-29",
+          "22:30",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224118&language=ESP",
+          null,
+          1
+        ],
+        [
+          "75990131879",
+          "2026-12-30",
+          "22:30",
+          "Castellano",
+          null,
+          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224148&language=ESP",
+          null,
+          1
+        ]
+      ],
+      "sinopsis": {
+        "ca": "L’any 1974, l’Ana (Zoe Bonafonte) és una noia rebel de 19 anys, si més no, per la seva família benestant. Després d’escapar-se de casa una nit, el pare decideix posar-la en mans del \"Patronato de Protección a la Mujer\", institució especialitzada en 'dones caigudes o a punt de caure'. La traslladen de Barcelona a Madrid perquè ingressi en un reformatori regentat per monges, on queda sotmesa a un règim disciplinari brutal. Allà haurà de trobar la manera de sobreviure, buscant consol i suport en l’amistat amb la Sole (Manuela Calle), una noia de poble amb una vitalitat contagiosa, i amb altres noies que es troben en la mateixa situació",
+        "en": "In the mid-to-late 1970s, two young women from different social backgrounds meet inside the Patronato de Protección a la Mujer (Women’s Protection Board), a state-backed institution that confined thousands of women, many single mothers, in convents and boarding schools under the guise of moral 'reform'. Ana, a rebellious 19-year-old from Barcelona, is sent by her wealthy father to a Patronato facility overseen by the merciless Sister Socorro. Amid the harsh conditions, Ana forms a deep bond with Sole, a friendship tested by escape attempts, reprisals, and an ultimate sacrifice.",
+        "es": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación."
+      },
+      "titulo": "Ruega por nosotras",
+      "titulo_original": "Ruega por nosotras",
+      "tmdb": 1522071,
+      "trailer": "JYAoX8VqKw0"
     },
     {
       "anio": 2026,
@@ -31459,16 +31237,6 @@
       "sesiones": [
         [
           "99400331613",
-          "2026-12-29",
-          "12:10",
-          "VOSE",
-          "Sala 04",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191109&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
           "2026-12-30",
           "12:10",
           "VOSE",
@@ -31497,6 +31265,34 @@
       "titulo_original": "Digger",
       "tmdb": 1248832,
       "trailer": "xU2jWSsaWY0"
+    },
+    {
+      "agenda": "open_data_bcn:99400786566",
+      "gratis": true,
+      "id": "p-t-el-gran-nadal-dels-animals",
+      "sesiones": [
+        [
+          "agenda:barcelona:via22400-75",
+          "2026-12-29",
+          "11:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        [
+          "agenda:barcelona:via22400-75",
+          "2026-12-29",
+          "12:00",
+          null,
+          null,
+          null,
+          null,
+          0
+        ]
+      ],
+      "titulo": "El gran Nadal dels animals"
     },
     {
       "anio": 2026,
@@ -31643,16 +31439,6 @@
         }
       ],
       "sesiones": [
-        [
-          "99400331613",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 06",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191113&language=esp&theatre=29",
-          null,
-          1
-        ],
         [
           "99400331613",
           "2026-12-30",
@@ -32156,16 +31942,6 @@
       "sesiones": [
         [
           "99400331613",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 07",
-          "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=191117&language=esp&theatre=29",
-          null,
-          1
-        ],
-        [
-          "99400331613",
           "2026-12-30",
           "12:00",
           "VOSE",
@@ -32595,16 +32371,6 @@
       "sesiones": [
         [
           "99400267342",
-          "2026-12-29",
-          "12:00",
-          "VOSE",
-          "Sala 12",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196088&language=esp&theatre=24",
-          null,
-          1
-        ],
-        [
-          "99400267342",
           "2026-12-30",
           "12:00",
           "VOSE",
@@ -32635,312 +32401,527 @@
       "trailer": "tPf0_b026Ck"
     },
     {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "anio": 1946,
+      "cartel": "https://image.tmdb.org/t/p/w500/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
       "direccion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/xfYLzdL5vJmMHz7faKyy80zY6xI.jpg",
-          "id": 74943,
-          "nombre": "Daniel Monzón",
+          "foto": "https://image.tmdb.org/t/p/w185/1OTZ7CEdEawDgA4qiBidpWTKE2x.jpg",
+          "id": 2662,
+          "nombre": "Frank Capra",
           "premios": [
             {
-              "anio": 2010,
-              "premio": "Premio Goya a la mejor dirección",
+              "anio": 1986,
+              "premio": "Medalla Nacional de las Artes",
               "tipo": "ganado"
             },
             {
-              "anio": 2010,
-              "premio": "Premio Goya al mejor guion adaptado",
+              "anio": 1935,
+              "premio": "Óscar al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1937,
+              "premio": "Óscar al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1939,
+              "premio": "Óscar al mejor director",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1982,
+              "premio": "Brunelleschi Lifetime Achievement Award",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1970,
+              "premio": "Premi Golden Plate",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla por Servicio Distinguido del Ejército",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Legión al Mérito",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de la Victoria",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de la Campaña Americana",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de Victoria Segunda Guerra Mundial",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "National Board of Review por Mejor Película",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Oficial honorífic de l'Orde de l'Imperi Britànic",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1974,
+              "premio": "Premio Inkpot",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1934,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1935,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1937,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1939,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1940,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1947,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q51492"
+        }
+      ],
+      "duracion": 129,
+      "edad": "APTA",
+      "estreno": "1946-12-20",
+      "fondo": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "generos": [
+        "Drama",
+        "Familia",
+        "Fantasía"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/4PPMyzYew3IEx7EERbOIKSobeFw.jpg",
+          "id": 26159,
+          "nombre": "Frances Goodrich"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1OTZ7CEdEawDgA4qiBidpWTKE2x.jpg",
+          "id": 2662,
+          "nombre": "Frank Capra"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/1W4D2IfDxZuvqL11BuMujBAn73v.jpg",
+          "id": 26160,
+          "nombre": "Albert Hackett"
+        }
+      ],
+      "id": "tmdb-1585",
+      "idioma_original": "en",
+      "imdb": "tt0038650",
+      "lema": "Cada vida cuenta",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/oYL6Tiuf7MuFEd5F7vf7Dt5vHmF.jpg",
+          "id": 4082,
+          "nombre": "Dimitri Tiomkin"
+        }
+      ],
+      "nota": 8.3,
+      "paises": [
+        "US"
+      ],
+      "premios": [
+        {
+          "anio": null,
+          "premio": "National Board of Review a las 10 Películas más Destacadas",
+          "tipo": "ganado"
+        },
+        {
+          "anio": 1947,
+          "premio": "Óscar al mejor actor",
+          "tipo": "nominado"
+        },
+        {
+          "anio": 1947,
+          "premio": "Óscar al mejor director",
+          "tipo": "nominado"
+        },
+        {
+          "anio": 1947,
+          "premio": "Óscar al mejor montaje",
+          "tipo": "nominado"
+        },
+        {
+          "anio": 1947,
+          "premio": "Óscar a la mejor película",
+          "tipo": "nominado"
+        },
+        {
+          "anio": 1947,
+          "premio": "Óscar al mejor sonido",
+          "tipo": "nominado"
+        }
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3CU3yG3rCTlG3SwxI9iUOzfHtfX.jpg",
+          "id": 854,
+          "nombre": "James Stewart",
+          "papel": "George Bailey",
+          "premios": [
+            {
+              "anio": null,
+              "premio": "Cruz de guerra 1939-1945",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Cruz de Vuelo Distinguido",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1985,
+              "premio": "Medalla Presidencial de la Libertad",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla del Aire",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla a la Distinció",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de la Reserva de les Forces Armades",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Cruz de Guerra",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1941,
+              "premio": "Óscar al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1964,
+              "premio": "Premio Cecil B. DeMille",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1968,
+              "premio": "Premio de Honor del Sindicato de Actores",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1980,
+              "premio": "Brunelleschi Lifetime Achievement Award",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1983,
+              "premio": "Premio Kennedy Center Honors",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1984,
+              "premio": "Óscar honorífico",
               "tipo": "ganado"
             },
             {
               "anio": 2009,
-              "premio": "Medallas del Círculo de Escritores Cinematográficos",
+              "premio": "Salón de la Fama de la Aviación Nacional",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de Victoria Segunda Guerra Mundial",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Oso de Plata",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla por Servicio Distinguido del Ejército",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Medalla de la Campaña Europea-Africana-Medio Oriente",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1984,
+              "premio": "Golden Boot Awards",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1982,
+              "premio": "Oso de Oro Honorífico",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Copa Volpi al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1940,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1941,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1947,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1951,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1950,
+              "premio": "Globo de Oro al mejor actor - Drama",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1960,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1962,
+              "premio": "Globo de Oro al mejor actor - Comedia o musical",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1964,
+              "premio": "Premio Cecil B. DeMille",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q102462"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/gO2sb3qfGWn9beecguFErp0tlv9.jpg",
+          "id": 17752,
+          "nombre": "Donna Reed",
+          "papel": "Mary Hatch",
+          "premios": [
+            {
+              "anio": 1954,
+              "premio": "Óscar a la mejor actriz de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1962,
+              "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
               "tipo": "ganado"
             },
             {
               "anio": 2021,
-              "premio": "Medalla del Círculo de Escritores Cinematográficos al mejor guion adaptado",
+              "premio": "Salón de la Fama de las mujeres de Iowa",
               "tipo": "ganado"
             },
             {
-              "anio": 2022,
-              "premio": "Premio Goya al mejor guion adaptado",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Premi Mestre Mateo a la millor direcció",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2010,
-              "premio": "Premio del Cine Europeo al mejor guionista",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 2022,
-              "premio": "Premio Gaudí a la mejor dirección",
+              "anio": 1954,
+              "premio": "Óscar a la mejor actriz de reparto",
               "tipo": "nominado"
             }
           ],
-          "wikidata": "Q3701686"
-        }
-      ],
-      "duracion": 136,
-      "estreno": "2026-11-06",
-      "fondo": "https://image.tmdb.org/t/p/w1280/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "generos": [
-        "Drama"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xfYLzdL5vJmMHz7faKyy80zY6xI.jpg",
-          "id": 74943,
-          "nombre": "Daniel Monzón"
+          "wikidata": "Q224021"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/qYQR7mQVKtDe4ojUxaCEK83689q.jpg",
-          "id": 3788,
-          "nombre": "Jorge Guerricaechevarría"
-        }
-      ],
-      "id": "tmdb-1522071",
-      "idioma_original": "es",
-      "imdb": "tt37729109",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/aYZZhbkZvOJ8aQUQSqMjnILmbK4.jpg",
-          "id": 14351,
-          "nombre": "Roque Baños"
-        }
-      ],
-      "paises": [
-        "ES",
-        "FR"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/pwjNbRQP4GXVREfB96SuzHh2hqq.jpg",
-          "id": 3578018,
-          "nombre": "Zoe Bonafonte",
-          "papel": "Ana"
+          "foto": "https://image.tmdb.org/t/p/w185/1Tp5aKxF8n6iwTpviwLrxe1krm3.jpg",
+          "id": 17753,
+          "nombre": "Lionel Barrymore",
+          "papel": "Mr. Potter",
+          "premios": [
+            {
+              "anio": 1931,
+              "premio": "Óscar al mejor actor",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Óscar al mejor actor",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1929,
+              "premio": "Óscar al mejor director",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q295593"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/vevzhH6YvwBaZrCbbMhCSD3cQb7.jpg",
-          "id": 5594317,
-          "nombre": "Manuela Calle",
-          "papel": "Sole"
+          "foto": "https://image.tmdb.org/t/p/w185/uOhcftGVj7tPrCKBYHYtYPlQKUP.jpg",
+          "id": 3383,
+          "nombre": "Thomas Mitchell",
+          "papel": "Uncle Billy",
+          "premios": [
+            {
+              "anio": 1940,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1953,
+              "premio": "Premio Tony al mejor actor principal en un musical",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Estrella del Paseo de la Fama de Hollywood",
+              "tipo": "ganado"
+            },
+            {
+              "anio": null,
+              "premio": "Primetime Emmy al mejor actor - Miniserie o telefilme",
+              "tipo": "ganado"
+            },
+            {
+              "anio": 1938,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            },
+            {
+              "anio": 1940,
+              "premio": "Oscar al mejor actor de reparto",
+              "tipo": "nominado"
+            }
+          ],
+          "wikidata": "Q317026"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/L4IuSo5mhieqh2F7Ydm4PmLGd6.jpg",
-          "id": 3813575,
-          "nombre": "Carla Domínguez",
-          "papel": "Pilar"
+          "foto": "https://image.tmdb.org/t/p/w185/cfIfjkovcHOUyLW25eVAr8NvuvG.jpg",
+          "id": 7666,
+          "nombre": "Henry Travers",
+          "papel": "Clarence"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/hNjgPdRfRMmoxuZhKmhcZEThT4a.jpg",
-          "id": 4443627,
-          "nombre": "María Gandiaga",
-          "papel": "Marifé"
+          "foto": "https://image.tmdb.org/t/p/w185/eMBdRplrMZfv7xC5FjzfOiOOb3E.jpg",
+          "id": 17755,
+          "nombre": "Beulah Bondi",
+          "papel": "Mrs. Bailey"
         },
         {
-          "id": 3980931,
-          "nombre": "Shiara Fernández",
-          "papel": "Rosa"
+          "foto": "https://image.tmdb.org/t/p/w185/zmPkR8mUFDNGYNl3iTLh9uehNTn.jpg",
+          "id": 17759,
+          "nombre": "Frank Faylen",
+          "papel": "Ernie"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/uC6ZquT9cTTgZfJ1SLMTYZXrU1u.jpg",
-          "id": 1331728,
-          "nombre": "Adelfa Calvo",
-          "papel": "Hermana Socorro"
+          "foto": "https://image.tmdb.org/t/p/w185/6F8pPEwBHWDpX04R8LkARFejwtC.jpg",
+          "id": 4303,
+          "nombre": "Ward Bond",
+          "papel": "Bert"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/mOKV46oz3rM0pHXrUiRrwsGIvrY.jpg",
-          "id": 3654,
-          "nombre": "Malena Gutiérrez",
-          "papel": "Hermana Concha"
+          "foto": "https://image.tmdb.org/t/p/w185/xmFkXMemsrKZkveOXXU4mxgBxD7.jpg",
+          "id": 77081,
+          "nombre": "Gloria Grahame",
+          "papel": "Violet"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/sIrtL9uYojHzvE32mBPpziXlmQT.jpg",
-          "id": 3258938,
-          "nombre": "María Cerezuela",
-          "papel": "Hermana Lucía"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/ou2XHlMQaETXzRzm93lqFfLzKXZ.jpg",
-          "id": 2844026,
-          "nombre": "Belén Cruz",
-          "papel": "Hermana Francisca"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/y8TEc4i2sdERhtXjYDTT5jnakiI.jpg",
-          "id": 2270206,
-          "nombre": "Xavi Sáez",
-          "papel": "Rodrigo"
+          "foto": "https://image.tmdb.org/t/p/w185/be4wXVyhbvdbViK0gOZSrdbfie8.jpg",
+          "id": 33278,
+          "nombre": "H.B. Warner",
+          "papel": "Mr. Gower"
         }
       ],
       "sesiones": [
         [
-          "99400267342",
-          "2026-12-29",
-          "20:15",
-          "Castellano",
-          "Sala 09",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196038&language=esp&theatre=24",
+          "99217141611",
+          "2027-01-01",
+          "18:30",
+          "VOSE",
+          "Sala 06",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=120152&language=esp&theatre=26",
           null,
           1
         ],
         [
-          "75990131879",
-          "2026-12-29",
-          "22:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224118&language=ESP",
-          null,
-          1
-        ],
-        [
-          "75990131879",
-          "2026-12-30",
-          "22:30",
-          "Castellano",
-          null,
-          "https://verdibcn.admit-one.eu/?p=tickets&s=VERDIBCN&perfCode=224148&language=ESP",
+          "99217141611",
+          "2027-01-01",
+          "18:30",
+          "VOSE",
+          "Sala 01",
+          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=117157&language=esp&theatre=26",
           null,
           1
         ]
       ],
       "sinopsis": {
-        "ca": "L’any 1974, l’Ana (Zoe Bonafonte) és una noia rebel de 19 anys, si més no, per la seva família benestant. Després d’escapar-se de casa una nit, el pare decideix posar-la en mans del \"Patronato de Protección a la Mujer\", institució especialitzada en 'dones caigudes o a punt de caure'. La traslladen de Barcelona a Madrid perquè ingressi en un reformatori regentat per monges, on queda sotmesa a un règim disciplinari brutal. Allà haurà de trobar la manera de sobreviure, buscant consol i suport en l’amistat amb la Sole (Manuela Calle), una noia de poble amb una vitalitat contagiosa, i amb altres noies que es troben en la mateixa situació",
-        "en": "In the mid-to-late 1970s, two young women from different social backgrounds meet inside the Patronato de Protección a la Mujer (Women’s Protection Board), a state-backed institution that confined thousands of women, many single mothers, in convents and boarding schools under the guise of moral 'reform'. Ana, a rebellious 19-year-old from Barcelona, is sent by her wealthy father to a Patronato facility overseen by the merciless Sister Socorro. Amid the harsh conditions, Ana forms a deep bond with Sole, a friendship tested by escape attempts, reprisals, and an ultimate sacrifice.",
-        "es": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación."
+        "ca": "Bons sentiments i inoblidables interpretacions per a la història d'un home que contempla com hagués estat la vida dels que l'envolten si ell no hagués existit, i d'un entranyable àngel que vol aconseguir les seves ales.",
+        "en": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
+        "es": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario."
       },
-      "titulo": "Ruega por nosotras",
-      "titulo_original": "Ruega por nosotras",
-      "tmdb": 1522071,
-      "trailer": "JYAoX8VqKw0"
-    },
-    {
-      "agenda": "open_data_bcn:99400786566",
-      "gratis": true,
-      "id": "p-t-el-gran-nadal-dels-animals",
-      "sesiones": [
-        [
-          "agenda:barcelona:via22400-75",
-          "2026-12-29",
-          "11:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ],
-        [
-          "agenda:barcelona:via22400-75",
-          "2026-12-29",
-          "12:00",
-          null,
-          null,
-          null,
-          null,
-          0
-        ]
-      ],
-      "titulo": "El gran Nadal dels animals"
-    },
-    {
-      "anio": 2026,
-      "cartel": "https://image.tmdb.org/t/p/w500/gEMCs6RPDJFSAFkc9JXxhaL0AGV.jpg",
-      "direccion": [
-        {
-          "id": 4124423,
-          "nombre": "Ha Jung-jae"
-        }
-      ],
-      "duracion": 180,
-      "estreno": "2026-12-29",
-      "generos": [
-        "Música"
-      ],
-      "id": "tmdb-1820088",
-      "idioma_original": "ko",
-      "imdb": "tt50488328",
-      "paises": [
-        "KR"
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fp7SZl4UxSpSEyo3lQQdOr0yjCY.jpg",
-          "id": 1544084,
-          "nombre": "알엠",
-          "papel": "Self",
-          "premios": [],
-          "wikidata": "Q20514446"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/cothCnRmZXC63olRZ816lZoGMDc.jpg",
-          "id": 1544088,
-          "nombre": "진",
-          "papel": "Self",
-          "premios": [],
-          "wikidata": "Q24276424"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/83xf9EkLK3k7CJSaXe3iVgBC6S3.jpg",
-          "id": 1544086,
-          "nombre": "슈가",
-          "papel": "Self",
-          "premios": [],
-          "wikidata": "Q21075020"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/2xZu36Z6JFT95AIzazyRHW51dC1.jpg",
-          "id": 1544090,
-          "nombre": "제이홉",
-          "papel": "Self",
-          "premios": [],
-          "wikidata": "Q16236223"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/fJeCtQ5FvKSzPpUkyi0rVNmQRjL.jpg",
-          "id": 1544092,
-          "nombre": "지민",
-          "papel": "Self"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/jPCklfz8cAXfvRptmeNeYBa9Myf.jpg",
-          "id": 1544093,
-          "nombre": "뷔",
-          "papel": "Self"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/2O7wrPFZtdfNJ5w6LGlIri3Xd0.jpg",
-          "id": 1544095,
-          "nombre": "정국",
-          "papel": "Self"
-        }
-      ],
-      "sesiones": [
-        [
-          "99400267342",
-          "2026-12-29",
-          "12:45",
-          "VO",
-          "Sala 05",
-          "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=193883&language=esp&theatre=24",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "en": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join BTS for the grand year-end finale in Jakarta in December and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide."
-      },
-      "titulo": "BTS WORLD TOUR [ARIRANG] in Jakarta",
-      "titulo_original": "BTS WORLD TOUR [ARIRANG] in Jakarta",
-      "tmdb": 1820088,
-      "trailer": "xzTFYPnoum8"
+      "titulo": "¡Qué bello es vivir!",
+      "titulo_ca": "Que bonic que és viure",
+      "titulo_original": "It's a Wonderful Life",
+      "tmdb": 1585,
+      "trailer": "iLR3gZrU2Xo"
     },
     {
       "agenda": "open_data_bcn:99400753553",
@@ -34355,519 +34336,6 @@
         ]
       ],
       "titulo": "Sol a casa"
-    },
-    {
-      "anio": 1946,
-      "cartel": "https://image.tmdb.org/t/p/w500/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-      "direccion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1OTZ7CEdEawDgA4qiBidpWTKE2x.jpg",
-          "id": 2662,
-          "nombre": "Frank Capra",
-          "premios": [
-            {
-              "anio": 1986,
-              "premio": "Medalla Nacional de las Artes",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1935,
-              "premio": "Óscar al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1937,
-              "premio": "Óscar al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1939,
-              "premio": "Óscar al mejor director",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1982,
-              "premio": "Brunelleschi Lifetime Achievement Award",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1970,
-              "premio": "Premi Golden Plate",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla por Servicio Distinguido del Ejército",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Legión al Mérito",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de la Victoria",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de la Campaña Americana",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de Victoria Segunda Guerra Mundial",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "National Board of Review por Mejor Película",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Oficial honorífic de l'Orde de l'Imperi Britànic",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1974,
-              "premio": "Premio Inkpot",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1934,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1935,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1937,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1939,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1940,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1947,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q51492"
-        }
-      ],
-      "duracion": 129,
-      "edad": "APTA",
-      "estreno": "1946-12-20",
-      "fondo": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "generos": [
-        "Drama",
-        "Familia",
-        "Fantasía"
-      ],
-      "guion": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/4PPMyzYew3IEx7EERbOIKSobeFw.jpg",
-          "id": 26159,
-          "nombre": "Frances Goodrich"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1OTZ7CEdEawDgA4qiBidpWTKE2x.jpg",
-          "id": 2662,
-          "nombre": "Frank Capra"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1W4D2IfDxZuvqL11BuMujBAn73v.jpg",
-          "id": 26160,
-          "nombre": "Albert Hackett"
-        }
-      ],
-      "id": "tmdb-1585",
-      "idioma_original": "en",
-      "imdb": "tt0038650",
-      "lema": "Cada vida cuenta",
-      "musica": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/oYL6Tiuf7MuFEd5F7vf7Dt5vHmF.jpg",
-          "id": 4082,
-          "nombre": "Dimitri Tiomkin"
-        }
-      ],
-      "nota": 8.3,
-      "paises": [
-        "US"
-      ],
-      "premios": [
-        {
-          "anio": null,
-          "premio": "National Board of Review a las 10 Películas más Destacadas",
-          "tipo": "ganado"
-        },
-        {
-          "anio": 1947,
-          "premio": "Óscar al mejor actor",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 1947,
-          "premio": "Óscar al mejor director",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 1947,
-          "premio": "Óscar al mejor montaje",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 1947,
-          "premio": "Óscar a la mejor película",
-          "tipo": "nominado"
-        },
-        {
-          "anio": 1947,
-          "premio": "Óscar al mejor sonido",
-          "tipo": "nominado"
-        }
-      ],
-      "reparto": [
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/3CU3yG3rCTlG3SwxI9iUOzfHtfX.jpg",
-          "id": 854,
-          "nombre": "James Stewart",
-          "papel": "George Bailey",
-          "premios": [
-            {
-              "anio": null,
-              "premio": "Cruz de guerra 1939-1945",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Cruz de Vuelo Distinguido",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1985,
-              "premio": "Medalla Presidencial de la Libertad",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla del Aire",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla a la Distinció",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de la Reserva de les Forces Armades",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Cruz de Guerra",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1941,
-              "premio": "Óscar al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1964,
-              "premio": "Premio Cecil B. DeMille",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1968,
-              "premio": "Premio de Honor del Sindicato de Actores",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1980,
-              "premio": "Brunelleschi Lifetime Achievement Award",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1983,
-              "premio": "Premio Kennedy Center Honors",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1984,
-              "premio": "Óscar honorífico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2009,
-              "premio": "Salón de la Fama de la Aviación Nacional",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de Victoria Segunda Guerra Mundial",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Oso de Plata",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla por Servicio Distinguido del Ejército",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Medalla de la Campaña Europea-Africana-Medio Oriente",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1984,
-              "premio": "Golden Boot Awards",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1982,
-              "premio": "Oso de Oro Honorífico",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Copa Volpi al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1940,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1941,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1947,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1951,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1950,
-              "premio": "Globo de Oro al mejor actor - Drama",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1960,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1962,
-              "premio": "Globo de Oro al mejor actor - Comedia o musical",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1964,
-              "premio": "Premio Cecil B. DeMille",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q102462"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/gO2sb3qfGWn9beecguFErp0tlv9.jpg",
-          "id": 17752,
-          "nombre": "Donna Reed",
-          "papel": "Mary Hatch",
-          "premios": [
-            {
-              "anio": 1954,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1962,
-              "premio": "Globo de Oro a la mejor actriz de serie de televisión - Drama",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 2021,
-              "premio": "Salón de la Fama de las mujeres de Iowa",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1954,
-              "premio": "Óscar a la mejor actriz de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q224021"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/1Tp5aKxF8n6iwTpviwLrxe1krm3.jpg",
-          "id": 17753,
-          "nombre": "Lionel Barrymore",
-          "papel": "Mr. Potter",
-          "premios": [
-            {
-              "anio": 1931,
-              "premio": "Óscar al mejor actor",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Óscar al mejor actor",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1929,
-              "premio": "Óscar al mejor director",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q295593"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/uOhcftGVj7tPrCKBYHYtYPlQKUP.jpg",
-          "id": 3383,
-          "nombre": "Thomas Mitchell",
-          "papel": "Uncle Billy",
-          "premios": [
-            {
-              "anio": 1940,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1953,
-              "premio": "Premio Tony al mejor actor principal en un musical",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Estrella del Paseo de la Fama de Hollywood",
-              "tipo": "ganado"
-            },
-            {
-              "anio": null,
-              "premio": "Primetime Emmy al mejor actor - Miniserie o telefilme",
-              "tipo": "ganado"
-            },
-            {
-              "anio": 1938,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            },
-            {
-              "anio": 1940,
-              "premio": "Oscar al mejor actor de reparto",
-              "tipo": "nominado"
-            }
-          ],
-          "wikidata": "Q317026"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/cfIfjkovcHOUyLW25eVAr8NvuvG.jpg",
-          "id": 7666,
-          "nombre": "Henry Travers",
-          "papel": "Clarence"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/eMBdRplrMZfv7xC5FjzfOiOOb3E.jpg",
-          "id": 17755,
-          "nombre": "Beulah Bondi",
-          "papel": "Mrs. Bailey"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/zmPkR8mUFDNGYNl3iTLh9uehNTn.jpg",
-          "id": 17759,
-          "nombre": "Frank Faylen",
-          "papel": "Ernie"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/6F8pPEwBHWDpX04R8LkARFejwtC.jpg",
-          "id": 4303,
-          "nombre": "Ward Bond",
-          "papel": "Bert"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/xmFkXMemsrKZkveOXXU4mxgBxD7.jpg",
-          "id": 77081,
-          "nombre": "Gloria Grahame",
-          "papel": "Violet"
-        },
-        {
-          "foto": "https://image.tmdb.org/t/p/w185/be4wXVyhbvdbViK0gOZSrdbfie8.jpg",
-          "id": 33278,
-          "nombre": "H.B. Warner",
-          "papel": "Mr. Gower"
-        }
-      ],
-      "sesiones": [
-        [
-          "99217141611",
-          "2027-01-01",
-          "18:30",
-          "VOSE",
-          "Sala 01",
-          "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=117157&language=esp&theatre=26",
-          null,
-          1
-        ]
-      ],
-      "sinopsis": {
-        "ca": "Bons sentiments i inoblidables interpretacions per a la història d'un home que contempla com hagués estat la vida dels que l'envolten si ell no hagués existit, i d'un entranyable àngel que vol aconseguir les seves ales.",
-        "en": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
-        "es": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario."
-      },
-      "titulo": "¡Qué bello es vivir!",
-      "titulo_ca": "Que bonic que és viure",
-      "titulo_original": "It's a Wonderful Life",
-      "tmdb": 1585,
-      "trailer": "iLR3gZrU2Xo"
     }
   ]
 }
