@@ -44,6 +44,26 @@
     "id": "p-t-curtmetratges-contra-l-edatisme",
     "titulo": "Curtmetratges contra l'edatisme"
   },
+  "p-t-el-aprendiz-de-papa-noel": {
+    "agenda": "open_data_bcn:99400753553",
+    "caducado": "2026-12-29",
+    "cartel": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/A-CC-07351-0001-PF_thumbnail_cat.760x428.a360c483.jpg",
+    "id": "p-t-el-aprendiz-de-papa-noel",
+    "sinopsis": {
+      "ca": "El Pare Noel no es vol jubilar, però el reglament ho exigeix: ha de buscar un jove aprenent que el pugui succeir. L'escollit haurà de ser seleccionat entre milions d'infants d'arreu del món i complir tres requisits molt concrets: dir-se Nicolau, ser orfe i tenir un cor pur. A l'altre extrem del planeta, viu un nen que compleix tots aquests requisits, però per por i falta d'autoestima no sembla el candidat idoni. Acceptarà el Pare Noel cedir el seu lloc i ajudar l'aprenent a preparar-se per assumir aquesta gran responsabilitat?\nTítol original:\nApprenti Père-Noël, Luc Vinciguerra, França, 2010.\nDurada de la projecció: 80 minuts\nEdat recomanada: + 5 anys\nAl començament de cada sessió, l'equip educatiu presenta la pel·lícula proporcionant les claus bàsiques per interpretar-la i gaudir-ne, i convida el públic a un debat en família posterior a la projecció.\nEls menors de 3 anys tenen l'entrada"
+    },
+    "titulo": "El aprendiz de Papá Noel"
+  },
+  "p-t-el-gran-nadal-dels-animals": {
+    "agenda": "open_data_bcn:99400786566",
+    "caducado": "2026-12-29",
+    "gratis": true,
+    "id": "p-t-el-gran-nadal-dels-animals",
+    "sinopsis": {
+      "ca": "Llargmetratge.\nS'acosta el Nadal i la impaciència creix al bosc: tots els animals es preparen per viure un moment màgic durant l'hivern… Però, el desastre aguaita! Cal salvar el trineu del Pare Noel! És una missió per als nostres amics, la guineu i la cigonya, mentre que un pollet farà tot el possible per salvar la gran festa al galliner. Cinc aventures plenes de poesia per celebrar l'arribada de l'hivern i el Nadal, on els seus protagonistes els animals aprendran el valor de l'ajuda mútua, la generositat i redescobriran la bellesa de la natura.\nPer a infants de més de 3 anys.\nPlaces limitades amb inscripció prèvia, presencialment o bé en línia, a partir del dilluns 14 de desembre."
+    },
+    "titulo": "El gran Nadal dels animals"
+  },
   "p-t-el-preu-de-somiar": {
     "agenda": "open_data_bcn:99400778417",
     "caducado": "2026-12-11",
@@ -81,12 +101,6 @@
     "gratis": true,
     "id": "p-t-jacob-mimi-i-els-gossos-del-barri",
     "titulo": "Jacob, mimi i els gossos del barri"
-  },
-  "p-t-kiriku-i-la-bruixa": {
-    "agenda": "open_data_bcn:99400789371",
-    "caducado": "2026-11-29",
-    "id": "p-t-kiriku-i-la-bruixa",
-    "titulo": "Kirikú i la bruixa"
   },
   "p-t-l-emilie-i-el-secret-de-les-tempestes": {
     "agenda": "open_data_bcn:99400777824",
@@ -1909,321 +1923,6 @@
     "titulo": "Alberi erranti",
     "titulo_original": "Alberi erranti",
     "tmdb": 1123892
-  },
-  "tmdb-11621": {
-    "anio": 1992,
-    "caducado": "2026-11-29",
-    "cartel": "https://image.tmdb.org/t/p/w500/iNwzpNGTt6hTjbj0KDl08O6gJCi.jpg",
-    "direccion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
-        "id": 608,
-        "nombre": "Hayao Miyazaki",
-        "premios": [
-          {
-            "anio": 2003,
-            "premio": "Óscar a la mejor película de animación",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2002,
-            "premio": "Premio de la Asociación de Críticos de Cine de Los Ángeles a la mejor película de animación",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2002,
-            "premio": "Oso de oro",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2002,
-            "premio": "Premio Annie a la mejor dirección en una película",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2002,
-            "premio": "Premi Annie al millor guió en un llargmetratge",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 1998,
-            "premio": "Nippon-shō a la mejor película",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2002,
-            "premio": "Nippon-shō a la mejor película",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2006,
-            "premio": "Nébula al mejor guion",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2009,
-            "premio": "Nippon-shō a la mejor película de animación",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Nippon-shō a la mejor película de animación",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2005,
-            "premio": "León de Oro por la carrera",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2012,
-            "premio": "Persona de Mérito Cultural",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Óscar honorífico",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2001,
-            "premio": "Premi Kan Kikuchi",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 1999,
-            "premio": "Shiba Ryotaro Prize",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2001,
-            "premio": "Premio Asahi",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2006,
-            "premio": "The Jim Henson Creativity Honor",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 1996,
-            "premio": "Premio Windsor McCay",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Science Fiction and Fantasy Hall of Fame",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Caballero de la Orden de las Artes y las Letras",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 1997,
-            "premio": "Premi de cinema de Nikkan Sports a la millor direcció",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 1995,
-            "premio": "Premi Seiun al millor còmic",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2009,
-            "premio": "Premio Inkpot",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Salón de la fama Will Eisner",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Premio Mainichi al mejor director",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Globo de Oro a la mejor película animada",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Premios BAFTA",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Óscar a la mejor película de animación",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2003,
-            "premio": "Óscar a la mejor película de animación",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2006,
-            "premio": "Óscar a la mejor película de animación",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2014,
-            "premio": "Óscar a la mejor película de animación",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2002,
-            "premio": "Premio del Cine Europeo a la mejor película no europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2024,
-            "premio": "Óscar a la mejor película de animación",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q55400"
-      }
-    ],
-    "duracion": 93,
-    "edad": "A",
-    "estreno": "1992-07-18",
-    "fondo": "https://image.tmdb.org/t/p/w1280/ec4m0EvVlEtVl5aySdw6ab9uG0b.jpg",
-    "generos": [
-      "Animación",
-      "Aventura",
-      "Fantasía"
-    ],
-    "guion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
-        "id": 608,
-        "nombre": "Hayao Miyazaki"
-      }
-    ],
-    "id": "tmdb-11621",
-    "idioma_original": "ja",
-    "imdb": "tt0104652",
-    "lema": "Un cerdo tiene que volar",
-    "musica": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/xmDT8LoDPIyV4f7Q2yPwETSey6k.jpg",
-        "id": 636,
-        "nombre": "久石譲"
-      }
-    ],
-    "nota": 7.8,
-    "paises": [
-      "JP"
-    ],
-    "premios": [
-      {
-        "anio": 1993,
-        "premio": "Cristall d'Annecy al llargmetratge",
-        "tipo": "ganado"
-      },
-      {
-        "anio": 1993,
-        "premio": "Cristall d'Annecy al llargmetratge",
-        "tipo": "nominado"
-      }
-    ],
-    "reparto": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/dEvbRkdUknnNcjIh2yyXJXm7uIO.jpg",
-        "id": 70046,
-        "nombre": "森山周一郎",
-        "papel": "Porco Rosso (voice)",
-        "premios": [],
-        "wikidata": "Q3482797"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/gEJE4cpBpGS1rq93qIwrmQ5duM8.jpg",
-        "id": 70047,
-        "nombre": "加藤登紀子",
-        "papel": "Madame Gina (voice)",
-        "premios": [],
-        "wikidata": "Q1078163"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/nndJZXsxHqRPor6K8KZicUjMZgE.jpg",
-        "id": 70048,
-        "nombre": "桂文枝 (6代目)",
-        "papel": "Grandpa Piccolo (voice)",
-        "premios": [
-          {
-            "anio": 2007,
-            "premio": "Premi Kan Kikuchi",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q1281916"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/v2poQi0qYEWdTaMf2pVTWmcdwZp.jpg",
-        "id": 20334,
-        "nombre": "Tsunehiko Kamijou",
-        "papel": "Mamma Aiuto Boss (voice)",
-        "premios": [
-          {
-            "anio": null,
-            "premio": "Premio de Teatro Kazuo Kikuta",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q11359443"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg",
-        "id": 90133,
-        "nombre": "Akemi Okamura",
-        "papel": "Fio Piccolo (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg",
-        "id": 40451,
-        "nombre": "Akio Otsuka",
-        "papel": "Donald Curtis (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/qT2lS6TuQIJkjJiReYFziXnpH9L.jpg",
-        "id": 551769,
-        "nombre": "関弘子",
-        "papel": "Granny (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/3TdwyaQ9ll2NOhk33nvcwFeRh2D.jpg",
-        "id": 4749968,
-        "nombre": "Masayuki Inagaki",
-        "papel": "Major Ferrarin (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/4kdO7dnvRcYGN6ByGpB3esva1fY.jpg",
-        "id": 553785,
-        "nombre": "野本礼三",
-        "papel": "Mamma Aiuto Gang Member (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/9H4Mr8CuifB8rtah1Psh6RpXE1d.jpg",
-        "id": 83932,
-        "nombre": "阪脩",
-        "papel": "Mamma Aiuto Gang Member (voice)"
-      }
-    ],
-    "sinopsis": {
-      "ca": "A Itàlia, a la dècada de 1930, els pirates del cel en biplans aterroritzen els vaixells dels rics mentre naveguen pel mar Adriàtic. L’únic pilot prou valent com per aturar-los és el misteriós Porco Rosso, un crac volador de la Primera Guerra Mundial que d’alguna manera va ser convertit en un porc durant la guerra. Mentre es prepara per combatre l’as nord-americà de la tripulació pirata, Porco Rosso demana ajuda al mecànic de la noia Funky Piccolo i a la seva amiga de sempre Madame Gina.",
-      "en": "In Italy in the 1930s, sky pirates in biplanes terrorize wealthy cruise ships as they sail the Adriatic Sea. The only pilot brave enough to stop the scourge is the mysterious Porco Rosso, a former World War I flying ace who was somehow turned into a pig during the war. As he prepares to battle the pirate crew's American ace, Porco Rosso enlists the help of spunky girl mechanic Fio Piccolo and his longtime friend Madame Gina.",
-      "es": "Periodo de entreguerras. Porco es un cerdo aviador que fustra todos los actos de piratería perpetrados por los piratas aéreos del Adriático. Éstos, decididos a acabar con el valiente y hábil Porco, se unen para contratar a un aventurero americano que le elimine de los aires donde las mafias operan"
-    },
-    "titulo": "Porco Rosso",
-    "titulo_ca": "Pòrco Rósso",
-    "titulo_original": "紅の豚",
-    "tmdb": 11621,
-    "trailer": "3LRyNwYg1f8"
   },
   "tmdb-1176962": {
     "anio": 2026,
@@ -11108,6 +10807,315 @@
     "tmdb": 702,
     "trailer": "U3CXLHLFvyM"
   },
+  "tmdb-77338": {
+    "anio": 2011,
+    "caducado": "2026-12-29",
+    "cartel": "https://image.tmdb.org/t/p/w500/edPWyHqknFuxFY3sdmC3LtJITWC.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/cLfpk5eIT8h7NnZcz6Iti3DPkRu.jpg",
+        "id": 84426,
+        "nombre": "Olivier Nakache",
+        "premios": [
+          {
+            "anio": 2012,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio del Cine Europeo al mejor guionista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio del Cine Europeo a la mejor película",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio del Cine Europeo a la mejor comedia",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Caballero de la Orden Nacional de la Legión de Honor",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q74428"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9axN13gdsRpQLKqmvibsc9jqK2q.jpg",
+        "id": 84425,
+        "nombre": "Éric Toledano",
+        "premios": [
+          {
+            "anio": 2012,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio del Cine Europeo al mejor guionista",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio del Cine Europeo a la mejor película",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premio del Cine Europeo a la mejor comedia",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2018,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2020,
+            "premio": "Caballero de la Orden Nacional de la Legión de Honor",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q2778106"
+      }
+    ],
+    "duracion": 112,
+    "edad": "7",
+    "estreno": "2011-11-02",
+    "fondo": "https://image.tmdb.org/t/p/w1280/q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg",
+    "generos": [
+      "Drama",
+      "Comedia"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9axN13gdsRpQLKqmvibsc9jqK2q.jpg",
+        "id": 84425,
+        "nombre": "Éric Toledano"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/cLfpk5eIT8h7NnZcz6Iti3DPkRu.jpg",
+        "id": 84426,
+        "nombre": "Olivier Nakache"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/bT1BIEtTF9NYr2IjtVpSrolJwNp.jpg",
+        "id": 1031923,
+        "nombre": "Philippe Pozzo di Borgo"
+      }
+    ],
+    "id": "tmdb-77338",
+    "idioma_original": "fr",
+    "imdb": "tt1675434",
+    "lema": "A veces tienes que buscar en el mundo de otra persona para descubrir qué falta en el tuyo.",
+    "musica": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/e0XPd7u1aVKRKUjikSYJPmrw9wk.jpg",
+        "id": 70526,
+        "nombre": "Ludovico Einaudi"
+      }
+    ],
+    "nota": 8.3,
+    "paises": [
+      "FR"
+    ],
+    "premios": [
+      {
+        "anio": 2012,
+        "premio": "Premio Satellite a la mejor película extranjera",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2012,
+        "premio": "David de Donatello a la mejor película europea",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2012,
+        "premio": "Premio del Cine Europeo al mejor actor",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 2012,
+        "premio": "Premi del públic a la millor pel·lícula europea",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 2012,
+        "premio": "Premio del Cine Europeo al mejor guionista",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 2012,
+        "premio": "Premio del Cine Europeo a la mejor película",
+        "tipo": "nominado"
+      },
+      {
+        "anio": 2013,
+        "premio": "Candidata internacional als Premis Oscar",
+        "tipo": "nominado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/4ioxRGRJdSjItLxAQ2pp7byWkd3.jpg",
+        "id": 33161,
+        "nombre": "François Cluzet",
+        "papel": "Philippe",
+        "premios": [
+          {
+            "anio": 2007,
+            "premio": "César al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2011,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio del Cine Europeo al mejor actor",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q600051"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/Uuy6WuizieB4fOIGFp0gY90Yq2.jpg",
+        "id": 78423,
+        "nombre": "Omar Sy",
+        "papel": "Driss",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Globe de cristal",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "César al mejor actor",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2021,
+            "premio": "Time 100",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2012,
+            "premio": "Premio del Cine Europeo al mejor actor",
+            "tipo": "nominado"
+          },
+          {
+            "anio": 2015,
+            "premio": "Premi del públic a la millor pel·lícula europea",
+            "tipo": "nominado"
+          }
+        ],
+        "wikidata": "Q357387"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/eyvOUlmpllkSTRRT2mmGcUUrKZR.jpg",
+        "id": 19370,
+        "nombre": "Anne Le Ny",
+        "papel": "Yvonne",
+        "premios": [
+          {
+            "anio": null,
+            "premio": "Caballero de la Orden de las Artes y las Letras",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2023,
+            "premio": "Caballero de la Orden Nacional del Mérito",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q2851174"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/83wsYI6oRWrtkcKr7ozobh1VWrm.jpg",
+        "id": 219708,
+        "nombre": "Audrey Fleurot",
+        "papel": "Magalie",
+        "premios": [
+          {
+            "anio": 2018,
+            "premio": "Caballero de la Orden de las Artes y las Letras",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q457089"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/kpkTzxQTcVhaANLEtqX5TKZ9Njr.jpg",
+        "id": 84430,
+        "nombre": "Joséphine de Meaux",
+        "papel": "La DRH société de courses"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/pu1sHxq0mvv61gTJGRhYGfMbZ18.jpg",
+        "id": 2411,
+        "nombre": "Clotilde Mollet",
+        "papel": "Marcelle"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/t867vdItkJURwMcdSpewBlWZBYO.jpg",
+        "id": 26107,
+        "nombre": "Alba Gaïa Bellugi",
+        "papel": "Elisa"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/9yLrfKP5h4RKCyUKtKvuez9sfgM.jpg",
+        "id": 581728,
+        "nombre": "Cyril Mendy",
+        "papel": "Adama"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/3opCuVDzaArRYo8RYZ2tDAwYqdf.jpg",
+        "id": 1411815,
+        "nombre": "Salimata Kamate",
+        "papel": "Fatou"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/rFFyQTOJnQtrPJVbeXI1kX1zWkf.jpg",
+        "id": 1411817,
+        "nombre": "Absa Diatou Toure",
+        "papel": "Mina"
+      }
+    ],
+    "sinopsis": {
+      "ca": "Després d'un accident de parapent, en Philippe, un ric aristòcrata, contracta a Driss com a assistent i cuidador, un jove procedent d'un barri d'habitatges públics que ha sortit recentment de la presó. En unes altres paraules, la persona menys indicada per aquest treball. Junts barregen Vivaldi i “Earth, Wind & Fire”, la dicció elegant i l'argot de carrer, els vestits i els pantalons de xandall. Dos mons que xoquen i que hauran d'entendre's per donar lloc a una amistat tan demencial, còmica i sòlida com inesperada. Una relació singular que genera energia i els fa… intocables!",
+      "en": "A true story of two men who should never have met – a quadriplegic aristocrat who was injured in a paragliding accident and a young man from the projects.",
+      "es": "Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada."
+    },
+    "titulo": "Intocable",
+    "titulo_ca": "Intocable",
+    "titulo_original": "Intouchables",
+    "tmdb": 77338,
+    "trailer": "Mg2JD7HQr8g"
+  },
   "tmdb-8009": {
     "anio": 1986,
     "caducado": "2026-12-04",
@@ -11475,126 +11483,5 @@
     "titulo_original": "Highlander",
     "tmdb": 8009,
     "trailer": "koTNFnABag0"
-  },
-  "tmdb-947493": {
-    "anio": 2026,
-    "caducado": "2026-11-29",
-    "cartel": "https://image.tmdb.org/t/p/w500/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
-    "direccion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/jc6e7PVJVIYvDft7D37I95kxZVs.jpg",
-        "id": 1397397,
-        "nombre": "Louis Clichy",
-        "premios": [
-          {
-            "anio": 2019,
-            "premio": "César a la mejor película de animación",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q61875074"
-      }
-    ],
-    "duracion": 90,
-    "edad": "7",
-    "estreno": "2026-10-14",
-    "fondo": "https://image.tmdb.org/t/p/w1280/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
-    "generos": [
-      "Animación",
-      "Drama",
-      "Familia"
-    ],
-    "guion": [
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/jc6e7PVJVIYvDft7D37I95kxZVs.jpg",
-        "id": 1397397,
-        "nombre": "Louis Clichy"
-      },
-      {
-        "id": 2945577,
-        "nombre": "Franck Salomé"
-      }
-    ],
-    "id": "tmdb-947493",
-    "idioma_original": "fr",
-    "imdb": "tt36639956",
-    "nota": 8.1,
-    "paises": [
-      "FR",
-      "BE"
-    ],
-    "reparto": [
-      {
-        "id": 5951467,
-        "nombre": "Gary Clichy",
-        "papel": "Christophe (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/6ks9zfw3IFcz6t2IAhokM90D5E1.jpg",
-        "id": 1437681,
-        "nombre": "Rod Paradot",
-        "papel": "JB (voice)",
-        "premios": [
-          {
-            "anio": null,
-            "premio": "César al mejor actor revelación",
-            "tipo": "ganado"
-          }
-        ],
-        "wikidata": "Q19945198"
-      },
-      {
-        "id": 5951466,
-        "nombre": "Dimitri Colas",
-        "papel": "Jean (voice)"
-      },
-      {
-        "id": 5951468,
-        "nombre": "Aurélie Vassort",
-        "papel": "Catherine (voice)"
-      },
-      {
-        "id": 3573176,
-        "nombre": "Brune Moulin",
-        "papel": "Clara (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/itQkV39IyDouF7lWy9xmwJdgy3f.jpg",
-        "id": 47826,
-        "nombre": "Alexandre Astier",
-        "papel": "Michel (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/wkI3RmKxNMtxNBOfSpgMgQsR53K.jpg",
-        "id": 1496508,
-        "nombre": "Jean-Pascal Zadi",
-        "papel": "The Priest (voice)"
-      },
-      {
-        "id": 6561191,
-        "nombre": "Antoine Philippe",
-        "papel": "Alcide (voice)"
-      },
-      {
-        "id": 1308631,
-        "nombre": "Margaux Vallé",
-        "papel": "Sophie (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/tRVnpLzyrGCAWpVILkBFrkCOwot.jpg",
-        "id": 1595982,
-        "nombre": "Axel Huet",
-        "papel": "The Bailiff (voice)"
-      }
-    ],
-    "sinopsis": {
-      "ca": "En una granja al cor de la Beauce, en Christophe, d’11 anys, segueix els passos del seu pare. Però a l’escola, a casa, al tractor, en Christophe s’inclina… i cau. Es veu obligat a portar una cotilla ortopèdica per poder caminar dret. Mentre la granja travessa moments difícils, en Christophe creix com pot. Descobreix la música i coneix la Clara, amb qui tot sembla possible",
-      "en": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
-      "es": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?"
-    },
-    "titulo": "Chico de hierro",
-    "titulo_original": "Le Corset",
-    "tmdb": 947493,
-    "trailer": "b0wfPCB5XY8"
   }
 }
