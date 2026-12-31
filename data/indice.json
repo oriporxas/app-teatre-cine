@@ -1,11 +1,9 @@
 {
-  "actualizado": "2026-12-31T13:14:08+0000",
+  "actualizado": "2026-12-31T20:35:20+0000",
   "ciudades": {
     "barcelona": {
-      "errores": [
-        "open_data_bcn: ErrorDescarga: https://opendata-ajuntament.barcelona.cat/data/api/3/action/package_show?id=agenda-diaria → HTTP 403"
-      ],
-      "espectaculos": null,
+      "errores": [],
+      "espectaculos": 1244,
       "fecha": "2026-12-31",
       "id": "barcelona",
       "idiomas": [
@@ -15,7 +13,7 @@
       "moneda": "EUR",
       "nombre": "Barcelona",
       "pais": "ES",
-      "salas": null,
+      "salas": 194,
       "zona_horaria": "Europe/Madrid"
     }
   },

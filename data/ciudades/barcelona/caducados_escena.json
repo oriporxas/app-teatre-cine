@@ -208,6 +208,49 @@
     "sala": "Activitats a diferents equipaments de la ciutat",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400660821": {
+    "artista": "Cristi Garbo",
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-30",
+    "comprobado": "2026-12-07",
+    "descripcion": {
+      "ca": "​ Catalunya. Clown i cant Blue, un dels personatges que ha creat l'actriu, cantant i clown Cristi Garbo, presentarà la programació de tarda de La Plaça de Nadal amb tota l'excentricitat i el màxim de glamur. Mirada de clown, però contemporània i femenina, amb Blue, el personatge que va crear ja fa anys l'actriu, cantant i clown Cristi Garbo. Ella s'encarrega de presentar la programació de la tarda del festival interpretant una dona tendra, absurda i una mica rareta que ho fa tot molt segura d'ella mateixa... tot i que no sàpiga ben bé el que fa. Cantarà, ballarà, presentarà el que calgui, però sempre de la manera més excèntrica i glamurosa possible. Blue és, com els personatges de la vampira Nosferata, Geisha Oh o Oliva, una de les creacions més conegudes de Cristi Garbo."
+    },
+    "direccion": "Plaça de Catalunya 2",
+    "duracion": 15,
+    "equipo": [
+      [
+        "creació i interpretació",
+        "Cristi Garbo"
+      ],
+      [
+        "a càrrec de",
+        "Cristi Garbo"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-blue-a-carrec-de-cristi-garbo_99400660821.html",
+    "funciones": [
+      [
+        "2026-12-30",
+        "17:00"
+      ],
+      [
+        "2026-12-30",
+        "18:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400660821",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN_Blue.760x428.266b699d.jpg",
+    "lat": 41.386941898582926,
+    "lon": 2.1700688365911946,
+    "nombre": "Blue",
+    "sala": "La Plaça de Catalunya",
+    "sala_id": "barcelona:via74404-2",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400660825": {
     "artista": "Non Sin Tri",
     "barrio": "la Dreta de l'Eixample",
@@ -567,37 +610,6 @@
     "tipo": "eventos",
     "traducido": "es"
   },
-  "open_data_bcn:99400675618": {
-    "barrio": "el Clot",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A càrrec de Sara Sansuan @sara.sansuan Vols interpretar una escena teatral? En aquest taller aprendrem a passar el text del paper a la nostra veu. Buscarem com crear el personatge, interioritzar el text i fer-lo nostre per poder connectar amb els/les companys/es i aixecar una escena des de zero.",
-      "es": "A cargo de Sara Sansuan @sara.sansuan ¿Quieres interpretar una escena teatral? En este taller aprenderemos a pasar el texto del papel a nuestra voz. Buscaremos cómo crear el personaje, interiorizar el texto y hacerlo nuestro para poder conectar con los compañeros y compañeras y levantar una escena desde cero."
-    },
-    "direccion": "Gran Via de les Corts Catalanes 837",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-veu-i-text_99400675618.html",
-    "funciones": [
-      [
-        "2026-11-30",
-        "18:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400675618",
-    "idioma_textos": "ca",
-    "lat": 41.40487897583886,
-    "lon": 2.18840476699031,
-    "nombre": "Teatre: veu i text",
-    "precio_max": 73.51,
-    "precio_min": 73.51,
-    "sala": "Centre Cultural La Farinera del Clot",
-    "sala_id": "barcelona:via169409-837",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400680624": {
     "barrio": "la Dreta de l'Eixample",
     "caducado": "2026-12-01",
@@ -766,49 +778,6 @@
     "tipo": "eventos",
     "traducido": "es"
   },
-  "open_data_bcn:99400684767": {
-    "barrio": "el Besòs i el Maresme",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "En aquest taller ens acostarem al món del circ provant diferents disciplines com les acrobàcies, clown i equilibris. A través de jocs i dinàmiques, experimentarem, crearem i aprendrem a relacionar-nos de manera sana amb el contacte físic. Portar roba còmoda i aigua. Tallerista: Mariana Fernandez",
-      "es": "En este taller nos adentraremos en el mundo del circo probando diferentes disciplinas como las acrobacias, el clown y los equilibrios. A través de juegos y dinámicas, experimentaremos, crearemos y aprenderemos a relacionarnos de manera sana con el contacto físico. Traer ropa cómoda y agua. Tallerista: Mariana Fernandez"
-    },
-    "direccion": "Rambla de Prim 87",
-    "disciplina": "circo",
-    "edad_max": 12,
-    "edad_min": 6,
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-infantil-circ-de-6-a-12-anys_99400684767.html",
-    "funciones": [
-      [
-        "2026-11-30",
-        "17:15"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400684767",
-    "idioma_textos": "ca",
-    "lat": 41.416486356252896,
-    "lon": 2.211812118761215,
-    "nombre": "Circ (de 6 a 12 anys)",
-    "publico": "infantil",
-    "sala": "Centre Cívic del Besòs i el Maresme",
-    "sala_id": "barcelona:via266405-87",
-    "subtipo": "formación",
-    "temas": {
-      "ca": [
-        "circ",
-        "contacte físic"
-      ],
-      "es": [
-        "circo",
-        "contacto físico"
-      ]
-    },
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400688511": {
     "barrio": "Navas",
     "caducado": "2026-12-02",
@@ -951,6 +920,53 @@
     "sala_id": "barcelona:via74404-2",
     "subtipo": "clown",
     "tipo": "teatro"
+  },
+  "open_data_bcn:99400701080": {
+    "artista": "Hippana.Maleta",
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-30",
+    "comprobado": "2026-12-07",
+    "descripcion": {
+      "ca": "Alemanya-Irlanda. Circ Màxima comicitat a partir d'un element tan habitual als gimnasos com dues cintes de córrer. Malabars, manipulació d'objectes, música en viu… i molta velocitat. Dos malabaristes, atrapats en les regles que imposen dues cintes de córrer incansables, es deixen conduir per un músic que les governa com si fossin instruments. D'aquest dispositiu tan simple com sorprenent neix una successió de jocs, proves i situacions inesperades, plena de tensió, ritme i una comicitat grotesca. És Runners, un espectacle de circ vibrant que combina malabars d'alta precisió, manipulació d'objectes, moviment, les lleis de la física i música en directe. Què ens fa moure? Jonas Schiffauer i Alex Allison exploren la velocitat real del temps i la manera com la percebem els éssers humans, i converteixen l'evolució de la marxa humana en matèria escènica."
+    },
+    "direccion": "Plaça de Catalunya 2",
+    "duracion": 60,
+    "equipo": [
+      [
+        "concepte i autoria",
+        "Alex Allison, Jonas Schiffauer i Moisés Mas García ·"
+      ],
+      [
+        "acompanyament dramatúrgic i coreogràfic",
+        "Benjamin Richter, Darragh McLoughlin, Anna-Katharina Andrees i Marie Lena Kaiser ·"
+      ],
+      [
+        "vestuari",
+        "Liora Epstein ·"
+      ],
+      [
+        "escenografia",
+        "Alex Allison, Jonas Schiffauer i Moisés Mas García"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-runners-a-carrec-d-hippana-maleta_99400701080.html",
+    "funciones": [
+      [
+        "2026-12-30",
+        "17:15"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400701080",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN1_Runners_Ball_Factory_photo_by_Alex_Allison.760x428.6e2d59bc.jpg",
+    "lat": 41.387012550502,
+    "lon": 2.1698476163540947,
+    "nombre": "Runners",
+    "sala": "La Plaça de Catalunya",
+    "sala_id": "barcelona:via74404-2",
+    "tipo": "circo"
   },
   "open_data_bcn:99400702140": {
     "barrio": "Porta",
@@ -1186,37 +1202,6 @@
     "sala_id": "barcelona:via701506-10",
     "subtipo": "formación",
     "tipo": "eventos"
-  },
-  "open_data_bcn:99400714752": {
-    "barrio": "el Parc i la Llacuna del Poblenou",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Professor/a: Júlia Reiffs",
-      "es": "Improvisación teatral. Profesor/a: Júlia Reiffs"
-    },
-    "direccion": "Carrer de Buenaventura Muñoz 21",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-improvisacio-teatral_99400714752.html",
-    "funciones": [
-      [
-        "2026-11-30",
-        "19:15"
-      ]
-    ],
-    "id": "open_data_bcn:99400714752",
-    "idioma_textos": "ca",
-    "lat": 41.39174570900244,
-    "lon": 2.184766821590944,
-    "nombre": "Improvisació teatral",
-    "precio_max": 60.5,
-    "precio_min": 60.5,
-    "sala": "Centre Cívic Parc Sandaru",
-    "sala_id": "barcelona:via50803-21",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
   },
   "open_data_bcn:99400715150": {
     "barrio": "el Carmel",
@@ -1720,47 +1705,6 @@
       ]
     },
     "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400729883": {
-    "barrio": "el Raval",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-22",
-    "descripcion": {
-      "ca": "Taller que combina acrobàcia, ioga i massatge tailandès, promovent el treball en equip, la confiança i la connexió interpersonal. Practicarem postures acrobàtiques i seqüències de moviment en parella o grup. Professor/a: Víctor González i Anna Palou",
-      "es": "Taller que combina acrobacia, yoga y masaje tailandés, promoviendo el trabajo en equipo, la confianza y la conexión interpersonal. Practicaremos posturas acrobáticas y secuencias de movimiento en pareja o grupo. Profesor/a: Víctor González y Anna Palou"
-    },
-    "direccion": "Carrer Nou de la Rambla 43",
-    "disciplina": "circo",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-acroioga_99400729883.html",
-    "funciones": [
-      [
-        "2026-11-30",
-        "19:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400729883",
-    "idioma_textos": "ca",
-    "lat": 41.37767838726746,
-    "lon": 2.172864399551599,
-    "nombre": "Acroioga",
-    "precio_max": 63.54,
-    "precio_min": 63.54,
-    "sala": "Centre Cívic Drassanes",
-    "sala_id": "barcelona:via86902-43",
-    "subtipo": "formación",
-    "temas": {
-      "ca": [
-        "treball en equip",
-        "confiança"
-      ],
-      "es": [
-        "trabajo en equipo",
-        "confianza"
-      ]
-    },
-    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400730261": {
@@ -2493,6 +2437,90 @@
     "sala_id": "barcelona:via74404-2",
     "tipo": "teatro"
   },
+  "open_data_bcn:99400746884": {
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-30",
+    "comprobado": "2026-12-07",
+    "descripcion": {
+      "ca": "Catalunya - Illes Balears. Teatre visual i d'objectes, titelles i música en directe Quatre espectacles breus de teatre visual i titelles coproduïts pel festival La Plaça de Nadal tracten de manera intimista sobre \"el gest de compartir\" i tot allò que aquest gest pot generar. De debò que som en una ciutat plena de trànsit i de vianants que van amunt i avall? No us ho semblarà quan comenceu a veure cadascun dels quatre espectacles que formen aquesta creació. Estacions de Nadal, una proposta consolidada de la programació nadalenca, demana cada any a quatre companyies de creació escènica contemporània que creïn quatre espectacles breus. Enguany, aquestes peces coproduïdes pel Festival La Plaça de Nadal tracten sobre \"el gest de compartir\" i tot allò que aquest gest pot desfermar."
+    },
+    "direccion": "Plaça de Catalunya 2",
+    "duracion": 7,
+    "equipo": [
+      [
+        "direcció",
+        "Núria Clemares ·"
+      ],
+      [
+        "direcció tecnològica",
+        "Marc Fernández Prat ·"
+      ],
+      [
+        "creació",
+        "Cia. Pagans ·"
+      ],
+      [
+        "dramatúrgia i direcció",
+        "De Paper, Víctor Borràs ·"
+      ],
+      [
+        "amb",
+        "Lu Pulici i Josep Piris ·"
+      ],
+      [
+        "actuació",
+        "Núria Clemares"
+      ],
+      [
+        "escenografia",
+        "Lola Belles i Víctor Peralta ·"
+      ],
+      [
+        "espai sonor",
+        "Erol Ileri Llordella ·"
+      ],
+      [
+        "producció",
+        "Bruna Coll Trepat ·"
+      ],
+      [
+        "titelles",
+        "Viktor Kučera, Josep Piris i Lu Pulici ·"
+      ],
+      [
+        "música",
+        "Jorge da Rocha ·"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-estacions-de-nadal-a-carrec-de-cia-pagans-de-paper-la-mula-i-trukitre_99400746884.html",
+    "funciones": [
+      [
+        "2026-12-30",
+        "11:00"
+      ],
+      [
+        "2026-12-30",
+        "13:00"
+      ]
+    ],
+    "generos": [
+      "títeres"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400746884",
+    "idioma_textos": "ca",
+    "idiomas": [
+      "sin_texto"
+    ],
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN_Copyright_silviapoch_0P4A0536_OK.760x428.51cc7369.jpg",
+    "lat": 41.387012550502,
+    "lon": 2.1698476163540947,
+    "nombre": "Estacions de Nadal' a càrrec de Cia. Pagans, \"De Paper\", \"La Mula\" i \"Trukitrek",
+    "sala": "La Plaça de Catalunya",
+    "sala_id": "barcelona:via74404-2",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400747136": {
     "barrio": "Sant Andreu",
     "caducado": "2026-12-05",
@@ -2668,38 +2696,6 @@
         "cabaret"
       ]
     },
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400748326": {
-    "barrio": "les Corts",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Taller d'acrobàcies aèries en què treballarem figures, equilibris, caigudes,flexibilitat i transicions sobre el trapezi Un espai d'aprenentatge per descobrir noves possibilitats de moviment en suspensió, guanyar força i confiança, i gaudir plenament d'aquesta disciplina del circ aeri. Professional: Alejandro Lento",
-      "es": "Taller de acrobacias aéreas en el que trabajaremos figuras, equilibrios, caídas, flexibilidad y transiciones sobre el trapecio. Un espacio de aprendizaje para descubrir nuevas posibilidades de movimiento en suspensión, ganar fuerza y confianza, y disfrutar plenamente de esta disciplina del circo aéreo. Profesional: Alejandro Lento"
-    },
-    "direccion": "Carrer de Dolors Masferrer i Bosch 33",
-    "disciplina": "circo",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-trapezi_99400748326.html",
-    "funciones": [
-      [
-        "2026-11-30",
-        "17:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400748326",
-    "idioma_textos": "ca",
-    "lat": 41.38495205031265,
-    "lon": 2.1281680265887797,
-    "nombre": "Trapezi",
-    "precio_max": 114.47,
-    "precio_min": 114.47,
-    "sala": "Centre Cívic Tomasa Cuevas",
-    "sala_id": "barcelona:via202708-33",
-    "sala_interior": "Les Corts",
-    "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -2988,31 +2984,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400749683": {
-    "barrio": "Sarrià",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-30",
-    "direccion": "Carrer de Jaume Piquet 23",
-    "disciplina": "cine",
-    "fuente": "Open Data BCN · Agenda d'actes i activitats",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-    "funciones": [
-      [
-        "2026-11-30",
-        "19:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400749683",
-    "idioma_textos": "ca",
-    "lat": 41.3983599977031,
-    "lon": 2.1246720318706647,
-    "nombre": "Cinefòrum del curt caravana de drets: La bretxa de gènere en l'accés a la salut a Moçambic",
-    "sala": "Centre Cívic Casa Orlandai",
-    "sala_id": "barcelona:via165805-23",
-    "subtipo": "conferencia o coloquio",
-    "tipo": "eventos"
-  },
   "open_data_bcn:99400749767": {
     "barrio": "Vallvidrera, el Tibidabo i les Planes",
     "caducado": "2026-12-16",
@@ -3047,36 +3018,6 @@
     "sala_interior": "Josep Miracle",
     "tipo": "teatro"
   },
-  "open_data_bcn:99400749858": {
-    "barrio": "el Besòs i el Maresme",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Procés de recerca per identificar els elements clau que ens activen a l'escenari. Ho farem mitjançant dinàmiques de grup que afavoreixin un ambient de confiança, i a través de petites escenes d'improvisació basades en regles senzilles que ens ajudin a construir un llenguatge comú. L'objectiu és vincular el teatre amb el joc per guanyar confiança i seguretat davant del públic, fins i tot quan no disposem d'un text com a suport. Organitza: Martí Serrallonga",
-      "es": "Proceso de investigación para identificar los elementos clave que nos activan en el escenario. Lo haremos mediante dinámicas de grupo que favorezcan un ambiente de confianza, y a través de pequeñas escenas de improvisación basadas en reglas sencillas que nos ayuden a construir un lenguaje común. El objetivo es vincular el teatro con el juego para ganar confianza y seguridad ante el público, incluso cuando no disponemos de un texto como apoyo. Organiza: Martí Serrallonga"
-    },
-    "direccion": "Rambla de Prim 87",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-collaboratiu-espai-de-teatre-i-improvisacio_99400749858.html",
-    "funciones": [
-      [
-        "2026-11-30",
-        "18:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400749858",
-    "idioma_textos": "ca",
-    "lat": 41.416486356252896,
-    "lon": 2.211812118761215,
-    "nombre": "Espai de teatre i improvisació",
-    "sala": "Centre Cívic del Besòs i el Maresme",
-    "sala_id": "barcelona:via266405-87",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400754272": {
     "barrio": "el Congrés i els Indians",
     "caducado": "2026-12-02",
@@ -3105,38 +3046,6 @@
     "publico": "infantil",
     "sala": "Centre Cívic Can Clariana Cultural",
     "sala_id": "barcelona:via121402-222",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400754317": {
-    "barrio": "el Clot",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A càrrec de Sara Sansuan @sara.sansuan Ens aproparem al món de la interpretació de manera vivencial i lúdica, de la mà de professionals en actiu en el món de la interpretació. Treballarem les eines indispensables de les arts escèniques: improvisacions, expressió corporal, creació de personatges, joc dramàtic, parlar en públic, pèrdua de vergonyes i moltes coses més que ens ajudaran a descobrir l'actor/actriu que portem dins. No cal experiència prèvia.",
-      "es": "A cargo de Sara Sansuan @sara.sansuan. Nos acercaremos al mundo de la interpretación de manera vivencial y lúdica, de la mano de profesionales en activo en el mundo de la interpretación. Trabajaremos las herramientas indispensables de las artes escénicas: improvisaciones, expresión corporal, creación de personajes, juego dramático, hablar en público, pérdida de vergüenzas y muchas cosas más que nos ayudarán a descubrir el actor/actriz que llevamos dentro. No hace falta experiencia previa."
-    },
-    "direccion": "Gran Via de les Corts Catalanes 837",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-cos-i-joc_99400754317.html",
-    "funciones": [
-      [
-        "2026-11-30",
-        "20:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400754317",
-    "idioma_textos": "ca",
-    "lat": 41.40487897583886,
-    "lon": 2.18840476699031,
-    "nivel": "iniciación",
-    "nombre": "Teatre: cos i joc",
-    "precio_max": 73.51,
-    "precio_min": 73.51,
-    "sala": "Centre Cultural La Farinera del Clot",
-    "sala_id": "barcelona:via169409-837",
     "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
@@ -3370,34 +3279,6 @@
     "sala": "Teatre Goya",
     "sala_id": "barcelona:via167709-68",
     "tipo": "teatro"
-  },
-  "open_data_bcn:99400758464": {
-    "barrio": "la Trinitat Nova",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-30",
-    "direccion": "Carrer de Garbí 3",
-    "disciplina": "cine",
-    "fuente": "Open Data BCN · Agenda d'actes i activitats",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-    "funciones": [
-      [
-        "2026-11-30",
-        "09:00"
-      ],
-      [
-        "2026-11-30",
-        "16:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400758464",
-    "idioma_textos": "ca",
-    "lat": 41.452674128445565,
-    "lon": 2.1875023372106566,
-    "nombre": "Concurs de curtmetratge Salut Mental-Joves \"Movie123ment",
-    "sala": "Casal de Barri Comunitari de Trinitat Nova",
-    "sala_id": "barcelona:via139907-3",
-    "subtipo": "convocatoria",
-    "tipo": "eventos"
   },
   "open_data_bcn:99400758892": {
     "artista": "Henar Álvarez",
@@ -4130,32 +4011,6 @@
     "sala_id": "barcelona:via369306-29",
     "tipo": "teatro"
   },
-  "open_data_bcn:99400767551": {
-    "barrio": "el Poblenou",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-30",
-    "direccion": "Carrer del Taulat 3",
-    "disciplina": "teatro",
-    "fuente": "Open Data BCN · Agenda cultural",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
-    "funciones": [
-      [
-        "2026-11-30",
-        "19:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400767551",
-    "idioma_textos": "ca",
-    "lat": 41.395234546002165,
-    "lon": 2.200830365573988,
-    "nombre": "Teatre d´improvisació",
-    "precio_max": 65.0,
-    "precio_min": 65.0,
-    "sala": "Casal de Barri Comunitari Vila Olímpica",
-    "sala_id": "barcelona:via332000-3",
-    "subtipo": "formación",
-    "tipo": "eventos"
-  },
   "open_data_bcn:99400767578": {
     "barrio": "les Corts",
     "caducado": "2026-12-05",
@@ -4405,50 +4260,6 @@
     "sala_id": "barcelona:via361406-2",
     "sala_interior": "Espai Escènic Tísner",
     "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400769378": {
-    "barrio": "Sant Martí de Provençals",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Impartit per: Abril Pérez Mitchell Per a joves d'entre 16 i 22 anys A través d'exercicis d'interpretació, improvisació, expressió corporal i treball de veu, explorarem diferents eines teatrals per desenvolupar la confiança, la comunicació i la capacitat de treballar en equip. No cal tenir experiència prèvia. Aquest taller s'impartirà a l'Auditori Sant Martí.",
-      "es": "Impartido por: Abril Pérez Mitchell Para jóvenes de entre 16 y 22 años. A través de ejercicios de interpretación, improvisación, expresión corporal y trabajo de voz, exploraremos diferentes herramientas teatrales para desarrollar la confianza, la comunicación y la capacidad de trabajar en equipo. No hace falta tener experiencia previa. Este taller se impartirá en el Auditori Sant Martí."
-    },
-    "direccion": "Pl Angeleta Ferrer 2",
-    "disciplina": "teatro",
-    "edad_max": 22,
-    "edad_min": 16,
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/laboratori-teatral-per-a-joves_99400769378.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "18:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400769378",
-    "idioma_textos": "ca",
-    "lat": 41.41623528911216,
-    "lon": 2.199134846582819,
-    "nombre": "Laboratori teatral per a joves",
-    "precio_max": 49.19,
-    "precio_min": 49.19,
-    "publico": "juvenil y adultos",
-    "sala": "Auditori Sant Martí",
-    "sala_id": "barcelona:via279509-2",
-    "subtipo": "formación",
-    "temas": {
-      "ca": [
-        "confiança i comunicació",
-        "treball en equip"
-      ],
-      "es": [
-        "confianza y comunicación",
-        "trabajo en equipo"
-      ]
-    },
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -6819,37 +6630,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400785448": {
-    "barrio": "el Parc i la Llacuna del Poblenou",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A càrrec de Charlotte Nordgren Cal poder mantenir una conversa A partir del nivell A2",
-      "es": "A cargo de Charlotte Nordgren. Hay que poder mantener una conversación. A partir del nivel A2."
-    },
-    "direccion": "Carrer de Buenaventura Muñoz 21",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-en-angles_99400785448.html",
-    "funciones": [
-      [
-        "2026-11-30",
-        "18:45"
-      ]
-    ],
-    "id": "open_data_bcn:99400785448",
-    "idioma_textos": "ca",
-    "lat": 41.39174570900244,
-    "lon": 2.184766821590944,
-    "nombre": "Teatre en anglès",
-    "precio_max": 60.5,
-    "precio_min": 60.5,
-    "sala": "Centre Cívic Parc Sandaru",
-    "sala_id": "barcelona:via50803-21",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400785520": {
     "barrio": "Diagonal Mar i el Front Marítim del Poblenou",
     "caducado": "2026-12-12",
@@ -7744,31 +7524,6 @@
     "sala_id": "barcelona:via11506-3",
     "tipo": "teatro"
   },
-  "open_data_bcn:99400786492": {
-    "barrio": "Vilapicina i la Torre Llobeta",
-    "caducado": "2026-11-30",
-    "comprobado": "2026-11-30",
-    "direccion": "Plaça de Carmen Laforet 11",
-    "disciplina": "cine",
-    "fuente": "Open Data BCN · Agenda d'actes i activitats",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-    "funciones": [
-      [
-        "2026-11-30",
-        "17:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400786492",
-    "idioma_textos": "ca",
-    "lat": 41.42691611188821,
-    "lon": 2.1764696039707148,
-    "nombre": "El padre",
-    "sala": "Biblioteca Vilapicina i la Torre Llobeta",
-    "sala_id": "barcelona:via701719-11",
-    "subtipo": "conferencia o coloquio",
-    "tipo": "eventos"
-  },
   "open_data_bcn:99400786493": {
     "barrio": "la Vila de Gràcia",
     "caducado": "2026-12-10",
@@ -8359,6 +8114,82 @@
       ]
     },
     "tipo": "teatro",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400787063": {
+    "artista": "Thomas Bernhard",
+    "barrio": "el Putxet i el Farró",
+    "caducado": "2026-12-30",
+    "comprobado": "2026-12-25",
+    "descripcion": {
+      "ca": "Som a la rulot de Caribaldi, director d'una companyia de circ. Imagineu un temps mític en què les companyies de circ, arreu d'Europa, encara presentaven espectacles amb equilibristes, pallassos, malabaristes i domadors que pretenien ensinistrar animals salvatges i perillosos. Caribaldi, però, vol ensinistrar persones. No es conforma amb oferir als seus espectadors les habilitats dels seus artistes. Vol anar més lluny, vol arribar a la perfecció, al virtuosisme i arrossegar el públic a bellesa. És per això que somia un espectacle particular: més enllà del circ, fa vint-i-dos anys que obliga els seus artistes a assajar amb ell el quintet La truita, de F. Schubert. No ho aconseguirà. La força del costum és una comèdia. Caribaldi és l'encarnació grotesca del geni, il·luminat i fracassat.",
+      "es": "Estamos en la caravana de Caribaldi, director de una compañía de circo. Imaginad un tiempo mítico en que las compañías de circo, por toda Europa, todavía presentaban espectáculos con equilibristas, payasos, malabaristas y domadores que pretendían amaestrar animales salvajes y peligrosos. Caribaldi, sin embargo, quiere amaestrar personas. No se conforma con ofrecer a sus espectadores las habilidades de sus artistas. Quiere ir más lejos, quiere llegar a la perfección, al virtuosismo y arrastrar al público a la belleza. Por eso sueña con un espectáculo particular: más allá del circo, hace veintidós años que obliga a sus artistas a ensayar con él el quinteto La trucha, de F. Schubert. No lo conseguirá. La fuerza de la costumbre es una comedia. Caribaldi es la encarnación grotesca del genio, iluminado y fracasado."
+    },
+    "direccion": "Plaça de Mañé i Flaquer 1",
+    "duracion": 60,
+    "equipo": [
+      [
+        "direcció",
+        "Ramon Simó"
+      ],
+      [
+        "autoria",
+        "Thomas Bernhard"
+      ],
+      [
+        "repartiment",
+        "Lluís Marco, David Bagès, Alba Gallén, Jordi Martínez i Xavier Ripoll"
+      ],
+      [
+        "escenografia",
+        "Ramon Simó"
+      ],
+      [
+        "vestuari",
+        "Manu Mateos"
+      ],
+      [
+        "espai sonor",
+        "Joan Alavedra"
+      ],
+      [
+        "il·luminació",
+        "Quico Gutiérrez"
+      ],
+      [
+        "producció: albert de la torre",
+        "Un espectacle d'Amici Miei Produccions en coproducció amb Temporada Alta"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-la-forca-del-costum-de-thomas-bernhard_99400787063.html",
+    "funciones": [
+      [
+        "2026-12-30",
+        "20:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400787063",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/costum.760x428.2821ea10.jpg",
+    "lat": 41.40367766201226,
+    "lon": 2.1484882279249122,
+    "nombre": "La força del costum",
+    "precio_max": 20.0,
+    "precio_min": 18.0,
+    "sala": "Teatre La Fàbrica",
+    "sala_id": "barcelona:via194009-1",
+    "temas": {
+      "ca": [
+        "perfeccionisme artístic",
+        "circ"
+      ],
+      "es": [
+        "perfeccionismo artístico",
+        "circo"
+      ]
+    },
+    "tipo": "circo",
     "traducido": "es"
   },
   "open_data_bcn:99400787090": {
@@ -10137,6 +9968,93 @@
     "tipo": "circo",
     "traducido": "es"
   },
+  "open_data_bcn:99400790518": {
+    "artista": "Mambo Project",
+    "barrio": "la Dreta de l'Eixample",
+    "caducado": "2026-12-30",
+    "comprobado": "2026-12-07",
+    "descripcion": {
+      "ca": "Catalunya. Teatre multidisciplinari Una celebració de la memòria, el pas del temps i les ganes de retrobar-nos a partir de la història d'un net que torna a casa de l'àvia. Humor, emoció i teatre de gran format. L'escudella ja fumeja, els més petits estan nerviosos, algú busca les figures del pessebre i apareix un àlbum que ens inunda de records. Tot és a punt, però no hi és tothom. Hi falta el net, que aquest any no pot tornar per Nadal. Els records de la infantesa, els personatges que l'han acompanyat en tots els Nadals viscuts, i la iaia que l'ha vist créixer el faran canviar d'opinió? Ha arribat el moment de Tornar, una celebració de la memòria, el pas del temps i les ganes de retrobar-nos."
+    },
+    "direccion": "Plaça de Catalunya 2",
+    "duracion": 40,
+    "equipo": [
+      [
+        "construcció d'escenografia",
+        "Xarli Hernàndez, Totsafarà SL ·"
+      ],
+      [
+        "construcció d'atrezzo",
+        "Eduard Casademont ·"
+      ],
+      [
+        "repartiment",
+        "Laura Ballana, Jordi Clos, Aleix Farrés, Aleu Font, Jordi Font, Carlos Gallardo, Mireia Illamola, Erol Ileri, Agnès Jabbour, Dolors Martí, Amàlia Mayolas, Sònia Masuda, Quer Ramírez, Nina Solà i Pino Steiner"
+      ],
+      [
+        "una creació de mambo project ·",
+        "Direcció, dramatúrgia: Nina Solà Carbonell i Jordi Font Alonso ·"
+      ],
+      [
+        "ajudantia de direcció i regidoria",
+        "Carlos Gallardo ·"
+      ],
+      [
+        "música",
+        "Rafel Plana ·"
+      ],
+      [
+        "escenografia: laura clos \"closca\" ·",
+        "Disseny audiovisual, càmera en directe: Erol Ileri ·"
+      ],
+      [
+        "il·luminació",
+        "Mario Andrés Goméz ·"
+      ],
+      [
+        "vestuari",
+        "Paulette San Martín ·"
+      ],
+      [
+        "producció",
+        "Marcela Imazio i Marine Budin de Elclimamola ·"
+      ],
+      [
+        "regidoria de vestuari",
+        "Júlia Ferrer ·"
+      ],
+      [
+        "tècnic de so i vídeo",
+        "Marc Jodar ·"
+      ],
+      [
+        "muntatge cinta i escenografia",
+        "Marc Renart i Enric Potrony ·"
+      ],
+      [
+        "comissariat artístic",
+        "Jordi Duran"
+      ]
+    ],
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-tornar-a-carrec-de-mambo-project_99400790518.html",
+    "funciones": [
+      [
+        "2026-12-30",
+        "20:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400790518",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Mambo_FotoAnalogic.760x428.0d5ce443.jpg",
+    "lat": 41.387012550502,
+    "lon": 2.1698476163540947,
+    "nombre": "Tornar",
+    "sala": "La Plaça de Catalunya",
+    "sala_id": "barcelona:via74404-2",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400790639": {
     "barrio": "la Maternitat i Sant Ramon",
     "caducado": "2026-12-18",
@@ -10462,6 +10380,53 @@
       ]
     },
     "tipo": "magia",
+    "traducido": "es"
+  },
+  "open_data_bcn:99400790984": {
+    "barrio": "la Vila de Gràcia",
+    "caducado": "2026-12-30",
+    "compra": "https://www.espairandom.cat/activitat/casal-academia-magica-de-nadal-de-daniel-arbones-3/",
+    "compra_tipo": "obra",
+    "comprobado": "2026-11-23",
+    "descripcion": {
+      "ca": "Vols que el teu infant aprengui jocs de màgia i que et sorprengui, aquestes festes? Vols que participi a un taller on es fabricarà alguns dels jocs màgics explicats? L'art de l'il·lusionisme afavoreix l'hàbit de la lectura, estimula la imaginació, la creativitat, la memòria, el càlcul mental i les matemàtiques. Els infants que assisteixin al taller, no només aprendran a fer trucs, aprendran a com presentar màgia als seus amics i familiars. Material Inclòs A partir de 6 anys Organitza: Associació Espai Random",
+      "es": "¿Quieres que tu niño aprenda juegos de magia y que te sorprenda, estas fiestas? ¿Quieres que participe en un taller donde se fabricarán algunos de los juegos mágicos explicados? El arte del ilusionismo favorece el hábito de la lectura, estimula la imaginación, la creatividad, la memoria, el cálculo mental y las matemáticas. Los niños que asistan al taller no solo aprenderán a hacer trucos, sino también a presentar magia a sus amigos y familiares. Material incluido A partir de 6 años Organiza: Associació Espai Random"
+    },
+    "direccion": "Carrer de Sant Gabriel 15",
+    "disciplina": "magia",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/casal-de-magia-de-nadal_99400790984.html",
+    "funciones": [
+      [
+        "2026-12-30",
+        "16:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400790984",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/TallerMagiaNadal_ArbonesDaniel_espaiRANDOM_1292.760x428.a99aecb2.jpg",
+    "lat": 41.399294155109594,
+    "lon": 2.1536795219962728,
+    "nombre": "Casal de Màgia de Nadal",
+    "pagina_obra": "https://www.espairandom.cat/activitat/casal-academia-magica-de-nadal-de-daniel-arbones-3/",
+    "precio_max": 80.0,
+    "precio_min": 30.0,
+    "publico": "infantil",
+    "sala": "Associació Espai Random",
+    "sala_id": "barcelona:via301700-15",
+    "subtipo": "formación",
+    "tema_magia": true,
+    "temas": {
+      "ca": [
+        "màgia",
+        "infància"
+      ],
+      "es": [
+        "magia",
+        "infancia"
+      ]
+    },
+    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400791229": {
@@ -11037,6 +11002,36 @@
     ],
     "gratis": true,
     "id": "open_data_bcn:99400791725",
+    "idioma_textos": "ca",
+    "lat": 41.43262562947904,
+    "lon": 2.176396020265252,
+    "nombre": "Stand Up Comedy",
+    "sala": "Ateneu La Bòbila de Porta",
+    "sala_id": "barcelona:via117609-1",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400791743": {
+    "barrio": "Porta",
+    "caducado": "2026-12-30",
+    "comprobado": "2026-11-27",
+    "descripcion": {
+      "ca": "Vespre de monòlegs i comèdia en viu per gaudir d'una estona d'humor a l'Ateneu"
+    },
+    "direccion": "Carrer de l'Estudiant 1",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-stand-up-comedy_99400791743.html",
+    "funciones": [
+      [
+        "2026-12-30",
+        "19:00"
+      ]
+    ],
+    "generos": [
+      "monólogo",
+      "comedia"
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791743",
     "idioma_textos": "ca",
     "lat": 41.43262562947904,
     "lon": 2.176396020265252,
@@ -11663,6 +11658,33 @@
     "sala": "Escola Cavall Bernat",
     "sala_id": "barcelona:via30602-113",
     "sala_interior": "Teatre",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400793936": {
+    "barrio": "les Corts",
+    "caducado": "2026-12-30",
+    "comprobado": "2026-12-24",
+    "descripcion": {
+      "ca": "Un espectacle infantil i familiar basat en el conte homònim de Michelle Cuevas i Erin E. Stead. Entrada lliure. Aforament limitat."
+    },
+    "direccion": "Carrer dels Comtes de Bell-lloc 192",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-el-pescador-d-ampolles-a-carrec-de-moon-teatre_99400793936.html",
+    "funciones": [
+      [
+        "2026-12-30",
+        "17:30"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400793936",
+    "idioma_textos": "ca",
+    "lat": 41.38373133027636,
+    "lon": 2.135305845435044,
+    "nombre": "El pescador d'ampolles', a càrrec de \"Moon Teatre",
+    "publico": "familiar",
+    "sala": "Biblioteca Montserrat Abelló",
+    "sala_id": "barcelona:via88001-192",
     "tipo": "teatro"
   }
 }
