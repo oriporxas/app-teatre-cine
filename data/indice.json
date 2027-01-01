@@ -1,11 +1,9 @@
 {
-  "actualizado": "2027-01-01T13:45:22+0000",
+  "actualizado": "2027-01-01T20:54:02+0000",
   "ciudades": {
     "barcelona": {
-      "errores": [
-        "open_data_bcn: ErrorDescarga: https://opendata-ajuntament.barcelona.cat/data/api/3/action/package_show?id=agenda-diaria → HTTP 403"
-      ],
-      "espectaculos": null,
+      "errores": [],
+      "espectaculos": 1264,
       "fecha": "2027-01-01",
       "id": "barcelona",
       "idiomas": [
@@ -15,7 +13,7 @@
       "moneda": "EUR",
       "nombre": "Barcelona",
       "pais": "ES",
-      "salas": null,
+      "salas": 192,
       "zona_horaria": "Europe/Madrid"
     }
   },

@@ -145,43 +145,6 @@
     "tipo": "eventos",
     "traducido": "es"
   },
-  "open_data_bcn:99400557740": {
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-19",
-    "descripcion": {
-      "ca": "Inclús, Festival Internacional de Cinema i Discapacitat de Barcelona, aposta pel cinema com a eina de transformació social, capaç de visibilitzar la realitat de les persones amb diversitat funcional des de múltiples prismes. Promou obres que ofereixen una representació autèntica, diversa i allunyada d'estereotips, generant reflexió i diàleg. Totes les sessions del festival són accessibles, amb audiodescripció i subtitulació, reafirmant el compromís amb una cultura inclusiva i participativa. Inclús defensa la necessitat de construir una cultura feta per tothom i per a tothom. Perquè allò que no es veu, no existeix. Consulteu programació en aquest enllaç.",
-      "es": "Inclús, Festival Internacional de Cine y Discapacidad de Barcelona, apuesta por el cine como herramienta de transformación social, capaz de visibilizar la realidad de las personas con diversidad funcional desde múltiples prismas. Promueve obras que ofrecen una representación auténtica, diversa y alejada de estereotipos, generando reflexión y diálogo. Todas las sesiones del festival son accesibles, con audiodescripción y subtitulado, reafirmando el compromiso con una cultura inclusiva y participativa. Inclús defiende la necesidad de construir una cultura hecha por todos y para todos. Porque lo que no se ve, no existe. Consultad la programación en este enlace."
-    },
-    "disciplina": "cine",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/xiv-festival-internacional-de-cinema-i-discapacitat-de-barcelona-inclus_99400557740.html",
-    "funciones": [
-      [
-        "2026-12-01"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400557740",
-    "idioma_textos": "ca",
-    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/images.760x428.6189590c.jpg",
-    "nombre": "XIV Festival Internacional de Cinema i Discapacitat de Barcelona \"Inclús",
-    "sala_interior": "Cinemes Girona",
-    "subtipo": "festival",
-    "temas": {
-      "ca": [
-        "cinema i discapacitat",
-        "inclusió",
-        "diversitat funcional"
-      ],
-      "es": [
-        "cine y discapacidad",
-        "inclusión",
-        "diversidad funcional"
-      ]
-    },
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400613329": {
     "barrio": "Pedralbes",
     "caducado": "2026-12-23",
@@ -610,58 +573,6 @@
     "tipo": "eventos",
     "traducido": "es"
   },
-  "open_data_bcn:99400680624": {
-    "barrio": "la Dreta de l'Eixample",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-12-01",
-    "direccion": "Carrer de València 302",
-    "disciplina": "cine",
-    "fuente": "Open Data BCN · Agenda cultural",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
-    "funciones": [
-      [
-        "2026-12-01",
-        "19:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400680624",
-    "idioma_textos": "ca",
-    "lat": 41.394518975814755,
-    "lon": 2.165900883899018,
-    "nombre": "Grans noms del cinema espanyol",
-    "precio_max": 87.49,
-    "precio_min": 87.49,
-    "sala": "Centre Cultural La Casa Elizalde",
-    "sala_id": "barcelona:via350308-302",
-    "subtipo": "formación",
-    "tipo": "eventos"
-  },
-  "open_data_bcn:99400680697": {
-    "barrio": "la Nova Esquerra de l'Eixample",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-12-01",
-    "direccion": "Gran Via de les Corts Catalanes 491",
-    "disciplina": "cine",
-    "fuente": "Open Data BCN · Agenda cultural",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
-    "funciones": [
-      [
-        "2026-12-01",
-        "17:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400680697",
-    "idioma_textos": "ca",
-    "lat": 41.3808491471351,
-    "lon": 2.1564074948215346,
-    "nombre": "Grans directors del cinema Nord-Americà",
-    "precio_max": 87.48,
-    "precio_min": 87.48,
-    "sala": "Centre Cívic Casa Golferichs",
-    "sala_id": "barcelona:via169409-491",
-    "subtipo": "formación",
-    "tipo": "eventos"
-  },
   "open_data_bcn:99400680790": {
     "artista": "Jove Calassanç Teatre",
     "barrio": "el Camp de l'Arpa del Clot",
@@ -968,6 +879,37 @@
     "sala_id": "barcelona:via74404-2",
     "tipo": "circo"
   },
+  "open_data_bcn:99400701884": {
+    "barrio": "la Barceloneta",
+    "caducado": "2026-12-31",
+    "comprobado": "2026-12-20",
+    "descripcion": {
+      "ca": "Els espectacles que es podran veure són: Dimarts, 29 de desembre: Espectacle \"El Sr. Loupé\", de la cia. La Petita Brownie. Dimecres 30 de desembre: Espectacle \"GNOMA\", de la Cia. Pea Green Boat. Dijous 31 de desembre: Espectacle \" Lila ReBVelada\", de cia. Kali Teatre. Edat recomanada: a partir de 3 anys fins els 12 anys d'edat."
+    },
+    "direccion": "Plaça de Pau Vila 3",
+    "duracion": 60,
+    "edad_min": 3,
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacles-titelles-al-museu_99400701884.html",
+    "funciones": [
+      [
+        "2026-12-31",
+        "12:00"
+      ]
+    ],
+    "id": "open_data_bcn:99400701884",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/01435_16_lila-4.760x428.f1adcaa4.jpg",
+    "lat": 41.38070019657675,
+    "lon": 2.185521069189538,
+    "nombre": "Titelles al Museu",
+    "precio_max": 5.0,
+    "precio_min": 5.0,
+    "publico": "familiar",
+    "sala": "Museu d'Història de Catalunya",
+    "sala_id": "barcelona:via248050-3",
+    "tipo": "teatro"
+  },
   "open_data_bcn:99400702140": {
     "barrio": "Porta",
     "caducado": "2026-12-14",
@@ -1176,63 +1118,6 @@
     "sala_id": "barcelona:via325005-321",
     "subtipo": "formación",
     "tipo": "eventos"
-  },
-  "open_data_bcn:99400705884": {
-    "barrio": "el Camp de l'Arpa del Clot",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-12-01",
-    "direccion": "Plaça de Carme Montoriol 10",
-    "disciplina": "teatro",
-    "fuente": "Open Data BCN · Agenda cultural",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-cultural",
-    "funciones": [
-      [
-        "2026-12-01",
-        "18:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400705884",
-    "idioma_textos": "ca",
-    "lat": 41.41285324745109,
-    "lon": 2.184534069989409,
-    "nombre": "1, 2 , 3 Impro!",
-    "precio_max": 81.68,
-    "precio_min": 81.68,
-    "sala": "Casal de Barri Comunitari Espai Antoni Miró Peris",
-    "sala_id": "barcelona:via701506-10",
-    "subtipo": "formación",
-    "tipo": "eventos"
-  },
-  "open_data_bcn:99400715150": {
-    "barrio": "el Carmel",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A càrrec de David Casas",
-      "es": "A cargo de David Casas"
-    },
-    "direccion": "Carrer del Santuari 27",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-teatre-interpretacio-i-impro_99400715150.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "18:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400715150",
-    "idioma_textos": "ca",
-    "lat": 41.42026751883118,
-    "lon": 2.1511765613690907,
-    "nombre": "Teatre: Interpretació i Impro!",
-    "precio_max": 80.83,
-    "precio_min": 80.83,
-    "sala": "Centre Cívic El Carmel",
-    "sala_id": "barcelona:via320307-27",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
   },
   "open_data_bcn:99400716407": {
     "artista": "Edu Soto",
@@ -1513,39 +1398,6 @@
     "precio_min": 88.05,
     "sala": "Centre Cívic Can Clariana Cultural",
     "sala_id": "barcelona:via121402-222",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400724840": {
-    "barrio": "la Trinitat Vella",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Tallerista: Rosalía Ros Donem inici a un espai d'expressió artística per a infants a través del teatre i de les tècniques del clown. Un taller escènic pels més petits. Adreçat a infants de 6 a 8 anys (1r, 2n i 3r de Primària).",
-      "es": "Tallerista: Rosalía Ros. Damos inicio a un espacio de expresión artística para niños a través del teatro y de las técnicas del clown. Un taller escénico para los más pequeños. Dirigido a niños de 6 a 8 años (1.º, 2.º y 3.º de Primaria)."
-    },
-    "direccion": "Carrer de la Foradada 36",
-    "disciplina": "clown",
-    "edad_max": 8,
-    "edad_min": 6,
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-infantil-teatre-clown_99400724840.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "17:30"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400724840",
-    "idioma_textos": "ca",
-    "lat": 41.45161792860212,
-    "lon": 2.191188136259515,
-    "nombre": "Teatre clown",
-    "publico": "infantil",
-    "sala": "Centre Cívic Trinitat Vella",
-    "sala_id": "barcelona:via131100-36",
     "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
@@ -1856,69 +1708,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400733126": {
-    "barrio": "Sant Antoni",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Amb Ani Saghatelyan",
-      "es": "Con Ani Saghatelyan"
-    },
-    "direccion": "C Viladomat 2",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-improvisacio-teatral_99400733126.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "20:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400733126",
-    "idioma_textos": "ca",
-    "lat": 41.375597046640145,
-    "lon": 2.1629492741123486,
-    "nombre": "Improvisació teatral",
-    "precio_max": 78.73,
-    "precio_min": 78.73,
-    "sala": "Centre Cívic Cotxeres Borrell",
-    "sala_id": "barcelona:via361406-2",
-    "sala_interior": "Espai Escènic Tísner",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400733128": {
-    "barrio": "Sant Antoni",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Amb Ani Saghatelyan",
-      "es": "Con Ani Saghatelyan"
-    },
-    "direccion": "Carrer de Viladomat 2",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-interpretacio-teatral_99400733128.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "18:15"
-      ]
-    ],
-    "id": "open_data_bcn:99400733128",
-    "idioma_textos": "ca",
-    "lat": 41.37557224589931,
-    "lon": 2.1629307624189775,
-    "nombre": "Interpretació teatral",
-    "precio_max": 78.73,
-    "precio_min": 78.73,
-    "sala": "Centre Cívic Cotxeres Borrell",
-    "sala_id": "barcelona:via361406-2",
-    "subtipo": "formación",
-    "tipo": "eventos",
-    "traducido": "es"
-  },
   "open_data_bcn:99400735682": {
     "barrio": "el Clot",
     "caducado": "2026-12-03",
@@ -2048,32 +1837,6 @@
     "precio_min": 57.2,
     "sala": "Centre Cívic Tomasa Cuevas",
     "sala_id": "barcelona:via202708-33",
-    "subtipo": "formación",
-    "tipo": "eventos"
-  },
-  "open_data_bcn:99400739259": {
-    "barrio": "la Marina de Port",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "direccion": "Plaça de l'Orgull 1",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-teatre-per-a-tothom_99400739259.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "18:30"
-      ]
-    ],
-    "id": "open_data_bcn:99400739259",
-    "idioma_textos": "ca",
-    "lat": 41.36081551879032,
-    "lon": 2.137936590838529,
-    "nombre": "Teatre per a tothom",
-    "precio_max": 84.72,
-    "precio_min": 84.72,
-    "sala": "Centre Cívic la Marina – Pepita Casanellas",
-    "sala_id": "barcelona:via701960-1",
     "subtipo": "formación",
     "tipo": "eventos"
   },
@@ -2302,68 +2065,6 @@
       ]
     },
     "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400741646": {
-    "artista": "Ada Vilaró",
-    "barrio": "Sant Martí de Provençals",
-    "caducado": "2026-12-17",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "«Tinc només un pit i no per això el meu cos deixa de ser bell.» Ada Vilaró sap que quan la vida et parteix en dos es desplega l'oportunitat de travessar el dolor i redescobrir el misteri de la bellesa. Una bellesa política que combat la superficialitat i desafia els estereotips. Perquè 360 grams és un projecte que neix d'una experiència personal d'Ada Vilaró, molt íntima i fràgil i que s'atreveix a compartir. Estrenada el 27 de setembre del 2019 al Festival TNT de Terrassa, la peça va ser premiada com a millor obra al Festival Territorio Violeta de Madrid i com a millor interpretació al Festival FITT de Tarragona.",
-      "es": "«Tengo solo un pecho y no por eso mi cuerpo deja de ser bello.» Ada Vilaró sabe que cuando la vida te parte en dos se despliega la oportunidad de atravesar el dolor y redescubrir el misterio de la belleza. Una belleza política que combate la superficialidad y desafía los estereotipos. Porque 360 gramos es un proyecto que nace de una experiencia personal de Ada Vilaró, muy íntima y frágil, y que se atreve a compartir. Estrenada el 27 de septiembre de 2019 en el Festival TNT de Terrassa, la pieza fue premiada como mejor obra en el Festival Territorio Violeta de Madrid y como mejor interpretación en el Festival FITT de Tarragona."
-    },
-    "direccion": "Pl Angeleta Ferrer 2",
-    "equipo": [
-      [
-        "a càrrec de",
-        "Ada Vilaró"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-360-grams-a-carrec-de-la-ada-vilaro_99400741646.html",
-    "funciones": [
-      [
-        "2026-12-17",
-        "19:00"
-      ]
-    ],
-    "generos": [
-      "monólogo"
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400741646",
-    "idioma_textos": "ca",
-    "lat": 41.41623528911216,
-    "lon": 2.199134846582819,
-    "nombre": "360 Grams",
-    "premios": [
-      {
-        "ca": "Millor obra al Festival Territorio Violeta de Madrid",
-        "cita": "va ser premiada com a millor obra al Festival Territorio Violeta de Madrid",
-        "es": "Mejor obra en el Festival Territorio Violeta de Madrid"
-      },
-      {
-        "ca": "Millor interpretació al Festival FITT de Tarragona",
-        "cita": "com a millor interpretació al Festival FITT de Tarragona",
-        "es": "Mejor interpretación en el Festival FITT de Tarragona"
-      }
-    ],
-    "sala": "Auditori Sant Martí",
-    "sala_id": "barcelona:via279509-2",
-    "temas": {
-      "ca": [
-        "bellesa",
-        "superació del dolor",
-        "estereotips"
-      ],
-      "es": [
-        "belleza",
-        "superación del dolor",
-        "estereotipos"
-      ]
-    },
-    "tipo": "teatro",
     "traducido": "es"
   },
   "open_data_bcn:99400744839": {
@@ -2734,38 +2435,6 @@
         "cine de autor"
       ]
     },
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400748744": {
-    "barrio": "el Congrés i els Indians",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Tombarelles, malabars, equilibris i acrobàcies. Si vols tenir el primer contacte amb aeris, vine a descobrir el circ en primera persona! Infants de 4rt a 6è de primària A càrrec de: Axel Gil",
-      "es": "Volteretas, malabares, equilibrios y acrobacias. Si quieres tener el primer contacto con lo aéreo, ven a descubrir el circo en primera persona! Niños de 4.º a 6.º de primaria. A cargo de: Axel Gil"
-    },
-    "direccion": "Carrer de Felip II 222",
-    "disciplina": "circo",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-circ-junior_99400748744.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "17:20"
-      ]
-    ],
-    "id": "open_data_bcn:99400748744",
-    "idioma_textos": "ca",
-    "lat": 41.42755131086321,
-    "lon": 2.1784411209301746,
-    "nombre": "Circ junior",
-    "precio_max": 36.46,
-    "precio_min": 36.46,
-    "publico": "infantil",
-    "sala": "Centre Cívic Can Clariana Cultural",
-    "sala_id": "barcelona:via121402-222",
-    "subtipo": "formación",
     "tipo": "eventos",
     "traducido": "es"
   },
@@ -3186,46 +2855,6 @@
     "tipo": "eventos",
     "traducido": "es"
   },
-  "open_data_bcn:99400755681": {
-    "barrio": "el Congrés i els Indians",
-    "caducado": "2026-12-11",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "A partir d'unes velles cintes de casset, aquest espectacle teatral reconstrueix fragments d'una vida, un cos i uns records en transformació constant i mostra com es transforma la cera de les abelles, uns insectes que mesuren la seva vida en temps de vol: cinc-centes hores comptades Fotografia de Júlia Girós Durada: 50 minuts Espectacle recomanat a partir de 12 anys Programa Escena - Barcelona Districte Cultural",
-      "es": "A partir de unas viejas cintas de casete, este espectáculo teatral reconstruye fragmentos de una vida, un cuerpo y unos recuerdos en transformación constante, y muestra cómo se transforma la cera de las abejas, unos insectos que miden su vida en tiempo de vuelo: quinientas horas contadas. Fotografía de Júlia Girós. Duración: 50 minutos. Espectáculo recomendado a partir de 12 años. Programa Escena - Barcelona Districte Cultural"
-    },
-    "direccion": "Carrer de Felip II 222",
-    "edad_min": 12,
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-cera-500-hores-de-vol_99400755681.html",
-    "funciones": [
-      [
-        "2026-12-11",
-        "19:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400755681",
-    "idioma_textos": "ca",
-    "lat": 41.42755131086321,
-    "lon": 2.1784411209301746,
-    "nombre": "Cera: 500 hores de vol",
-    "publico": "juvenil y adultos",
-    "sala": "Centre Cívic Can Clariana Cultural",
-    "sala_id": "barcelona:via121402-222",
-    "temas": {
-      "ca": [
-        "memòria",
-        "transformació"
-      ],
-      "es": [
-        "memoria",
-        "transformación"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
   "open_data_bcn:99400756786": {
     "barrio": "el Raval",
     "caducado": "2026-12-13",
@@ -3639,31 +3268,6 @@
     "tipo": "teatro",
     "traducido": "es"
   },
-  "open_data_bcn:99400762135": {
-    "barrio": "la Font de la Guatlla",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-12-01",
-    "direccion": "Carrer del Rabí Rubèn 22",
-    "disciplina": "cine",
-    "fuente": "Open Data BCN · Agenda d'actes i activitats",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-    "funciones": [
-      [
-        "2026-12-01",
-        "18:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400762135",
-    "idioma_textos": "ca",
-    "lat": 41.370587440986846,
-    "lon": 2.147525318360155,
-    "nombre": "Xerrada \" Dones que escriuen, dones que filmen",
-    "sala": "Centre Cívic Font de la Guatlla",
-    "sala_id": "barcelona:via273309-22",
-    "subtipo": "conferencia o coloquio",
-    "tipo": "eventos"
-  },
   "open_data_bcn:99400762982": {
     "barrio": "Vilapicina i la Torre Llobeta",
     "caducado": "2026-12-14",
@@ -3841,31 +3445,6 @@
     "nombre": "Cinefòrum",
     "sala": "Casal de Gent Gran Turó de la Peira",
     "sala_id": "barcelona:via103003-39",
-    "subtipo": "conferencia o coloquio",
-    "tipo": "eventos"
-  },
-  "open_data_bcn:99400764417": {
-    "barrio": "Vallcarca i els Penitents",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-12-01",
-    "direccion": "Plaça de Lesseps 20",
-    "disciplina": "teatro",
-    "fuente": "Open Data BCN · Agenda d'actes i activitats",
-    "fuente_url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/agenda-diaria",
-    "funciones": [
-      [
-        "2026-12-01",
-        "18:30"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400764417",
-    "idioma_textos": "ca",
-    "lat": 41.407490969397124,
-    "lon": 2.149775202551298,
-    "nombre": "L'origen de les noves varietats de rosa: una història inacabada",
-    "sala": "Biblioteca Jaume Fuster",
-    "sala_id": "barcelona:via123408-20",
     "subtipo": "conferencia o coloquio",
     "tipo": "eventos"
   },
@@ -4488,46 +4067,6 @@
       ],
       "es": [
         "circo"
-      ]
-    },
-    "tipo": "eventos",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400770934": {
-    "barrio": "el Congrés i els Indians",
-    "caducado": "2026-12-04",
-    "comprobado": "2026-11-17",
-    "descripcion": {
-      "ca": "Mostra de treball en procés com a sortida de residència. Who Cares for Whom? és una performance participativa que investiga les relacions de confiança, suport, cura i negociació entre persones que no es coneixen. La peça parteix d'una relació de suspensió i contrapès per obrir unes preguntes col·lectives: qui sosté qui?, qui decideix?, qui cuida? Entre cos, text coral i participació del públic, Who Cares for Whom? construeix una situació compartida on la veu, l'escolta i la responsabilitat circulen entre les persones presents. La cura hi apareix en temps real com una pràctica situada, a través de les decisions, els gestos i les formes d'atenció que es generen dins del dispositiu. A càrrec de: Zed Zanzu Durada: 30 minuts Espectacle recomenat a partir de 12 anys",
-      "es": "Muestra de trabajo en proceso como salida de residencia. Who Cares for Whom? es una performance participativa que investiga las relaciones de confianza, apoyo, cuidado y negociación entre personas que no se conocen. La pieza parte de una relación de suspensión y contrapeso para abrir unas preguntas colectivas: ¿quién sostiene a quién?, ¿quién decide?, ¿quién cuida? Entre cuerpo, texto coral y participación del público, Who Cares for Whom? construye una situación compartida donde la voz, la escucha y la responsabilidad circulan entre las personas presentes. El cuidado aparece en tiempo real como una práctica situada, a través de las decisiones, los gestos y las formas de atención que se generan dentro del dispositivo. A cargo de: Zed Zanzu Duración: 30 minutos Espectáculo recomendado a partir de 12 años"
-    },
-    "direccion": "Carrer de Felip II 222",
-    "disciplina": "teatro",
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-who-cares-for-whom-qui-cuida-de-qui-work-in-progress_99400770934.html",
-    "funciones": [
-      [
-        "2026-12-04",
-        "19:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400770934",
-    "idioma_textos": "ca",
-    "lat": 41.42755131086321,
-    "lon": 2.1784411209301746,
-    "nombre": "Who Cares for Whom? (Qui cuida de qui?)",
-    "sala": "Centre Cívic Can Clariana Cultural",
-    "sala_id": "barcelona:via121402-222",
-    "subtipo": "ensayo abierto",
-    "temas": {
-      "ca": [
-        "cura",
-        "confiança"
-      ],
-      "es": [
-        "cuidado",
-        "confianza"
       ]
     },
     "tipo": "eventos",
@@ -5382,48 +4921,6 @@
     "sala": "Teatre Borràs",
     "sala_id": "barcelona:via232902-9",
     "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400782596": {
-    "barrio": "Sant Antoni",
-    "caducado": "2026-12-01",
-    "comprobado": "2026-11-08",
-    "descripcion": {
-      "ca": "Amb Irene Buesa A les sessions dels tallers familiars cada nadó o infant ha de venir acompanyat d'una sola persona adulta. Per a infants de 4 a 6 anys",
-      "es": "Con Irene Buesa. En las sesiones de los talleres familiares cada bebé o infante debe venir acompañado de una sola persona adulta. Para niños de 4 a 6 años"
-    },
-    "direccion": "Carrer de Viladomat 2",
-    "disciplina": "teatro",
-    "edad_max": 6,
-    "edad_min": 4,
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/taller-familiar-jocs-teatrals-en-familia-n_99400782596.html",
-    "funciones": [
-      [
-        "2026-12-01",
-        "17:00"
-      ]
-    ],
-    "id": "open_data_bcn:99400782596",
-    "idioma_textos": "ca",
-    "lat": 41.37557224589931,
-    "lon": 2.1629307624189775,
-    "nombre": "Jocs teatrals en família",
-    "precio_max": 52.49,
-    "precio_min": 52.49,
-    "publico": "infantil",
-    "sala": "Centre Cívic Cotxeres Borrell",
-    "sala_id": "barcelona:via361406-2",
-    "subtipo": "formación",
-    "temas": {
-      "ca": [
-        "família"
-      ],
-      "es": [
-        "familia"
-      ]
-    },
-    "tipo": "eventos",
     "traducido": "es"
   },
   "open_data_bcn:99400782938": {
@@ -7810,50 +7307,6 @@
       "es": [
         "diferencia",
         "autoestima"
-      ]
-    },
-    "tipo": "teatro",
-    "traducido": "es"
-  },
-  "open_data_bcn:99400786926": {
-    "barrio": "el Congrés i els Indians",
-    "caducado": "2026-12-18",
-    "comprobado": "2026-11-07",
-    "descripcion": {
-      "ca": "En un futur indeterminat però no massa llunyà. En un mal dia per sortir del li. Barcelona i el món es desperten amb una notícia bomba: hem arribat al punt de no retorn climàtic. | les previsions més pessimistes s'havien quedat cur- tes: en un any, el planeta serà inhabitable pels éssers humans. Què farem davant d'una notícia com aquesta? A càrrec de: Sense Retorn, companyia en residència a Can Clariana Durada: 75 minuts Espectacle recomanat a partir de 14 anys",
-      "es": "En un futuro indeterminado pero no muy lejano. En un mal día para salir de la cama. Barcelona y el mundo se despiertan con una noticia bomba: hemos llegado al punto de no retorno climático.\nLas previsiones más pesimistas se habían quedado cortas: en un año, el planeta será inhabitable para los seres humanos. ¿Qué haremos ante una noticia como esta?\nA cargo de: Sense Retorn, compañía en residencia en Can Clariana\nDuración: 75 minutos\nEspectáculo recomendado a partir de 14 años"
-    },
-    "direccion": "Carrer de Felip II 222",
-    "edad_min": 14,
-    "equipo": [
-      [
-        "a càrrec de",
-        "Sense Retorn"
-      ]
-    ],
-    "fuente": "Guia BCN (ficha pública)",
-    "fuente_url": "https://guia.barcelona.cat/ca/detall/teatre-punt-de-no-retorn-work-in-progress-teatre-de-text-i-de-musica-en-directe_99400786926.html",
-    "funciones": [
-      [
-        "2026-12-18",
-        "19:00"
-      ]
-    ],
-    "gratis": true,
-    "id": "open_data_bcn:99400786926",
-    "idioma_textos": "ca",
-    "lat": 41.42755131086321,
-    "lon": 2.1784411209301746,
-    "nombre": "Punt de no retorn (work in progress)",
-    "publico": "juvenil y adultos",
-    "sala": "Centre Cívic Can Clariana Cultural",
-    "sala_id": "barcelona:via121402-222",
-    "temas": {
-      "ca": [
-        "crisi climàtica"
-      ],
-      "es": [
-        "crisis climática"
       ]
     },
     "tipo": "teatro",
@@ -10508,6 +9961,33 @@
     "nombre": "Fail Again Ensemble",
     "sala": "Inici: Av. de Gaudí, 76 Final: C. de Còrsega, 589",
     "sala_id": "barcelona:via142300-76",
+    "tipo": "teatro"
+  },
+  "open_data_bcn:99400791325": {
+    "barrio": "el Poble-sec",
+    "caducado": "2026-12-31",
+    "comprobado": "2026-12-31",
+    "descripcion": {
+      "ca": "Fail Again Ensemble és un projecte musical i performatiu d'improvisació contemporània, creat a finals de 2025, que treballa amb instruments acústics de vent, metall i percussió per intervenir en espais diversos i en col·laboració interdisciplinària. La proposta articula composicions escrites i obertes amb el llenguatge del Soundpainting, permetent la creació musical en temps real i l'adaptació a cada context específic."
+    },
+    "direccion": "Carrer de Blesa 45",
+    "fuente": "Guia BCN (ficha pública)",
+    "fuente_url": "https://guia.barcelona.cat/ca/detall/espectacle-itinerant-fail-again-ensemble_99400791325.html",
+    "funciones": [
+      [
+        "2026-12-31",
+        "12:00"
+      ]
+    ],
+    "gratis": true,
+    "id": "open_data_bcn:99400791325",
+    "idioma_textos": "ca",
+    "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.6_CV_FAIL_AGAIN_ENSEMBLE.760x428.aea1fd3f.jpg",
+    "lat": 41.372712357786135,
+    "lon": 2.166868087205057,
+    "nombre": "Fail Again Ensemble",
+    "sala": "Inici: Carrer de Blesa, 45 / Fi: Pl. de Santa Madrona",
+    "sala_id": "barcelona:via43502-45",
     "tipo": "teatro"
   },
   "open_data_bcn:99400791339": {
