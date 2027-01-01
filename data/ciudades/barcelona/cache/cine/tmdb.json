@@ -810,7 +810,7 @@
   },
   "it:cinema menut": {
     "datos": null,
-    "fecha": "2026-12-01"
+    "fecha": "2027-01-01"
   },
   "it:cinema mut sunrise a song of two humans": {
     "datos": null,
@@ -2935,7 +2935,7 @@
   },
   "it:fatherland:pawlikowski": {
     "datos": {
-      "cartel": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+      "cartel": "https://image.tmdb.org/t/p/w500/3VUHs17dJF9gV3YL8W69odXlL6r.jpg",
       "direccion": [
         {
           "foto": "https://image.tmdb.org/t/p/w185/vzhGoaJpQrJV8arrz2px7J0yMCF.jpg",
@@ -2973,35 +2973,34 @@
           "nombre": "Marcin Masecki"
         }
       ],
-      "nota_tmdb": 7.0,
+      "nota_tmdb": 7.2,
       "paises": [
         "PL",
         "DE",
         "FR",
-        "IT",
-        "GB"
+        "IT"
       ],
       "reparto": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/eytKTAVD9fP8kklbW4dMilbceig.jpg",
           "id": 7152,
           "nombre": "Sandra Hüller",
           "papel": "Erika Mann"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/5O4Dum1OuKI4RMB24xjACkL22iA.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/br4buCAWFqDShJaojf974vLCOye.jpg",
           "id": 169,
           "nombre": "Hanns Zischler",
           "papel": "Thomas Mann"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/tZfdH3EXLr5OmXBtxV1zT8eYbpT.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/eJyovCbPaDMptkdDYNM3RGnooEp.jpg",
           "id": 6091,
           "nombre": "August Diehl",
           "papel": "Klaus Mann"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/AeJzif36VlCz1QqpMhKWnlCugXf.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/3Km2BAQ3FCiuSZ4f5vqt5YIUdIG.jpg",
           "id": 72857,
           "nombre": "Anna Madeley",
           "papel": "Betty Knox"
@@ -3019,25 +3018,25 @@
           "papel": "Arthur Quint"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/b5ViVvTgKtJXd2z5zPRPRTfYrOF.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/dEch8zapzKjBk5xH5mXacgY3DXZ.jpg",
           "id": 1335455,
           "nombre": "Joachim Meyerhoff",
           "papel": "Gustaf Gründgens"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/eqMYiGPl2te8OnMNOdxyQKa3zMS.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/yGsAxAagGSEXe0wPM6lUTQvf6Uw.jpg",
           "id": 1597840,
           "nombre": "Enno Trebs",
           "papel": "Wieland Wagner"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/skAPMfC60KHM17oDlcyq2RhuTuf.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/iaiznZzewN3cR92xCy7kh26u7S.jpg",
           "id": 105775,
           "nombre": "Theo Trebs",
           "papel": "Wolfgang Wagner"
         },
         {
-          "foto": "https://image.tmdb.org/t/p/w185/9CIngBaUFjdkn1JfMAavMyOno9X.jpg",
+          "foto": "https://image.tmdb.org/t/p/w185/qGF8Zs1qMRrqYURYAYg5m3ltnjq.jpg",
           "id": 27627,
           "nombre": "Waldemar Kobus",
           "papel": "Mayor of Frankfurt"
@@ -3055,7 +3054,7 @@
       "trailer": "52zHLYf25M0",
       "wikidata": "Q135825188"
     },
-    "fecha": "2026-12-18"
+    "fecha": "2027-01-01"
   },
   "it:fiscal elola": {
     "datos": null,
@@ -4056,6 +4055,10 @@
       "wikidata": "Q130582114"
     },
     "fecha": "2026-11-17"
+  },
+  "it:l edat inminent": {
+    "datos": null,
+    "fecha": "2027-01-01"
   },
   "it:l emilie i el secret de les tempestes": {
     "datos": null,
@@ -5759,6 +5762,122 @@
   "it:merce d horta": {
     "datos": null,
     "fecha": "2026-12-05"
+  },
+  "it:mi vecino totoro:miyazaki": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/uu6RaEAfkIQaolf20axWaRU4h3w.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
+          "id": 608,
+          "nombre": "Hayao Miyazaki"
+        }
+      ],
+      "duracion": 86,
+      "edad": "APTA",
+      "estreno": "1988-04-16",
+      "fondo": "https://image.tmdb.org/t/p/w1280/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+      "generos": [
+        "Fantasía",
+        "Animación",
+        "Familia"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
+          "id": 608,
+          "nombre": "Hayao Miyazaki"
+        }
+      ],
+      "idioma_original": "ja",
+      "imdb": "tt0096283",
+      "lema": "Estas extrañas criaturas aún existen en Japón. Probablemente...",
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xmDT8LoDPIyV4f7Q2yPwETSey6k.jpg",
+          "id": 636,
+          "nombre": "久石譲"
+        }
+      ],
+      "nota_tmdb": 8.1,
+      "paises": [
+        "JP"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/43OuwsjqGf7JxpFpUvB75OdDDXQ.jpg",
+          "id": 55662,
+          "nombre": "Noriko Hidaka",
+          "papel": "Satsuki Kusakabe (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lIIwnLmcgGpifpRflBq0kLW9EpK.jpg",
+          "id": 55664,
+          "nombre": "坂本千夏",
+          "papel": "Mei Kusakabe (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lQWkgAGIdJ3Q93xI95ke6LZfzHW.jpg",
+          "id": 55663,
+          "nombre": "高木均",
+          "papel": "Totoro (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2V17CMIcxb6JEHT5Qp3FKdlHUoE.jpg",
+          "id": 55665,
+          "nombre": "糸井重里",
+          "papel": "Tatsuo Kusakabe (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iKIDv2VFpAgzJ0uMQi7pzcMHB9i.jpg",
+          "id": 613,
+          "nombre": "Sumi Shimamoto",
+          "papel": "Yasuko Kusakabe (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vGG6ErgXfrZuRsVfDP3Po3XReST.jpg",
+          "id": 55666,
+          "nombre": "Tanie Kitabayashi",
+          "papel": "Granny (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/7DK21dlVcsltO92rcTq5BpZ2J7j.jpg",
+          "id": 1011400,
+          "nombre": "雨笠利幸",
+          "papel": "Kanta Ogaki (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/fmzNKKcuVpdT2xfdlpk8PAI5kSX.jpg",
+          "id": 552603,
+          "nombre": "丸山優子",
+          "papel": "Kanta's Mother (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lNG8ce8un1U7UIjArEFjzE76BxO.jpg",
+          "id": 553286,
+          "nombre": "広瀬正志",
+          "papel": "Kanta's Father (voice)"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/qgFATlpp1HnAHyhgRJ1QdBYksEG.jpg",
+          "id": 552681,
+          "nombre": "Reiko Suzuki",
+          "papel": "Kanta's Aunt (voice)"
+        }
+      ],
+      "sinopsis": {
+        "ca": "Relata la història d'una família japonesa que es trasllada al camp als anys 50. Les dues filles, la Satsuki i la Mei, ensopeguen amb un esperit del bosc, Totoro, amb el qual entaulen amistat. El pare és un professor universitari que aviva la imaginació de les filles amb faules i històries màgiques sobre follets, fantasmes i esperits protectors de les llars, mentre la mare es troba malalta a l'hospital. Un dia, la Satsuki rep un telegrama i...",
+        "en": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her.",
+        "es": "Dos chicas jóvenes, Mei y Satsuki, se mudan a una nueva casa cerca del hospital en el que se encuentra su madre. En el patio junto a la casa, existe un gran árbol que es el hogar de tres Totoros, dioses de la selva. Poco después, reciben noticias desde el hospital de que su madre no puede venir a casa como había prometido, por lo que Mei (la más joven) se escapa para ir a visitarla. Satsuki tiene que recurrir a un Totoro para ayudar a encontrarla."
+      },
+      "titulo": "Mi vecino Totoro",
+      "titulo_ca": "El meu veí Totoro",
+      "titulo_original": "となりのトトロ",
+      "tmdb": 8392,
+      "trailer": "BjeBG8Xrci8",
+      "wikidata": "Q39571"
+    },
+    "fecha": "2027-01-01"
   },
   "it:miss carbon": {
     "datos": {
@@ -8512,7 +8631,7 @@
       "duracion": 129,
       "edad": "APTA",
       "estreno": "1946-12-20",
-      "fondo": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "fondo": "https://image.tmdb.org/t/p/w1280/rUITLSnNLW0JAIkZ99bS8wyCfVb.jpg",
       "generos": [
         "Drama",
         "Familia",
@@ -8623,7 +8742,7 @@
       "trailer": "iLR3gZrU2Xo",
       "wikidata": "Q204191"
     },
-    "fecha": "2026-12-18"
+    "fecha": "2027-01-01"
   },
   "itt0044081": {
     "datos": {
@@ -9945,7 +10064,7 @@
       "duracion": 87,
       "edad": null,
       "estreno": "2002-09-14",
-      "fondo": "https://image.tmdb.org/t/p/w1280/jZW391Kknf4YiIaZ1XHyVjnJaKe.jpg",
+      "fondo": "https://image.tmdb.org/t/p/w1280/mWIeGRzAAUeMJ08TAuebUC6SyPE.jpg",
       "generos": [
         "Animación",
         "Drama",
@@ -9953,14 +10072,14 @@
       ],
       "guion": [
         {
-          "foto": "https://image.tmdb.org/t/p/w185/b7Oqg1bjS0e2iEzEjYWnsyVVagt.jpg",
-          "id": 40333,
-          "nombre": "今敏"
-        },
-        {
           "foto": "https://image.tmdb.org/t/p/w185/7VPZKq7XCMchB0QvK4au0zzwTZE.jpg",
           "id": 65441,
           "nombre": "Sadayuki Murai"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/b7Oqg1bjS0e2iEzEjYWnsyVVagt.jpg",
+          "id": 40333,
+          "nombre": "今敏"
         }
       ],
       "idioma_original": "ja",
@@ -10050,7 +10169,7 @@
       "trailer": "Kp3Q2agbVv8",
       "wikidata": "Q939736"
     },
-    "fecha": "2026-12-18"
+    "fecha": "2027-01-01"
   },
   "itt0314331": {
     "datos": {
@@ -17691,6 +17810,120 @@
     },
     "fecha": "2026-11-17"
   },
+  "itt36163614": {
+    "datos": {
+      "cartel": "https://image.tmdb.org/t/p/w500/wtXlLK1TSPLfbQZR774xLduLj16.jpg",
+      "direccion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vEJLT8mmiLoUdbAAL0Q21D3P2Er.jpg",
+          "id": 103150,
+          "nombre": "Malcolm Venville"
+        }
+      ],
+      "duracion": 105,
+      "edad": "12",
+      "estreno": "2026-05-07",
+      "fondo": "https://image.tmdb.org/t/p/w1280/52t7nT1f117FW6gdG32DrQKxpU1.jpg",
+      "generos": [
+        "Documental",
+        "Música"
+      ],
+      "guion": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/lLhkc1nlNpEKdQx957LcpYrhKXZ.jpg",
+          "id": 1193309,
+          "nombre": "David Teague"
+        }
+      ],
+      "idioma_original": "en",
+      "imdb": "tt36163614",
+      "lema": null,
+      "musica": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/2qo8ZKr3KSI1xkizNEnlQ4FNRlv.jpg",
+          "id": 62705,
+          "nombre": "H. Scott Salinas"
+        }
+      ],
+      "nota_tmdb": 8.5,
+      "paises": [
+        "GB",
+        "US"
+      ],
+      "reparto": [
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xYWzQ2x8Va86lTZcq8L6VvJMJO2.jpg",
+          "id": 84096,
+          "nombre": "Steve Harris",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/vCr4f6r3bbsy0rI3GB48SmNTpIW.jpg",
+          "id": 77328,
+          "nombre": "Bruce Dickinson",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/8irelY72NLXWAHO0vJu7wjMA5fp.jpg",
+          "id": 84094,
+          "nombre": "Nicko McBrain",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/xPtarR9WRbMfKHtybhA5TUTpVP9.jpg",
+          "id": 84099,
+          "nombre": "Adrian Smith",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/iDpRR3Gs4yErDFrEDwHVAUsAAID.jpg",
+          "id": 84095,
+          "nombre": "Dave Murray",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/wquosHBWhOtgmK4fdJRzgICr3GS.jpg",
+          "id": 84101,
+          "nombre": "Janick Gers",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/u4BzcZy09EdnV1ukEQuNFxUFOGy.jpg",
+          "id": 1097441,
+          "nombre": "Blaze Bayley",
+          "papel": "Self"
+        },
+        {
+          "id": 966465,
+          "nombre": "Rod Smallwood",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/bKUsmjaGJYqKF0iRmKrGfTbxJ2W.jpg",
+          "id": 61109,
+          "nombre": "Chuck D",
+          "papel": "Self"
+        },
+        {
+          "foto": "https://image.tmdb.org/t/p/w185/3EmSlwUCLjk22z9yqJzOXh8U4vf.jpg",
+          "id": 999825,
+          "nombre": "Simon Gallup",
+          "papel": "Self"
+        }
+      ],
+      "sinopsis": {
+        "en": "With unprecedented access to the official archives and intimate recollections from the band, both current and past,  Iron Maiden: Burning Ambition invites fans to experience one of the most iconic journeys in music history.  Spanning five decades, this electrifying documentary charts the band’s rise from the pubs of East London to the world’s biggest stadiums. Featuring exclusive interviews with band members and contributors such as Javier Bardem, Lars Ulrich and Chuck D, as well as all-new animated sequences of the band's legendary mascot, Eddie, the film offers a rare and intimate look at Iron Maiden’s uncompromising vision and unwavering connection with their truly global army of fans.",
+        "es": "Con acceso sin precedentes a los archivos oficiales y recuerdos íntimos de la banda, tanto actuales como del pasado, Iron Maiden: Burning Ambition invita a los fans a vivir uno de los viajes más emblemáticos de la historia de la música. Este electrizante documental, que abarca cinco décadas, narra el ascenso de la banda desde los pubs del este de Londres hasta los estadios más grandes del mundo. Con entrevistas exclusivas a miembros de la banda y colaboradores como Javier Bardem, Lars Ulrich y Chuck D, así como nuevas secuencias animadas de la legendaria mascota de la banda, Eddie, la película ofrece una mirada excepcional e íntima a la visión inquebrantable de Iron Maiden y su conexión inquebrantable con su legión de fans, verdaderamente global."
+      },
+      "titulo": "50 años de Iron Maiden",
+      "titulo_ca": null,
+      "titulo_original": "Iron Maiden: Burning Ambition",
+      "tmdb": 1642859,
+      "trailer": "pD_H2u79tp0",
+      "wikidata": "Q139678452"
+    },
+    "fecha": "2027-01-01"
+  },
   "itt36462691": {
     "datos": {
       "cartel": "https://image.tmdb.org/t/p/w500/bJh97VEUn9TWygQSrOOyJrwQXek.jpg",
@@ -22812,6 +23045,7 @@
   "p10205": "Q102124",
   "p102222": "Q275932",
   "p102742": "Q7147582",
+  "p103150": "Q4107054",
   "p1033661": "Q7836302",
   "p1035833": "Q6161380",
   "p1038": "Q41351",
@@ -23396,6 +23630,10 @@
   "p555785": "Q17148001",
   "p55584": "Q496913",
   "p55638": "Q618352",
+  "p55662": "Q49563",
+  "p55663": "Q3138666",
+  "p55664": "Q2421628",
+  "p55665": "Q2844009",
   "p5584048": "",
   "p558820": "Q15897",
   "p5594317": "",
@@ -23526,6 +23764,7 @@
   "p76927": "Q2669356",
   "p77008": "Q3086808",
   "p77071": "Q425821",
+  "p77328": "Q190151",
   "p77498": "Q462256",
   "p78423": "Q357387",
   "p79288": "Q3453612",
@@ -23538,6 +23777,9 @@
   "p819": "Q125904",
   "p82726": "Q114908293",
   "p840814": "Q12260748",
+  "p84094": "Q223202",
+  "p84096": "Q192094",
+  "p84099": "Q212070",
   "p84425": "Q2778106",
   "p84426": "Q74428",
   "p844266": "Q68783644",
@@ -26789,6 +27031,7 @@
   ],
   "wQ139564592": [],
   "wQ139623089": [],
+  "wQ139678452": [],
   "wQ139784770": [],
   "wQ139784875": [],
   "wQ139901483": [
@@ -28881,6 +29124,18 @@
       "tipo": "ganado"
     }
   ],
+  "wQ190151": [
+    {
+      "anio": 1989,
+      "premio": "Razzie a la peor canción original",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1990,
+      "premio": "Razzie a la peor canción original",
+      "tipo": "nominado"
+    }
+  ],
   "wQ190588": [
     {
       "anio": 2004,
@@ -28894,6 +29149,7 @@
     }
   ],
   "wQ19190": [],
+  "wQ192094": [],
   "wQ1924847": [
     {
       "anio": 2013,
@@ -30082,6 +30338,7 @@
     }
   ],
   "wQ21197590": [],
+  "wQ212070": [],
   "wQ212129": [
     {
       "anio": 1951,
@@ -30563,6 +30820,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ223202": [],
   "wQ223745": [
     {
       "anio": 2011,
@@ -31983,6 +32241,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ2421628": [],
   "wQ2422285": [
     {
       "anio": 2008,
@@ -32814,6 +33073,13 @@
     }
   ],
   "wQ2834938": [],
+  "wQ2844009": [
+    {
+      "anio": 2009,
+      "premio": "Juzo Itami Award",
+      "tipo": "ganado"
+    }
+  ],
   "wQ28493": [
     {
       "anio": 1995,
@@ -33517,6 +33783,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ3138666": [],
   "wQ314353": [
     {
       "anio": null,
@@ -36251,6 +36518,28 @@
   ],
   "wQ3946134": [],
   "wQ3955856": [],
+  "wQ39571": [
+    {
+      "anio": 1988,
+      "premio": "Premios de cine Mainichi",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1988,
+      "premio": "Premi Ōfuji Noburō",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1988,
+      "premio": "Blue Ribbon Awards",
+      "tipo": "ganado"
+    },
+    {
+      "anio": 1988,
+      "premio": "Premi Kinema Junpo a la millor pel·lícula de l'any",
+      "tipo": "ganado"
+    }
+  ],
   "wQ39666": [
     {
       "anio": 2009,
@@ -36438,6 +36727,7 @@
       "tipo": "nominado"
     }
   ],
+  "wQ4107054": [],
   "wQ41351": [
     {
       "anio": 2013,
@@ -38161,6 +38451,7 @@
   "wQ4941851": [],
   "wQ4947838": [],
   "wQ49547": [],
+  "wQ49563": [],
   "wQ496913": [
     {
       "anio": 1999,
