@@ -142,13 +142,6 @@
     },
     "titulo": "Petits moments màgics"
   },
-  "p-t-projeccio-sorda": {
-    "agenda": "open_data_bcn:99400682417",
-    "caducado": "2026-12-02",
-    "gratis": true,
-    "id": "p-t-projeccio-sorda",
-    "titulo": "Projecció ''Sorda"
-  },
   "p-t-pyrformance": {
     "agenda": "open_data_bcn:99400792414",
     "caducado": "2026-12-10",
@@ -3584,125 +3577,6 @@
     "titulo_original": "Between Borders",
     "tmdb": 1310171,
     "trailer": "e701FkAMSOg"
-  },
-  "tmdb-1311616": {
-    "agenda": "open_data_bcn:99400749900",
-    "anio": 2024,
-    "caducado": "2026-12-04",
-    "cartel": "https://image.tmdb.org/t/p/w500/drTJmTcyDk9CGAmM8RzO43iDnmi.jpg",
-    "direccion": [
-      {
-        "id": 2115765,
-        "nombre": "Antoine Rota"
-      },
-      {
-        "id": 4458960,
-        "nombre": "Caz Murrell"
-      }
-    ],
-    "duracion": 67,
-    "estreno": "2024-09-18",
-    "fondo": "https://image.tmdb.org/t/p/w1280/2jue7ZK2MpEtZ73mDuXwTBYmBR7.jpg",
-    "generos": [
-      "Animación",
-      "Familia"
-    ],
-    "gratis": true,
-    "guion": [
-      {
-        "id": 3458889,
-        "nombre": "Valérie Baranski"
-      },
-      {
-        "id": 4750393,
-        "nombre": "Catharina Valckx"
-      }
-    ],
-    "id": "tmdb-1311616",
-    "idioma_original": "fr",
-    "imdb": "tt33084852",
-    "musica": [
-      {
-        "id": 5431992,
-        "nombre": "Pierre-André Athané"
-      }
-    ],
-    "paises": [
-      "FR"
-    ],
-    "reparto": [
-      {
-        "id": 4893226,
-        "nombre": "Timothé Bardeau",
-        "papel": "Billy (voice)"
-      },
-      {
-        "id": 2705856,
-        "nombre": "Hannah Vaubien",
-        "papel": "Suzie (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/ooIErFvITaLJdfEwozvsdySYVNu.jpg",
-        "id": 1643163,
-        "nombre": "Kaycie Chase",
-        "papel": "Jean-Claude (voice)",
-        "premios": [],
-        "wikidata": "Q111419908"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/3iuJMklTonqVfFkYJ0ma1FdlOia.jpg",
-        "id": 1715006,
-        "nombre": "Emmanuel Jacomy",
-        "papel": "Scott (voice)",
-        "premios": [],
-        "wikidata": "Q3052744"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/jvk5jyUD7qAc893FeCHjSWJEgFK.jpg",
-        "id": 3062141,
-        "nombre": "Cathy Cerda",
-        "papel": "Grand-mère Hyda (voice)"
-      },
-      {
-        "id": 2570378,
-        "nombre": "Guy Chapelier",
-        "papel": "Jack / Foulafrousse (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/3j593eP52WNmCDrYSs5nRfI2NKE.jpg",
-        "id": 2374877,
-        "nombre": "Keanu Peyran",
-        "papel": "Marvin (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/vkC10qpL7VBUJSYSN9Z6NN16u4m.jpg",
-        "id": 1427606,
-        "nombre": "Thomas Sagols",
-        "papel": "Bison (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/fwVHuPoEv8j4VjBTibizOAAIga1.jpg",
-        "id": 1364266,
-        "nombre": "Martial Le Minoux",
-        "papel": "Kurt / Biff / Julius / Blitz (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/v39WarohjEdNCexiM5wF6CCMwG1.jpg",
-        "id": 1558832,
-        "nombre": "Benjamin Bollen",
-        "papel": "Gros Dur (voice)"
-      }
-    ],
-    "sinopsis": {
-      "ca": "En Billy és un hàmster amb un cor molt gran, que somia amb convertir-se en un cowboy de veritat. Però, què és el que necessita per complir el seu somni? Primer de tot, uns companys intrèpids i únics: el cuc Jean-Claude i la fura Suzie seran els seus millors aliats. Després, un barret de vaquer autèntic, i per últim, aventures, moltes aventures.",
-      "en": "Growing up in the Wild West and raised on the exciting stories told by his father, Billy with his cowboy outfit has a burning desire to hit the trail! And since every new day offers an opportunity to go on an adventure worthy of the greatest cowboys, he is determined not to miss out… He takes with him his faithful friend Jean-Claude and his accomplice Suzie and off they go!",
-      "es": "Billy ha crecido en el Salvaje Oeste y se ha criado con las fascinantes historias que le contaba su padre, acostumbrado a recorrer las llanuras en busca de aventuras. Ya tiene su traje de vaquero y, lo más importante, un ardiente deseo de explorar ese fabuloso patio de recreo que le invita a la aventura: ¡el Salvaje Oeste! De modo que, acompañado por su fiel amigo Jean-Claude, una lombriz de tierra, y Suzie, la pequeña hurona, emprende sus andanzas. Pero, como la vida misma, el Salvaje Oeste está lleno de sorpresas, y Billy y sus amigos no tardan en enfrentarse a problemas inesperados."
-    },
-    "titulo": "Billy el hámster cowboy",
-    "titulo_ca": "Billy, el hàmster cowboy",
-    "titulo_original": "Billy le hamster cowboy",
-    "tmdb": 1311616,
-    "trailer": "DGqWxM43Bh0"
   },
   "tmdb-1321656": {
     "agenda": "open_data_bcn:99400770506",
@@ -7164,6 +7038,161 @@
     "tmdb": 331781,
     "trailer": "fq4oqmUs92U"
   },
+  "tmdb-33320": {
+    "anio": 2002,
+    "caducado": "2027-01-01",
+    "cartel": "https://image.tmdb.org/t/p/w500/zE9dDm7ImMKazPDKXiWElOqki0m.jpg",
+    "direccion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/b7Oqg1bjS0e2iEzEjYWnsyVVagt.jpg",
+        "id": 40333,
+        "nombre": "今敏",
+        "premios": [
+          {
+            "anio": 2019,
+            "premio": "Premio Windsor McCay",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2003,
+            "premio": "Best Animated Feature Film 2003",
+            "tipo": "ganado"
+          },
+          {
+            "anio": 2004,
+            "premio": "Tokyo Anime Award Best Director",
+            "tipo": "ganado"
+          }
+        ],
+        "wikidata": "Q333643"
+      }
+    ],
+    "duracion": 87,
+    "estreno": "2002-09-14",
+    "fondo": "https://image.tmdb.org/t/p/w1280/mWIeGRzAAUeMJ08TAuebUC6SyPE.jpg",
+    "generos": [
+      "Animación",
+      "Drama",
+      "Romance"
+    ],
+    "guion": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7VPZKq7XCMchB0QvK4au0zzwTZE.jpg",
+        "id": 65441,
+        "nombre": "Sadayuki Murai"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/b7Oqg1bjS0e2iEzEjYWnsyVVagt.jpg",
+        "id": 40333,
+        "nombre": "今敏"
+      }
+    ],
+    "id": "tmdb-33320",
+    "idioma_original": "ja",
+    "imdb": "tt0291350",
+    "musica": [
+      {
+        "id": 40339,
+        "nombre": "平沢進"
+      }
+    ],
+    "nota": 7.9,
+    "paises": [
+      "JP"
+    ],
+    "premios": [
+      {
+        "anio": 2003,
+        "premio": "Premi del Cinema d'Animació de Kobe",
+        "tipo": "ganado"
+      },
+      {
+        "anio": 2003,
+        "premio": "Premio Annie a la mejor película animada",
+        "tipo": "nominado"
+      }
+    ],
+    "reparto": [
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/iMWJlYVLamvcA94Bv1Gu0h9dRDD.jpg",
+        "id": 235332,
+        "nombre": "荘司美代子",
+        "papel": "Chiyoko Fujiwara (70's) (voice)",
+        "premios": [],
+        "wikidata": "Q11618904"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/4KjDxYsa7mMh8gbqSKCV2DixDAx.jpg",
+        "id": 1680,
+        "nombre": "Mami Koyama",
+        "papel": "Chiyoko Fujiwara (20-40's) (voice)",
+        "premios": [],
+        "wikidata": "Q2468115"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg",
+        "id": 23988,
+        "nombre": "Fumiko Orikasa",
+        "papel": "Chiyoko Fujiwara (10-20's) (voice)",
+        "premios": [],
+        "wikidata": "Q49547"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/msqe5A1q5YUUND0RhzB9dw1AEAO.jpg",
+        "id": 223309,
+        "nombre": "Shōzō Iizuka",
+        "papel": "Genya Tachibana (voice)",
+        "premios": [],
+        "wikidata": "Q2423016"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/aa43VZidp7EnZ6OeQMIMW6abQnB.jpg",
+        "id": 125618,
+        "nombre": "Showko Tsuda",
+        "papel": "Eiko Shimao (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/pgFcxD6dazHWy3KFobU6gDz0iCJ.jpg",
+        "id": 100124,
+        "nombre": "Hirotaka Suzuoki",
+        "papel": "Junichi Otaki"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/7p7kVXNp1ZhJp2KejBPQwD8j9nE.jpg",
+        "id": 615,
+        "nombre": "京田尚子",
+        "papel": "Chiyoko's Mother (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/qBw3SZiALDUtMpv86ZRi9qasRBi.jpg",
+        "id": 114733,
+        "nombre": "徳丸完",
+        "papel": "Ginei Managing Director (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/gJTXv2YFnQ6makLueTJlvNmsV5J.jpg",
+        "id": 1244350,
+        "nombre": "片岡富枝",
+        "papel": "Mino (voice)"
+      },
+      {
+        "foto": "https://image.tmdb.org/t/p/w185/2xr5YwjgLNsObsHLRiW6y7sCCzF.jpg",
+        "id": 549558,
+        "nombre": "石森達幸",
+        "papel": "Head Clerk (voice)"
+      }
+    ],
+    "sinopsis": {
+      "ca": "El director de cinema Tachibana decideix fer un documental sobre la vida de Chiyoko Fujiwara, una coneguda i reverenciada actriu japonesa que es va retirar misteriosament de la professió ja fa diverses dècades. Tachibana troba una envellida Chiyoko a la seva residència, i allà li comença a explicar la seva història.",
+      "en": "Documentary filmmaker Genya Tachibana has tracked down the legendary actress Chiyoko Fujiwara, who mysteriously vanished at the height of her career. When he presents her with a key she had lost and thought was gone forever, the filmmaker could not have imagined that it would not only unlock the long-held secrets of Chiyoko’s life... but also his own.",
+      "es": "Hace treinta años, Chiyoko Fujiwara fue la estrella más importante del cine japonés, pero, de repente, desapareció. Uno de sus mayores admiradores, el realizador de documentales Genya Tachibana, viaja hasta el apartado refugio de montaña en el que vive para entrevistarla. Una vez allí, entrega a su ídolo de juventud una vieja llave que encontró entre los restos de su antiguo estudio. Como si la llave hubiera abierto las puertas de su memoria, Chiyoko comienza a recordar la historia de su vida. De esta forma, viaja desde el remoto pasado hasta el distante futuro a través de mil años, traspasando la frontera que separa la realidad de las películas que han formado gran parte de su vida..."
+    },
+    "titulo": "Millennium Actress",
+    "titulo_ca": "Millennium Actress",
+    "titulo_original": "千年女優",
+    "tmdb": 33320,
+    "trailer": "Kp3Q2agbVv8"
+  },
   "tmdb-390": {
     "anio": 1994,
     "caducado": "2026-12-03",
@@ -8678,178 +8707,6 @@
     "titulo_original": "Ghostbusters",
     "tmdb": 620,
     "trailer": "msq0hZSgZdM"
-  },
-  "tmdb-676679": {
-    "agenda": "open_data_bcn:99400786061",
-    "anio": 2025,
-    "caducado": "2026-12-02",
-    "cartel": "https://image.tmdb.org/t/p/w500/m4EG6CPnV6OhtFz9vEgruDzERcD.jpg",
-    "direccion": [
-      {
-        "id": 2549328,
-        "nombre": "Irene Iborra Rizo"
-      }
-    ],
-    "duracion": 70,
-    "estreno": "2025-11-21",
-    "fondo": "https://image.tmdb.org/t/p/w1280/2Hpx6MfavpIJsC3jNTnYWzdx81D.jpg",
-    "generos": [
-      "Animación",
-      "Comedia",
-      "Drama",
-      "Familia"
-    ],
-    "gratis": true,
-    "guion": [
-      {
-        "id": 2549328,
-        "nombre": "Irene Iborra Rizo"
-      },
-      {
-        "id": 2882338,
-        "nombre": "Júlia Prats"
-      },
-      {
-        "id": 1525523,
-        "nombre": "Maite Carranza"
-      },
-      {
-        "id": 1525523,
-        "nombre": "Maite Carranza"
-      }
-    ],
-    "id": "tmdb-676679",
-    "idioma_original": "ca",
-    "imdb": "tt27757752",
-    "musica": [
-      {
-        "id": 2239710,
-        "nombre": "Charles de Ville"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/gZ1AfnXLlUNvgemuZals5DL6RbE.jpg",
-        "id": 2382967,
-        "nombre": "Laëtitia Pansanel-Garric"
-      }
-    ],
-    "paises": [
-      "AR",
-      "BE",
-      "ES",
-      "FR"
-    ],
-    "premios": [
-      {
-        "anio": 2026,
-        "premio": "Premio Gaudí a la mejor película de animación",
-        "tipo": "ganado"
-      },
-      {
-        "anio": 2025,
-        "premio": "Cristall d'Annecy al llargmetratge",
-        "tipo": "nominado"
-      }
-    ],
-    "reparto": [
-      {
-        "id": 6092122,
-        "nombre": "Ona Bagué",
-        "papel": "Olivia (voice)"
-      },
-      {
-        "id": 6092125,
-        "nombre": "Biel Pato",
-        "papel": "Tim (voice)"
-      },
-      {
-        "foto": "https://image.tmdb.org/t/p/w185/46VjvDA7znpxJvYmbu4t9PjoGfJ.jpg",
-        "id": 24974,
-        "nombre": "Emma Suárez",
-        "papel": "Ingrid (voice)",
-        "premios": [
-          {
-            "anio": 1997,
-            "premio": "Premio Goya a la mejor interpretación femenina protagonista",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2017,
-            "premio": "Premio Goya a la mejor interpretación femenina protagonista",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2017,
-            "premio": "Premio Goya a la mejor interpretación femenina de reparto",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2020,
-            "premio": "Medalla de Oro al Mérito en las Bellas Artes",
-            "tipo": "ganado"
-          },
-          {
-            "anio": null,
-            "premio": "Premio Feroz a la mejor actriz de reparto de una serie",
-            "tipo": "ganado"
-          },
-          {
-            "anio": 2016,
-            "premio": "Premio del Cine Europeo a la mejor actriz europea",
-            "tipo": "nominado"
-          },
-          {
-            "anio": 2022,
-            "premio": "Premio Goya a la mejor interpretación femenina protagonista",
-            "tipo": "nominado"
-          }
-        ],
-        "wikidata": "Q2602857"
-      },
-      {
-        "id": 6092153,
-        "nombre": "Sarah Bea",
-        "papel": "Mireia (voice)"
-      },
-      {
-        "id": 6092155,
-        "nombre": "Victoria Peñarroya",
-        "papel": "Encarna (voice)"
-      },
-      {
-        "id": 6092166,
-        "nombre": "David Mateos",
-        "papel": "Roc (voice)"
-      },
-      {
-        "id": 5074732,
-        "nombre": "Didac Cano",
-        "papel": "Oliver (voice)"
-      },
-      {
-        "id": 6092170,
-        "nombre": "Edurne Barreno",
-        "papel": "Kiki (voice)"
-      },
-      {
-        "id": 6092172,
-        "nombre": "Idaira Azuara",
-        "papel": "Vanessa (voice)"
-      },
-      {
-        "id": 6092174,
-        "nombre": "Daniel Caba",
-        "papel": "Lamine (voice)"
-      }
-    ],
-    "sinopsis": {
-      "ca": "Un cop desnonats, l’Olívia, el seu germà petit Tim i la seva mare Íngrid ocupen un apartament buit en un barri perifèric. L’Íngrid, naturalment optimista i plena d’energia, cau en una depressió, així que l’Olívia es veu obligada a ocupar el seu lloc i cuidar-la a ella i al Tim mentre s’enfronta al seu propi terratrèmol emocional. Però en el nucli de la dificultat, l’Olívia troba una nova “família” que l’ajuda a reconstruir la seva vida i a aprendre a sobreviure els terratrèmols vitals.",
-      "en": "Olivia, a 12-year-old middle class girl, is forced to reorganize her basic needs when her family (mother, little brother and herself) is evicted and forced to live in a squatted apartment on the edge of the big city, in a rough neighborhood. Her mother can no longer bear the situation and falls in a depression, so Olivia has to replace her. It means caring for her brother and her own mother, while dealing with the feeling of an emotional earthquake. But she is not alone, Olivia will make friends that will help her to see her own life from other points of view. Because things don’t always happen the way we want, but we can choose the way we live them.",
-      "es": "Olivia, su hermano pequeño Tim y su madre Ingrid son expulsados de casa y tienen que empezar de cero en otro barrio. Mientras Ingrid hace malabares para resolver la situación, Olivia se inventa una fantasía protectora para su hermano y para ella: todo lo que viven no es real, están rodando una película. Pero esta invención tendrá consecuencias inesperadas. Afortunadamente, a su alrededor se formará una nueva y pintoresca familia con la que vivirán rocambolescas aventuras. Entre risas, llantos, magia y amistad, descubrirán que son los increíbles héroes cotidianos de sus propias vidas."
-    },
-    "titulo": "Olivia y el terremoto invisible",
-    "titulo_original": "L'Olívia i el terratrèmol invisible",
-    "tmdb": 676679,
-    "trailer": "KLQTF6aHq2M"
   },
   "tmdb-693134": {
     "anio": 2024,
